@@ -16,6 +16,9 @@ for each of the 1,328 e-texts with at least 20 such lines, the Sanskrit lines (r
 and vowel signs such as ཱ, ྀ, ཾ, ཊ, ཎ, ཥ) are extracted in order, with the Tibetan text omitted. These are OCR-derived and
 unproofread, and a few of the largest files are mostly OCR noise.
 
+Each of the 90 Devanāgarī e-texts also has an IAST transliteration in `texts/romanized/` (made with Aksharamukha 2.3;
+the Devanāgarī file is the authoritative text; its front matter says `transliterated_from`).
+
 Each file has `language` (`sa` unless BDRC's metadata says otherwise: some are the Tibetan (Wylie), English, Pāli or Gāndhārī layer of a critical edition, kept for completeness) and `buddhist: true` or `false`; the MEOBTIS index lists the Sanskrit Buddhist ones.
 
 See [CATALOG.md](CATALOG.md) for the list.
