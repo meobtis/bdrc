@@ -9,159 +9,238 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PB5BF2B4F"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PB5BF2B4F"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/cakrasaṁvara/Catuḥṣaṣṭisaṃvarastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-catuḥṣaṣṭisaṃvarastotramśrīherukaṃ mahāvīraṃ viśuddhaṃ kuliśeśvaram|namāmi sarvabhāvena ḍākinīgaṇabhūṣitam
+catuḥṣaṣṭisaṃvarastotram
 
-saṃvarāya namastubhyaṃ dvayākārāya namo namaḥ|cakrasthitāya devāya cakrasaṃvara te namaḥ
+śrīherukaṃ mahāvīraṃ viśuddhaṃ kuliśeśvaram|  
+namāmi sarvabhāvena ḍākinīgaṇabhūṣitam|| 1||
 
-meṣavaktra namaste'stu śivaśaktisvarūpiṇe|mahākrodhasvarūpāya meṣasaṃvara te namaḥ
+saṃvarāya namastubhyaṃ dvayākārāya namo namaḥ|  
+cakrasthitāya devāya cakrasaṃvara te namaḥ|| 2||
 
-aśvānanāya devāya ratikarmaratāya ca|bhuktimuktipradātre ca aśvasaṃvara te namaḥ
+meṣavaktra namaste'stu śivaśaktisvarūpiṇe|  
+mahākrodhasvarūpāya meṣasaṃvara te namaḥ|| 3||
 
-vyāghrāsyāya namastubhyaṃ śaktiyuktāya vai namaḥ|surāmāṃsarato nityaṃ vyāghrasaṃvara te namaḥ
+aśvānanāya devāya ratikarmaratāya ca|  
+bhuktimuktipradātre ca aśvasaṃvara te namaḥ|| 4||
 
-kūrmāsyāya namastubhyaṃ surate saṃratāya ca|namo devādhidevāya kūrmasaṃvara te namaḥ
+vyāghrāsyāya namastubhyaṃ śaktiyuktāya vai namaḥ|  
+surāmāṃsarato nityaṃ vyāghrasaṃvara te namaḥ|| 5||
 
-namāmi matsyavaktrāya mānavānāṃ hitāya vai|namo namaste deveśa matsyasaṃvara te namaḥ
+kūrmāsyāya namastubhyaṃ surate saṃratāya ca|  
+namo devādhidevāya kūrmasaṃvara te namaḥ|| 6||
 
-makarākāravaktrāya mahāśaktidharāya ca|manovāñchāpradātre ca makarasaṃvara te namaḥ
+namāmi matsyavaktrāya mānavānāṃ hitāya vai|  
+namo namaste deveśa matsyasaṃvara te namaḥ|| 7||
 
-saṃvarāyoṣṭravaktrāya śaktikāliṅgaṇāya ca|maithune tatparāyātha uṣṭrasaṃvara te namaḥ
+makarākāravaktrāya mahāśaktidharāya ca|  
+manovāñchāpradātre ca makarasaṃvara te namaḥ|| 8||
 
-namāmi gajavaktrāya yonau liṅgapradāya ca|namo bhagavate tubhyaṃ gajasaṃvara te namaḥ
+saṃvarāyoṣṭravaktrāya śaktikāliṅgaṇāya ca|  
+maithune tatparāyātha uṣṭrasaṃvara te namaḥ|| 9||
 
-maṇḍūkānananāthāya trailokyeśāya te namaḥ|namo devādhidevāya maṇḍūkasaṃvarāya ca
+namāmi gajavaktrāya yonau liṅgapradāya ca|  
+namo bhagavate tubhyaṃ gajasaṃvara te namaḥ|| 10||
 
-namāmi cāvivaktrāya nityaṃ ratiratāya ca|namaste devadeveśa ahisaṃvara te namaḥ
+maṇḍūkānananāthāya trailokyeśāya te namaḥ|  
+namo devādhidevāya maṇḍūkasaṃvarāya ca|| 11||
 
-śukānanāya devāya dvayākārākāraśobhine|namo namaste bhīmāṅga śukasaṃvara te namaḥ
+namāmi cāvivaktrāya nityaṃ ratiratāya ca|  
+namaste devadeveśa ahisaṃvara te namaḥ|| 12||
 
-saṃvarāya namaste'stu śaktiyuktāya vai namaḥ|siṃhānanāya vai nityaṃ siṃhasaṃvara te namaḥ
+śukānanāya devāya dvayākārākāraśobhine|  
+namo namaste bhīmāṅga śukasaṃvara te namaḥ|| 13||
 
-markaṭānanadevāya śakticumbanaratāya ca|namaste'stu namaste'stu harisaṃvara te namaḥ
+saṃvarāya namaste'stu śaktiyuktāya vai namaḥ|  
+siṃhānanāya vai nityaṃ siṃhasaṃvara te namaḥ|| 14||
 
-śvānavaktra namaste'stu śakticumbanakāriṇe|namaste bhagavan deva śvānasaṃvara te namaḥ
+markaṭānanadevāya śakticumbanaratāya ca|  
+namaste'stu namaste'stu harisaṃvara te namaḥ|| 15||
 
-varāhāsyavarevāna bhagakrīḍanakāraka|namāmi śaktiyuktāya ghṛṣṭisaṃvara te namaḥ
+śvānavaktra namaste'stu śakticumbanakāriṇe|  
+namaste bhagavan deva śvānasaṃvara te namaḥ|| 16||
 
-jambukāsyāya devāya śaktikāliṅgaṇāya ca|sarvapāpaharāyaiva śivāsaṃvara te namaḥ
+varāhāsyavarevāna bhagakrīḍanakāraka|  
+namāmi śaktiyuktāya ghṛṣṭisaṃvara te namaḥ|| 17||
 
-namāmi gṛdhravaktrāya duḥkhanāśāya te namaḥ|dvayākārasiddhidevāya gṛdhrasaṃvara te namaḥ
+jambukāsyāya devāya śaktikāliṅgaṇāya ca|  
+sarvapāpaharāyaiva śivāsaṃvara te namaḥ|| 18||
 
-kākānanāya śuddhayakṣa śṛṅgārarūpadhāriṇe|namo bhagavate tubhyaṃ kākasaṃvara te namaḥ
+namāmi gṛdhravaktrāya duḥkhanāśāya te namaḥ|  
+dvayākārasiddhidevāya gṛdhrasaṃvara te namaḥ|| 19||
 
-ulūkavaktriṇe tubhyaṃ mahāsaukhyapradāya ca|yonimaithunakṛddevolūkasaṃvara te namaḥ
+kākānanāya śuddhayakṣa śṛṅgārarūpadhāriṇe|  
+namo bhagavate tubhyaṃ kākasaṃvara te namaḥ|| 20||
 
-tārkṣyānanāya devāya tāriṇe bhavasāgarāt|namastubhyaṃ namastubhyaṃ namo garuḍasaṃvara
+ulūkavaktriṇe tubhyaṃ mahāsaukhyapradāya ca|  
+yonimaithunakṛddevolūkasaṃvara te namaḥ|| 21||
 
-govaktrāya namastubhyaṃ gohatyāpāpahāriṇe|gotravṛddhipradātre ca dhenusaṃvara te namaḥ
+tārkṣyānanāya devāya tāriṇe bhavasāgarāt|  
+namastubhyaṃ namastubhyaṃ namo garuḍasaṃvara|| 22||
 
-gardabhākāravaktrāya gatāgatakṣayāya te|gaṇeśvarāya devāya kharasaṃvara te namaḥ
+govaktrāya namastubhyaṃ gohatyāpāpahāriṇe|  
+gotravṛddhipradātre ca dhenusaṃvara te namaḥ|| 23||
 
-mahiṣāsyāya devāya mahāpralayakāriṇe|śaktiyuktāya devāya namao mahiṣasaṃvara
+gardabhākāravaktrāya gatāgatakṣayāya te|  
+gaṇeśvarāya devāya kharasaṃvara te namaḥ|| 24||
 
-viḍālāsya namastubhyaṃ mūtrakūṇḍaprakrīḍine|śreṣṭhāya parameśāya namo mārjārasaṃvara
+mahiṣāsyāya devāya mahāpralayakāriṇe|  
+śaktiyuktāya devāya namao mahiṣasaṃvara|| 25||
 
-namāmi śālvavaktrāya dvayaṅgamekeva śobhitam|namāmi devadeveśa namaḥ śarabhasaṃvara
+viḍālāsya namastubhyaṃ mūtrakūṇḍaprakrīḍine|  
+śreṣṭhāya parameśāya namo mārjārasaṃvara|| 26||
 
-siddhāya siddharūpāya guṇāya guṇavartine|krauñcāsyāya namastubhyaṃ krauñcasaṃvara te namaḥ
+namāmi śālvavaktrāya dvayaṅgamekeva śobhitam|  
+namāmi devadeveśa namaḥ śarabhasaṃvara|| 27||
 
-ulkānanāya śuddhāya uttamāya namo namaḥ|ugrāya bhīmarūpāya ulkasaṃvara te namaḥ
+siddhāya siddharūpāya guṇāya guṇavartine|  
+krauñcāsyāya namastubhyaṃ krauñcasaṃvara te namaḥ|| 28||
 
-haṃsavaktra namaste'stu haṃsasvarasvarūpiṇe|haṃsaḥso'haṃsvarūpāya haṃsasaṃvara te namaḥ
+ulkānanāya śuddhāya uttamāya namo namaḥ|  
+ugrāya bhīmarūpāya ulkasaṃvara te namaḥ|| 29||
 
-mṛgavaktrāya devāya namāmi parameśvara|ṛddhisiddhipradātre ca mṛgasaṃvara te namaḥ
+haṃsavaktra namaste'stu haṃsasvarasvarūpiṇe|  
+haṃsaḥso'haṃsvarūpāya haṃsasaṃvara te namaḥ|| 30||
 
-śaktiyukta namaste'stu cakravākānanāya ca|namaste cakavākākhyasaṃvarāya namo namaḥ
+mṛgavaktrāya devāya namāmi parameśvara|  
+ṛddhisiddhipradātre ca mṛgasaṃvara te namaḥ|| 31||
 
-ajānanāya vīrāya avidyānāśine namaḥ|apavargaphalāptyarthamajasaṃvara te namaḥ
+śaktiyukta namaste'stu cakravākānanāya ca|  
+namaste cakavākākhyasaṃvarāya namo namaḥ|| 32||
 
-kukkuṭāsyāya devāya kulavṛddhikarāya ca|namaste kauṭukeśāya tubhyaṃ kukkuṭasaṃvara
+ajānanāya vīrāya avidyānāśine namaḥ|  
+apavargaphalāptyarthamajasaṃvara te namaḥ|| 33||
 
-kṛṣṇasārasavaktrāya namaste karmasambhava|kālanāśāya devāya eṇasaṃvara te namaḥ
+kukkuṭāsyāya devāya kulavṛddhikarāya ca|  
+namaste kauṭukeśāya tubhyaṃ kukkuṭasaṃvara|| 34||
 
-mūṣānanāya pūrṇāya jñānadāya namo namaḥ|sarvadaityavināśaya mūṣasaṃvara te namaḥ
+kṛṣṇasārasavaktrāya namaste karmasambhava|  
+kālanāśāya devāya eṇasaṃvara te namaḥ|| 35||
 
-sālūkāsya namaste'stu mānādivaradāya ca|siddhibuddhipradātre ca namaḥ sālūkasaṃvara
+mūṣānanāya pūrṇāya jñānadāya namo namaḥ|  
+sarvadaityavināśaya mūṣasaṃvara te namaḥ|| 36||
 
-namaḥ kapolavaktrāya prajñopāyātmarūpiṇe|namaste'stu mahāvīra kapotasaṃvarāya ca
+sālūkāsya namaste'stu mānādivaradāya ca|  
+siddhibuddhipradātre ca namaḥ sālūkasaṃvara|| 37||
 
-namāmi grāhavaktrāya bhuktimuktipradāya ca|namo'stu sarvabhūteśa grāhasaṃvara te namaḥ
+namaḥ kapolavaktrāya prajñopāyātmarūpiṇe|  
+namaste'stu mahāvīra kapotasaṃvarāya ca|| 38||
 
-namaste cihlavaktrāya namaste maithune rata|namaste bhagavan deva cihlasaṃvara te namaḥ
+namāmi grāhavaktrāya bhuktimuktipradāya ca|  
+namo'stu sarvabhūteśa grāhasaṃvara te namaḥ|| 39||
 
-caṭakāsyāya devāya namaste'stu jagadguro|namaste'stu guṇādhīśa caṭakasaṃvara te namaḥ
+namaste cihlavaktrāya namaste maithune rata|  
+namaste bhagavan deva cihlasaṃvara te namaḥ|| 40||
 
-sārasāsya namastubhyaṃ namaste guṇasāgara|namo bhagavate tubhyaṃ sārasasaṃvarāya ca
+caṭakāsyāya devāya namaste'stu jagadguro|  
+namaste'stu guṇādhīśa caṭakasaṃvara te namaḥ|| 41||
 
-khañjanāsyāya devāya mahādevāya te namaḥ|nirvāṇapadadātre khañjarīṭasaṃvarāya ca
+sārasāsya namastubhyaṃ namaste guṇasāgara|  
+namo bhagavate tubhyaṃ sārasasaṃvarāya ca|| 42||
 
-namaste kṣemakaryāsya bhuktimuktipradāya ca|namo bhagavate deva kṣemakarisaṃvarāya te
+khañjanāsyāya devāya mahādevāya te namaḥ|  
+nirvāṇapadadātre khañjarīṭasaṃvarāya ca || 43||
 
-śaśakāsya namastubhyaṃ namaste bhuvaneśvara|karmapradāya te nityaṃ namaḥ śaśakasaṃvara
+namaste kṣemakaryāsya bhuktimuktipradāya ca|  
+namo bhagavate deva kṣemakarisaṃvarāya te|| 44||
 
-namo bhallūkavaktrāya ratikrīḍāparāya ca|kāryasiddhipradātre ca namo bhallūkasaṃvara
+śaśakāsya namastubhyaṃ namaste bhuvaneśvara|  
+karmapradāya te nityaṃ namaḥ śaśakasaṃvara|| 45||
 
-pikāsyāya namastubhyaṃ mantrasiddhikarāya ca|trilokeśāya sarvāya pikasaṃvara te namaḥ
+namo bhallūkavaktrāya ratikrīḍāparāya ca|  
+kāryasiddhipradātre ca namo bhallūkasaṃvara|| 46||
 
-namāmi vakavaktrāya śaktiyuktagaṇādhipa|namāmi devadeveśa vakasaṃvara te namaḥ
+pikāsyāya namastubhyaṃ mantrasiddhikarāya ca|  
+trilokeśāya sarvāya pikasaṃvara te namaḥ|| 47||
 
-khaṅgivaktrāya devāya sarvadā śirasā namaḥ|namo'stu parameśāya khaṅgisaṃvara te namaḥ
+namāmi vakavaktrāya śaktiyuktagaṇādhipa|  
+namāmi devadeveśa vakasaṃvara te namaḥ|| 48||
 
-karkaṭāsya namastubhyaṃ namaḥ saṃsārahetave|pāpapuñjavināśāya namaḥ karkaṭasaṃvara
+khaṅgivaktrāya devāya sarvadā śirasā namaḥ|  
+namo'stu parameśāya khaṅgisaṃvara te namaḥ|| 49||
 
-namaḥ śallakivaktrāya sarvadoṣanivāriṇe|saṃsārapāśanāśāya namaḥ śallakisaṃvara
+karkaṭāsya namastubhyaṃ namaḥ saṃsārahetave|  
+pāpapuñjavināśāya namaḥ karkaṭasaṃvara|| 50||
 
-vṛścikāsya namastubhyaṃ balakalyāṇadāya ca|namo namaste devāya namo vṛścikasaṃvara
+namaḥ śallakivaktrāya sarvadoṣanivāriṇe|  
+saṃsārapāśanāśāya namaḥ śallakisaṃvara|| 51||
 
-alivaktrāya devāya alimodāya te namaḥ|alilokavināśāya alisaṃvara te namaḥ
+vṛścikāsya namastubhyaṃ balakalyāṇadāya ca|  
+namo namaste devāya namo vṛścikasaṃvara|| 52||
 
-jāhakāsya namaste'stu janamohakṛtāya vai|jayakalyāṇadātre ca namo jāhakasaṃvara
+alivaktrāya devāya alimodāya te namaḥ|  
+alilokavināśāya alisaṃvara te namaḥ|| 53||
 
-camarīvaktra te nityaṃ cāturyaphaladāyine|caturvargapradātre ca namaścamarisaṃvara
+jāhakāsya namaste'stu janamohakṛtāya vai|  
+jayakalyāṇadātre ca namo jāhakasaṃvara|| 54||
 
-sīmnivaktranamastubhyaṃ siddhitvaphaladāyine|namo bhagavate nityaṃ sīmnisaṃvara te namaḥ
+camarīvaktra te nityaṃ cāturyaphaladāyine|  
+caturvargapradātre ca namaścamarisaṃvara|| 55||
 
-namāmi godhavaktrāya namaste bhīmavikrama|namaste divyanetrāya godhāsaṃvara te namaḥ
+sīmnivaktranamastubhyaṃ siddhitvaphaladāyine|  
+namo bhagavate nityaṃ sīmnisaṃvara te namaḥ|| 56||
 
-cakorāsya namastubhyaṃ cāñcalyadoṣanāśaka|namo bhagavate tubhyaṃ cakorasaṃvarāya ca
+namāmi godhavaktrāya namaste bhīmavikrama|  
+namaste divyanetrāya godhāsaṃvara te namaḥ|| 57||
 
-godhikāsyāya satataṃ sṛṣṭisaṃhārakariṇe|namaste paramānanda godhikāsaṃvarāya ca
+cakorāsya namastubhyaṃ cāñcalyadoṣanāśaka|  
+namo bhagavate tubhyaṃ cakorasaṃvarāya ca|| 58||
 
-madhumākṣikavaktrāya namaste mānadāyaka|sarvajñāya pareśāya namo mākṣikasaṃvara
+godhikāsyāya satataṃ sṛṣṭisaṃhārakariṇe|  
+namaste paramānanda godhikāsaṃvarāya ca|| 59||
 
-pataṅgavaktra te nityaṃ parameśa namaḥ sadā|divyāya divaseśāya namaḥ pataṅgasaṃvara
+madhumākṣikavaktrāya namaste mānadāyaka|  
+sarvajñāya pareśāya namo mākṣikasaṃvara|| 60||
 
-naravaktrāya devāya narakadhnāya te namaḥ|nānārūpadadhānāya narasaṃvara te namaḥ
+pataṅgavaktra te nityaṃ parameśa namaḥ sadā|  
+divyāya divaseśāya namaḥ pataṅgasaṃvara|| 61||
 
-sṛṣṭirūpa jagaddhāma sṛjate sarvabhūtakam|namo namaste satataṃ sṛṣṭisaṃvara te namaḥ
+naravaktrāya devāya narakadhnāya te namaḥ|  
+nānārūpadadhānāya narasaṃvara te namaḥ|| 62||
 
-sthitirūpāya devāya guṇāya guṇavartine|namaḥ sāravināśāya sthitisaṃvara te namaḥ
+sṛṣṭirūpa jagaddhāma sṛjate sarvabhūtakam|  
+namo namaste satataṃ sṛṣṭisaṃvara te namaḥ|| 63||
 
-sarvalokasya saṃhārakartre te parameśvara|tasmādahaṃ namasyāmi namaḥ pralayasaṃvara
+sthitirūpāya devāya guṇāya guṇavartine|  
+namaḥ sāravināśāya sthitisaṃvara te namaḥ|| 64||
 
-jyotirvaktra paraṃ dhāma namaste jagadīśvara|parātparataraṃ sūkṣma jyotiḥsaṃvara te namaḥ
+sarvalokasya saṃhārakartre te parameśvara|  
+tasmādahaṃ namasyāmi namaḥ pralayasaṃvara|| 65||
 
-itīdaṃ saṃvarastotraṃ triṣu lokeṣu durlabham|parātparataraṃ stotraṃ catuḥṣaṣṭipramāṇakam
+jyotirvaktra paraṃ dhāma namaste jagadīśvara|  
+parātparataraṃ sūkṣma jyotiḥsaṃvara te namaḥ|| 66||
 
-catuḥṣaṣṭipramāṇeṣu ādyamādyaṃ tu vaktritam|bhūyo granthamayāccātra ādyamātraṃ pracoditam
+itīdaṃ saṃvarastotraṃ triṣu lokeṣu durlabham|  
+parātparataraṃ stotraṃ catuḥṣaṣṭipramāṇakam|| 67||
 
-kanyārthī labhate kanyāṃ dhanārthī labhate dhanam|vidyārthī labhate vidyāṃ mokṣārthī mokṣamāpnuyāt
+catuḥṣaṣṭipramāṇeṣu ādyamādyaṃ tu vaktritam|  
+bhūyo granthamayāccātra ādyamātraṃ pracoditam|| 68||
 
-vaśīkaraṇamuccāṭaṃ māramohanastambhanam|ākarṣaṇaṃ ca vidveṣaṃ dhātuvādaṃ rasāyanam
+kanyārthī labhate kanyāṃ dhanārthī labhate dhanam|  
+vidyārthī labhate vidyāṃ mokṣārthī mokṣamāpnuyāt|| 69||
 
-guṭikāṃ pādukāsiddhiṃ khaṅgasiddhiṃ tathaiva ca|khecarīsiddhi vaidyāṅgaṃ mantrasiddhiṃ ca vākpaṭuḥ
+vaśīkaraṇamuccāṭaṃ māramohanastambhanam|  
+ākarṣaṇaṃ ca vidveṣaṃ dhātuvādaṃ rasāyanam|| 70||
 
-parakāyapraveśaṃ ca dravyākarṣaṇameva ca|labhate stotrarājena satyaṃ satyaṃ mayoditam
+guṭikāṃ pādukāsiddhiṃ khaṅgasiddhiṃ tathaiva ca|  
+khecarīsiddhi vaidyāṅgaṃ mantrasiddhiṃ ca vākpaṭuḥ|| 71||
 
-durbhikṣaṃ cāpadi pāṭhaṃ kurute śubhamāpnuyāt|ativṛṣṭāvanāvṛṣṭau mahāmārīsamudbhave
+parakāyapraveśaṃ ca dravyākarṣaṇameva ca|  
+labhate stotrarājena satyaṃ satyaṃ mayoditam|| 72||
 
-rājyabhraṃśe jñānabhraṃśe strībhraṃśe ca dhanakṣaye|kalahe ca vivāde ca paṭhate stotramuttamam
+durbhikṣaṃ cāpadi pāṭhaṃ kurute śubhamāpnuyāt|  
+ativṛṣṭāvanāvṛṣṭau mahāmārīsamudbhave|| 73||
 
-bhikṣukebhyaḥ sahasrebhyaḥ tulyaṃ dānakṛtaṃ phalam|bahunātra kimuktena brahmāṇḍadānajaṃ phalam
+rājyabhraṃśe jñānabhraṃśe strībhraṃśe ca dhanakṣaye|  
+kalahe ca vivāde ca paṭhate stotramuttamam|| 74||
 
-śrīsaṃvarāgame mahātantre amitābhavairocanasaṃvādeśrīcakrasaṃvarādicatuḥṣaṣṭisaṃvarastotraṃ
-samāptam|
+bhikṣukebhyaḥ sahasrebhyaḥ tulyaṃ dānakṛtaṃ phalam|  
+bahunātra kimuktena brahmāṇḍadānajaṃ phalam|| 75||
+
+śrīsaṃvarāgame mahātantre amitābhavairocanasaṃvāde  
+śrīcakrasaṃvarādicatuḥṣaṣṭisaṃvarastotraṃ samāptam|

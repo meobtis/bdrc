@@ -9,142 +9,145 @@ publisher: "S.V. University Oriental Journal"
 year: "1970"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PA5C7A8E2"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PA5C7A8E2"
+source_edition: "ed. Dr. Biswanath Bhattacharya. S.V. University Oriental Journal, 1970."
 transliterated_from: "texts/devanagari/PA5C7A8E2.md"
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/लेख/दण्डिकथा.md"
 ---
 # Daṇḍikathā
 
+daṇḍikathā
+
 kasmiṃścid deśe
 
-daṇḍītyabhihito brāhmaṇaḥ kaścit prativasati sma. [sa] nitarāṃ dīno'śanena
+daṇḍītyabhihito brāhmaṇaḥ kaścit prativasati sma| [sa] nitarāṃ dīno'śanena
 
-hīno [babhūva]. [sa ca] vasanair [api] hīno babhūva. tena kasmāccid gṛhapatervṛṣaḥ kaścid dhāritaḥ. divābhāge
-sa
+hīno [babhūva]| [sa ca] vasanair [api] hīno babhūva| tena kasmāccid gṛhapatervṛṣaḥ kaścid dhāritaḥ| divābhāge sa
 
-vṛṣabhaṃ karmaṇi niyojya paścāt tamādāya ca tasya gṛhapatergṛhaṃ jagāma.tatra [gṛhe] gṛhapatirhi bhojyaṃ
+vṛṣabhaṃ karmaṇi niyojya paścāt tamādāya ca tasya gṛhapatergṛhaṃ jagāma|
 
-bubhuje. daṇḍinā sa ca vṛṣo bhavanasya [ajira-] madhye tyaktaḥ.
+tatra [gṛhe] gṛhapatirhi bhojyaṃ
 
-ṛṣabho dvārāntaraṃ krāntvā naṣṭo babhūva. sa gṛhapatirapi bhuktvā tad bhojyamuttasthau.
+bubhuje| daṇḍinā sa ca vṛṣo bhavanasya [ajira-] madhye tyaktaḥ|
 
-tatra [gṛhacatvare] ca vṛṣaṃ nāvalokya tena [gṛhapatinā] "vṛṣabhaḥ kkāstī"ti daṇḍī papracche.tena [daṇḍinā]
-[praty-] uktam - "tava gṛhe muktaḥ" [iti]. [gṛhapatiḥ punar] uvāca - "tvayā me puṃgavo
+ṛṣabho dvārāntaraṃ krāntvā naṣṭo babhūva| sa gṛhapatirapi bhuktvā tad bhojyamuttasthau|
 
-yatastyaktaḥ [atastaṃ tvaṃ me] pratyarpaye" ti.tena [daṇḍinā] uttaritam - "na mayā [vṛṣo] nāśitaḥ"
-iti.tatastau sahitau " rājñaḥ sakāśaṃ gacchāva.[ sa rājā] āvayornyāyyatvam
+tatra [gṛhacatvare] ca vṛṣaṃ nāvalokya tena [gṛhapatinā] "vṛṣabhaḥ kkāstī"ti daṇḍī papracche|
 
-anyāyyatvaṃ ca vicārayiṣyatī" tyuktvā jāmatuśca.[tadā] kasyacij janāntarasya
+tena [daṇḍinā] [praty-] uktam - "tava gṛhe muktaḥ" [iti]| [gṛhapatiḥ punar] uvāca - "tvayā me puṃgavo
 
-kāścidaśvā [chinnabandhanā sartā] palāyitavatī. tena [janāntareṇa] daṇḍī ["kka mamāśve"ti] pṛṣṭaḥ.[daṇḍī
-pratya-] uvāca - "na [mayā vṛṣavat] turṅgamā['pi bandhanān] nocite" ti.[tatas] tena [daṇḍinā
-aśvāgatirodhārtha]upalaḥ kaścij jagṛhe
+yatastyaktaḥ [atastaṃ tvaṃ me] pratyarpaye" ti| tena [daṇḍinā] uttaritam - "na mayā [vṛṣo] nāśitaḥ" iti| tatastau sahitau " rājñaḥ sakāśaṃ gacchāva|[ sa rājā] āvayornyāyyatvam
+
+anyāyyatvaṃ ca vicārayiṣyatī" tyuktvā jāmatuśca| [tadā] kasyacij janāntarasya
+
+kāścidaśvā [chinnabandhanā sartā] palāyitavatī| tena [janāntareṇa] daṇḍī ["kka mamāśve"ti] pṛṣṭaḥ|
+
+[daṇḍī pratya-] uvāca - "na [mayā vṛṣavat] turṅgamā['pi bandhanān] nocite" ti| [tatas] tena [daṇḍinā aśvāgatirodhārtha]upalaḥ kaścij jagṛhe
 
 aśvāṃ [prati] nicikṣipe ca [;] [sa copalaḥ] aśvāyāḥ padamekamāhatya
 
-[tad] babhañja.tena[janena] jagade - "yatastvayā turagā
+[tad] babhañja| tena[janena] jagade - "yatastvayā turagā
 
-mama māritā'taḥ pratidehi [me] mamā'śvām" [iti].[daṇḍinoktam -] "kasya hetoraśvāṃ
+mama māritā'taḥ pratidehi [me] mamā'śvām" [iti]| [daṇḍinoktam -] "kasya hetoraśvāṃ
 
-dāsyāmi ?" [iti].[janena] tenā''kāritam
+dāsyāmi ?" [iti]| [janena] tenā''kāritam
 
-- "ihāgaccha. nṛpasya savidhe ca vrajāva. [sa] āvayorvicāraniṣpattiṃ
+\- "ihāgaccha| nṛpasya savidhe ca vrajāva| [sa] āvayorvicāraniṣpattiṃ
 
-kariṣyatī"ti.tadā tau jagmatuśca.[tato vairibhayāt] sa daṇḍī palāyitumārebhe.
+kariṣyatī"ti|  
+tadā tau jagmatuśca|  
+[tato vairibhayāt] sa daṇḍī palāyitumārebhe|
 
-[apasaraṇāvasare] sa ca kasyacit kuḍayasyādhastād avapupluve. tasya puratastantuvāyaḥ kaścit
+[apasaraṇāvasare] sa ca kasyacit kuḍayasyādhastād avapupluve| tasya puratastantuvāyaḥ kaścit
 
-tantūn saṃvāyāsīnaḥ. tasya [kuvindasya] upariṣṭāt [daṇḍī] papāta. sa ca tantuvāyaḥ kālagataḥ. [tatas]
-tantuvāyasya bhāryayā
+tantūn saṃvāyāsīnaḥ| tasya [kuvindasya] upariṣṭāt [daṇḍī] papāta| sa ca tantuvāyaḥ kālagataḥ| [tatas] tantuvāyasya bhāryayā
 
-sa daṇḍī [kare] dadhre.[sā] uvāca - "yatastvayā mama bhartā
+sa daṇḍī [kare] dadhre| [sā] uvāca - "yatastvayā mama bhartā
 
-nihataḥ [ataḥ] pratiyaccha me bhartāram" iti.[daṇḍī praty-] uvāca - "kathaṃ te svāmī mayā
+nihataḥ [ataḥ] pratiyaccha me bhartāram" iti| [daṇḍī praty-] uvāca - "kathaṃ te svāmī mayā
 
-pratidāyiṣyate ?" iti.[sovāca-] " ita ehi [;] rājñaḥ sannidhiṃ
+pratidāyiṣyate ?" iti| [sovāca-] " ita ehi [;] rājñaḥ sannidhiṃ
 
-gacchāva. tenāvayorvicāro niṣpādayiṣyata" iti [.
+gacchāva| tenāvayorvicāro niṣpādayiṣyata" iti [.
 
-tatastau] jagmatuḥ.[teṣāṃ gamana-] mārgasya madhye
+tatastau] jagmatuḥ| [teṣāṃ gamana-] mārgasya madhye
 
-kācid gambhīrā nadī babhūva. salilasya tasya sammukha[taṭe] sūtradharaḥ kaścin
+kācid gambhīrā nadī babhūva| salilasya tasya sammukha[taṭe] sūtradharaḥ kaścin
 
-mukhena kuṭhāramudrahannāgataḥ. papracche sa ca daṇḍinā - "kiyaj jalasya gāmbhīryam" iti."gabhīratā'sti
-nīrasye" ti kathanena [sūtradharasya] kuṭhāro jale papāta.
+mukhena kuṭhāramudrahannāgataḥ| papracche sa ca daṇḍinā - "kiyaj jalasya gāmbhīryam" iti| "gabhīratā'sti nīrasye" ti kathanena [sūtradharasya] kuṭhāro jale papāta|
 
-[takṣā] paraśuṃ ca na prāpa. tena [takṣaṇā] daṇḍī [haste] kagṛhe.[sūtradhareṇādhiṃkṣipto
+[takṣā] paraśuṃ ca na prāpa| tena [takṣaṇā] daṇḍī [haste] kagṛhe| [sūtradhareṇādhiṃkṣipto
 
--] "tvayā me paraśvadhaḥ payasi pātitaḥ " [iti].tena [daṇḍinā praty
+-] "tvayā me paraśvadhaḥ payasi pātitaḥ " [iti]|
 
-- ] ūce - "na [mayā'yam] astaḥ" [iti]."ihā''yāhi [;] nṛpateḥ sakāśaṃ ca
+tena [daṇḍinā praty
 
-prasarāva. tenā''vayornirṇayo vidhāsyata" iti vadiṃsvā [tau] jagmatuḥ.[tatas] te [sarve] gatvā ca narapateḥ
+\- ] ūce - "na [mayā'yam] astaḥ" [iti]| "ihā''yāhi [;] nṛpateḥ sakāśaṃ ca
 
-sannidhiṃ prāpuḥ. te bhūbhṛtaścaraṇe śiṃrasā praṇemuḥ [,] ekapārśve [ca] niṣeduḥ.tataśca bhūpatiṃnā
+prasarāva| tenā''vayornirṇayo vidhāsyata" iti vadiṃsvā [tau] jagmatuḥ| [tatas] te [sarve] gatvā ca narapateḥ
 
-te papracchire - "kiṃmarthaṃ yūyamāgatāḥ" iti.[tadā] taiḥ sarvairdaṇḍigṛhapatyorvivādo
+sannidhiṃ prāpuḥ| te bhūbhṛtaścaraṇe śiṃrasā praṇemuḥ [,] ekapārśve [ca] niṣeduḥ| tataśca bhūpatiṃnā
 
-[rājñe] vivṛtaḥ.[tad vivaraṇamākarṇya] bhūpena daṇḍī babhāṣe
+te papracchire - "kiṃmarthaṃ yūyamāgatāḥ" iti| [tadā] taiḥ sarvairdaṇḍigṛhapatyorvivādo
 
-- "kiṃ tvayā vṛṣo dhārita ?" itiṃ.[daṇḍī giramādade
+[rājñe] vivṛtaḥ| [tad vivaraṇamākarṇya] bhūpena daṇḍī babhāṣe
 
--] "atha kiṃm" [iti].[rājovāca -] "yāvat pratiyaccha
+\- "kiṃ tvayā vṛṣo dhārita ?" itiṃ| [daṇḍī giramādade
 
-[vṛṣabham]. [tathā]pratidehi yathā gṛhapatinā [puṃgavaḥ pratyarṇaṇakāle] dṛśyate" [iti].[daṇḍayuvāca - ]
-"sasambodhanaṃ hi na
+-] "atha kiṃm" [iti]| [rājovāca -] "yāvat pratiyaccha
 
-[vṛṣo gṛhapataye prati -]dattaḥ" [iti].narādhipenoddhoṣitam
+[vṛṣabham]| [tathā]pratidehi yathā gṛhapatinā [puṃgavaḥ pratyarṇaṇakāle] dṛśyate" [iti]| [daṇḍayuvāca - ] "sasambodhanaṃ hi na
 
-- "yato'munā daṇḍinā''bhāṣaṇamantareṇa vṛṣabhaḥ pratidade [ato'sya] rasanāṃ chindhi.
+[vṛṣo gṛhapataye prati -]dattaḥ" [iti]| narādhipenoddhoṣitam
 
-yato hi gṛhasvāmī vṛṣamāgacchantaṃ paśyannapiṃ na babandha [ato'sya] nayanam [ekam] utpāṭaye" ti.gṛhapatiṃnoce
-- "prathamato mama vṛṣo
+\- "yato'munā daṇḍinā''bhāṣaṇamantareṇa vṛṣabhaḥ pratidade [ato'sya] rasanāṃ chindhi|
 
-daṇḍinā nāśitaḥ. dvitīyato mama nayanāpanayanaṃ yato varamato [vivāde] daṇḍyeva jayī bhavatu" [iti].janena kenacit
-[turaṅgamākhāminā] ūce - "deva daṇḍinā mamāśvā
+yato hi gṛhasvāmī vṛṣamāgacchantaṃ paśyannapiṃ na babandha [ato'sya] nayanam [ekam] utpāṭaye" ti| gṛhapatiṃnoce - "prathamato mama vṛṣo
 
-mārite" ti.nṛpeṇa daṇḍī papracche
+daṇḍinā nāśitaḥ| dvitīyato mama nayanāpanayanaṃ yato varamato [vivāde] daṇḍyeva jayī bhavatu" [iti]| janena kenacit [turaṅgamākhāminā] ūce - "deva daṇḍinā mamāśvā
 
--  "kathaṃ tvayāśvā nihate" ti.[daṇḍī cacakṣe -] " yadāhaṃ pathā gantumārabdhavāṃstadā
+mārite" ti| nṛpeṇa daṇḍī papracche
 
-[turaṅgamā] sanāgatā. janenā'nenā'śvā [bandhanān] na mociteti [sā svayamucchinnabandhanā
+\- "kathaṃ tvayāśvā nihate" ti| [daṇḍī cacakṣe -] " yadāhaṃ pathā gantumārabdhavāṃstadā
 
-] tadā prāptā.[tasyā javanirodhārthaṃ] mayā'śmā kaścidāttaḥ.
+[turaṅgamā] sanāgatā| janenā'nenā'śvā [bandhanān] na mociteti [sā svayamucchinnabandhanā
 
-[grāvāṇaṃ taṃ] niratyāśvā [sā mayā] nihatā" iti.narapatinoce - "aśvapatinā'śvā
+] tadā prāptā|[tasyā javanirodhārthaṃ] mayā'śmā kaścidāttaḥ|
 
-[bandhanān] na mociteti hetorasya rasanāṃ chindhi. daṇḍinopalo nicikṣipa iti bāhum
+[grāvāṇaṃ taṃ] niratyāśvā [sā mayā] nihatā" iti| narapatinoce - "aśvapatinā'śvā
 
-[asyaikaṃ] kṛndhi" [iti].janena tena [saptipatinā] proktam - "prathamato mama ghoṭakī
+[bandhanān] na mociteti hetorasya rasanāṃ chindhi| daṇḍinopalo nicikṣipa iti bāhum
 
-hatā. dvitīyato yato jiṃhvā me chetsyate varamato daṇḍayeva jayī bhavatu" [iti].[tatas] tantuvāyasya bhāryayā
+[asyaikaṃ] kṛndhi" [iti]|
 
-babhāṣe - " bhartā me daṇḍinā hataḥ" [iti].daṇḍinā [nṛpāya] niveditam - "vardhitā mama śatrava
+janena tena [saptipatinā] proktam - "prathamato mama ghoṭakī
 
-iti bhītaḥ [sannahaṃ] prācīrādavaplutya palāyitavān. [tena ca] antarāle āsīno'dṛṣṭo
+hatā| dvitīyato yato jiṃhvā me chetsyate varamato daṇḍayeva jayī bhavatu" [iti]| [tatas] tantuvāyasya bhāryayā
 
-janaḥ [kuvindo] nihataḥ" [iti].narapatinoce - "[tad] gaccha, [daṇḍin,] asyā eva bhartā
+babhāṣe - " bhartā me daṇḍinā hataḥ" [iti]| daṇḍinā [nṛpāya] niveditam - "vardhitā mama śatrava
 
-bhava" [iti].tayā [tantuvāyajāyayā] jagade - "prathamato me khāmī
+iti bhītaḥ [sannahaṃ] prācīrādavaplutya palāyitavān| [tena ca] antarāle āsīno'dṛṣṭo
 
-mṛtaḥ. dvitīyato yato'yaṃ [vaidheyo] dhavo [mama] bhaviṣyati varamato daṇḍayeva jayī bhavatu [nirṇaye" iti].[tataḥ]
-sūtradhareṇodīritam
+janaḥ [kuvindo] nihataḥ" [iti]| narapatinoce - "[tad] gaccha, [daṇḍin,] asyā eva bhartā
 
-- "yato'yaṃ daṇḍī māṃ pṛṣṭavān 'kiyaj jalasya gāmbhīryami'ti [ato mama] mukhād vidhṛtaḥ
+bhava" [iti]| tayā [tantuvāyajāyayā] jagade - "prathamato me khāmī
 
-kuṭhāro nīre patitaḥ" [iti].bhūpena maṇitam -
+mṛtaḥ| dvitīyato yato'yaṃ [vaidheyo] dhavo [mama] bhaviṣyati varamato daṇḍayeva jayī bhavatu [nirṇaye" iti]| [tataḥ] sūtradhareṇodīritam
 
-"yat kiñcidapi hārya vastu skandhe vahanasya yogyamiti hetor [anena] yata ānane [paraśur] ūḍhaḥ [ataḥ]
-pūrvam [asya] sūtradharasya dantadvayaṃ
+\- "yato'yaṃ daṇḍī māṃ pṛṣṭavān 'kiyaj jalasya gāmbhīryami'ti [ato mama] mukhād vidhṛtaḥ
 
-bhaṅgdhi. 'kim [asty] ambhaso gāmbhīryami'ti yataḥ [papracche] daṇḍī [ato'sya] jihvāṃ chindhi"
-[iti].[tadā] sūtradhareṇoktam
+kuṭhāro nīre patitaḥ" [iti]|  
+bhūpena maṇitam -
 
-- "prathamato mama paraśurnaṣṭaḥ. dvitīyato mama radanabhañjanaṃ yatastato varaṃ jayatu daṇḍī" [iti].[evaṃ] te sarve
-[svasvocitāṃ] pṛthag vicāraniṣpattiṃ
+"yat kiñcidapi hārya vastu skandhe vahanasya yogyamiti hetor [anena] yata ānane [paraśur] ūḍhaḥ [ataḥ] pūrvam [asya] sūtradharasya dantadvayaṃ
 
-cākriṃre. daṇḍī [ca] sarvāparādhebhyo mumuce iti..
+bhaṅgdhi| 'kim [asty] ambhaso gāmbhīryami'ti yataḥ [papracche] daṇḍī [ato'sya] jihvāṃ chindhi" [iti]| [tadā] sūtradhareṇoktam
+
+\- "prathamato mama paraśurnaṣṭaḥ| dvitīyato mama radanabhañjanaṃ yatastato varaṃ jayatu daṇḍī" [iti]| [evaṃ] te sarve [svasvocitāṃ] pṛthag vicāraniṣpattiṃ
+
+cākriṃre| daṇḍī [ca] sarvāparādhebhyo mumuce iti||

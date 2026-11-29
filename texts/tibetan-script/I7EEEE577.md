@@ -10,10 +10,9 @@ access: AccessOpen
 sanskrit_lines: 25
 total_lines: 16083
 source_repository: "https://github.com/Openpecha-Data/I7EEEE577"
+source_url: "https://github.com/Openpecha-Data/I7EEEE577"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # ཚད་མ་རྣམ་འགྲེལ་གྱི་ཚད་མ་གྲུབ་པའི་ལེའུའི་མཐའ་དཔྱོད།
 
 རྒྱུཧཱུྃ
@@ -28,7 +27,7 @@ plain: true
 
 ཡིནབྱསཎྞཌྭལསསྒྲིགལེནདུ
 
-ཏཱཾ།སྔོན་པལཁོནརེ།
+ཏཱཾ།སྔོན་པལཁོནརེ།  
 ཊཱིགོང་ཚདིའི
 
 ལགཟུཌ་ཁྱོད་ཁཾསསུ་
@@ -39,8 +38,7 @@ plain: true
 
 འིརྟཊཀྱིཌཡངག་ཡིན
 
-ཚུལགཧཱུྃའི་
-ཀྱིགྲཊརྟཊཨེངགཱིརྟོགའི་
+ཚུལགཧཱུྃའི་ཀྱིགྲཊརྟཊཨེངགཱིརྟོགའི་
 
 གཊའིརྟཌཡག འི
 

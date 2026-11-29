@@ -9,92 +9,131 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PB44EE59C"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PB44EE59C"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/pañcarakṣādevī/Mahāpratisarāstotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-mahāpratisarāstotramom namaḥ śrīmahāpratisarāyaiyasyāḥ smaraṇamātreṇa sarve pāpāḥ kṣayaṃ gatāḥ
-|yayā yukto vajrakāyo namastasyai namo namaḥ
+mahāpratisarāstotram
 
-yāṃ smaran rākṣasaḥ krūro māṭharaṃ kukṣisaṃsthitam |prākṣipad goviṣaṃ nadyāṃ namastasyai namo
-namaḥ
+om namaḥ śrīmahāpratisarāyai
 
-yā'rakṣat vaṇijaḥ putraṃ krūrasarpād vadhodyatāt |viṣadāhamumūrṣuṃ ca namastasyai namo namaḥ
+yasyāḥ smaraṇamātreṇa sarve pāpāḥ kṣayaṃ gatāḥ |  
+yayā yukto vajrakāyo namastasyai namo namaḥ || 1 ||
 
-brahmadatto mahārājo yayā rakṣitamastakaḥ |ripuṃ jitvā virājo'bhūnnamastasyai namo namaḥ
+yāṃ smaran rākṣasaḥ krūro māṭharaṃ kukṣisaṃsthitam |  
+prākṣipad goviṣaṃ nadyāṃ namastasyai namo namaḥ || 2 ||
 
-bhikṣurduḥśīlako rogī yayā kaṇṭhe prabandhitaḥ |prāṇānmuktvā yayau svargaṃ namastasyai namo
-namaḥ
+yā'rakṣat vaṇijaḥ putraṃ krūrasarpād vadhodyatāt |  
+viṣadāhamumūrṣuṃ ca namastasyai namo namaḥ || 3 ||
 
-samudre potasaṃkṣubdhe vaṇijāṃ prāṇarakṣakaḥ |yāṃ smaran sārthavāho'bhūnnamastasyai namo namaḥ
+brahmadatto mahārājo yayā rakṣitamastakaḥ |  
+ripuṃ jitvā virājo'bhūnnamastasyai namo namaḥ || 4 ||
 
-yasyāṃ ca pratibaddhāyāṃ bhāryāyāṃ sutamāptavān |prasāritabhujo rājā namastasyai namo namaḥ
+bhikṣurduḥśīlako rogī yayā kaṇṭhe prabandhitaḥ |  
+prāṇānmuktvā yayau svargaṃ namastasyai namo namaḥ || 5 ||
 
-daridro yāṃ prati smṛtvā dīnārān pradadau jine |rājā'bhīṣṭapradātā'bhūnnamastasyai namo namaḥ
+samudre potasaṃkṣubdhe vaṇijāṃ prāṇarakṣakaḥ |  
+yāṃ smaran sārthavāho'bhūnnamastasyai namo namaḥ || 6 ||
 
-yāṃ prabaddhvā'surairyuddhaṃ śakraścūḍāmaṇau prabhuḥ |labdhavān vijayaṃ vajrī namastasyai namo
-namaḥ
+yasyāṃ ca pratibaddhāyāṃ bhāryāyāṃ sutamāptavān |  
+prasāritabhujo rājā namastasyai namo namaḥ || 7 ||
 
-yasyā mantrabalenaiva pūrya pāramitāśca ṣaṭ |mārā jitā jinairbuddhairnamastasyai namo namaḥ
+daridro yāṃ prati smṛtvā dīnārān pradadau jine |  
+rājā'bhīṣṭapradātā'bhūnnamastasyai namo namaḥ || 8 ||
 
-apadhīro vadhārho'pi prakṣiptaḥ sarvasaṅkaṭe |yāṃ smṛtvā parimukto'bhūnnamastasyai namo namaḥ
+yāṃ prabaddhvā'surairyuddhaṃ śakraścūḍāmaṇau prabhuḥ |  
+labdhavān vijayaṃ vajrī namastasyai namo namaḥ || 9 ||
 
-yayā bandhitakaṇṭhaśca mukto'bhūt pāpasaṅkaṭāt |nagare nāyako'bhūcca namastasyai namo namaḥ
+yasyā mantrabalenaiva pūrya pāramitāśca ṣaṭ |  
+mārā jitā jinairbuddhairnamastasyai namo namaḥ || 10 ||
 
-yā cā'parājitā vidyā sarvabuddhaiśca dhāritā |mudritā bhāṣitā nityaṃ paṭhitā parideśitā
+apadhīro vadhārho'pi prakṣiptaḥ sarvasaṅkaṭe |  
+yāṃ smṛtvā parimukto'bhūnnamastasyai namo namaḥ || 11 ||
 
-likhitā moditā sattvahitāya pūjitā sadā |smṛtā kāyagatā kṛtvā namastasyai namo namaḥ
+yayā bandhitakaṇṭhaśca mukto'bhūt pāpasaṅkaṭāt |  
+nagare nāyako'bhūcca namastasyai namo namaḥ || 12 ||
 
-yasyāḥ smaraṇamātrānna durlabhaṃ bhuvanatraye |pāṭhasvādhyāyanādvāpi namastasyai namo namaḥ
+yā cā'parājitā vidyā sarvabuddhaiśca dhāritā |  
+mudritā bhāṣitā nityaṃ paṭhitā parideśitā || 13 ||
 
-yā vidyā durlabhā buddhairvyākṛtā suptaśaṃsitā |mahatī dhāraṇī khyātā sarvapāpakṣayaṅkarī
+likhitā moditā sattvahitāya pūjitā sadā |  
+smṛtā kāyagatā kṛtvā namastasyai namo namaḥ || 14 ||
 
-mahābalā mahāvīryā mahātejā mahatprabhā |mahāguṇavatī vidyā sarvabhāravidāraṇī
+yasyāḥ smaraṇamātrānna durlabhaṃ bhuvanatraye |  
+pāṭhasvādhyāyanādvāpi namastasyai namo namaḥ || 15 ||
 
-pāpasandhisamudghātī mārabandhapramocanī |jananī bodhisattvānāṃ sarvaduṣṭavināśinī
+yā vidyā durlabhā buddhairvyākṛtā suptaśaṃsitā |  
+mahatī dhāraṇī khyātā sarvapāpakṣayaṅkarī || 16 ||
 
-rakṣaṇī poṣaṇī dhātrī paramantravighātinī |kārkhodaviṣayogānāṃ vidhvaṃsanakarī śivā
+mahābalā mahāvīryā mahātejā mahatprabhā |  
+mahāguṇavatī vidyā sarvabhāravidāraṇī || 17 ||
 
-mahādhyānaratānāṃ ca gṛhṇatāṃ likhatāṃ sadā |pāṭhādhyayanakṛtāṃ nityaṃ dadhatāṃ śṛṇvatāṃ tathā
+pāpasandhisamudghātī mārabandhapramocanī |  
+jananī bodhisattvānāṃ sarvaduṣṭavināśinī || 18 ||
 
-parebhyo deśitā caiva nityaṃ manasi bhāvitā |sā pustakagatāṃ kṛtvā pūjyamānā namaskṛtā
+rakṣaṇī poṣaṇī dhātrī paramantravighātinī |  
+kārkhodaviṣayogānāṃ vidhvaṃsanakarī śivā || 19 ||
 
-sarvapāpaharī bhadrā bodhisaṃbhārapūriṇī |namastasyai namastasyai namastasyai namo namaḥ
+mahādhyānaratānāṃ ca gṛhṇatāṃ likhatāṃ sadā |  
+pāṭhādhyayanakṛtāṃ nityaṃ dadhatāṃ śṛṇvatāṃ tathā || 20 ||
 
-yasyā mantraprabhāveṇa sarvabhayānyupadravāḥ |duṣṭāḥ suramanuṣyāśca daityagandharvarākṣasāḥ
+parebhyo deśitā caiva nityaṃ manasi bhāvitā |  
+sā pustakagatāṃ kṛtvā pūjyamānā namaskṛtā || 21 ||
 
-grahāḥ skandā apasmārāḥ piśācā yakṣakinnarāḥ |ḍākinyaḥ śākinīsaṃghā nāgā kārkhodavyādhayaḥ
+sarvapāpaharī bhadrā bodhisaṃbhārapūriṇī |  
+namastasyai namastasyai namastasyai namo namaḥ || 22 ||
 
-jvarāśca vividhā rogāḥ parakarmakṛtāstathā |viṣāgniśastramantrāṇi vidyutaḥ kālavāyavaḥ
+yasyā mantraprabhāveṇa sarvabhayānyupadravāḥ |  
+duṣṭāḥ suramanuṣyāśca daityagandharvarākṣasāḥ || 23 ||
 
-ativṛṣṭiranāvṛṣṭiḥ sarvaśatrubhayāni ca |tathānye pāpasargā vā vinaśyanti na saṃśayaḥ
+grahāḥ skandā apasmārāḥ piśācā yakṣakinnarāḥ |  
+ḍākinyaḥ śākinīsaṃghā nāgā kārkhodavyādhayaḥ || 24 ||
 
-sarvakāryāṇi siddhyanti namastasyai namo namaḥ |yaścaitāṃ dhārayedvidyāṃ kaṇṭhe bāhau ca mastake
+jvarāśca vividhā rogāḥ parakarmakṛtāstathā |  
+viṣāgniśastramantrāṇi vidyutaḥ kālavāyavaḥ || 25 ||
 
-nityaṃ rakṣanti devāstaṃ daityā nāgāśca mānuṣāḥ |gandharvāḥ kinnarā yakṣā bhūtapretapiśācakāḥ
+ativṛṣṭiranāvṛṣṭiḥ sarvaśatrubhayāni ca |  
+tathānye pāpasargā vā vinaśyanti na saṃśayaḥ || 26 ||
 
-ḍākinyo rākṣasā dūtyaḥ kūṣmāṇḍāḥ kaṭhapūtanāḥ |trisandhyaṃ yaḥ paṭhennityaṃ buddhā rakṣanti
-taṃ sadā
+sarvakāryāṇi siddhyanti namastasyai namo namaḥ |  
+yaścaitāṃ dhārayedvidyāṃ kaṇṭhe bāhau ca mastake || 27 ||
 
-pratyekāḥ śrāvakāścaiva bodhisattvā mahardhikāḥ |yoginaḥ siddhamantrāśca mahāvīryā maharṣayaḥ
+nityaṃ rakṣanti devāstaṃ daityā nāgāśca mānuṣāḥ |  
+gandharvāḥ kinnarā yakṣā bhūtapretapiśācakāḥ || 28 ||
 
-vajrapāṇiśca yakṣendraḥ śakraśca tridaśaiḥ saha |catvāraśca mahārājā brahmaviṣṇumaheśvarāḥ
+ḍākinyo rākṣasā dūtyaḥ kūṣmāṇḍāḥ kaṭhapūtanāḥ |  
+trisandhyaṃ yaḥ paṭhennityaṃ buddhā rakṣanti taṃ sadā || 29 ||
 
-nandikṛṣṇo mahākālaḥ kārtikeyo gaṇeśvaraḥ |bhairavā mātṛkā durgāstathā'nye mārakāyikāḥ
+pratyekāḥ śrāvakāścaiva bodhisattvā mahardhikāḥ |  
+yoginaḥ siddhamantrāśca mahāvīryā maharṣayaḥ || 30 ||
 
-vidyādevyo mahāvīryā mahābalaparākramāḥ |māmakī bhṛkuṭī tārā cāṅkuśī vajraśṛṅkhalā
+vajrapāṇiśca yakṣendraḥ śakraśca tridaśaiḥ saha |  
+catvāraśca mahārājā brahmaviṣṇumaheśvarāḥ || 31 ||
 
-mahāśvetā mahākālī vajradūtī supāśikā |vajramālā mahāvidyā suvīryā'mṛtakuṇḍalī
+nandikṛṣṇo mahākālaḥ kārtikeyo gaṇeśvaraḥ |  
+bhairavā mātṛkā durgāstathā'nye mārakāyikāḥ || 32 ||
 
-vajrā'parājitā caṇḍī kālakarṇī mahābalā |tathā dhanyā mahābhāgā padmakuṇḍalireva ca
+vidyādevyo mahāvīryā mahābalaparākramāḥ |  
+māmakī bhṛkuṭī tārā cāṅkuśī vajraśṛṅkhalā || 33 ||
 
-maṇicūḍā puṣpadantī svarṇakeśī ca piṅgalā |ekajaṭā mahādevī dhanyā vidyunmālinī
+mahāśvetā mahākālī vajradūtī supāśikā |  
+vajramālā mahāvidyā suvīryā'mṛtakuṇḍalī || 34 ||
 
-kapālinī ca laṅkeśī brahmakṣitikanāyikā |hārītī pāñcikāścaiva śaṅkhinī kūṭadantinī
+vajrā'parājitā caṇḍī kālakarṇī mahābalā |  
+tathā dhanyā mahābhāgā padmakuṇḍalireva ca || 35 ||
 
-śrīḥ sarasvatī lakṣmīḥ siddheśvarī sadānugā |tamevā'nye'pi rakṣanti yasya vidyā kare sthitā
+maṇicūḍā puṣpadantī svarṇakeśī ca piṅgalā |  
+ekajaṭā mahādevī dhanyā vidyunmālinī || 36 ||
 
-sa bhavet sarvasattvānāṃ mokṣārthaṃ ca samudyataḥ |namastasyai namastasyai namastasyai namo
-namaḥ
+kapālinī ca laṅkeśī brahmakṣitikanāyikā |  
+hārītī pāñcikāścaiva śaṅkhinī kūṭadantinī || 37 ||
+
+śrīḥ sarasvatī lakṣmīḥ siddheśvarī sadānugā |  
+tamevā'nye'pi rakṣanti yasya vidyā kare sthitā || 38 ||
+
+sa bhavet sarvasattvānāṃ mokṣārthaṃ ca samudyataḥ |  
+namastasyai namastasyai namastasyai namo namaḥ || 39 ||
 
 śrīmahāpratisarāstotraṃ samāptam ||

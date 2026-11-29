@@ -9,81 +9,128 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PB44D1DA1"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PB44D1DA1"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/śākyamuni/Suprabhātastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-suprabhātastotramśrīharṣadevabhūpativiracitamstutamapi surasaṅghaiḥ siddhagandharvayakṣai-rdivi
-bhuvi suvicitraiḥ stotravāgbhiryatīśaiḥ |ahamapi kṛtaśaktirnaumi saṃbuddhamāryaṃnabhasi
-garuḍayāte kiṃ na yānti dvirephāḥ
+suprabhātastotram
 
-kṣapitaduritapakṣaḥ kṣīṇaniḥśeṣadoṣodravitakanakavarṇaḥ phullapadmāyatākṣaḥ |surucirapariveṣaḥ
-suprabhāmaṇḍalaśrīḥdaśabala tava nityaṃ suprabhātaṃ prabhātam
+śrīharṣadevabhūpativiracitam
 
-madanabalavijetuḥ kāpathocchedakartu-stribhuvanahitakartuḥ strīlatājālahartuḥ |samasukhaphaladāturbhetturajñānaśailaṃdaśabala
-tava nityaṃ suprabhātaṃ prabhātam
+stutamapi surasaṅghaiḥ siddhagandharvayakṣai-  
+rdivi bhuvi suvicitraiḥ stotravāgbhiryatīśaiḥ |  
+ahamapi kṛtaśaktirnaumi saṃbuddhamāryaṃ  
+nabhasi garuḍayāte kiṃ na yānti dvirephāḥ || 1 ||
 
-asurasuranarāṇāṃ yo'grajanmāgradevaḥsakalabhuvanadhātau lokasṛṣṭyaikaśabdaḥ |svapiti manujadhātā
-abjayoniḥ svayambhū-rdaśabala tava nityaṃ suprabhātaṃ prabhātam
+kṣapitaduritapakṣaḥ kṣīṇaniḥśeṣadoṣo  
+dravitakanakavarṇaḥ phullapadmāyatākṣaḥ |  
+surucirapariveṣaḥ suprabhāmaṇḍalaśrīḥ  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 2 ||
 
-udayagiritaṭastho vidrumacchedatāmra-stimiranikarahantā cakṣurekaṃ prajānām |ravirapi madalolaḥ
-sarvathā so'pi suptodaśabala tava nityaṃ suprabhātaṃ prabhātam
+madanabalavijetuḥ kāpathocchedakartu-  
+stribhuvanahitakartuḥ strīlatājālahartuḥ |  
+samasukhaphaladāturbhetturajñānaśailaṃ  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 3 ||
 
-dviradadaśanapāṇḍuḥ śītaraśmiḥ śaśāṅka-stilaka iva rajanyāḥ sarvacūḍāmaṇiryaḥ |avigatamadarāgaḥ
-sarvathā so'pi suptodaśabala tava nityaṃ suprabhātaṃ prabhātam
+asurasuranarāṇāṃ yo'grajanmāgradevaḥ  
+sakalabhuvanadhātau lokasṛṣṭyaikaśabdaḥ |  
+svapiti manujadhātā abjayoniḥ svayambhū-  
+rdaśabala tava nityaṃ suprabhātaṃ prabhātam || 4 ||
 
-prabalabhujacatuṣkaḥ ṣoḍaśārdhārdhavaktrojapaniyamavidhijñaḥ sāmavedapravaktā |amalakamalayoniḥ
-so'pi brahmā prasuptodaśabala tava nityaṃ suprabhātaṃ prabhātam
+udayagiritaṭastho vidrumacchedatāmra-  
+stimiranikarahantā cakṣurekaṃ prajānām |  
+ravirapi madalolaḥ sarvathā so'pi supto  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 5 ||
 
-himagiriśikharasthaḥ sarpayajñopavītītripuradahanadakṣo vyāghracarmottarīyaḥ |saha girivaraputryā
-so'pi suptastriśūlīdaśabala tava nityaṃ suprabhātaṃ prabhātam
+dviradadaśanapāṇḍuḥ śītaraśmiḥ śaśāṅka-  
+stilaka iva rajanyāḥ sarvacūḍāmaṇiryaḥ |  
+avigatamadarāgaḥ sarvathā so'pi supto  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 6 ||
 
-jvalitakuliśapāṇirdurjayo dānavānāṃsurapatirapi śacyā vibhrame mūḍhacetāḥ |aniśiniśiprasuptaḥ
-kāmapaṅke nimagnodaśabala tava nityaṃ suprabhātaṃ prabhātam
+prabalabhujacatuṣkaḥ ṣoḍaśārdhārdhavaktro  
+japaniyamavidhijñaḥ sāmavedapravaktā |  
+amalakamalayoniḥ so'pi brahmā prasupto  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 7 ||
 
-kuvalayadalanīlaḥ puṇḍarīkāyatākṣaḥsuraripubalahantā viśvakṛdviśvarūpī |harirapi cirasupto garbhavāsairamuktodaśabala
-tava nityaṃ suprabhātaṃ prabhātam
+himagiriśikharasthaḥ sarpayajñopavītī  
+tripuradahanadakṣo vyāghracarmottarīyaḥ |  
+saha girivaraputryā so'pi suptastriśūlī  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 8 ||
 
-kapilajaṭakalāpo raktatāmrāruṇākṣaḥpaśupatiratikāle saṅgabhaṅgaikadakṣaḥ |smaraśaradalitāṅgaḥ
-so'pi supto hutāśodaśabala tava nityaṃ suprabhātaṃ prabhātam
+jvalitakuliśapāṇirdurjayo dānavānāṃ  
+surapatirapi śacyā vibhrame mūḍhacetāḥ |  
+aniśiniśiprasuptaḥ kāmapaṅke nimagno  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 9 ||
 
-humaśaśikumudābho madyapānāruṇākṣodṛḍhakaṭhinabhujāṅgo lāṅgalī śaktihastaḥ |bala iha śayito'sau
-revatīkaṇṭhalagnodaśabala tava nityaṃ suprabhātaṃ prabhātam
+kuvalayadalanīlaḥ puṇḍarīkāyatākṣaḥ  
+suraripubalahantā viśvakṛdviśvarūpī |  
+harirapi cirasupto garbhavāsairamukto  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 10 ||
 
-gajamukhadaśanaikaḥ sarvato vighnahantāvigalitamadavāriḥ ṣaṭpadākīrṇagaṇḍaḥ |gaṇapatirapi supto
-vāruṇīpānamattodaśabala tava nityaṃ suprabhātaṃ prabhātam
+kapilajaṭakalāpo raktatāmrāruṇākṣaḥ  
+paśupatiratikāle saṅgabhaṅgaikadakṣaḥ |  
+smaraśaradalitāṅgaḥ so'pi supto hutāśo  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 11 ||
 
-atasikusumanīlo yasya śaktiḥ karāgrenavakamalavapuṣmān ṣaṇmukhaḥ krauñcahantā |trinayanatanayo'sau
-nityasuptaḥ kumārodaśabala tava nityaṃ suprabhātaṃ prabhātam
+humaśaśikumudābho madyapānāruṇākṣo  
+dṛḍhakaṭhinabhujāṅgo lāṅgalī śaktihastaḥ |  
+bala iha śayito'sau revatīkaṇṭhalagno  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 12 ||
 
-aśanavasanahīnā bhāvyamānā virūpāalamakhilavighātaiḥ pretavaddagdhadehāḥ |ubhayagativihīnāste'pi
-nagnāḥ prasuptādaśabala tava nityaṃ suprabhātaṃ prabhātam
+gajamukhadaśanaikaḥ sarvato vighnahantā  
+vigalitamadavāriḥ ṣaṭpadākīrṇagaṇḍaḥ |  
+gaṇapatirapi supto vāruṇīpānamatto  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 13 ||
 
-ṛṣaya iha mahānto vatsabhṛgvaṅgirādyāḥkratupulahavasiṣṭhā vyāsavālmīkigargāḥ |parayuvativilāsairmohitāste'pi
-suptāḥdaśabala tava nityaṃ suprabhātaṃ prabhātam
+atasikusumanīlo yasya śaktiḥ karāgre  
+navakamalavapuṣmān ṣaṇmukhaḥ krauñcahantā |  
+trinayanatanayo'sau nityasuptaḥ kumāro  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 14 ||
 
-yamavaruṇakuberā yakṣadaityoragendrāḥdivi bhuvi gagane vā lokapālāstathānye |yuvatimadakaṭākṣairvīṃkṣitāste'pi
-suptādaśabala tava nityaṃ suprabhātaṃ prabhātam
+aśanavasanahīnā bhāvyamānā virūpā  
+alamakhilavighātaiḥ pretavaddagdhadehāḥ |  
+ubhayagativihīnāste'pi nagnāḥ prasuptā  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 15 ||
 
-bhavajalanidhimagnā mohajālāvṛtāṅgāmanukapilakaṇādā bhrāmitā mūḍhacittāḥ |samasukhaparihīnā
-vāliśāste'pi suptādaśabala tava nityaṃ suprabhātaṃ prabhātam
+ṛṣaya iha mahānto vatsabhṛgvaṅgirādyāḥ  
+kratupulahavasiṣṭhā vyāsavālmīkigargāḥ |  
+parayuvativilāsairmohitāste'pi suptāḥ  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 16 ||
 
-ajñānanidrarajanītamasi prasuptātṛṣṇāviśālaśayane viṣayopadhāne |kāle śubhāśubhaphalaṃ parikīryamāṇejāgarti
-yaḥ satatameva namo'stu tasmai
+yamavaruṇakuberā yakṣadaityoragendrāḥ  
+divi bhuvi gagane vā lokapālāstathānye |  
+yuvatimadakaṭākṣairvīṃkṣitāste'pi suptā  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 17 ||
 
-tīrtheṣu gokulaśatāni pibanti toyaṃtṛptiṃ vrajanti na ca tatkṣayamabhyupaiti |tadvanmune kaviśatairapi
-saṃstutasyana kṣīyate guṇanidhirguṇasāgarasya
+bhavajalanidhimagnā mohajālāvṛtāṅgā  
+manukapilakaṇādā bhrāmitā mūḍhacittāḥ |  
+samasukhaparihīnā vāliśāste'pi suptā  
+daśabala tava nityaṃ suprabhātaṃ prabhātam || 18 ||
 
-suprabhātaṃ tavaikasya jñānonmīlitacakṣuṣaḥ |ajñānatimirāndhānāṃ nityamastamito raviḥ
+ajñānanidrarajanītamasi prasuptā  
+tṛṣṇāviśālaśayane viṣayopadhāne |  
+kāle śubhāśubhaphalaṃ parikīryamāṇe  
+jāgarti yaḥ satatameva namo'stu tasmai || 19 ||
 
-punaḥ prabhātaṃ punarutthito raviḥ punaḥ śaśāṅkaḥ punareva śarvarī |mṛtyurjarā janma tathaiva
-he mune gatāgataṃ mūḍhajano na buddhyate
+tīrtheṣu gokulaśatāni pibanti toyaṃ  
+tṛptiṃ vrajanti na ca tatkṣayamabhyupaiti |  
+tadvanmune kaviśatairapi saṃstutasya  
+na kṣīyate guṇanidhirguṇasāgarasya || 20 ||
 
-suprabhātaṃ sunakṣatraṃ śriyā pratyabhinanditam |buddhaṃ dharmaṃ ca saṅghaṃ va praṇamāmi dine
-dine
+suprabhātaṃ tavaikasya jñānonmīlitacakṣuṣaḥ |  
+ajñānatimirāndhānāṃ nityamastamito raviḥ || 21 ||
 
-stutvā lokaguruṃ mahāmunivaraṃ saddharmapuṇyodgamaṃnirdvandvaṃ hatarāgadveṣatimiraṃ śāntendriyaṃ
-nispṛham |yatpuṇyaṃ samupārjitaṃ khalu mayā tenaiva loko'khilaṃpratyūṣastutiharṣito daśabale
-śraddhāṃ parāṃ vindatām
+punaḥ prabhātaṃ punarutthito raviḥ punaḥ śaśāṅkaḥ punareva śarvarī |  
+mṛtyurjarā janma tathaiva he mune gatāgataṃ mūḍhajano na buddhyate || 22 ||
+
+suprabhātaṃ sunakṣatraṃ śriyā pratyabhinanditam |  
+buddhaṃ dharmaṃ ca saṅghaṃ va praṇamāmi dine dine || 23 ||
+
+stutvā lokaguruṃ mahāmunivaraṃ saddharmapuṇyodgamaṃ  
+nirdvandvaṃ hatarāgadveṣatimiraṃ śāntendriyaṃ nispṛham |  
+yatpuṇyaṃ samupārjitaṃ khalu mayā tenaiva loko'khilaṃ  
+pratyūṣastutiharṣito daśabale śraddhāṃ parāṃ vindatām || 24 ||
 
 śrīharṣadevabhūpativiracitaṃ daśabalasya suprabhātastotraṃ samāptam |

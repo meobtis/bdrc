@@ -9,65 +9,115 @@ publisher: "Central Institute of Higher Tibetan Studies"
 year: "1997"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PF9D94CA8"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PF9D94CA8"
+source_edition: "ed. Pandey, Janardan. Central Institute of Higher Tibetan Studies, 1997."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogottaratantraṭīkā/Tattvaratnāvalokaḥ.md"
 ---
 # Tattvaratnāvalokaḥ
 
-tattvaratnāvalokaḥom namaḥ śrīsadgurupādebhyaḥ|anupamasukharūpī śrīnivāso'nivāsonirupamadaśadevīrūpavidyaḥ
-savidyaḥ|tribhuvanahitasaukhyaprāptikāro'vikārojayati kamalapāṇiryāvadāśāvikāsāḥ
+tattvaratnāvalokaḥ  
+om namaḥ śrīsadgurupādebhyaḥ|
 
-śrīmantranītigatacārucaturthaseka-rūpaṃ vidanti nahi ye sphuṭaśabdaśūnyam|nānopadeśagaṇasaṃkulasaptabhedai-steṣāṃ
-sphuṭāvagataye kriyate prayatnaḥ
+anupamasukharūpī śrīnivāso'nivāso  
+nirupamadaśadevīrūpavidyaḥ savidyaḥ|  
+tribhuvanahitasaukhyaprāptikāro'vikāro  
+jayati kamalapāṇiryāvadāśāvikāsāḥ||1||
 
-saṃbhrāntabodhā nikhilā hi tīrthyā-stattvasya sādhyasya ca rūpavittau|tebhyaḥ prakṛṣṭaḥ kila
-tattvavettāvedāntavādīti [jana] pravādaḥ
+śrīmantranītigatacārucaturthaseka-  
+rūpaṃ vidanti nahi ye sphuṭaśabdaśūnyam|  
+nānopadeśagaṇasaṃkulasaptabhedai-  
+steṣāṃ sphuṭāvagataye kriyate prayatnaḥ||2||
 
-ānandarūpaṃ svavidaprakampyaṃvedāntinaḥ sādhyamuṣanti sāntam|saśrāvakākhaḍgajināśca sādhya-micchanti
-rūpādyupadhervirāmam
+saṃbhrāntabodhā nikhilā hi tīrthyā-  
+stattvasya sādhyasya ca rūpavittau|  
+tebhyaḥ prakṛṣṭaḥ kila tattvavettā  
+vedāntavādīti [jana] pravādaḥ||3||
 
-ākāraśūnyaṃ gaganendurūpaṃpratyātmavedyaṃ karuṇārasaṃ ca|sallakṣaṇairbhūṣitamarthakāridānādiniṣyandamapetasaukhyam
+ānandarūpaṃ svavidaprakampyaṃ  
+vedāntinaḥ sādhyamuṣanti sāntam|  
+saśrāvakākhaḍgajināśca sādhya-  
+micchanti rūpādyupadhervirāmam||4||
 
-sānandasallakṣaṇamaṇḍitāṅgaṃsaṃbhujyamānaṃ daśabhūmisaṃsthaiḥ|sattvārthakāri pravadanti sādhyaṃdānadiṣaṭpāramitānayasthā
+ākāraśūnyaṃ gaganendurūpaṃ  
+pratyātmavedyaṃ karuṇārasaṃ ca|  
+sallakṣaṇairbhūṣitamarthakāri  
+dānādiniṣyandamapetasaukhyam||5||
 
-saṃpūrya dānādiguṇānaśeṣānsaṃbuddhya kṛtyaṃ sakalaṃ ca kṛtvā|yabhdūtakoṭeḥ karaṇaṃ ca sākṣātsādhyaṃ
-tadapyasti nirodharūpam
+sānandasallakṣaṇamaṇḍitāṅgaṃ  
+saṃbhujyamānaṃ daśabhūmisaṃsthaiḥ|  
+sattvārthakāri pravadanti sādhyaṃ  
+dānadiṣaṭpāramitānayasthā||6||
 
-svābhāṅgaṇā(nā)śleṣi tadarthakāriduḥkhaiḥ sukhaiścaiva vimuktirūpam|aśītyanuvyañjanabhūṣitāṅga-mapetakalpaṃ
-pravadanti sādhyam
+saṃpūrya dānādiguṇānaśeṣān  
+saṃbuddhya kṛtyaṃ sakalaṃ ca kṛtvā|  
+yabhdūtakoṭeḥ karaṇaṃ ca sākṣāt  
+sādhyaṃ tadapyasti nirodharūpam||7||
 
-svadevatākāraviśeṣaśūnyaṃprāgeva saṃbhāvya sukhaṃ sphuṭaṃ sat|mahāsukhākhyaṃ jagadarthakāricintāmaṇiprakhyamuvāca
-kaścit
+svābhāṅgaṇā(nā)śleṣi tadarthakāri  
+duḥkhaiḥ sukhaiścaiva vimuktirūpam|  
+aśītyanuvyañjanabhūṣitāṅga-  
+mapetakalpaṃ pravadanti sādhyam||8||
 
-kṛtvā sākṣāt svādhipaṃ sātarūpaṃpaścāt tyaktvā sātamātraṃ phalaṃ syāt|śuddhaṃ sākṣācchakyate
-naiva kartuṃtenākāro bhāvitaḥ svādhipasya
+svadevatākāraviśeṣaśūnyaṃ  
+prāgeva saṃbhāvya sukhaṃ sphuṭaṃ sat|  
+mahāsukhākhyaṃ jagadarthakāri  
+cintāmaṇiprakhyamuvāca kaścit||9||
 
-gagaṇasamaśarīraṃ lakṣaṇairbhūṣitāṅgaṃnirupamasukhapūrṇaṃ svābhayā saṃgataṃ ca|sphuradamitamunīndraḥ
-sarvasattvārthakāripravadati punaranyaḥ sādhyamucchedaśūnyam
+kṛtvā sākṣāt svādhipaṃ sātarūpaṃ  
+paścāt tyaktvā sātamātraṃ phalaṃ syāt|  
+śuddhaṃ sākṣācchakyate naiva kartuṃ  
+tenākāro bhāvitaḥ svādhipasya||10||
 
-kṛtvā sākṣāt svādhipaṃ sātarūpaṃbhāvopekṣājñānamātraṃ phalaṃ syāt|āsaṃsārasthāyi sattvārthakāricintāratnaprakhyamekāntaśāntam
+gagaṇasamaśarīraṃ lakṣaṇairbhūṣitāṅgaṃ  
+nirupamasukhapūrṇaṃ svābhayā saṃgataṃ ca|  
+sphuradamitamunīndraḥ sarvasattvārthakāri  
+pravadati punaranyaḥ sādhyamucchedaśūnyam||11||
 
-kṛtvā sākṣānmaṇḍalaṃ sātarūpaṃpaścāttasya svecchayā nirvṛtiṃ ca|sattvārthasyāpyastyabhāvo na
-vāsminprādurbhāvo nirvṛtādasti yasmāt
+kṛtvā sākṣāt svādhipaṃ sātarūpaṃ  
+bhāvopekṣājñānamātraṃ phalaṃ syāt|  
+āsaṃsārasthāyi sattvārthakāri  
+cintāratnaprakhyamekāntaśāntam||12||
 
-kṛtvā sphuṭaṃ rūpamabhīṣṭameṣāṃpaścānnirodhaṃ phalamāha kaścit|abhinnarūpaśca yato nirodhona
-pakṣabhede'pi tato'sti bhedaḥ
+kṛtvā sākṣānmaṇḍalaṃ sātarūpaṃ  
+paścāttasya svecchayā nirvṛtiṃ ca|  
+sattvārthasyāpyastyabhāvo na vāsmin  
+prādurbhāvo nirvṛtādasti yasmāt||13||
 
-prajñājñānāduttaraṃ bodhicittā-svādasturyaṃ seṣa(ka)māhāvaraṃ tat|yasmāt sarvo bhāvanāsu prayāsovyarthaḥ
-prāptastatphalasya prasiddheḥ
+kṛtvā sphuṭaṃ rūpamabhīṣṭameṣāṃ  
+paścānnirodhaṃ phalamāha kaścit|  
+abhinnarūpaśca yato nirodho  
+na pakṣabhede'pi tato'sti bhedaḥ||14||
 
-prajñājñānāduttaraṃ prāptarāmā-svādasturyaṃ sekamāhādhamaṃ tat|yasmāt sarvo bhāvanādau prayatnobuddhoddiṣṭo
-niṣphalaḥ saṃprasaktaḥ
+prajñājñānāduttaraṃ bodhicittā-  
+svādasturyaṃ seṣa(ka)māhāvaraṃ tat|  
+yasmāt sarvo bhāvanāsu prayāso  
+vyarthaḥ prāptastatphalasya prasiddheḥ||15||
 
-dambholibījaśrutidhautaśuddha-pāthojña(ja)bhūtāṅkurabhūtapuṣṭi|turīyaśasyaṃ paripākameta(ti)sphuṭaṃ
-caturthaṃ viduṣo'pi gūḍham
+prajñājñānāduttaraṃ prāptarāmā-  
+svādasturyaṃ sekamāhādhamaṃ tat|  
+yasmāt sarvo bhāvanādau prayatno  
+buddhoddiṣṭo niṣphalaḥ saṃprasaktaḥ||16||
 
-pañcapradīpāmṛtabinducandra-bhrūmadhyabindudbhavamaṇḍalāni|vāyoḥ svarūpaṃ galaśuṇḍikādya-matattvarūpaṃ
-svayamūhanīyam
+dambholibījaśrutidhautaśuddha-  
+pāthojña(ja)bhūtāṅkurabhūtapuṣṭi|  
+turīyaśasyaṃ paripākameta(ti)  
+sphuṭaṃ caturthaṃ viduṣo'pi gūḍham||17||
 
-svapnendrajālapratibimbamāyā-marīcigandharvapurāmbucandraiḥ|anyaiśca sarvairupamābhidheyai-rnaivā'sti
-sādhyaṃ kathitādihānyat
+pañcapradīpāmṛtabinducandra-  
+bhrūmadhyabindudbhavamaṇḍalāni|  
+vāyoḥ svarūpaṃ galaśuṇḍikādya-  
+matattvarūpaṃ svayamūhanīyam||18||
 
-gambhīraśūnyapratibhāsamātra-śāntātisūkṣmānabhilāpyaśabdaiḥ|nirlepanī[rū]panirañjanādyai-rbhrāntirna
-kāryā'parasādhyasattve
+svapnendrajālapratibimbamāyā-  
+marīcigandharvapurāmbucandraiḥ|  
+anyaiśca sarvairupamābhidheyai-  
+rnaivā'sti sādhyaṃ kathitādihānyat||19||
 
-||tattvaratnāvalokaḥ samāptaḥ||kṛtiriyaṃ paṇḍitavāgīśvarakīrtipādānām||
+gambhīraśūnyapratibhāsamātra-  
+śāntātisūkṣmānabhilāpyaśabdaiḥ|  
+nirlepanī[rū]panirañjanādyai-  
+rbhrāntirna kāryā'parasādhyasattve||20||
+
+|| tattvaratnāvalokaḥ samāptaḥ||
+
+kṛtiriyaṃ paṇḍitavāgīśvarakīrtipādānām||

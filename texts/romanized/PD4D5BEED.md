@@ -9,82 +9,123 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PD4D5BEED"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PD4D5BEED"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/cakrasaṁvara/Ṣaṭtriṃśatsaṃvarastutiḥ.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-ṣaṭtriṃśatsaṃvarastutiḥśrīsaṃvaraṃ mahāvīraṃ vārāhīṃ cāpi yoginīm |namāmi sarvabhāvena yoginījālanāyakam
+ṣaṭtriṃśatsaṃvarastutiḥ
 
-ḍākinīṃ ca tathā lāmāṃ khaṇḍarohāṃ ca rūpiṇīm |caturo'mṛtabhāṇḍāṃśca bodhicittena pūritān
+śrīsaṃvaraṃ mahāvīraṃ vārāhīṃ cāpi yoginīm |  
+namāmi sarvabhāvena yoginījālanāyakam || 1 ||
 
-pullīramalayodbhūtaṃ khaṇḍakapālasaṃvaram |pracaṇḍāliṅgaṇaṃ vīraṃ namāmi śirasi sthitam
+ḍākinīṃ ca tathā lāmāṃ khaṇḍarohāṃ ca rūpiṇīm |  
+caturo'mṛtabhāṇḍāṃśca bodhicittena pūritān || 2 ||
 
-jālandharātsamutpannaṃ mahākaṃkālasaṃvaram |caṇḍālyāliṅgaṇaṃ vīraṃ śikhādeśe sthitaṃ name
+pullīramalayodbhūtaṃ khaṇḍakapālasaṃvaram |  
+pracaṇḍāliṅgaṇaṃ vīraṃ namāmi śirasi sthitam || 3 ||
 
-oḍiyānātsamudbhūtaṃ kaṃkālanāma saṃvaram |prabhāvatīsamāpannaṃ savyakarṇasthitaṃ name
+jālandharātsamutpannaṃ mahākaṃkālasaṃvaram |  
+caṇḍālyāliṅgaṇaṃ vīraṃ śikhādeśe sthitaṃ name || 4 ||
 
-arbudapīṭhamadhyasthaṃ saṃvaraṃ vikaṭadaṃṣṭriṇam |mahānāsāsamāpannaṃ pṛṣṭhadeśe sthitaṃ name
+oḍiyānātsamudbhūtaṃ kaṃkālanāma saṃvaram |  
+prabhāvatīsamāpannaṃ savyakarṇasthitaṃ name || 5 ||
 
-godāvarīsamudbhūtaṃ surāvīriṇasaṃvaram |saṃpuṭaṃ vīramatyākhyā vāmakarṇasthitaṃ name
+arbudapīṭhamadhyasthaṃ saṃvaraṃ vikaṭadaṃṣṭriṇam |  
+mahānāsāsamāpannaṃ pṛṣṭhadeśe sthitaṃ name || 6 ||
 
-rāmeśvarodbhavaṃ vīraṃ amitābhākhyasaṃvaram |kharvarosaṃpuṭaṃ nāthaṃ bhruvormadhyasthitaṃ name
+godāvarīsamudbhūtaṃ surāvīriṇasaṃvaram |  
+saṃpuṭaṃ vīramatyākhyā vāmakarṇasthitaṃ name || 7 ||
 
-devīkoṭodbhavaṃ nāthaṃ vajraprabhākhyasaṃvaram |laṅkeśvarīsamāpannaṃ namāmi netrakoṇagam
+rāmeśvarodbhavaṃ vīraṃ amitābhākhyasaṃvaram |  
+kharvarosaṃpuṭaṃ nāthaṃ bhruvormadhyasthitaṃ name || 8 ||
 
-māravākhyātsamutpannaṃ vajradehākhyasaṃvaram |drumacchāyāsamāpannaṃ namāmi skandhadeśagam
+devīkoṭodbhavaṃ nāthaṃ vajraprabhākhyasaṃvaram |  
+laṅkeśvarīsamāpannaṃ namāmi netrakoṇagam || 9 ||
 
-kāmarūpodbhavaṃ vīraṃ aṅgulikākhyasaṃvaram |airāvatīsamāpannaṃ namāmi kakṣadeśagam
+māravākhyātsamutpannaṃ vajradehākhyasaṃvaram |  
+drumacchāyāsamāpannaṃ namāmi skandhadeśagam || 10 ||
 
-okārasthānasaṃjātaṃ vajrajaṭilasaṃvaram |bhairavāliṅgaṇaṃ vīraṃ tanuyugodbhavaṃ name
+kāmarūpodbhavaṃ vīraṃ aṅgulikākhyasaṃvaram |  
+airāvatīsamāpannaṃ namāmi kakṣadeśagam || 11 ||
 
-triśakunyadbhavaṃ nāthaṃ mahāvīrākhyasaṃvaram |vāyuvegāsamāpannaṃ nābhideśasthitaṃ name
+okārasthānasaṃjātaṃ vajrajaṭilasaṃvaram |  
+bhairavāliṅgaṇaṃ vīraṃ tanuyugodbhavaṃ name || 12 ||
 
-kauśalāyāṃ samudbhūtaṃ vajrahūkārasaṃvaram |surābhakṣīsamāpannaṃ namāmi nāsikāgrajam
+triśakunyadbhavaṃ nāthaṃ mahāvīrākhyasaṃvaram |  
+vāyuvegāsamāpannaṃ nābhideśasthitaṃ name || 13 ||
 
-kaliṅgapīṭhasaṃjātaṃ suprabhānāma saṃvaram |śyāmādevī samāpannaṃ namāmi mukhabhāgajam
+kauśalāyāṃ samudbhūtaṃ vajrahūkārasaṃvaram |  
+surābhakṣīsamāpannaṃ namāmi nāsikāgrajam || 14 ||
 
-lampākasthānasaṃbhūtaṃ vajraprabhākhyasaṃvaram |subhadrāliṅgaṇaṃ vīraṃ kaṇṭhadeśodbhavaṃ name
+kaliṅgapīṭhasaṃjātaṃ suprabhānāma saṃvaram |  
+śyāmādevī samāpannaṃ namāmi mukhabhāgajam || 15 ||
 
-kāñcyākhyapīṭhasaṃjātaṃ mahābhairavasaṃvaram |hayakarṇāsamāpannaṃ namāmi hṛdimadhyagam
+lampākasthānasaṃbhūtaṃ vajraprabhākhyasaṃvaram |  
+subhadrāliṅgaṇaṃ vīraṃ kaṇṭhadeśodbhavaṃ name || 16 ||
 
-himālayodbhavaṃ vīraṃ virūpākṣākhyasaṃvaram |khagānanāsamāpannaṃ meḍhrasthānagataṃ name
+kāñcyākhyapīṭhasaṃjātaṃ mahābhairavasaṃvaram |  
+hayakarṇāsamāpannaṃ namāmi hṛdimadhyagam || 17 ||
 
-pretapuryāṃ samudbhūtaṃ mahābalākhyasaṃvaram |cakravegāsamāpannaṃ liṅgasthānagataṃ name
+himālayodbhavaṃ vīraṃ virūpākṣākhyasaṃvaram |  
+khagānanāsamāpannaṃ meḍhrasthānagataṃ name || 18 ||
 
-guhadeśātsamudbhūtaṃ ratnavajrākhyasaṃvaram |khaṇḍarohāsamāpannaṃ namāmi gudamadhyagam
+pretapuryāṃ samudbhūtaṃ mahābalākhyasaṃvaram |  
+cakravegāsamāpannaṃ liṅgasthānagataṃ name || 19 ||
 
-saurāṣṭradeśasaṃbhūtaṃ hayagrīvākhyasaṃvaram |śauṇḍinyāliṅgaṇaṃ vīraṃ namāmi urumadhyagam
+guhadeśātsamudbhūtaṃ ratnavajrākhyasaṃvaram |  
+khaṇḍarohāsamāpannaṃ namāmi gudamadhyagam || 20 ||
 
-suvarṇadvīpasaṃjātam ākāśagarbhasaṃvaram |cakravarmiṇīsamāpannaṃ jaṅghāmadhyagataṃ name
+saurāṣṭradeśasaṃbhūtaṃ hayagrīvākhyasaṃvaram |  
+śauṇḍinyāliṅgaṇaṃ vīraṃ namāmi urumadhyagam || 21 ||
 
-nagarapīṭhamadhyasthaṃ śrīherukākhyasaṃvaram |suvīrāliṅgaṇaṃ vīraṃ namāmyaṅgulivartinam
+suvarṇadvīpasaṃjātam ākāśagarbhasaṃvaram |  
+cakravarmiṇīsamāpannaṃ jaṅghāmadhyagataṃ name || 22 ||
 
-sindhudeśasamudbhūtaṃ padmanṛtyākhyasaṃvaram |mahābalāsamāpannaṃ pādapṛṣṭhagataṃ name
+nagarapīṭhamadhyasthaṃ śrīherukākhyasaṃvaram |  
+suvīrāliṅgaṇaṃ vīraṃ namāmyaṅgulivartinam || 23 ||
 
-marutīpīṭhasaṃjātaṃ vairocanākhyasaṃvaram |cakravartinīsamāpannaṃ namāmyaṅguṣṭhamadhyagam
+sindhudeśasamudbhūtaṃ padmanṛtyākhyasaṃvaram |  
+mahābalāsamāpannaṃ pādapṛṣṭhagataṃ name || 24 ||
 
-kulatāyāḥ samudbhūtaṃ vajrasattvākhyasaṃvaram |mahāvīryāsamāpannaṃ jānudvayagata name
+marutīpīṭhasaṃjātaṃ vairocanākhyasaṃvaram |  
+cakravartinīsamāpannaṃ namāmyaṅguṣṭhamadhyagam || 25 ||
 
-pūrvadvāre sthitaṃ vīraṃ vajracaṇḍākhyasaṃvaram |kākāsyāliṅgaṇaṃ vīraṃ namāmi suranāyakam
+kulatāyāḥ samudbhūtaṃ vajrasattvākhyasaṃvaram |  
+mahāvīryāsamāpannaṃ jānudvayagata name || 26 ||
 
-uttaradvāramadhyasthaṃ vajrānalākhyasaṃvaram |ulūkāsyāsamāpannaṃ namāmi yakṣanāyakam
+pūrvadvāre sthitaṃ vīraṃ vajracaṇḍākhyasaṃvaram |  
+kākāsyāliṅgaṇaṃ vīraṃ namāmi suranāyakam || 27 ||
 
-paścimadvāramadhyasthaṃ vajroṣṇīṣākhyasaṃvaram |śvānāsyāsampuṭaṃ vīraṃ namāmi pannagādhipam
+uttaradvāramadhyasthaṃ vajrānalākhyasaṃvaram |  
+ulūkāsyāsamāpannaṃ namāmi yakṣanāyakam || 28 ||
 
-dakṣiṇadvāramadhyasthaṃ vajrakuṇḍalisaṃvaram |śūkarāsyāsamāpannaṃ namāmi yamanāyakam
+paścimadvāramadhyasthaṃ vajroṣṇīṣākhyasaṃvaram |  
+śvānāsyāsampuṭaṃ vīraṃ namāmi pannagādhipam || 29 ||
 
-āgneyadigvimātrasthaṃ vajrayakṣākhyasaṃvaram |yamadāḍhīsamāpannaṃ namāmi vahnināyakam
+dakṣiṇadvāramadhyasthaṃ vajrakuṇḍalisaṃvaram |  
+śūkarāsyāsamāpannaṃ namāmi yamanāyakam || 30 ||
 
-nairṛtyadigvibhāṣasthaṃ vajrakīlākhyasaṃvaram |yamadūtīsamāpannaṃ namāmi rākṣasādhipam
+āgneyadigvimātrasthaṃ vajrayakṣākhyasaṃvaram |  
+yamadāḍhīsamāpannaṃ namāmi vahnināyakam || 31 ||
 
-vāyavyadigvibhāgasthaṃ vajramahābalāhvayam |yamadaṃṣṭrīsamāpannaṃ namāmi pavanādhipam
+nairṛtyadigvibhāṣasthaṃ vajrakīlākhyasaṃvaram |  
+yamadūtīsamāpannaṃ namāmi rākṣasādhipam || 32 ||
 
-īśānadigvibhāgasthaṃ vajrabhīṣaṇasaṃvaram |yamamathanīsamāpannaṃ namāmi bhūtanāyakam
+vāyavyadigvibhāgasthaṃ vajramahābalāhvayam |  
+yamadaṃṣṭrīsamāpannaṃ namāmi pavanādhipam || 33 ||
 
-etāndevān namasyāmi digvidikṣu susaṃsthitān |vīrān vīreśvarīḥ sarvā herukaṃ parameśvaram
+īśānadigvibhāgasthaṃ vajrabhīṣaṇasaṃvaram |  
+yamamathanīsamāpannaṃ namāmi bhūtanāyakam || 34 ||
 
-sahajānandātmakaṃ devaṃ viśuddhaṃ tāṇḍavānvitam |ḍākinījālamadhyasthaṃ pratyātmavedyagocaram
+etāndevān namasyāmi digvidikṣu susaṃsthitān |  
+vīrān vīreśvarīḥ sarvā herukaṃ parameśvaram || 35 ||
 
-stutvedaṃ devatīcakraṃ yanmayopārjitaṃ śubham |tena puṇyena loko'stu vajraḍākaparāyaṇaḥ
+sahajānandātmakaṃ devaṃ viśuddhaṃ tāṇḍavānvitam |  
+ḍākinījālamadhyasthaṃ pratyātmavedyagocaram || 36 ||
+
+stutvedaṃ devatīcakraṃ yanmayopārjitaṃ śubham |  
+tena puṇyena loko'stu vajraḍākaparāyaṇaḥ || 37 ||
 
 śrī ṣaṭtriṃśatsaṃvaragaṇacakramaṇḍalastutiḥ samāptāḥ ||

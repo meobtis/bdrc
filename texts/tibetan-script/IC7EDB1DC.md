@@ -10,15 +10,14 @@ access: AccessOpen
 sanskrit_lines: 32
 total_lines: 19073
 source_repository: "https://github.com/Openpecha-Data/IC7EDB1DC"
+source_url: "https://github.com/Openpecha-Data/IC7EDB1DC"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # ཆུ་ཆེན་ལོ་རྒྱུས་དཔྱད་ཡིག
 
 མil ཙ ཙྩf རྗེJI] ༣ ཚེ 44ཎྜ
 
-ཚེ Jl] ༈ ཀིཾནྟཾ # Ri} } # *
+ཚེ Jl] ༈ ཀིཾནྟཾ # Ri} } # \*
 
 སཾ་ཀྲི་ཊའི་སྐད་དུ།
 
@@ -28,21 +27,21 @@ plain: true
 
 ཚེ Jil # #F , རྣཎཱ་| 結語言班子传稀奇装修海
 
-རྩིJi] རྫ # ཏཾཎྜི་རྩྭ རྒྱུནྟེཝཱི * * A # # G
+རྩིJi] རྫ # ཏཾཎྜི་རྩྭ རྒྱུནྟེཝཱི \* \* A # # G
 
-རྗེyi k +རྩཞི། ཎྞཾ༔ # * # k # 6
-
-ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ་ཧི༔
+རྗེyi k +རྩཞི། ཎྞཾ༔ # \* # k # 6
 
 ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ་ཧི༔
 
-Ji[ * # * # * : & # # tཙིཏྟཾ ནཱRR # #
+ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ་ཧི༔
+
+Ji[ \* # \* # \* : & # # tཙིཏྟཾ ནཱRR # #
 
 ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ་ཧི༔
 
-yi[ # རྩི # * • ན ཎཾ & #༔ཏུRA བྷི
+yi[ # རྩི # \* • ན ཎཾ & #༔ཏུRA བྷི
 
-ཚེ )\] ༧ ཉི, }# • ནཎཾ རྐ རྗེffནJRA # #
+ཚེ )\\] ༧ ཉི, }# • ནཎཾ རྐ རྗེffནJRA # #
 
 ཨོཾ་མ་ཎི་པདྨེ་ཧཱུཾ། ་(གང་མང་འདོན)
 
@@ -52,29 +51,29 @@ fief[JEEWམཚོཊྛི་
 
 ཚཎྜིf% ཆཚོ # # %ཎྜིk9E % E
 
-&#jརྒྱུཎྞཾ &# * * * ་
+&#jརྒྱུཎྞཾ &# \* \* \* ་
 
-# efj @fg #ཊྛཙྩkཚོRH
+\# efj @fg #ཊྛཙྩkཚོRH  
 Be #5 # #ཊྛཙྩkཆོER
 
-རྗེil£ * ན ཎཾ བྷR * Eff
+རྗེil£ \* ན ཎཾ བྷR \* Eff
 
-ཚེh 金川史料专辑 ཤིཏཾ 4# ** a ཡཐཱ & E#P༣*#
+ཚེh 金川史料专辑 ཤིཏཾ 4# \*\* a ཡཐཱ & E#P༣\*#
 
-* ཨཎྞཾ ༔ རྨི ,
+\* ཨཎྞཾ ༔ རྨི ,
 
-*ji jil *£ཚུཤ#*# ཎ བྷཀྵ % • ཚོEffE*#
+\*ji jil \*£ཚུཤ#\*# ཎ བྷཀྵ % • ཚོEffE\*#
 
 JII & ཙིཏཾ ཏཾf
 
-ཚེyil # རྩིནཾf ཎ # #* ， E # * #
+ཚེyil # རྩིནཾf ཎ # #\* ， E # \* #
 
-ཚེjil # ཏཾ f ࿄ g# * ： རྨཙཱ༔
+ཚེjil # ཏཾ f ࿄ g# \* ： རྨཙཱ༔
 
-Jilt # * # ཎཾ དྷཊྛ EFF
+Jilt # \* # ཎཾ དྷཊྛ EFF
 
 JI[ ཙཱཤིཏྟཾནྟི
 
-རྫJi[ རྫ # * ཎྜ
+རྫJi[ རྫ # \* ཎྜ
 
-J\[ ཚེ *# ཚུ༌ ཚོ * = ཎྜི
+J\\[ ཚེ \*# ཚུ༌ ཚོ \* = ཎྜི

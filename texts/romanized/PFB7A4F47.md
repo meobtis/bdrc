@@ -5,7 +5,7 @@ language: sa
 script: iast
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PFB7A4F47"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PFB7A4F47"
 ---
 # Maitreyavyākaraṇa
 
@@ -79,219 +79,250 @@ maitreyavyākaraṇaṃ samāptam ||
 
 ...
 
-(daśa māsāṃś ca) nikhilān dhārayitvā mahādyutim |supuṣpite 'smin udyāne maitreyajananī tataḥ
-|| 31 ||
+(daśa māsāṃś ca) nikhilān dhārayitvā mahādyutim |  
+supuṣpite 'smin udyāne maitreyajananī tataḥ || 31 ||
 
-na niṣaṇṇā nipannā vā sthitā sā dharmacāriṇī |drumasya śākhām ālambya maitreyaṃ janayiṣyati
-|| 32 ||
+na niṣaṇṇā nipannā vā sthitā sā dharmacāriṇī |  
+drumasya śākhām ālambya maitreyaṃ janayiṣyati || 32 ||
 
 .
 
-alipto garbhapaṅkena kuśeśayam ivāmbunā |traidhātukam idaṃ sarvaṃ prabhayā pūrayiṣyati || 33
-||prīto 'tha taṃ sahasrākṣo devarājā śacīpatiḥ |jāyamānaṃ grahītā sa maitreyaṃ dvipadottamam
-|| 34 ||
+alipto garbhapaṅkena kuśeśayam ivāmbunā |  
+traidhātukam idaṃ sarvaṃ prabhayā pūrayiṣyati || 33 ||
 
-padāni jātamātraś ca saptāsau prakramiṣyati |pade pade nidhanaṃ ca padmaṃ padmaṃ bhaviṣyati
-|| 35 ||
+prīto 'tha taṃ sahasrākṣo devarājā śacīpatiḥ |  
+jāyamānaṃ grahītā sa maitreyaṃ dvipadottamam || 34 ||
 
-diśaś catasraś codvīkṣya vācaṃ pravyāhariṣyati |iyaṃ me paścimā jātir nāsti bhūyaḥ punarbhavaḥ
-|na punar abhyāgamiṣyāmi nirvāsyāmi nirāsravaḥ || 36 ||saṃsārārṇavamagnānāṃ sattvānāṃ duḥkhabhāginām
-|tṛṣṇābandhanabaddhānāṃ kariṣyāmi vimocanam || 37 ||
+padāni jātamātraś ca saptāsau prakramiṣyati |  
+pade pade nidhanaṃ ca padmaṃ padmaṃ bhaviṣyati || 35 ||
 
-śvetaṃ cāsya surāś chattraṃ dhārayiṣyanti mūrdhani |śītoṣṇavāridhārābhyāṃ nāgendrau snāpayiṣyataḥ
-|| 38 ||
+diśaś catasraś codvīkṣya vācaṃ pravyāhariṣyati |  
+iyaṃ me paścimā jātir nāsti bhūyaḥ punarbhavaḥ |  
+na punar abhyāgamiṣyāmi nirvāsyāmi nirāsravaḥ || 36 ||
 
-pratigṛhya ca taṃ dhātrī dvātriṃśadvaralakṣaṇam |śriyā jvalantaṃ maitreyaṃ mātre samupaneṣyati
-|| 39 ||
+saṃsārārṇavamagnānāṃ sattvānāṃ duḥkhabhāginām |  
+tṛṣṇābandhanabaddhānāṃ kariṣyāmi vimocanam || 37 ||
 
-manoramāṃ ca śivikāṃ nānāratnavibhuṣitām |ārūḍhāṃ putrasahitāṃ vahiṣyanti ca devatā || 40 ||
+śvetaṃ cāsya surāś chattraṃ dhārayiṣyanti mūrdhani |  
+śītoṣṇavāridhārābhyāṃ nāgendrau snāpayiṣyataḥ || 38 ||
 
-tatas tūryasahasreṣu vādyamāneṣu tatpuram |praviṣṭamātre maitreye puṣpavarṣaṃ patiṣyati || 41
-||
+pratigṛhya ca taṃ dhātrī dvātriṃśadvaralakṣaṇam |  
+śriyā jvalantaṃ maitreyaṃ mātre samupaneṣyati || 39 ||
+
+manoramāṃ ca śivikāṃ nānāratnavibhuṣitām |  
+ārūḍhāṃ putrasahitāṃ vahiṣyanti ca devatā || 40 ||
+
+tatas tūryasahasreṣu vādyamāneṣu tatpuram |  
+praviṣṭamātre maitreye puṣpavarṣaṃ patiṣyati || 41 ||
 
 ## §41-60
 
 ...
 
-dṛṣṭvaivaṃ putraṃ subrahmā dvātriṃśadvaralakṣaṇam |pratyavīkṣātha mantreṣu tadā prīto bhaviṣyati
-|| 42 ||
+dṛṣṭvaivaṃ putraṃ subrahmā dvātriṃśadvaralakṣaṇam |  
+pratyavīkṣātha mantreṣu tadā prīto bhaviṣyati || 42 ||
 
-gatidvayaṃ kumārasya yathā mantreṣu dṛśyate |narādhipaś cakravartī buddho vā dvīpadottamaḥ ||
-43 ||
+gatidvayaṃ kumārasya yathā mantreṣu dṛśyate |  
+narādhipaś cakravartī buddho vā dvīpadottamaḥ || 43 ||
 
-sa ca yauvanasaṃprāpto maitreyāḥ puruṣottamaḥ |cintayiṣyati dharmātmā duḥkhitā khalv iyāṃ prajāḥ
-|| 44 ||
+sa ca yauvanasaṃprāpto maitreyāḥ puruṣottamaḥ |  
+cintayiṣyati dharmātmā duḥkhitā khalv iyāṃ prajāḥ || 44 ||
 
-brahmasvaro mahāghoṣo hemavarṇo mahādyutiḥ |viśālavakṣāḥ pīnāṅsaḥ padmapattranibhekṣaṇaḥ ||
-45 ||
+brahmasvaro mahāghoṣo hemavarṇo mahādyutiḥ |  
+viśālavakṣāḥ pīnāṅsaḥ padmapattranibhekṣaṇaḥ || 45 ||
 
-hastaḥ pañcāśad ucchrāya tasya kāyo bhaviṣyati |visṛtaś ca tato 'rddhena śubhavarṇasamucchrayaḥ
-|| 46 ||
+hastaḥ pañcāśad ucchrāya tasya kāyo bhaviṣyati |  
+visṛtaś ca tato 'rddhena śubhavarṇasamucchrayaḥ || 46 ||
 
-aśītibhiś caturbhiś ca sahasraiḥ saṃpuraskṛtaḥ |māṇavānāṃ sa maitreyo mantrān adhyāpayiṣyati
-|| 47 ||
+aśītibhiś caturbhiś ca sahasraiḥ saṃpuraskṛtaḥ |  
+māṇavānāṃ sa maitreyo mantrān adhyāpayiṣyati || 47 ||
 
-atha śaṅkho narapatiḥ yūpam ucchrāpayiṣyati |tiryañ ca ṣoḍaśavyāmam ūrdhvaṃ vyāmasahasrakam
-|| 48 ||
+atha śaṅkho narapatiḥ yūpam ucchrāpayiṣyati |  
+tiryañ ca ṣoḍaśavyāmam ūrdhvaṃ vyāmasahasrakam || 48 ||
 
-sa taṃ yūpaṃ narapatir nānāratnavibhūṣitam |pradāsyati dvijātibhyo yajñaṃ kṛtvā puraḥsaram |saptaratnamayaṃ
-yūpaṃ brāhmaṇebhyaḥ pradāsyati || 49 ||
+sa taṃ yūpaṃ narapatir nānāratnavibhūṣitam |  
+pradāsyati dvijātibhyo yajñaṃ kṛtvā puraḥsaram |  
+saptaratnamayaṃ yūpaṃ brāhmaṇebhyaḥ pradāsyati || 49 ||
 
-taṃ ca ratnamayaṃ yūpaṃ dattamātraṃ manoramam |brāhmaṇānāṃ sahasrāṇi vikiriṣyanti tatkṣaṇāt
-|| 50 ||
+taṃ ca ratnamayaṃ yūpaṃ dattamātraṃ manoramam |  
+brāhmaṇānāṃ sahasrāṇi vikiriṣyanti tatkṣaṇāt || 50 ||
 
-yūpasya tasya maitreyo dṛṣṭvā caitām anityatām |kṛtsnaṃ vicintya saṃsāraṃ pravrajyāṃ rocayiṣyati
-|| 51 ||
+yūpasya tasya maitreyo dṛṣṭvā caitām anityatām |  
+kṛtsnaṃ vicintya saṃsāraṃ pravrajyāṃ rocayiṣyati || 51 ||
 
-yatv ahaṃ pravrajitveha spṛśeyam amṛtaṃ padam |vimocayeyaṃ janatāṃ vyādhimṛtyujarābhayāt ||
-52 ||
+yatv ahaṃ pravrajitveha spṛśeyam amṛtaṃ padam |  
+vimocayeyaṃ janatāṃ vyādhimṛtyujarābhayāt || 52 ||
 
-aśītibhiḥ sahasraiḥ sa caturbhiś ca puraskṛtaḥ |niṣkramiṣyati maitreyaḥ pravrajyām agrapudgalaḥ
-|| 53 ||
+aśītibhiḥ sahasraiḥ sa caturbhiś ca puraskṛtaḥ |  
+niṣkramiṣyati maitreyaḥ pravrajyām agrapudgalaḥ || 53 ||
 
-nāgavṛkṣas tadā tasya bodhivṛkṣo bhaviṣyati |pañcāśadyojanāny asya śākhā ūrdhvaṃ samucchritāḥ
-|| 54 ||
+nāgavṛkṣas tadā tasya bodhivṛkṣo bhaviṣyati |  
+pañcāśadyojanāny asya śākhā ūrdhvaṃ samucchritāḥ || 54 ||
 
-niṣadya tasya cādhastān maitreyo puruṣottamaḥ |anuttarāṃ śivāṃ bodhiṃ samavāpsyati nāyakaḥ ||
-55 ||yasyām eva ca rātrau sa pravrajyāṃ niṣkramiṣyati |tasyām eva ca rātrau hi parāṃ bodhim
-avāpsyati || 56 ||
+niṣadya tasya cādhastān maitreyo puruṣottamaḥ |  
+anuttarāṃ śivāṃ bodhiṃ samavāpsyati nāyakaḥ || 55 ||
 
-aṣṭāṅgopetayā vācā tataḥ sa puruṣottamaḥ |deśayiṣyati saddharmaṃ sarvaduḥkhāpahaṃ śivam || 57
-||
+yasyām eva ca rātrau sa pravrajyāṃ niṣkramiṣyati |  
+tasyām eva ca rātrau hi parāṃ bodhim avāpsyati || 56 ||
+
+aṣṭāṅgopetayā vācā tataḥ sa puruṣottamaḥ |  
+deśayiṣyati saddharmaṃ sarvaduḥkhāpahaṃ śivam || 57 ||
 
 ...
 
-prasannāṃ janatāṃ dṛṣṭvā satyāni kathayiṣyati |duḥkhaṃ duḥkhasamutpādaṃ duḥkhasya samatikramam
-|| 58 ||āryaṃ cāṣṭāṅgikaṃ mārgaṃ kṣemaṃ nirvāṇagāminam |taṃ cāpi dharmaṃ saṃśrutya pratipatsyanti
-śāsane || 59 ||
+prasannāṃ janatāṃ dṛṣṭvā satyāni kathayiṣyati |  
+duḥkhaṃ duḥkhasamutpādaṃ duḥkhasya samatikramam || 58 ||
 
-udyāne puṣpasaṃcchanne sannipāto bhaviṣyati |pūrṇaṃ ca yojanaśataṃ parṣat tasya bhaviṣyati ||
-60 ||
+āryaṃ cāṣṭāṅgikaṃ mārgaṃ kṣemaṃ nirvāṇagāminam |  
+taṃ cāpi dharmaṃ saṃśrutya pratipatsyanti śāsane || 59 ||
 
-śrutvā narapati rājā śaṅkho nāma mahāyaśāḥ |dattvā dānam asaṃkhyeyaṃ pravrajyāṃ niṣkramiṣyati
-|| 61 ||
+udyāne puṣpasaṃcchanne sannipāto bhaviṣyati |  
+pūrṇaṃ ca yojanaśataṃ parṣat tasya bhaviṣyati || 60 ||
+
+śrutvā narapati rājā śaṅkho nāma mahāyaśāḥ |  
+dattvā dānam asaṃkhyeyaṃ pravrajyāṃ niṣkramiṣyati || 61 ||
 
 ## §61-80
 
-aśītibhiś caturbhiś ca sahasraiḥ parivāritaḥ |narādhipo viniṣkramya pravrajyām upayāsyati ||
-62 ||
+aśītibhiś caturbhiś ca sahasraiḥ parivāritaḥ |  
+narādhipo viniṣkramya pravrajyām upayāsyati || 62 ||
 
-anenaiva pramāṇena mānavānāṃ puraskṛtaḥ |maitreyasya pitā tatra pravrajyām niṣkramiṣyati ||
-63 ||
+anenaiva pramāṇena mānavānāṃ puraskṛtaḥ |  
+maitreyasya pitā tatra pravrajyām niṣkramiṣyati || 63 ||
 
-tato gṛhapatis tatra sudhano nāma viśrutaḥ |pravrajiṣyati śuddhātmā maitreyasyānuśasane || 64
-||
+tato gṛhapatis tatra sudhano nāma viśrutaḥ |  
+pravrajiṣyati śuddhātmā maitreyasyānuśasane || 64 ||
 
-strīratnam atha śaṅkhasya viśākhā nāma viśrutā |aśītibhiś caturbhiś ca sahasraiḥ saṃpuraskṛtā
-|nārīṇāṃ abhiniṣkramya pravrajyām rocayiṣyati || 65 ||
+strīratnam atha śaṅkhasya viśākhā nāma viśrutā |  
+aśītibhiś caturbhiś ca sahasraiḥ saṃpuraskṛtā |  
+nārīṇāṃ abhiniṣkramya pravrajyām rocayiṣyati || 65 ||
 
-prāṇinaḥ tatra samaye sahasrāṇi śatāni ca |pravrajyām upayāsyanti maitreyasyānuśāsane || 66
-||
+prāṇinaḥ tatra samaye sahasrāṇi śatāni ca |  
+pravrajyām upayāsyanti maitreyasyānuśāsane || 66 ||
 
-supuṣpite 'smin udyāne sannipāto bhaviṣyati |samantato yojanaśataṃ parṣat tasya bhaviṣyati ||
-67 ||tataḥ kāruṇikaḥ śāstā maitreyaḥ puruṣottamaḥ |samitiṃ vyavalokyātha idam arthaṃ pravakṣyati
-|| 68 ||
+supuṣpite 'smin udyāne sannipāto bhaviṣyati |  
+samantato yojanaśataṃ parṣat tasya bhaviṣyati || 67 ||
 
-sarve te śākyasiṃhena guṇiśreṣṭhena trāyinā |arthato lokanāthena dṛṣṭvā saddharmadhātunā |ropitā
-mokṣamārgeṇa vikṣiptā mama śāsane || 69 ||
+tataḥ kāruṇikaḥ śāstā maitreyaḥ puruṣottamaḥ |  
+samitiṃ vyavalokyātha idam arthaṃ pravakṣyati || 68 ||
 
-chattradhvajapatākābhir gandhamālyavilepanaiḥ |kṛtvā stūpeṣu satkāram āgatā hi mamāntikam ||
-70 ||
+sarve te śākyasiṃhena guṇiśreṣṭhena trāyinā |  
+arthato lokanāthena dṛṣṭvā saddharmadhātunā |  
+ropitā mokṣamārgeṇa vikṣiptā mama śāsane || 69 ||
 
-kuṅkumodakasekaṃ ca candanenānulepanam |dattvā śākyamuneḥ stūpeṣv āgatā hi mamāntikam || 72
-||
+chattradhvajapatākābhir gandhamālyavilepanaiḥ |  
+kṛtvā stūpeṣu satkāram āgatā hi mamāntikam || 70 ||
+
+kuṅkumodakasekaṃ ca candanenānulepanam |  
+dattvā śākyamuneḥ stūpeṣv āgatā hi mamāntikam || 72 ||
 
 ...
 
-śikṣāpadāni cādāya śākyasiṃhasya śāsane |paripālya yathābhūtam āgatā hi mamāntikam || 73 ||
+śikṣāpadāni cādāya śākyasiṃhasya śāsane |  
+paripālya yathābhūtam āgatā hi mamāntikam || 73 ||
 
-saṅghe dattvā ca dānāni cīvaraṃ pānabhojanam |vividhaṃ glānabhaiṣajyam āgatā hi mamāntikam ||
-71 ||
+saṅghe dattvā ca dānāni cīvaraṃ pānabhojanam |  
+vividhaṃ glānabhaiṣajyam āgatā hi mamāntikam || 71 ||
 
-upoṣadham upoṣyeha āryam aṣṭāṅgikaṃ śubham |caturdaśīṃ pañcadaśīṃ pakṣasyehāṣṭamīṃ tathā |prātihārikapakṣaṃ
-cāpy aṣṭāṅgaṃ susamāhitam || 74 ||
+upoṣadham upoṣyeha āryam aṣṭāṅgikaṃ śubham |  
+caturdaśīṃ pañcadaśīṃ pakṣasyehāṣṭamīṃ tathā |  
+prātihārikapakṣaṃ cāpy aṣṭāṅgaṃ susamāhitam || 74 ||
 
-prātihāryatrayeṇāsau śrāvakān vinayiṣyati |sarve te asravās tatra kṣipayiṣyanti suratāḥ || 78
-||
+prātihāryatrayeṇāsau śrāvakān vinayiṣyati |  
+sarve te asravās tatra kṣipayiṣyanti suratāḥ || 78 ||
 
-prathamaḥ sannipāto 'sya śrāvakāṇāṃ bhaviṣyati |pūrṇāḥ ṣaṇnavati koṭyaḥ śrāvakāṇāṃ bhavacchidām
-|| 79 ||
+prathamaḥ sannipāto 'sya śrāvakāṇāṃ bhaviṣyati |  
+pūrṇāḥ ṣaṇnavati koṭyaḥ śrāvakāṇāṃ bhavacchidām || 79 ||
 
-dvitīyaḥ sannipāto 'sya śrāvakāṇāṃ bhaviṣyati |pūrṇāś caturnavatiḥ koṭyaḥ śāntānāṃ bhūrimedhasām
-|| 80 ||
+dvitīyaḥ sannipāto 'sya śrāvakāṇāṃ bhaviṣyati |  
+pūrṇāś caturnavatiḥ koṭyaḥ śāntānāṃ bhūrimedhasām || 80 ||
 
-tṛtīyaḥ sannipāto 'sya śrāvakāṇāṃ bhaviṣyati |pūrṇā dvāviṃśatiḥ koṭyaḥ śāntānāṃ śāntacetasām
-|| 81 ||
+tṛtīyaḥ sannipāto 'sya śrāvakāṇāṃ bhaviṣyati |  
+pūrṇā dvāviṃśatiḥ koṭyaḥ śāntānāṃ śāntacetasām || 81 ||
 
-dharmacakraṃ pravartyātha vinīya suramānuṣān |sārdhaṃ śrāvakasaṅghena pure piṇḍaṃ cariṣyati
-|| 82 ||
+dharmacakraṃ pravartyātha vinīya suramānuṣān |  
+sārdhaṃ śrāvakasaṅghena pure piṇḍaṃ cariṣyati || 82 ||
 
-tataḥ praviśatas tasyāṃ ramyāṃ ketumatīṃ purīm |māndārakāṇi puṣpāni patiṣyanti purottame |devatāḥ
-prakariṣyanti tasmin puragate munau || 83 ||
+tataḥ praviśatas tasyāṃ ramyāṃ ketumatīṃ purīm |  
+māndārakāṇi puṣpāni patiṣyanti purottame |  
+devatāḥ prakariṣyanti tasmin puragate munau || 83 ||
 
-catvāraś ca mahārājāḥ śakraś ca tridaśādhipaḥ |brahmā devagaṇaiḥ sārdhaṃ pūjāṃ tasya kariṣyati
-|| 84 ||
+catvāraś ca mahārājāḥ śakraś ca tridaśādhipaḥ |  
+brahmā devagaṇaiḥ sārdhaṃ pūjāṃ tasya kariṣyati || 84 ||
 
 ## §81-100
 
-utpalaṃ kumudaṃ padmaṃ puṇḍarīkaṃ sugandhikam |aguruṃ candanaṃ cāpi divyaṃ mālyaṃ patiṣyati
-|| 85 ||
+utpalaṃ kumudaṃ padmaṃ puṇḍarīkaṃ sugandhikam |  
+aguruṃ candanaṃ cāpi divyaṃ mālyaṃ patiṣyati || 85 ||
 
-cailakṣepaṃ kariṣyanti devaputrā maharddhikāḥ |taṃ lokanātham udvīkṣya praviśantaṃ purottamam
-|| 86 ||
+cailakṣepaṃ kariṣyanti devaputrā maharddhikāḥ |  
+taṃ lokanātham udvīkṣya praviśantaṃ purottamam || 86 ||
 
-divyaś ca tūryanirghoṣo divyaṃ mālyaṃ patiṣyati |devatā prakariṣyanti tasmin puragate munau
-|| 87 ||ye tu ketumatīṃ ke cid vāsayiṣyanti mānuṣāḥ |te pi taṃ pūjayiṣyanti praviśantaṃ purottamam
-|| 88 ||pathi bhūmyāstaraṃ tatra mṛdutūlapicopamam |vicitraṃ ca śubhaṃ mālyaṃ vikiriṣyanti
-te tadā || 89 ||
+divyaś ca tūryanirghoṣo divyaṃ mālyaṃ patiṣyati |  
+devatā prakariṣyanti tasmin puragate munau || 87 ||
 
-chattradhvajapatākābhir arcayiṣyanti mānuṣāḥ |śubhaiś ca tūryanirghoṣaiḥ prasannamanaso narāḥ
-|| 90 ||
+ye tu ketumatīṃ ke cid vāsayiṣyanti mānuṣāḥ |  
+te pi taṃ pūjayiṣyanti praviśantaṃ purottamam || 88 ||
 
-taṃ ca śakraḥ sahasrākṣo devarājaḥ śacīpatiḥ |prahṛṣṭaḥ prāñjalirbhūtvā maitreyaṃ stoṣyate jinam
-|| 91 ||
+pathi bhūmyāstaraṃ tatra mṛdutūlapicopamam |  
+vicitraṃ ca śubhaṃ mālyaṃ vikiriṣyanti te tadā || 89 ||
 
-namas te puruṣājanya namas te puruṣottama |anukampasva janatāṃ bhagavann agrapudgala || 92 ||
+chattradhvajapatākābhir arcayiṣyanti mānuṣāḥ |  
+śubhaiś ca tūryanirghoṣaiḥ prasannamanaso narāḥ || 90 ||
 
-maharddhiko devaputras tasya māro bhaviṣyati |sa cāpi prāñjalirbhūtvā stoṣyate lokanāyakam ||
-93 ||
+taṃ ca śakraḥ sahasrākṣo devarājaḥ śacīpatiḥ |  
+prahṛṣṭaḥ prāñjalirbhūtvā maitreyaṃ stoṣyate jinam || 91 ||
 
-śuddhāvāsasahasraiś ca bahubhiḥ parivāritaḥ |pravekṣyate ca maitreyo lokanātho vināyakaḥ ||
-94 ||
+namas te puruṣājanya namas te puruṣottama |  
+anukampasva janatāṃ bhagavann agrapudgala || 92 ||
 
-brāhmaṇaparivāreṇa brahmā cāpi girāsphuṭam |kathayiṣyati saddharmaṃ brahmaṃ ghoṣam udīrayan
-|| 95 ||
+maharddhiko devaputras tasya māro bhaviṣyati |  
+sa cāpi prāñjalirbhūtvā stoṣyate lokanāyakam || 93 ||
 
-ākīrṇā pṛthivī sarvā arhadbhiś ca bhaviṣyati |kṣīṇāsravair vāntadoṣaiḥ prahīṇabhavabandhanaiḥ
-|| 96 ||
+śuddhāvāsasahasraiś ca bahubhiḥ parivāritaḥ |  
+pravekṣyate ca maitreyo lokanātho vināyakaḥ || 94 ||
 
-hṛṣṭā devamanuṣyāś ca gandharvā yakṣarākṣasāḥ |śāstuḥ pūjāṃ kariṣyanti nāgāś cāpi maharddhikāḥ
-|| 97 ||
+brāhmaṇaparivāreṇa brahmā cāpi girāsphuṭam |  
+kathayiṣyati saddharmaṃ brahmaṃ ghoṣam udīrayan || 95 ||
 
-te vai nūnaṃ bhaviṣyanti cyānaghāś (?) chinnasaṃcayāḥ |utkṣiptaparikhāḥ dhīrā anādānā nirutsakāḥ
-|brahmacaryaṃ cariṣyanti maitreyasyānuśasane || 98 ||
+ākīrṇā pṛthivī sarvā arhadbhiś ca bhaviṣyati |  
+kṣīṇāsravair vāntadoṣaiḥ prahīṇabhavabandhanaiḥ || 96 ||
 
-te 'pi nūnaṃ bhaviṣyanti amamā aparigrahāḥ |ajātarūparajatā aniketā asaṃstavāḥ |brahmacaryaṃ
-cariṣyanti ye maitreyānuśasane || 99 ||
+hṛṣṭā devamanuṣyāś ca gandharvā yakṣarākṣasāḥ |  
+śāstuḥ pūjāṃ kariṣyanti nāgāś cāpi maharddhikāḥ || 97 ||
 
-te vai pānaṃ gamiṣyanti chitvā jālam eva bhujāt |dhyānāni copasaṃpadya prītisaukhyasamanvitāḥ
-|brahmacaryaṃ cariṣyanti maitreyasyānuśasane || 100 ||
+te vai nūnaṃ bhaviṣyanti cyānaghāś (?) chinnasaṃcayāḥ |  
+utkṣiptaparikhāḥ dhīrā anādānā nirutsakāḥ |  
+brahmacaryaṃ cariṣyanti maitreyasyānuśasane || 98 ||
 
-ṣaṣṭiṃ varṣasahasrāṇi maitreyo dvipadottamaḥ |deśayiṣyati saddharmaṃ śāstā lokānukampayā ||
-101 ||
+te 'pi nūnaṃ bhaviṣyanti amamā aparigrahāḥ |  
+ajātarūparajatā aniketā asaṃstavāḥ |  
+brahmacaryaṃ cariṣyanti ye maitreyānuśasane || 99 ||
 
-śatāni ca sahasrāṇi prāṇinaṃ sa vināyakaḥ |vinīya dharmakāyena tato nirvāṇam eṣyati || 102 ||
+te vai pānaṃ gamiṣyanti chitvā jālam eva bhujāt |  
+dhyānāni copasaṃpadya prītisaukhyasamanvitāḥ |  
+brahmacaryaṃ cariṣyanti maitreyasyānuśasane || 100 ||
 
-tasmiṃś ca nirvṛte dhīre maitreye dvipadottame |daśavarṣasahasrāṇi saddharmaḥ sthāsyati kṣitau
-|| 103 ||
+ṣaṣṭiṃ varṣasahasrāṇi maitreyo dvipadottamaḥ |  
+deśayiṣyati saddharmaṃ śāstā lokānukampayā || 101 ||
 
-prasādayati cittāni tasmāc chākyamunau jine |tato dṛkṣatha maitreyaṃ saṃbuddhaṃ dvipadottamam
-|| 104 ||
+śatāni ca sahasrāṇi prāṇinaṃ sa vināyakaḥ |  
+vinīya dharmakāyena tato nirvāṇam eṣyati || 102 ||
 
-tasmād dharme ca buddhe ca saṅghe cāpi gaṇottame |prasādayati cittāni bhaviṣyati maharddhikam
-|| 105 ||taṃ tādṛśaṃ kāruṇikaṃ maitreyaṃ dvipadottamam |ārādhayitvā kālena tato nirvāṇam
-eṣyatha || 106 ||idam āścaryakaṃ śrutvā dṛṣṭvā ca vibhavānalpikām |ko vidvān na prasīdeta
-api kṛṣṇāsu jātiṣu || 107 ||
+tasmiṃś ca nirvṛte dhīre maitreye dvipadottame |  
+daśavarṣasahasrāṇi saddharmaḥ sthāsyati kṣitau || 103 ||
 
-tasmād ihātmakāmena māhātmyam abhikāṅkṣatāḥ |saddharmo gurukartavyaḥ smaratā buddhaśāsanam ||
-108 ||
+prasādayati cittāni tasmāc chākyamunau jine |  
+tato dṛkṣatha maitreyaṃ saṃbuddhaṃ dvipadottamam || 104 ||
+
+tasmād dharme ca buddhe ca saṅghe cāpi gaṇottame |  
+prasādayati cittāni bhaviṣyati maharddhikam || 105 ||
+
+taṃ tādṛśaṃ kāruṇikaṃ maitreyaṃ dvipadottamam |  
+ārādhayitvā kālena tato nirvāṇam eṣyatha || 106 ||
+
+idam āścaryakaṃ śrutvā dṛṣṭvā ca vibhavānalpikām |  
+ko vidvān na prasīdeta api kṛṣṇāsu jātiṣu || 107 ||
+
+tasmād ihātmakāmena māhātmyam abhikāṅkṣatāḥ |  
+saddharmo gurukartavyaḥ smaratā buddhaśāsanam || 108 ||

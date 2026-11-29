@@ -7,102 +7,102 @@ original_collection: GRETIL
 data_entry: "members of the Digital Sanskrit Buddhist Canon Input Project"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/P3AA43AE4"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P3AA43AE4"
 ---
 # Triṃśikāvijñaptikārikā
 
-Atha Triṃśikāvijñaptikārikāḥ (Tvk)
+Atha Triṃśikāvijñaptikārikāḥ (Tvk)  
 kṛtiriyamācāryavasubandhoḥ /
 
-ātmadharmopacāro hi vividho yaḥ pravartate /
-vijñānapariṇāme 'sau pariṇāmaḥ sa ca tridhā // Tvk_1 //
+ātmadharmopacāro hi vividho yaḥ pravartate /  
+vijñānapariṇāme 'sau pariṇāmaḥ sa ca tridhā // 1 //
 
-vipāko mananākhyaśca vijñaptirviṣayasya ca /
-tatrālayākhyaṃ vijñānaṃ vipākaḥ sarvabījakam // Tvk_2 //
+vipāko mananākhyaśca vijñaptirviṣayasya ca /  
+tatrālayākhyaṃ vijñānaṃ vipākaḥ sarvabījakam // 2 //
 
-asaṃviditakopādisthānavijñaptikaṃ ca tat /
-sadā sparśamanaskāravitsañjñācetanānvitam // Tvk_3 //
+asaṃviditakopādisthānavijñaptikaṃ ca tat /  
+sadā sparśamanaskāravitsañjñācetanānvitam // 3 //
 
-upekṣā vedanā tatrānivṛtāvyākṛtaṃ ca tat /
-tathā sparśādayastacca vartate srotasaughavat // Tvk_4 //
+upekṣā vedanā tatrānivṛtāvyākṛtaṃ ca tat /  
+tathā sparśādayastacca vartate srotasaughavat // 4 //
 
-tasya vyāvṛtirarhatve tadāśritya pravartate /
-tadālambaṃ manonāma vijñānaṃ mananātmakam // Tvk_5 //
+tasya vyāvṛtirarhatve tadāśritya pravartate /  
+tadālambaṃ manonāma vijñānaṃ mananātmakam // 5 //
 
-kleśaiścaturbhiḥ sahitaṃ nivṛtāvyākṛtaiḥ sadā /
-ātmaduṣṭyātmamohātmamānātmasnehasañjñitaiḥ // Tvk_6 //
+kleśaiścaturbhiḥ sahitaṃ nivṛtāvyākṛtaiḥ sadā /  
+ātmaduṣṭyātmamohātmamānātmasnehasañjñitaiḥ // 6 //
 
-yatrajastanmayairanyaiḥ sparśādyaiścārhato na tat /
-na nirodhasamāpattau mārge lokottare na ca // Tvk_7 //
+yatrajastanmayairanyaiḥ sparśādyaiścārhato na tat /  
+na nirodhasamāpattau mārge lokottare na ca // 7 //
 
-dvitīyaḥ pariṇāmo 'yaṃ tṛtīyaḥ ṣaḍvidhasya yā /
-viṣayasyopalabdhiḥ sā kuśalākuśalādvayā // Tvk_8 //
+dvitīyaḥ pariṇāmo 'yaṃ tṛtīyaḥ ṣaḍvidhasya yā /  
+viṣayasyopalabdhiḥ sā kuśalākuśalādvayā // 8 //
 
-sarvatragairviniyataiḥ kuśalaiścaitasairasau /
-samprayuktā tathā kleśairūpakleśaistrivedanā // Tvk_9 //
+sarvatragairviniyataiḥ kuśalaiścaitasairasau /  
+samprayuktā tathā kleśairūpakleśaistrivedanā // 9 //
 
-ādyāḥ sparśādayaśchandādhimokṣasmṛtayaḥ saha /
-samādhidhībhyāṃ niyatāḥ śraddhātha hrirapatrapā // Tvk_10 //
+ādyāḥ sparśādayaśchandādhimokṣasmṛtayaḥ saha /  
+samādhidhībhyāṃ niyatāḥ śraddhātha hrirapatrapā // 10 //
 
-alobhādi trayaṃ vīryaṃ praśrabdhiḥ sāpramādikā /
-ahiṃsā kuśalāḥ kleśā rāgapratighamūḍhayaḥ // Tvk_11 //
+alobhādi trayaṃ vīryaṃ praśrabdhiḥ sāpramādikā /  
+ahiṃsā kuśalāḥ kleśā rāgapratighamūḍhayaḥ // 11 //
 
-mānadṛgvicikitsāśca krodhopanahane punaḥ /
-mrakṣaḥ pradāśa īrṣyārtha mātsaryaṃ saha māyayā // Tvk_12 //
+mānadṛgvicikitsāśca krodhopanahane punaḥ /  
+mrakṣaḥ pradāśa īrṣyārtha mātsaryaṃ saha māyayā // 12 //
 
-śāṭhyaṃ mado 'vihiṃsāhrīratrapā styānamuddhavaḥ /
-āśraddhamatha kausīdyaṃ pramādo muṣitā smṛtiḥ // Tvk_13 //
+śāṭhyaṃ mado 'vihiṃsāhrīratrapā styānamuddhavaḥ /  
+āśraddhamatha kausīdyaṃ pramādo muṣitā smṛtiḥ // 13 //
 
-vikṣepo 'samprajanyaṃ ca kaukṛtyaṃ middhameva ca /
-vitarkaśca vicāraścetyupakleśā dvaye dvidhā // Tvk_14 //
+vikṣepo 'samprajanyaṃ ca kaukṛtyaṃ middhameva ca /  
+vitarkaśca vicāraścetyupakleśā dvaye dvidhā // 14 //
 
-pañcānāṃ mūlavijñāne yathāpratyayamudbhavaḥ /
-vijñānānāṃ saha na vā taraṅgāṇāṃ yathā jale // Tvk_15 //
+pañcānāṃ mūlavijñāne yathāpratyayamudbhavaḥ /  
+vijñānānāṃ saha na vā taraṅgāṇāṃ yathā jale // 15 //
 
-manovijñānasambhūtiḥ sarvadāsañjñikādṛte /
-samāpattidvayānmiddhānmūrchanādapyacittakāt // Tvk_16 //
+manovijñānasambhūtiḥ sarvadāsañjñikādṛte /  
+samāpattidvayānmiddhānmūrchanādapyacittakāt // 16 //
 
-vijñānapariṇāmo 'yaṃ vikalpo yadvikalpyate /
-tena tannāsti tenedaṃ sarvaṃ vijñaptimātrakam // Tvk_17 //
+vijñānapariṇāmo 'yaṃ vikalpo yadvikalpyate /  
+tena tannāsti tenedaṃ sarvaṃ vijñaptimātrakam // 17 //
 
-sarvabījaṃ hi vijñānaṃ pariṇāmastathā tathā /
-yātyanyonyavaśād yena vikalpaḥ sa sa jāyate // Tvk_18 //
+sarvabījaṃ hi vijñānaṃ pariṇāmastathā tathā /  
+yātyanyonyavaśād yena vikalpaḥ sa sa jāyate // 18 //
 
-karmaṇo vāsanā grāhadvayavāsanayā saha /
-kṣīṇe pūrvavipāke 'nyadvipākaṃ janayanti tat // Tvk_19 //
+karmaṇo vāsanā grāhadvayavāsanayā saha /  
+kṣīṇe pūrvavipāke 'nyadvipākaṃ janayanti tat // 19 //
 
-yena yena vikalpena yadyad vastu vikalpyate /
-parikalpita evāsau svabhāvo na sa vidyate // Tvk_20 //
+yena yena vikalpena yadyad vastu vikalpyate /  
+parikalpita evāsau svabhāvo na sa vidyate // 20 //
 
-paratantrasvabhāvastu vikalpaḥ pratyayodbhavaḥ /
-niṣpannastasya pūrveṇa sadā rahitatā tu yā // Tvk_21 //
+paratantrasvabhāvastu vikalpaḥ pratyayodbhavaḥ /  
+niṣpannastasya pūrveṇa sadā rahitatā tu yā // 21 //
 
-ata eva sa naivānyo nānanyaḥ paratantrataḥ /
-anityatādivad vācyo nādṛṣṭe 'smin sa dṛśyate // Tvk_22 //
+ata eva sa naivānyo nānanyaḥ paratantrataḥ /  
+anityatādivad vācyo nādṛṣṭe 'smin sa dṛśyate // 22 //
 
-trividhasya svabhāvasya trividhāṃ niḥsvabhāvatām /
-sandhāya sarvadharmāṇāṃ deśitā niḥsvabhāvatā // Tvk_23 //
+trividhasya svabhāvasya trividhāṃ niḥsvabhāvatām /  
+sandhāya sarvadharmāṇāṃ deśitā niḥsvabhāvatā // 23 //
 
-prathamo lakṣaṇenaiva niḥsvabhāvo 'paraḥ punaḥ /
-na svayambhāva etasyetyaparā niḥsvabhāvatā // Tvk_24 //
+prathamo lakṣaṇenaiva niḥsvabhāvo 'paraḥ punaḥ /  
+na svayambhāva etasyetyaparā niḥsvabhāvatā // 24 //
 
-dharmāṇāṃ paramārthaśca sa yatastathatāpi saḥ /
-sarvakālaṃ tathābhāvāt saiva vijñaptimātratā // Tvk_25 //
+dharmāṇāṃ paramārthaśca sa yatastathatāpi saḥ /  
+sarvakālaṃ tathābhāvāt saiva vijñaptimātratā // 25 //
 
-yāvadvijñaptimātratve vijñānaṃ nāvatiṣṭhati /
-grāhadvayasyānuśayastāvanna vinivartate // Tvk_26 //
+yāvadvijñaptimātratve vijñānaṃ nāvatiṣṭhati /  
+grāhadvayasyānuśayastāvanna vinivartate // 26 //
 
-vijñaptimātramevedamityapi hayupalambhataḥ /
-sthāpayannagrataḥ kiñcit tanmātre nāvatiṣṭhate // Tvk_27 //
+vijñaptimātramevedamityapi hayupalambhataḥ /  
+sthāpayannagrataḥ kiñcit tanmātre nāvatiṣṭhate // 27 //
 
-yadālambanaṃ vijñānaṃ naivopalabhate tadā /
-sthitaṃ vijñānamātratve grāhyābhāve tadagrahāt // Tvk_28 //
+yadālambanaṃ vijñānaṃ naivopalabhate tadā /  
+sthitaṃ vijñānamātratve grāhyābhāve tadagrahāt // 28 //
 
-acitto 'nupalambho 'sau jñānaṃ lokottaraṃ ca tat /
-āśrayasya parāvṛttirdvidhā dauṣṭhulyahānitaḥ // Tvk_29 //
+acitto 'nupalambho 'sau jñānaṃ lokottaraṃ ca tat /  
+āśrayasya parāvṛttirdvidhā dauṣṭhulyahānitaḥ // 29 //
 
-sa evānasravo dhāturacintyaḥ kuśalo dhruvaḥ /
-sukho vimuktikāyo 'sau dharmākhyo 'yaṃ mahāmuneḥ // Tvk_30 //
+sa evānasravo dhāturacintyaḥ kuśalo dhruvaḥ /  
+sukho vimuktikāyo 'sau dharmākhyo 'yaṃ mahāmuneḥ // 30 //
 
-triṃśikāvijñaptikārikāḥ samāptāḥ /
+triṃśikāvijñaptikārikāḥ samāptāḥ /  
 kṛtiriyamācāryavasubandhoḥ /

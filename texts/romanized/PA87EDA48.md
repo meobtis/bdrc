@@ -9,79 +9,91 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PA87EDA48"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PA87EDA48"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Avalokiteśvarastotram (carapatipādaviracitam).md"
 ---
 # Bauddha Stotra Saṃgraha
 
-avalokiteśvarastotramcarapatipādaviracitamom namo'valokiteśvarāyadevamanuṣyāsuranutacaraṇaḥ
-pratihatajanmajarārujamaraṇaḥ |lokeśa tvaṃ māmaśaraṇyaṃ rakṣa kṛpālo kuru kāruṇyam
+avalokiteśvarastotram  
+carapatipādaviracitam
 
-saṃsārodadhimadhyanimagnaṃ kleśamahormisamāhitabhagnam |māmavadhāraya mā viruvantaṃ trāhi mahākṛpa
-naumi bhavantam
+om namo'valokiteśvarāya
 
-tṛṣṇātimiropadrutanetraṃ maraṇamahābhayavihvalagātram |pālaya bhagavannavalokaya māṃ yāvadavīciṃ
-yāmi na viṣamām
+devamanuṣyāsuranutacaraṇaḥ pratihatajanmajarārujamaraṇaḥ |  
+lokeśa tvaṃ māmaśaraṇyaṃ rakṣa kṛpālo kuru kāruṇyam|| 1||
 
-kṛtamanyastrīgrahaṇamajasraṃ hatamajñeyaṃ prāṇisahasram |nātha mayā kṛtapāpamaśeṣaṃ nāśaya saṃprati
-kāyikadoṣam
+saṃsārodadhimadhyanimagnaṃ kleśamahormisamāhitabhagnam |  
+māmavadhāraya mā viruvantaṃ trāhi mahākṛpa naumi bhavantam || 2||
 
-yajjovitasatkāranimittaṃ lokān nityaṃ bhaṇitamasatyam |tallokeśvara śamaya samastaṃ vācikanarakaṃ
-ciramabhyastam
+tṛṣṇātimiropadrutanetraṃ maraṇamahābhayavihvalagātram |  
+pālaya bhagavannavalokaya māṃ yāvadavīciṃ yāmi na viṣamām || 3||
 
-sattvānāmiha cintitamahitaṃ svayamanumoditamapi naravihitam |adhunā tanmama mānasapāpaṃ sphoṭaya
-nātha karomi vilāpam
+kṛtamanyastrīgrahaṇamajasraṃ hatamajñeyaṃ prāṇisahasram |  
+nātha mayā kṛtapāpamaśeṣaṃ nāśaya saṃprati kāyikadoṣam || 4||
 
-devamanuṣyāsurajātīnāṃ tiryaṅnārakapretagatīnām |sattvā ye nivasanti sadā''rtā rakṣasi tāniti
-tava mayi vārtā
+yajjovitasatkāranimittaṃ lokān nityaṃ bhaṇitamasatyam |  
+tallokeśvara śamaya samastaṃ vācikanarakaṃ ciramabhyastam || 5||
 
-tena mamopari sṛja kāruṇyaṃ vīkṣya śarīragataṃ tāruṇyam |iti śṛṇu bhagavan bhavati bhaṇāmi yāvannarakaṃ
-naiva viśāmi
+sattvānāmiha cintitamahitaṃ svayamanumoditamapi naravihitam |  
+adhunā tanmama mānasapāpaṃ sphoṭaya nātha karomi vilāpam || 6||
 
-kiṃ copetya karoṣi parārthaṃ muñcasi bhagavan māmakṛtārtham |athavā prekṣya kṛpā tava puṇyaṃ
-janayasi dṛṣṭaṃ kathamavipannam
+devamanuṣyāsurajātīnāṃ tiryaṅnārakapretagatīnām |  
+sattvā ye nivasanti sadā''rtā rakṣasi tāniti tava mayi vārtā || 7||
 
-smaraṇenāpi bhavasi parituṣṭaḥ kṣipasi ca kaluṣaṃ kimiti na dṛṣṭaḥ |yasmād bhagavan parahitadakṣa
-kṣepaṃ mā kuru māmiha rakṣa
+tena mamopari sṛja kāruṇyaṃ vīkṣya śarīragataṃ tāruṇyam |  
+iti śṛṇu bhagavan bhavati bhaṇāmi yāvannarakaṃ naiva viśāmi || 8||
 
-dantituraṅgamaputrakalatraṃ rājyamakaṇṭakaveśmavicitram |asthiśiro'sṛṅmāṃsaparyantaṃ bhavatārthibhyo
-dattamanantam
+kiṃ copetya karoṣi parārthaṃ muñcasi bhagavan māmakṛtārtham |  
+athavā prekṣya kṛpā tava puṇyaṃ janayasi dṛṣṭaṃ kathamavipannam|| 9||
 
-añjanaguṭikāpādukasiddhiḥ siddhauṣadhimaṇimantraviśuddhiḥ|siddhayati yakṣastrīpuraveśaḥ tuṣyasi
-yasya tvaṃ lokeśa
+smaraṇenāpi bhavasi parituṣṭaḥ kṣipasi ca kaluṣaṃ kimiti na dṛṣṭaḥ |  
+yasmād bhagavan parahitadakṣa kṣepaṃ mā kuru māmiha rakṣa || 10||
 
-ye karacaraṇavilocanahīnā vividhavyādhimahābhayadīnāḥ |te tvayi tuṣṭe puṣṭaśarīrā vilasantyarujo
-guṇagambhīrāḥ
+dantituraṅgamaputrakalatraṃ rājyamakaṇṭakaveśmavicitram |  
+asthiśiro'sṛṅmāṃsaparyantaṃ bhavatārthibhyo dattamanantam || 11||
 
-garalaṃ vyādhirgrahaḍākinyaḥ śāntiṃ yānti sadā yoginyaḥ |sarati na tasya puro yamadūtaḥ proto
-yasya ca tvaṃ jinabhūtaḥ
+añjanaguṭikāpādukasiddhiḥ siddhauṣadhimaṇimantraviśuddhiḥ|  
+siddhayati yakṣastrīpuraveśaḥ tuṣyasi yasya tvaṃ lokeśa || 12||
 
-iti lokeśvara kiṃ kriyamāṇaṃ muñcasi bhagavan māmatrāṇam|raumyahamanudinamudyatapāṇirnāśaya
-trāsasamākulavāṇiḥ
+ye karacaraṇavilocanahīnā vividhavyādhimahābhayadīnāḥ |  
+te tvayi tuṣṭe puṣṭaśarīrā vilasantyarujo guṇagambhīrāḥ || 13||
 
-yadviṣayendriyacañcalamanasā kṛtabahupāpaṃ vyākulamanasā |nītaṃ janma mayā'smin sakalaṃ jaṭharanimittaṃ
-bhramatā vikalam
+garalaṃ vyādhirgrahaḍākinyaḥ śāntiṃ yānti sadā yoginyaḥ |  
+sarati na tasya puro yamadūtaḥ proto yasya ca tvaṃ jinabhūtaḥ || 14||
 
-tatkuru saṃprati mama lokeśa praṇato vividhāñjalirahameṣaḥ |yenābhuktvāpāyikadoṣaṃ sugatiṃ bhavato
-yāmi na mokṣam
+iti lokeśvara kiṃ kriyamāṇaṃ muñcasi bhagavan māmatrāṇam|  
+raumyahamanudinamudyatapāṇirnāśaya trāsasamākulavāṇiḥ|| 15||
 
-mohadveṣavināśanahetustvaṃ saṃsāramahodadhisetuḥ |patitastrastotthāpitabāhustvaṃ guruduritaniśākararāhu
-ḥ
+yadviṣayendriyacañcalamanasā kṛtabahupāpaṃ vyākulamanasā |  
+nītaṃ janma mayā'smin sakalaṃ jaṭharanimittaṃ bhramatā vikalam || 16||
 
-deśitasugatānuttaratattvastvaṃ pālitabahuduḥkhitasattvaḥ|nirjitadurjayamanmathamārastvaṃ saṃtīrṇabhavārṇavapāraḥ
+tatkuru saṃprati mama lokeśa praṇato vividhāñjalirahameṣaḥ |  
+yenābhuktvāpāyikadoṣaṃ sugatiṃ bhavato yāmi na mokṣam || 17||
 
-sakalālānanikṛntanadehastvaṃ paribhāvitajagatasudehaḥ |bhagavannanupamakaruṇāsindhustvaṃ janavidito'kāraṇabandhuḥ
+mohadveṣavināśanahetustvaṃ saṃsāramahodadhisetuḥ |  
+patitastrastotthāpitabāhustvaṃ guruduritaniśākararāhu ḥ|| 18||
 
-līlāvidalitakarmavibhaṅgastvaṃ parahitaviṣayavyāsaṅgaḥ |divyadhyānasamāhitacittastvaṃ yācakasādhāraṇacittaḥ
+deśitasugatānuttaratattvastvaṃ pālitabahuduḥkhitasattvaḥ|  
+nirjitadurjayamanmathamārastvaṃ saṃtīrṇabhavārṇavapāraḥ || 19||
 
-paramapakurvaṃnnapi karuṇāvān mayi paritoṣaṃ na karoṣi bhavān|kathamiha mohamahoragadaṣṭaṃ viṣayaśarīramakuśalaṃ
-bhraṣṭam
+sakalālānanikṛntanadehastvaṃ paribhāvitajagatasudehaḥ |  
+bhagavannanupamakaruṇāsindhustvaṃ janavidito'kāraṇabandhuḥ|| 20||
 
-sakalajanārthaṃ prati yā karuṇā sā kiṃ bhavato niyataspharaṇā |yena na rakṣasi kilviṣavantaṃ
-bhavataḥ purato māṃ viruvantam
+līlāvidalitakarmavibhaṅgastvaṃ parahitaviṣayavyāsaṅgaḥ |  
+divyadhyānasamāhitacittastvaṃ yācakasādhāraṇacittaḥ || 21||
 
-nātha kṛpā te vyomaviśālā sattveṣu hi yathāmbudadhārā |sthalajalanimnonnatabahudeśe sarati nirantaramaniśamaśeṣe
+paramapakurvaṃnnapi karuṇāvān mayi paritoṣaṃ na karoṣi bhavān|  
+kathamiha mohamahoragadaṣṭaṃ viṣayaśarīramakuśalaṃ bhraṣṭam || 22||
 
-iti bhagavatsmaraṇādyatpuṇyaṃ mama tenedaṃ jagadakṣuṇṇam |labhatāṃ śrīpotalakācalavāsaṃ janayatu
-sundaravividhavilāsam
+sakalajanārthaṃ prati yā karuṇā sā kiṃ bhavato niyataspharaṇā |  
+yena na rakṣasi kilviṣavantaṃ bhavataḥ purato māṃ viruvantam || 23||
 
-śrīmadāryāvalokiteśvarabhaṭṭārakasya carapatipādaviracitaṃ stotraṃsamāptam |
+nātha kṛpā te vyomaviśālā sattveṣu hi yathāmbudadhārā |  
+sthalajalanimnonnatabahudeśe sarati nirantaramaniśamaśeṣe|| 24||
+
+iti bhagavatsmaraṇādyatpuṇyaṃ mama tenedaṃ jagadakṣuṇṇam |  
+labhatāṃ śrīpotalakācalavāsaṃ janayatu sundaravividhavilāsam || 25||
+
+śrīmadāryāvalokiteśvarabhaṭṭārakasya carapatipādaviracitaṃ stotraṃ  
+samāptam |

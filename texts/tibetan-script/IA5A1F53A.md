@@ -10,10 +10,9 @@ access: AccessOpen
 sanskrit_lines: 56
 total_lines: 47876
 source_repository: "https://github.com/Openpecha-Data/IA5A1F53A"
+source_url: "https://github.com/Openpecha-Data/IA5A1F53A"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # སྡེ་དགེའི་བཀའ་བསྟན་དཀར་ཆག
 
 g , # # !rk ## ཙྪཱ ཙྩཾ, filt pt.j:[].
@@ -32,9 +31,9 @@ g , # # !rk ## ཙྪཱ ཙྩཾ, filt pt.j:[].
 
 。 Karmavibhaཀཾga-nཧཱུཾrna-dharmagrantha,
 
-རྒྱ i #*， ] #g #* PJ3E; ཊྛ # - 《 fE # 1: E. གྱི r: ##: : F6% [jin a @ # རིe l Jrf.
+རྒྱ i #\*， ] #g #\* PJ3E; ཊྛ # - 《 fE # 1: E. གྱི r: ##: : F6% [jin a @ # རིe l Jrf.
 
-6 & 1 : # 'ཙྪཱཀཾ་ཚེtfi[1 £1]## * #* # t #g ( t, No.
+6 & 1 : # 'ཙྪཱཀཾ་ཚེtfi[1 £1]## \* #\* # t #g ( t, No.
 
 kalpa. - E/jfing ; l] = HE Eifi] ཙྪཱ ཙྪཱ { { g | EBg
 
@@ -44,13 +43,13 @@ kalpa. - E/jfing ; l] = HE Eifi] ཙྪཱ ཙྪཱ { { g | EBg
 
 རྒྱE% ཊྛཱ 4 HE …
 
-གྱི { ཊཱི # *3 { #f.
+གྱི { ཊཱི # \*3 { #f.
 
 © A . Nin -mor byed -paḥi grags-pa. • མཎྜལ་གྱི་ཆོ་ག།
 
 ༠ མཎྜལ་གྱི་ཆོ་ག་ཞེས་བྱ་བ།
 
-བྱ རྣ * #ff/ # ཊྛི % J #t= 4j = ii] ; * #.
+བྱ རྣ \* #ff/ # ཊྛི % J #t= 4j = ii] ; \* #.
 
 。 བླ་མའི་མཎྜལ་ཡི་དམ་གྱི་མཎྜལ་གྱི་ཆོ་ག། །
 
@@ -74,9 +73,9 @@ dkyil-hkhor-gyi sgrub -thabs-kyi hgrel-pa. གྱི #t # & # ཙྪཱ ཙྪ�
 
 ཁར་ས་པཱ་ཎིའི་, Khar-sa-pཚོ
 
-གྱི @z # * # ཙྪཱ ཙྪཱ ཙྩ J & Eik
+གྱི @z # \* # ཙྪཱ ཙྪཱ ཙྩ J & Eik
 
-ཚུཏྟཾཏཱི # *# tk
+ཚུཏྟཾཏཱི # \*# tk
 
 ཚེ @ # tཊྛིཏྟff BE: HE. © Rnam -par rgyal-mahi sgrub-pahi thabs.
 
@@ -84,7 +83,7 @@ dkyil-hkhor-gyi sgrub -thabs-kyi hgrel-pa. གྱི #t # & # ཙྪཱ ཙྪ�
 
 ཚེ ip[41#[ཚུ!ཊྛ[ 1 %E JE j%Eig.
 
-E *# # ff ཙྪཱ ཙྪཱ ཙྩ & t #.
+E \*# # ff ཙྪཱ ཙྪཱ ཙྩ & t #.
 
 གྱི #1 :.J & #til:Tཊྛིཏྟཾ g.
 
@@ -104,7 +103,7 @@ E *# # ff ཙྪཱ ཙྪཱ ཙྩ & t #.
 
 གྱི # ཙྪཱ ཙྪཱ ཙྩ six g pg#ER,
 
-གྱི #* # ཡྻོ ཙྪཱ ཙྩ f98 &3Eཏྟཾ.
+གྱི #\* # ཡྻོ ཙྪཱ ཙྩ f98 &3Eཏྟཾ.
 
 ཀྱི་གཎྜི།
 
@@ -112,9 +111,9 @@ E *# # ff ཙྪཱ ཙྪཱ ཙྩ & t #.
 
 གྱི @ཊྛཱ # ,
 
-གྱི ཊྛིཏྟ} B *,
+གྱི ཊྛིཏྟ} B \*,
 
-No, 44B5, [ 37b* – 38a*] = No. 2460. 9 & ཊྛ ཙྪཱ ཙྩ # $ # # # * #t.
+No, 44B5, [ 37b\* – 38a\*] = No. 2460. 9 & ཊྛ ཙྪཱ ཙྩ # $ # # # \* #t.
 
 。 མཎྜལ་བུ་བའི་ཆོ་ག།
 
@@ -126,4 +125,4 @@ No, 44B5, [ 37b* – 38a*] = No. 2460. 9 & ཊྛ ཙྪཱ ཙྩ # $ # # # * #
 
 མཎྜལ་གྱི་ཆོ་ག།
 
-No. 4542. [165b - 170b*] = No. 3922. ༈ གྱི t t iE ཙྪཱ ཙྪཱ ཙྩ { 1fig '.
+No. 4542. [165b - 170b\*] = No. 3922. ༈ གྱི t t iE ཙྪཱ ཙྪཱ ཙྩ { 1fig '.

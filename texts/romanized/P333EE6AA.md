@@ -9,52 +9,80 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/P333EE6AA"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P333EE6AA"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/vajrayoginī/Vajradevīstotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-vajradevīstotramācāryanāgārjunaviracitamom namaḥ śrīyoginīdevyaiḍākī yā sarvabuddhā sakalabhayaharā
-vyāpinī viśvamātāekāsyā raktavarṇā trinayanamuditā khecarī śreṣṭhaśobhā |prajvālī
-divyadehā gagaṇakṛtapadā dvibhujā muktakeśākhaṭvāṅgaṃ vāmapāṇau dahinakaratikādhāriṇī svargarupā
+vajradevīstotram  
+ācāryanāgārjunaviracitam
 
-nagnāṅgā grīvamālyā naraśirasahitā bhūṣaṇaṃ pañcamudrāsattvānāṃ mārgamokṣā'nuttaravaradā jñānasiddhipradātā
-(trī) |śrīdevī prāṇirakṣākṛtajagatahitā yoginī vajradīpti-stvatpādau padmarūpau
-praṇamitaśirasā naumi vidyādharīśe
+om namaḥ śrīyoginīdevyai
 
-bhagavatī mahādevī bhavatyāḥ śaraṇaṃ vajre |vande pādāmbuje nityaṃ bhajāmi tvāṃ prasīda me
+ḍākī yā sarvabuddhā sakalabhayaharā vyāpinī viśvamātā  
+ekāsyā raktavarṇā trinayanamuditā khecarī śreṣṭhaśobhā |  
+prajvālī divyadehā gagaṇakṛtapadā dvibhujā muktakeśā  
+khaṭvāṅgaṃ vāmapāṇau dahinakaratikādhāriṇī svargarupā || 1 ||
 
-jananī sarvabuddhānāṃ tvameva bodhidāyinī |sarveṣāṃ bodhisattvānāṃ mātā hitānupālinī
+nagnāṅgā grīvamālyā naraśirasahitā bhūṣaṇaṃ pañcamudrā  
+sattvānāṃ mārgamokṣā'nuttaravaradā jñānasiddhipradātā (trī) |  
+śrīdevī prāṇirakṣākṛtajagatahitā yoginī vajradīpti-  
+stvatpādau padmarūpau praṇamitaśirasā naumi vidyādharīśe || 2 ||
 
-sarvahitārthasaṃbhartrī sarvapāpaviśodhinī |duṣṭamāragaṇān kṣobhya mahānandasukhapradā
+bhagavatī mahādevī bhavatyāḥ śaraṇaṃ vajre |  
+vande pādāmbuje nityaṃ bhajāmi tvāṃ prasīda me || 3 ||
 
-saddharmasādhanotsāhe balavīryaguṇapradā |niḥkleśastimitadhyānasamādhisukhadāyinī
+jananī sarvabuddhānāṃ tvameva bodhidāyinī |  
+sarveṣāṃ bodhisattvānāṃ mātā hitānupālinī || 4 ||
 
-prajñāguṇamahāratnaśrīsamṛddhipradāyinī |bhagavatyāḥ padāmbhoje śaraṇastho bhajāmyaham
+sarvahitārthasaṃbhartrī sarvapāpaviśodhinī |  
+duṣṭamāragaṇān kṣobhya mahānandasukhapradā || 5 ||
 
-namāmi vajravārāhīṃ sarvapāpapramocanīm |māravidhvaṃsinīṃ devīṃ buddhatvaphaladāyinīm
+saddharmasādhanotsāhe balavīryaguṇapradā |  
+niḥkleśastimitadhyānasamādhisukhadāyinī || 6 ||
 
-naumi śrīvajravārāhīṃ mantramūrtiṃ jineśvarīm |atyantavaradāṃ devīṃ ṛddhisiddhivarapradām
+prajñāguṇamahāratnaśrīsamṛddhipradāyinī |  
+bhagavatyāḥ padāmbhoje śaraṇastho bhajāmyaham || 7 ||
 
-vairocanakulodbhūtāṃ muktakeśīṃ trilocanām |sandhyāsindūravarṇābhāṃ vande tvāṃ kuliśeśvarīm
+namāmi vajravārāhīṃ sarvapāpapramocanīm |  
+māravidhvaṃsinīṃ devīṃ buddhatvaphaladāyinīm || 8 ||
 
-pañcamudraśiraḥśobhāṃ skandhe khaṭvāṅgadhāriṇīm |kare vajrakaroṭasthāṃ vande vajravilāsinīm
+naumi śrīvajravārāhīṃ mantramūrtiṃ jineśvarīm |  
+atyantavaradāṃ devīṃ ṛddhisiddhivarapradām || 9 ||
 
-mudrāpañcadharāṃ dehe muṇḍamālāvibhūṣitām |līlāhāsyamukhāmbhojāṃ vande trailokyasundarīm
+vairocanakulodbhūtāṃ muktakeśīṃ trilocanām |  
+sandhyāsindūravarṇābhāṃ vande tvāṃ kuliśeśvarīm || 10 ||
 
-bhairavādyāṃ trimukhīṃ ca vikrāntikaṇṭhacarcikām |vidveṣaghanaghorāṃ ca vande bhīmabhayaṅkarīm
+pañcamudraśiraḥśobhāṃ skandhe khaṭvāṅgadhāriṇīm |  
+kare vajrakaroṭasthāṃ vande vajravilāsinīm || 11 ||
 
-rāgavirāgayormadhye bhāvābhāvavikhaṇḍitām |samudbhūtāṃ sadā devīṃ vande tāṃ jñānaḍākinīm
+mudrāpañcadharāṃ dehe muṇḍamālāvibhūṣitām |  
+līlāhāsyamukhāmbhojāṃ vande trailokyasundarīm || 12 ||
 
-pañcāmṛtasurāpānapañcaśālisubhojinīm |gītavādyaratāṃ nityaṃ vande tvāṃ suravanditām
+bhairavādyāṃ trimukhīṃ ca vikrāntikaṇṭhacarcikām |  
+vidveṣaghanaghorāṃ ca vande bhīmabhayaṅkarīm || 13 ||
 
-sadaiva sahajānandāṃ nityabhūtāṃ sarvālayām |raṇaccaraṇanūpuryāṃ vande nṛtyaparāyaṇām
+rāgavirāgayormadhye bhāvābhāvavikhaṇḍitām |  
+samudbhūtāṃ sadā devīṃ vande tāṃ jñānaḍākinīm || 14 ||
 
-tvāṃ devīṃ siddhidātrīṃ ca yogācārasadāratām |buddhanirvāṇadātrīṃ tvāṃ vande buddhasya mātaram
+pañcāmṛtasurāpānapañcaśālisubhojinīm |  
+gītavādyaratāṃ nityaṃ vande tvāṃ suravanditām || 15 ||
 
-raktāṅgīṃ vajravārāhīṃ divyarūpasvarūpiṇīm |krāntimūrtidayādevīṃ namāmi vajrayoginīm
+sadaiva sahajānandāṃ nityabhūtāṃ sarvālayām |  
+raṇaccaraṇanūpuryāṃ vande nṛtyaparāyaṇām || 16 ||
 
-bandhūkapuṣpasaṅkāśāṃ śāntarūpāṃ jineśvarīm |ṛddhisiddhipradāṃ devīṃ namāmi vajrayoginīm
+tvāṃ devīṃ siddhidātrīṃ ca yogācārasadāratām |  
+buddhanirvāṇadātrīṃ tvāṃ vande buddhasya mātaram || 17 ||
 
-dvādaśavarṣasampannāṃ navanṛtyasvarūpiṇīm |trailokyavyāpinīṃ devīṃ namāmi vajrayoginīm
+raktāṅgīṃ vajravārāhīṃ divyarūpasvarūpiṇīm |  
+krāntimūrtidayādevīṃ namāmi vajrayoginīm || 18 ||
 
-śrīnāgārjunapādācāryaviracitaṃvajradevīstotraṃ samāptam |
+bandhūkapuṣpasaṅkāśāṃ śāntarūpāṃ jineśvarīm |  
+ṛddhisiddhipradāṃ devīṃ namāmi vajrayoginīm || 19 ||
+
+dvādaśavarṣasampannāṃ navanṛtyasvarūpiṇīm |  
+trailokyavyāpinīṃ devīṃ namāmi vajrayoginīm || 20 ||
+
+śrīnāgārjunapādācāryaviracitaṃ  
+vajradevīstotraṃ samāptam |

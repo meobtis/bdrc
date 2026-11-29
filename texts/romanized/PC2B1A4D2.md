@@ -8,86 +8,108 @@ publisher: "Kyoto University"
 year: "1961"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PC2B1A4D2"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PC2B1A4D2"
+source_edition: "Kyoto University, 1961."
 transliterated_from: "texts/devanagari/PC2B1A4D2.md"
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/तन्त्र/क्रियातन्त्रटिका/कल्पोक्तमारीचीसाधनम्.md"
 ---
 # Essays on the History of Buddhism
 
-kalpokta-mārīcī-sādhanamsamyak praṇamyamārilcīṃ vairocana-kulodbhavām,kalpokta-vidhinātasyāh kathyate
-sādhana-kramaḥ.tatra tāvat śrl-mārīcy-udaya-maṇḍalābhiṣiktomantrī sva-samaya-saṃvara-paripālana-śuddha-cittaḥ
-sakala-sattvābhyuddharaṇaśaya oṃ phaṭ ity uccārayankrodhamuṣṭiṃ hṛd-ūrṇā-mūrddhasu vinyasya
-mukha-śaucādikaṃ kṛtvā deva-gṛhaṃ praviśyapaṭādi-gata-mūrttiṃ bhagavatīṃ avatāryya mārīcī-vighnotsāraṇa-mantreṇa
-gandhodakaṃ parijapyānenaivapañcopahārādikaṃ prapūjyam.tatrayaṃ vighnot-sāraṇa-mantraḥ
-oṃ mārīcyai huṃ sarvva-vighnānutsāraya huṃ phaṭ. tataḥ svahṛdayakṣareṇa niśi candra-maṇḍalaṃ
-divā sūryya-mandalaṃ ā-kāreṇadhyātvā tasyopari prathama-trayodaśa-bījaṃ arddhendu-bindu-bhūṣitaṃ
-tapta-cāmīkarābham.,tate viśva-raśmīnniścāryya tai raśmibhir niṣpannāṃ bhagavatiṃ mūrddhni guru-buddha-bodhisattvāṃśca
-dṛṣṭvā pūjayitvā abhivandya ca anena mantreṇa oṃ mārīcyai puṣpaṃ pratīcca
-svāhā, oṃ mārīcyai dhūpaṃpratīccha svāhā, oṃ mārīcyai svāhety arghaṃ parijapya, oṃ māricyai
-arghaṃpratīccha svāhā,abhāve sati dhyānenavā tataḥ :ratna-trayaṃ me śaraṇaṃsarvvaṃ pratidiśāmy
-agham,anumode jagat-puṇyaṃbuddha-bodhau dadhe manaḥ.ābodheḥ śaraṇaṃ yāmibuddhaṃ dharmmaṃ guṇottamam,bodhau
-cittaṃ karomyeṣa sva-parārtha-prasiddhaye.utpādayāmi vara-bodhi-cittaṃnimantrayāmi bahu-sarvva-sattvān,iṣṭāṃ
-cariṣyevara-bodhi-cārikāṃ buddho bhaveyaṃ jagato hitāya.
+kalpokta-mārīcī-sādhanam
 
-iti trir uccāryyapraṇidhi-pūrvvakaṃ sarvva-dharmma-nairātmayaṃ bhāvayed anena mantreṇa. oṃ śūnyatā-jñāna-vājra-sva-bhāvātmako'hamiti
-paṭhitvā:bījaṃ māyopamākāraṃtrai-dhātuṃ ca viśeṣataḥ,dṛśyate
-spṛśyatecaiva yathā māyā hi sarvvataḥ,na copalabhyate caivasarvvasya jagataḥ sthitiḥ.iti praṭhitvā pratibhāsa-mātramavagamya
-tato anādikāraṇāsatkalpanā-bījam apanīya sva-bhava-śuddho'ham ity abhimuñcet.sva-bhāva-śuddhāḥ
-sarvva-dharmmāḥ sva-bhāva-śudho'ham iti vāra-trayam uccāryya tataḥ pūrvvokta-bīja-niṣpannaṃcandraṃ
-tasyopari oṃ-kāraṃ tat sarvvaṃ pariṇamya śrīmad-vairocana-nāthaṃ padma-garbha-siṃhāsana-sthaṃvajra-paryyaṇka-niṣaṇṇaṃ
-suvarṇa-candre bodhyaṅgī-samādhi-samāpannaṃ jaṭā-mukuṭa-dharaṃ śāntaṃsarvvālaṅkāra-bhūṣitam
-dhyāyāt.tataḥ sva-hṛdi candra-maṇḍalaṃtasyopari pañca-viṃśatikam akṣaraṃ
-paramahṛdayaṃ prathamasya dvitīyena samā-yuktaṃ arddhendu-bindu-bhūṣitaṃvibhāvya niṣpannam aśoka-stavakaṃ
-tasyopari candra-stha-mām̐-kāraṃ dhyātvā tat sarvvapariṇatamātmānaṃ mārīcī-rūpeṇa bhāvayet
-aham eva mārīcī bhagavatī iti su-pītāṃ jāmbhū-nada-prabhākārāṃdīpta-dehāṃ caitya-garbha-sthāṃ raktāmbara-dharāṃ
-rakta-kañcukottarīyāṃ nānā-valaya-sarvvālaṅkāra-bhūṣitāṃkaṭa-kuṇḍala-kaṭisūtrakiṅkiṇī-nūpura-ravāṃ
-aṣṭa-bhujāṃ tri-mukhāṃ trinetrāṃ jvalat-sphurad-raśmi-mā-
+samyak praṇamya mārilcīṃ vairocana-kulodbhavām,
 
-linīṃ bandhūka-javā-kusuma-sadṛśādharāṃvairocana-kṛta-mūrddha-jāṃ aśoka-mālā śirasi bhuṣitāṃ vāma-karair akṣasūtrāśoka-cāpa-dharāṃdakṣiṇe
-sphurad-vajra-sūcikāṅkuśa-carollalana-priyāṃ prathamaṃ mukhaṃ saumyaṃ vikasitānanaṃsu-pītakanakāvadātaṃ
-utphulla-locanaṃ sindūra-reṇu-ranjitā-dharaṃ śṛṅgāra-rasa-vibhramaṃ vāma-mukhaṃvārāhaṃ
-sa-roṣa-vikṛtaṃ vikaṭotkaṭa-bhīṣaṇaṃ indranīla-prabhākāraṃ dvādaśarka-sama-prabham urubhṛkuṭi-karālaṃlalaj-jihvaṃ
-bhayasyāpi bhayaṅkaraṃ dakṣiṇa-mukhaṃ su-raktaṃ divya-jvalad-bhāsuram iva, harmyotthitaśoka-taru-kusuma-mālāvakīrṇaṃtasyāḥ
-śirasi vairocanaṃ nāthaṃ pūrvvokta-varṇa-mudropetam adhaḥstāt sapta-śukara-ratha-gatāṃpratyālīḍha-sthitāṃ
-kumārīṃnava-yauvana-sthām, ratha-vāhaka-śūkarāṇāmadhastāt yam̐-bhavaṃ
-vāyavya-maṇḍale ham̐-kara-pariṇataṃ rāhu-grahaṃ hastābhyāṃ grastaṃ candra-sūryyaudivā dinakaraṃ niśi-gataṃ
-candramasaṃ devī-catuṣṭaya-parivṛtāṃ dhyāyāt.tatra pūrvvenoṃ mārīcyai varttāli vadāli varāli
-varāhamukhi siddhim ākarṣaya jaḥ svāheti evaṃ devīṃrakta-varṇāṃ varāhaikamukhīṃ catur-bhujāṃ rakta-kañcukottarīyāṃ
-vāme pāśāśoka-hastāṃ dakṣiṇevajrāṅkuśa-sūci-dharāṃ sarvvābharaṇa-bhūṣitāṃ kalpokta-vidhinā
-abhipreta-siddhim ākarṣayantīmdhyāyāt.oṃ mārīcyai varttālivadāli varāli varāhamukhi sarvva-duṣṭa-praduṣṭānāṃ
-mukhaṃ bandha bandha huṃ svāhā. vadālīṃdevīṃ pūrvvokta-vastrābharaṇa-tad-rūpāṃ
-pīta-varṇāṃ vāme paśa-vajra-dharāṃ dakṣiṇe pallava-sūcī-dharāṃduṣṭānāṃ mukha-cakṣuṣī sīvantīṃ dakṣiṇa-to
-bhāvayet.oṃ mārīcyai varttālivadāli varāli varāhamukhi sarvva-duṣṭān stambhaya vam̐ svāheti
-varālīṃ devīṃ tadvat vastrābharaṇa-varṇaṃtu dakṣiṇe vajra-sūci-hastāṃ
+kalpokta-vidhinā tasyāh kathyate sādhana-kramaḥ|
 
-vāme pācāśoka-dharāṃsarvva-duṣṭān stambhayantīṃ paścime nyaset.oṃ mārīcyai varttālivadāli varāli
-varāhamukhi sarvva-satvtān me vaśam ānaya hoḥ svāheti varāha-mukhīṃ devīṃrakta-varṇāṃ tathā-vastrābharaṇaṃ
-ca savyena vajra-śara-dhāriṇīṃ vāme aśoka-cāpa-dharāṃ sarvva-sattvānupasarpayantīṃ uttarasyāṃ
-diśi nyaset.tato vajrāṅkuśy-ādibhirmudrabhiḥ tan-mantraiś cākarṣaṇādikaṃ kuryyāt. jñāna-sattvarn
-ākṛṣya praveśyabaddhvā vaśīkṛtya sādhayet. tarjjani-aṅkuśa-bandhenakaniṣṭhayā mahāṅkuścībāhu-granthi-kaṭāgrābhyāṃ
-śṛṅkhalā-pṛṣṭhayoś ca pīḍanāditi. oṃ vajrāṅkuśi jaḥ ityanena
-jñāna-sattvam ākṛṣya purato argha-pādy-ādikaṃ dadyāt. mārīcī-mudraṇam. tataḥoṃ vajro-pāśa huṃ
-ity anena praveśayet, oṃ vajra-sphoṭa vaṃanena bandhayet, oṃ vajrāveśa hoḥ anena toṣayet. tataḥ samaya-
-devatābhiḥ sadā'dvayaṃ kuryyāt.tatreyaṃ mudrā:udhau hastau samau kṛtvāaṅjaly-ākāra-miśritau,kuryyād
-vikasitāvagrāv ubhāv aṅguṣṭha-nāmitau.madhyamāṅgu-samāśliṣṭaukuṇḍalākāra-bandhitau,paryyaṅkeṇopaviṣṭenanābhi-deśe
-tadā nyaset.eṣā mudrā varāśreṣṭhā sarvva-karmmasu yojayet,tato'bhiṣekaṃ
-gṛhṇīyātmahā-mudrayā anayā.aṅguṣṭha-sattva-paryyaṅkākuṅcitāgrāgra-vigrahā,sama-madhyarnottarnāṅgāśeṣā
-vajrāṅjali-prabhā.iti mūrddhnisthāpya oṃ bhūḥ kham̐ mām̐ abhiṣiṅceti
-mantreṇa vairocanaḥ kanakābho bodhyaṅgy-avasthitaḥ śirasidhyeyah. bhāvanā-khinno japen mantram. sva-hṛdi
-candra-sthaṃ mantraṃ dedīpyamānam_oṃ mārīcyai svāheti dṛṣṭvā japet.yathāśaktyā bhāvanā-pūrvvaṅgamaṃsarvvāṃ
-devatīṃ samuttejayantiṃ paśyan mantraṃ japet. paścān nyūnādhika-vidkiḥ
-śatākṣareṇapūrayet. tatrāyaṃ mantraṃ: oṃ vajra-sattva samayam anupālaya vajra-sattvatvenopatiṣṭha,
-dṛḍho me
+tatra tāvat śrl-mārīcy-udaya-maṇḍalābhiṣikto mantrī sva-samaya-saṃvara-paripālana-śuddha-cittaḥ sakala-sattvābhyuddharaṇaśaya oṃ phaṭ ity uccārayan krodhamuṣṭiṃ hṛd-ūrṇā-mūrddhasu vinyasya mukha-śaucādikaṃ kṛtvā deva-gṛhaṃ praviśya paṭādi-gata-mūrttiṃ bhagavatīṃ avatāryya mārīcī-vighnotsāraṇa-mantreṇa gandhodakaṃ parijapyānenaiva pañcopahārādikaṃ prapūjyam|
 
-bhava, su-toṣyo me bhava, anurakto me bhava, su-poṣyo me bhava, sarvva-siddhiṃme prayaccha, sarvva-karmmasuca
-me cittam śreyaḥ kuru, hum̐ hahahahahoḥbhagavan sarvva-tathāgata-vajramā me muṅca, vajrībhava mahā-samaya-sattva
-āḥ.visarjjana-kāletu sarvvam etat kuśalaṃ pariṇamya abhipretāṃ siddhim abhiyācya sva-mudrāṃ
-śirasi muṅcet_oṃ mārīcyai mur iti.svādhidaivata-yogenabhojanasnāna-dāna-śayanādikaṃ sarvvaṃ prakalpayet.
-ity anena krameṇa kāya-vāk-citta-rakṣāṃkṛtvā yathāsukhaṃ vihared iti.mārīcyāḥ sādhanaṃkṛtvā
-yac-cubhaṃ samupārjjitam,prapnuvantu padaṃsattvā mārīcī-jñāna-nirmmalam.oṃ kha kha khādi
-khādigṛhṇa gṛhṇa gṛhṇantu sārvva-bhautikā baliṃ mama śāntiṃ kurvvantu svāheti bali-mantraḥkalpokta-mārīcī-sādhanaṃsamāptam.kṛtir
-iyaṃ paṇḍitācāryya-garbhapādānām.
+tatrayaṃ vighnot-sāraṇa-mantraḥ oṃ mārīcyai huṃ sarvva-vighnān utsāraya huṃ phaṭ| tataḥ svahṛdayakṣareṇa niśi candra-maṇḍalaṃ divā sūryya-mandalaṃ ā-kāreṇa dhyātvā tasyopari prathama-trayodaśa-bījaṃ arddhendu-bindu-bhūṣitaṃ tapta-cāmīkarābham|,
+
+tate viśva-raśmīn niścāryya tai raśmibhir niṣpannāṃ bhagavatiṃ mūrddhni guru-buddha-bodhisattvāṃś ca dṛṣṭvā pūjayitvā abhivandya ca anena mantreṇa oṃ mārīcyai puṣpaṃ pratīcca svāhā, oṃ mārīcyai dhūpaṃ pratīccha svāhā, oṃ mārīcyai svāhety arghaṃ parijapya, oṃ māricyai arghaṃ pratīccha svāhā,
+
+abhāve sati dhyānena vā tataḥ :
+
+ratna-trayaṃ me śaraṇaṃ sarvvaṃ pratidiśāmy agham,
+
+anumode jagat-puṇyaṃ buddha-bodhau dadhe manaḥ|
+
+ābodheḥ śaraṇaṃ yāmi buddhaṃ dharmmaṃ guṇottamam,
+
+bodhau cittaṃ karomy eṣa sva-parārtha-prasiddhaye|
+
+utpādayāmi vara-bodhi-cittaṃ nimantrayāmi bahu-sarvva-sattvān,
+
+iṣṭāṃ cariṣye vara-bodhi-cārikāṃ buddho bhaveyaṃ jagato hitāya|
+
+iti trir uccāryya praṇidhi-pūrvvakaṃ sarvva-dharmma-nairātmayaṃ bhāvayed anena mantreṇa| oṃ śūnyatā-jñāna-vājra-sva-bhāvātmako'ham iti paṭhitvā:
+
+bījaṃ māyopamākāraṃ trai-dhātuṃ ca viśeṣataḥ,
+
+dṛśyate spṛśyate caiva yathā māyā hi sarvvataḥ,
+
+na copalabhyate caiva sarvvasya jagataḥ sthitiḥ|
+
+iti praṭhitvā pratibhāsa-mātram avagamya tato anādikāraṇāsatkalpanā-bījam apanīya sva-bhava-śuddho'ham ity abhimuñcet| sva-bhāva-śuddhāḥ sarvva-dharmmāḥ sva-bhāva-śudho'ham iti vāra-trayam uccāryya tataḥ pūrvvokta-bīja-niṣpannaṃ candraṃ tasyopari oṃ-kāraṃ tat sarvvaṃ pariṇamya śrīmad-vairocana-nāthaṃ padma-garbha-siṃhāsana-sthaṃ vajra-paryyaṇka-niṣaṇṇaṃ suvarṇa-candre bodhyaṅgī-samādhi-samāpannaṃ jaṭā-mukuṭa-dharaṃ śāntaṃ sarvvālaṅkāra-bhūṣitam dhyāyāt|
+
+tataḥ sva-hṛdi candra-maṇḍalaṃ tasyopari pañca-viṃśatikam akṣaraṃ paramahṛdayaṃ prathamasya dvitīyena samā-yuktaṃ arddhendu-bindu-bhūṣitaṃ vibhāvya niṣpannam aśoka-stavakaṃ tasyopari candra-stha-mām̐-kāraṃ dhyātvā tat sarvvapariṇatam ātmānaṃ mārīcī-rūpeṇa bhāvayet aham eva mārīcī bhagavatī iti su-pītāṃ jāmbhū-nada-prabhākārāṃ dīpta-dehāṃ caitya-garbha-sthāṃ raktāmbara-dharāṃ rakta-kañcukottarīyāṃ nānā-valaya-sarvvālaṅkāra-bhūṣitāṃ kaṭa-kuṇḍala-kaṭisūtrakiṅkiṇī-nūpura-ravāṃ aṣṭa-bhujāṃ tri-mukhāṃ trinetrāṃ jvalat-sphurad-raśmi-mālinīṃ bandhūka-javā-kusuma-sadṛśādharāṃ vairocana-kṛta-mūrddha-jāṃ aśoka-mālā śirasi bhuṣitāṃ vāma-karair akṣasūtrāśoka-cāpa-dharāṃ dakṣiṇe sphurad-vajra-sūcikāṅkuśa-carollalana-priyāṃ prathamaṃ mukhaṃ saumyaṃ vikasitānanaṃ su-pītakanakāvadātaṃ utphulla-locanaṃ sindūra-reṇu-ranjitā-dharaṃ śṛṅgāra-rasa-vibhramaṃ vāma-mukhaṃ vārāhaṃ sa-roṣa-vikṛtaṃ vikaṭotkaṭa-bhīṣaṇaṃ indranīla-prabhākāraṃ dvādaśarka-sama-prabham urubhṛkuṭi-karālaṃ lalaj-jihvaṃ bhayasyāpi bhayaṅkaraṃ dakṣiṇa-mukhaṃ su-raktaṃ divya-jvalad-bhāsuram iva, harmyotthitaśoka-taru-kusuma-mālāvakīrṇaṃ tasyāḥ śirasi vairocanaṃ nāthaṃ pūrvvokta-varṇa-mudropetam adhaḥstāt sapta-śukara-ratha-gatāṃ pratyālīḍha-sthitāṃ kumārīṃ
+
+nava-yauvana-sthām, ratha-vāhaka-śūkarāṇām adhastāt yam̐-bhavaṃ vāyavya-maṇḍale ham̐-kara-pariṇataṃ rāhu-grahaṃ hastābhyāṃ grastaṃ candra-sūryyau divā dinakaraṃ niśi-gataṃ candramasaṃ devī-catuṣṭaya-parivṛtāṃ dhyāyāt|
+
+tatra pūrvvena oṃ mārīcyai varttāli vadāli varāli varāhamukhi siddhim ākarṣaya jaḥ svāheti evaṃ devīṃ rakta-varṇāṃ varāhaikamukhīṃ catur-bhujāṃ rakta-kañcukottarīyāṃ vāme pāśāśoka-hastāṃ dakṣiṇe vajrāṅkuśa-sūci-dharāṃ sarvvābharaṇa-bhūṣitāṃ kalpokta-vidhinā abhipreta-siddhim ākarṣayantīm dhyāyāt|
+
+oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭa-praduṣṭānāṃ mukhaṃ bandha bandha huṃ svāhā| vadālīṃ devīṃ pūrvvokta-vastrābharaṇa-tad-rūpāṃ pīta-varṇāṃ vāme paśa-vajra-dharāṃ dakṣiṇe pallava-sūcī-dharāṃ duṣṭānāṃ mukha-cakṣuṣī sīvantīṃ dakṣiṇa-to bhāvayet|
+
+oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭān stambhaya vam̐ svāheti varālīṃ devīṃ tadvat vastrābharaṇa-varṇaṃ tu dakṣiṇe vajra-sūci-hastāṃ
+
+vāme pācāśoka-dharāṃ sarvva-duṣṭān stambhayantīṃ paścime nyaset|
+
+oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-satvtān me vaśam ānaya hoḥ svāheti varāha-mukhīṃ devīṃ rakta-varṇāṃ tathā-vastrābharaṇaṃ ca savyena vajra-śara-dhāriṇīṃ vāme aśoka-cāpa-dharāṃ sarvva-sattvān upasarpayantīṃ uttarasyāṃ diśi nyaset|
+
+tato vajrāṅkuśy-ādibhir mudrabhiḥ tan-mantraiś cākarṣaṇādikaṃ kuryyāt| jñāna-sattvarn ākṛṣya praveśya baddhvā vaśīkṛtya sādhayet| tarjjani-aṅkuśa-bandhena
+
+kaniṣṭhayā mahāṅkuścī bāhu-granthi-kaṭāgrābhyāṃ śṛṅkhalā-pṛṣṭhayoś ca pīḍanāditi| oṃ vajrāṅkuśi jaḥ ity anena jñāna-sattvam ākṛṣya purato argha-pādy-ādikaṃ dadyāt| mārīcī-mudraṇam| tataḥ oṃ vajro-pāśa huṃ ity anena praveśayet, oṃ vajra-sphoṭa vaṃ anena bandhayet, oṃ vajrāveśa hoḥ anena toṣayet| tataḥ samaya- devatābhiḥ sadā'dvayaṃ kuryyāt|
+
+tatreyaṃ mudrā:
+
+udhau hastau samau kṛtvā aṅjaly-ākāra-miśritau,
+
+kuryyād vikasitāv agrāv ubhāv aṅguṣṭha-nāmitau|
+
+madhyamāṅgu-samāśliṣṭau kuṇḍalākāra-bandhitau,
+
+paryyaṅkeṇopaviṣṭena nābhi-deśe tadā nyaset|
+
+eṣā mudrā varā śreṣṭhā sarvva-karmmasu yojayet,
+
+tato'bhiṣekaṃ gṛhṇīyāt mahā-mudrayā anayā|
+
+aṅguṣṭha-sattva-paryyaṅkā kuṅcitāgrāgra-vigrahā,
+
+sama-madhyarnottarnāṅgā śeṣā vajrāṅjali-prabhā|
+
+iti mūrddhni sthāpya oṃ bhūḥ kham̐ mām̐ abhiṣiṅceti mantreṇa vairocanaḥ kanakābho bodhyaṅgy-avasthitaḥ śirasi dhyeyah| bhāvanā-khinno japen mantram| sva-hṛdi candra-sthaṃ mantraṃ dedīpyamānam oṃ mārīcyai svāheti dṛṣṭvā japet|
+
+yathāśaktyā bhāvanā-pūrvvaṅgamaṃ sarvvāṃ devatīṃ samuttejayantiṃ paśyan mantraṃ japet| paścān nyūnādhika-vidkiḥ śatākṣareṇa pūrayet| tatrāyaṃ mantraṃ: oṃ vajra-sattva samayam anupālaya vajra-sattvatvenopatiṣṭha, dṛḍho me bhava, su-toṣyo me bhava, anurakto me bhava, su-poṣyo me bhava, sarvva-siddhiṃ
+
+me prayaccha, sarvva-karmmasu ca me cittam śreyaḥ kuru, hum̐ hahahahahoḥ
+
+bhagavan sarvva-tathāgata-vajra mā me muṅca, vajrībhava mahā-samaya-sattva āḥ|
+
+visarjjana-kāle tu sarvvam etat kuśalaṃ pariṇamya abhipretāṃ siddhim abhiyācya sva-mudrāṃ śirasi muṅcet oṃ mārīcyai mur iti|
+
+svādhidaivata-yogena bhojanasnāna-dāna-śayanādikaṃ sarvvaṃ prakalpayet| ity anena krameṇa kāya-vāk-citta-rakṣāṃ kṛtvā yathāsukhaṃ vihared iti|
+
+mārīcyāḥ sādhanaṃ kṛtvā yac-cubhaṃ samupārjjitam,
+
+prapnuvantu padaṃ sattvā mārīcī-jñāna-nirmmalam|
+
+oṃ kha kha khādi khādi gṛhṇa gṛhṇa gṛhṇantu sārvva-bhautikā baliṃ mama śāntiṃ kurvvantu svāheti bali-mantraḥ
+
+kalpokta-mārīcī-sādhanaṃ samāptam|
+
+kṛtir iyaṃ paṇḍitācāryya-garbhapādānām|

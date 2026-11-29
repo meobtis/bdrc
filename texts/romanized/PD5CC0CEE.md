@@ -9,52 +9,86 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PD5CC0CEE"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PD5CC0CEE"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/pañcarakṣādevī/Pratisarāstotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-pratisarāstotramom namaḥ śrīpratisarāyaipratisarai ! amaraughaiḥ pūjitāṃ tvāṃ nato'smipratipadajanarakṣākāriṇīṃ
-sarvakālam |bhṛgudahanasamudrāpātaduḥkhe surakṣāṃripuviṣabhayahatrīṃ rājyabhogādikartrīm
+pratisarāstotram
 
-parivṛtanijavargān bhaktadattāpavargānkalitaduritavargān mokṣalābhaikamārgān |kṛtanarasurasargān
-kāritānaṅgabhaṅgānstutikṛtamunigargān sarvarakṣaikasaṅgān
+om namaḥ śrīpratisarāyai
 
-prahṛtasakalavighne sarvalokaikamānyedaśabalakṛtadhanye pañcadevīvareṇye |viṣamapadaśaraṇye
-sarvadā tvāṃ namasyevasita iva araṇye dāvadagdhe virasye
+pratisarai ! amaraughaiḥ pūjitāṃ tvāṃ nato'smi  
+pratipadajanarakṣākāriṇīṃ sarvakālam |  
+bhṛgudahanasamudrāpātaduḥkhe surakṣāṃ  
+ripuviṣabhayahatrīṃ rājyabhogādikartrīm || 1 ||
 
-sakalajanasuvāñchāpūraṇe kāmadhenu-mabhilaṣitaphalāptyai kalpavṛkṣāgravallīm |asurasuranarādyairvanditāṅghryabjayugmā-murasi
-lalitānānāratnamālādiyuktām
+parivṛtanijavargān bhaktadattāpavargān  
+kalitaduritavargān mokṣalābhaikamārgān |  
+kṛtanarasurasargān kāritānaṅgabhaṅgān  
+stutikṛtamunigargān sarvarakṣaikasaṅgān || 2 ||
 
-uḍupatiśatadīptāṃ śaṅkhakundāvadātāṃgrahabhayapariśāntāṃ vajrasattvātmikāṃ tām |śravaṇalalitalole
-kuṇḍale saṃvahantīṃmukuṭamaṇiśikhābhiḥ kāśitāṃ tāṃ namāmi
+prahṛtasakalavighne sarvalokaikamānye  
+daśabalakṛtadhanye pañcadevīvareṇye |  
+viṣamapadaśaraṇye sarvadā tvāṃ namasye  
+vasita iva araṇye dāvadagdhe virasye || 3 ||
 
-janani sakaladuḥkhāttāraṇī tvaṃ prasīdasapadi vigatarakṣāṃ rakṣa me mātaraṃ ca |sakaruṇaruditaṃ
-māṃ tvaddayāsvasthabhūtaṃkṛtasarasinipātāṃ tvaṃ gatistvaṃ gatirnau
+sakalajanasuvāñchāpūraṇe kāmadhenu-  
+mabhilaṣitaphalāptyai kalpavṛkṣāgravallīm |  
+asurasuranarādyairvanditāṅghryabjayugmā-  
+murasi lalitānānāratnamālādiyuktām || 4 ||
 
-paṭhati pratisarāyāḥ stotrametatsadā yojvalanajalaviṣāṇāṃ coraśārdūlakānām |sagadanidhanakānāṃ
-bhītayā nāśayantīpratipadamalabhagnaṃ kāmunā dhairyalābham
+uḍupatiśatadīptāṃ śaṅkhakundāvadātāṃ  
+grahabhayapariśāntāṃ vajrasattvātmikāṃ tām |  
+śravaṇalalitalole kuṇḍale saṃvahantīṃ  
+mukuṭamaṇiśikhābhiḥ kāśitāṃ tāṃ namāmi || 5 ||
 
-nijajanapariyuktā dharmakāmārthavṛddhāripugaṇaparimuktā saukhyameva prabhuktā |dadati vipulabhogyaṃ
-kāmadā sarvadā'saunihatasakalapāpaṃ mokṣamāyānti cānte
+janani sakaladuḥkhāttāraṇī tvaṃ prasīda  
+sapadi vigatarakṣāṃ rakṣa me mātaraṃ ca |  
+sakaruṇaruditaṃ māṃ tvaddayāsvasthabhūtaṃ  
+kṛtasarasinipātāṃ tvaṃ gatistvaṃ gatirnau || 6 ||
 
-vigalitanayanāmbuḥ sāñjaliḥ saṃvilāpīstutimiti pracakāra traibhavānāṃ jananyāḥ |bhavatu mama
-tu saṃpat sarvabhāvā kṛśānotanu kuśalasurakṣā itthamevaṃ sucittaḥ
+paṭhati pratisarāyāḥ stotrametatsadā yo  
+jvalanajalaviṣāṇāṃ coraśārdūlakānām |  
+sagadanidhanakānāṃ bhītayā nāśayantī  
+pratipadamalabhagnaṃ kāmunā dhairyalābham || 7 ||
 
-vipacatu mayi sarvaṃ mādṛśaṃ karma bhogyaṃsasuranaracayānāṃ bhrātṛmātṛdruhāṇām |kuruta kuruta
-dhairyaṃ yena mokṣaṃ sulabhyaṃjaṭharanilayavāsaṃ māstu pāpaṃ kadācit
+nijajanapariyuktā dharmakāmārthavṛddhā  
+ripugaṇaparimuktā saukhyameva prabhuktā |  
+dadati vipulabhogyaṃ kāmadā sarvadā'sau  
+nihatasakalapāpaṃ mokṣamāyānti cānte || 8 ||
 
-udaranarakavāsaṃ ye tadā sāvatāraṃsatataśubhasucetāḥ sādhayiṣyāmi bodhim |kṛtajagati surakṣāṃ
-yena kaivalyaprāptiḥiti muditasucetāḥ karmaṇā digdhacittaḥ
+vigalitanayanāmbuḥ sāñjaliḥ saṃvilāpī  
+stutimiti pracakāra traibhavānāṃ jananyāḥ |  
+bhavatu mama tu saṃpat sarvabhāvā kṛśāno  
+tanu kuśalasurakṣā itthamevaṃ sucittaḥ || 9 ||
 
-pratisara avatāryāṃ sāmbikāṃ mā vilambaaniśamitivadan so nindayan vai svakarma |pratibhayaviṣadigdhastasthivānarbhakaḥ
-sanmuhuriha hi śaraṇyāṃ tāṃ smaran sarvarakṣām
+vipacatu mayi sarvaṃ mādṛśaṃ karma bhogyaṃ  
+sasuranaracayānāṃ bhrātṛmātṛdruhāṇām |  
+kuruta kuruta dhairyaṃ yena mokṣaṃ sulabhyaṃ  
+jaṭharanilayavāsaṃ māstu pāpaṃ kadācit || 10 ||
 
-aho sudhanyā jagadekamātā prakrāntadaivā ripuvargabhītā |yasyāḥ prabhāvādvihitātyapāpāt prayāti
-vahnirjalaśītalatvam
+udaranarakavāsaṃ ye tadā sāvatāraṃ  
+satataśubhasucetāḥ sādhayiṣyāmi bodhim |  
+kṛtajagati surakṣāṃ yena kaivalyaprāptiḥ  
+iti muditasucetāḥ karmaṇā digdhacittaḥ || 11 ||
 
-prabhāvatāho punareva tasyāḥvahniṃ jalaṃ cāpi giriṃ sthalaṃ vai |yasyāḥ smṛtenaiva savismatīyānvaiśvānaraḥ
-prāpa dvidhākṛtiṃ tām
+pratisara avatāryāṃ sāmbikāṃ mā vilamba  
+aniśamitivadan so nindayan vai svakarma |  
+pratibhayaviṣadigdhastasthivānarbhakaḥ san  
+muhuriha hi śaraṇyāṃ tāṃ smaran sarvarakṣām || 12 ||
 
-gopāśarīraṃ hradapātaśītaṃ śaitaṃ tvanāśārthamivādhikoṣṇām |daivādidattābhijane samantānnitāntadūrādatipāpadattām
+aho sudhanyā jagadekamātā prakrāntadaivā ripuvargabhītā |  
+yasyāḥ prabhāvādvihitātyapāpāt prayāti vahnirjalaśītalatvam || 13 ||
 
-śrībhadrakalpāvadānoddhṛtaṃ yaśodharāgarbhasthabālakṛtaṃpratisarāstotraṃ samāptam |
+prabhāvatāho punareva tasyāḥ  
+vahniṃ jalaṃ cāpi giriṃ sthalaṃ vai |  
+yasyāḥ smṛtenaiva savismatīyān  
+vaiśvānaraḥ prāpa dvidhākṛtiṃ tām || 14 ||
+
+gopāśarīraṃ hradapātaśītaṃ śaitaṃ tvanāśārthamivādhikoṣṇām |  
+daivādidattābhijane samantānnitāntadūrādatipāpadattām || 15 ||
+
+śrībhadrakalpāvadānoddhṛtaṃ yaśodharāgarbhasthabālakṛtaṃ  
+pratisarāstotraṃ samāptam |

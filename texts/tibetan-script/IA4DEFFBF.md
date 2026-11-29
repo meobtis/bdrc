@@ -8,10 +8,9 @@ access: AccessOpen
 sanskrit_lines: 24
 total_lines: 26486
 source_repository: "https://github.com/Openpecha-Data/IA4DEFFBF"
+source_url: "https://github.com/Openpecha-Data/IA4DEFFBF"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # ཁང་དཀར་ཚུལ་ཁྲིམས་སྐལ་བཟང་གི་གསུང་རྩོམ་ཕྱོགས་བསྒྲིགས།
 
 ༣. ཀཱཎ་ཝའི་རྒྱལ་རབས། ...........................
@@ -46,7 +45,7 @@ hydyavinaya(+།#))ནི་པཎྜི་ཏ་པུཎ་ཡ་ཏ་ར་(
 
 ཋི་པུ་ཏ་ཤི་ར་ཎཱ་ཏ་མཱུ་ལ་(vstsithiputa siri Catamula)ཡི་མཚན་ཡང་
 
-རཱ་ཛ་ཡ་པཱ་ལ་(Rdjyapola)དང་། ཝི་གྲ་ཧ་པཱ་ལ་(V1grahapala)དང༌།
+རཱ་ཛ་ཡ་པཱ་ལ་(Rdjyapola)དང་། ཝི་གྲ་ཧ་པཱ་ལ་(V1grahapala)དང༌།  
 མ་ཧི་པཱ་ལ་(Mahipala)དང་། རཱ་མ་པཱ་ལ་(Romapala)སོགས་ཀྱིས་་་་
 
 (4)སྒྲ་བྱུང་གི་ཚད་མ། （aitihya ཙྪཊྚ =Sabda)
@@ -55,7 +54,6 @@ hydyavinaya(+།#))ནི་པཎྜི་ཏ་པུཎ་ཡ་ཏ་ར་(
 
 ta 749) ཀ་མ་ལ་ཤཱི་ལ། (jik ## % Kamalasila 750) ཀ་ལ་ཡཱ་ན་་་
 
-ར་ཧཱུཾ་ཁཾ༔ ([E] JER [#/r a=vi=ra=hum =kham)ཞེས་པའི་སྔགས་་
-སྔགས། ཨོ་བཛྲ་དྷཱ་ཏུ་ཝཾ་( fe EE Hg gk #[ gg, on vaira dhatu vam)
+ར་ཧཱུཾ་ཁཾ༔ ([E] JER [#/r a=vi=ra=hum =kham)ཞེས་པའི་སྔགས་་སྔགས། ཨོ་བཛྲ་དྷཱ་ཏུ་ཝཾ་( fe EE Hg gk #[ gg, on vaira dhatu vam)
 
 ཀ་མ་ལ་ཤཱི་ལ། ཛྙཱ་ན་སེ་ན། བལ་པོ་ཧཱུཾ་ཀ་ར། ལོ་ཙཱ་བ་འཁོན་ཀླུའི་དབང་

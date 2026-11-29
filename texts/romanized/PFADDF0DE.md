@@ -6,75 +6,129 @@ script: iast
 original_collection: DSBC
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PFADDF0DE"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PFADDF0DE"
+rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/nirdeśa/Svastyayanagāthā.md"
 ---
 # svastyayanagāthā
 
-Svastyayanagāthānamo'stu buddhāya namo'stu bodhaeyenamo vimuktāya namo vimuktaye |namo'stu jñānasya
-namo'stu jñāninolokāgraśreṣṭhāya namo karotha
+Svastyayanagāthā
 
-yānīha bhūtāni samāgatānibhūmyāni vā yāni va antarīkṣe |sarvāṇi vā āttamanāni bhūtvāśṛṇvantu
-svastyayanaṁ jinena bhāṣitaṁ
+namo'stu buddhāya namo'stu bodhaeye  
+namo vimuktāya namo vimuktaye |  
+namo'stu jñānasya namo'stu jñānino  
+lokāgraśreṣṭhāya namo karotha ||1||
 
-imasmiṁ vā loke parasmiṁ vā punaḥsvargeṣu vā yaṁ ratanaṁ praṇītaṁ |na taṁ samaṁ asti tathāgatenadevātidevena
-narottamena |imaṁ pi buddhe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato
-vā amanuṣyato vā
+yānīha bhūtāni samāgatāni  
+bhūmyāni vā yāni va antarīkṣe |  
+sarvāṇi vā āttamanāni bhūtvā  
+śṛṇvantu svastyayanaṁ jinena bhāṣitaṁ ||2||
 
-[kṣayaṁ virāgaṁ amṛtaṁ praṇītaṁyadadhyagāt śākyamuniḥ samāhitaḥ |na tena dharmeṇa samamasti
-kiñcit |]idaṁ pi dharme ratanaṁ praṇītaṁ |etena satyena susvasti bhotumanuṣyato vā amanuṣyato
-vā
+imasmiṁ vā loke parasmiṁ vā punaḥ  
+svargeṣu vā yaṁ ratanaṁ praṇītaṁ |  
+na taṁ samaṁ asti tathāgatena  
+devātidevena narottamena |  
+imaṁ pi buddhe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||3||
 
-yaṁ buddheśreṣṭho parivarṇaye śuciṁyamāhu ānantariyaṁ samādhiṁsamādhino tasya samo na vidyate
-|idaṁ pi dharme ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato vā amanuṣyato vā
+[kṣayaṁ virāgaṁ amṛtaṁ praṇītaṁ  
+yadadhyagāt śākyamuniḥ samāhitaḥ |  
+na tena dharmeṇa samamasti kiñcit |]  
+idaṁ pi dharme ratanaṁ praṇītaṁ |  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||4||
 
-ya pudgalā aṣṭa sadā praśastācatvāri etāni yugani bhonti |te dakṣiṇīyā sugatena uktāḥetāni dinnāni
-mahatphalāni |idaṁ pi saṁghe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato
-vā amanuṣyato vā
+yaṁ buddheśreṣṭho parivarṇaye śuciṁ yamāhu ānantariyaṁ samādhiṁ samādhino tasya samo na vidyate |  
+idaṁ pi dharme ratanaṁ praṇītaṁ etena satyena susvasti bhotu manuṣyato vā amanuṣyato vā ||5||
 
-sarvaiva yasya darśanasaṁpadāyotrayo'sya dharmā jahitā bhavanti |satkāyadṛṣṭī vicikitsitaṁ caśīlavrataṁ
-cāpi yadasti kiṁcit |idaṁ pi saṁghe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato
-vā amanuṣyato vā
+ya pudgalā aṣṭa sadā praśastā  
+catvāri etāni yugani bhonti |  
+te dakṣiṇīyā sugatena uktāḥ  
+etāni dinnāni mahatphalāni |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||6||
 
-kiṁcāpi śaikṣo prakaroti pāpaṁkāyena vācā atha cetasāpi |abhavyo so tasya nigūhanāyaabhavyatā
-dṛṣṭapatheṣu uktā |idaṁ pi saṁghe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato
-vā amanuṣyato vā
+sarvaiva yasya darśanasaṁpadāyo  
+trayo'sya dharmā jahitā bhavanti |  
+satkāyadṛṣṭī vicikitsitaṁ ca  
+śīlavrataṁ cāpi yadasti kiṁcit |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||7||
 
-yathendrakīlo pṛthivīsanniśrito syācatūrbhi vātehi asaṁprakampi |tathopamaṁ satpuruṣaṁ vademiyo
-āryasatyāni sudeśitānigambhīrārthāni athetya paśyati |idaṁ pi saṁdhe ratanaṁ praṇītaṁetena
-satyena susvasti bhotumanuṣyato vā amanuṣyato vā
+kiṁcāpi śaikṣo prakaroti pāpaṁ  
+kāyena vācā atha cetasāpi |  
+abhavyo so tasya nigūhanāya  
+abhavyatā dṛṣṭapatheṣu uktā |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||8||
 
-ye āryasatyāni vibhāvayantigambhīraprajñena sudeśitāni |kiṁcāpi te bhonti bhṛśaṁ pramattāna
-te bhavāṁ aṣṭa upādiyanti |idaṁ pi saṁghe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato
-vā amanuṣyato vā
+yathendrakīlo pṛthivīsanniśrito syā catūrbhi vātehi asaṁprakampi |
 
-ye yuktayogī manasā succhandasānaiṣkramyiṇo gautamaśāsanasmiṁ |te prāptiprāptā amṛtaṁ bigāhyavimuktacittā
-nirvṛtiṁ bhuṁjamānā |idaṁ pi saṁghe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyato
-vā amanuṣyato vā
+tathopamaṁ satpuruṣaṁ vademi yo āryasatyāni sudeśitāni gambhīrārthāni athetya paśyati |  
+idaṁ pi saṁdhe ratanaṁ praṇītaṁ etena satyena susvasti bhotu manuṣyato vā amanuṣyato vā ||9||
 
-kṣīṇaṁ purāṇaṁ navo nāsti saṁcayovimuktā āyatike bhavasmiṁte kṣīṇabījā avirūḍhidharmānirvānti
-dhīrā yatha tailadīpā |idaṁ pi saṁghe ratanaṁ praṇītaṁetena satyena susvasti bhotumanuṣyo
-vā amanuṣyato vā
+ye āryasatyāni vibhāvayanti  
+gambhīraprajñena sudeśitāni |  
+kiṁcāpi te bhonti bhṛśaṁ pramattā  
+na te bhavāṁ aṣṭa upādiyanti |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||10||
 
-agniryathā prajvalito niṣīdeindhanakṣayā śāmyati vegajāto |evaṁvidhaṁ dhyāyino buddhaputrāḥprajñāya
-rāgānuśayaṁ grahetvāadarśanaṁ mṛtyurājasya yānti |idaṁ pi saṁghe ratanaṁ praṇītaṁmanuṣyato
-vā amanuṣyato vā
+ye yuktayogī manasā succhandasā  
+naiṣkramyiṇo gautamaśāsanasmiṁ |  
+te prāptiprāptā amṛtaṁ bigāhya  
+vimuktacittā nirvṛtiṁ bhuṁjamānā |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||11||
 
-grīṣmāṇamāse prathame caitrasmiṁvane pragulmā yatha puṣpitāgrāvāteritā te surabhiṁ pravānti
-|evaṁvidhaṁ dhyāyino buddhaputrāḥśīlenupetā surabhiṁ pravānti |idaṁ pi saṁghe ratanaṁ praṇītaṁetena
-satyena susvasti bhotumanuṣyato vā amanuṣyato vā
+kṣīṇaṁ purāṇaṁ navo nāsti saṁcayo vimuktā āyatike bhavasmiṁ te kṣīṇabījā avirūḍhidharmā nirvānti dhīrā yatha tailadīpā | idaṁ pi saṁghe ratanaṁ praṇītaṁ etena satyena susvasti bhotu manuṣyo vā amanuṣyato vā ||12||
 
-yānīha bhūtāni samāgatānibhūmyāni vā yāni va antarīkṣe |maitrīkarontu sada manuṣyakā prajādivaṁ
-ca rātriṁ ca haranti vo baliṁ |tasmāddhi taṁ rakṣatha apramattāmātā va putraṁ anukampamānā
-|etena satyena susvasti bhotumanuṣyato vā amanuṣyato vā
+agniryathā prajvalito niṣīde  
+indhanakṣayā śāmyati vegajāto |  
+evaṁvidhaṁ dhyāyino buddhaputrāḥ  
+prajñāya rāgānuśayaṁ grahetvā  
+adarśanaṁ mṛtyurājasya yānti |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+manuṣyato vā amanuṣyato vā ||13||
 
-vipaśyismiṁ viśvabhuvi krakucchandebhāmakanakamunismiṁ kāśyatemahāvaśe śākyamunismiṁ gautame
-|etehi buddhehi mahāddhiṁkehiyā devatā santi abhiprasannā |vāḍhaṁ pi taṁ rakṣayantu ca karontusvastyayanaṁ
-mānuṣikaprajāye |tasmā hi taṁ rakṣatha apramattāmātā va putraṁ anukampamāna
-|[etaṁ pi saṁghe ratanaṁ praṇītaṁ]etena satyena susvasti bhotumanuṣyato vā amanuṣyato
-vā
+grīṣmāṇamāse prathame caitrasmiṁ vane pragulmā yatha puṣpitāgrā vāteritā te surabhiṁ pravānti |
 
-yo dharmacakraṁ abhibhūya lokaṁpravartayati sarvabhūtamukampitaṁ |etādṛśaṁ devamanuṣyaśreṣṭhaṁbuddhaṁ
-namasyāmi susvasti bhotu |dharmaṁ namasyāmi susvasti bhotusaṁghaṁ namasyāmi susvasti
-bhotumanuṣyato vā amanuṣyato va
+evaṁvidhaṁ dhyāyino buddhaputrāḥ  
+śīlenupetā surabhiṁ pravānti |  
+idaṁ pi saṁghe ratanaṁ praṇītaṁ  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||14||
 
-[iti ]
+yānīha bhūtāni samāgatāni  
+bhūmyāni vā yāni va antarīkṣe |  
+maitrīkarontu sada manuṣyakā prajā  
+divaṁ ca rātriṁ ca haranti vo baliṁ |  
+tasmāddhi taṁ rakṣatha apramattā  
+mātā va putraṁ anukampamānā |  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||15||
+
+vipaśyismiṁ viśvabhuvi krakucchande bhāmakanakamunismiṁ kāśyate mahāvaśe śākyamunismiṁ gautame | etehi buddhehi mahāddhiṁkehi yā devatā santi abhiprasannā |
+
+vāḍhaṁ pi taṁ rakṣayantu ca karontu  
+svastyayanaṁ mānuṣikaprajāye |  
+tasmā hi taṁ rakṣatha apramattā  
+mātā va putraṁ anukampamāna |  
+[etaṁ pi saṁghe ratanaṁ praṇītaṁ]  
+etena satyena susvasti bhotu  
+manuṣyato vā amanuṣyato vā ||16||
+
+yo dharmacakraṁ abhibhūya lokaṁ  
+pravartayati sarvabhūtamukampitaṁ |  
+etādṛśaṁ devamanuṣyaśreṣṭhaṁ  
+buddhaṁ namasyāmi susvasti bhotu |  
+dharmaṁ namasyāmi susvasti bhotu  
+saṁghaṁ namasyāmi susvasti bhotu  
+manuṣyato vā amanuṣyato va ||17||
+
+[iti svastyayanagāthā]

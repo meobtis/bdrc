@@ -9,64 +9,94 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PEF90D5CA"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PEF90D5CA"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/āryatārā/(Ārya) tārānamaskāraikaviṃśatistotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-om namo bhagavatyai āryaśrī-ekaviṃśatitārāyainamastāre ture vīre kṣaṇadyutinibhekṣaṇe|trailokyanāthavaktrābjavikasatkamalodbhave
+(ārya) tārānamaskāraikaviṃśatistotram  
+om namo bhagavatyai āryaśrī-ekaviṃśatitārāyai  
+namastāre ture vīre kṣaṇadyutinibhekṣaṇe|  
+trailokyanāthavaktrābjavikasatkamalodbhave|| 1||
 
-namaḥ śataśaraccandrasaṃpūrṇeva varānane|tārāsahasrakiraṇaiḥ prahasatkiraṇojjvale
+namaḥ śataśaraccandrasaṃpūrṇeva varānane|  
+tārāsahasrakiraṇaiḥ prahasatkiraṇojjvale|| 2||
 
-namaḥ kanakanīlābja-pāṇipadmavibhūṣite|dānavīryatapaḥśā(kṣā)ntititikṣādhyānagocare
+namaḥ kanakanīlābja-pāṇipadmavibhūṣite|  
+dānavīryatapaḥśā(kṣā)ntititikṣādhyānagocare|| 3||
 
-namastathāgatoṣṇīṣavijayānantacāriṇi|śeṣapāramitāprāptajinaputraniṣevite
+namastathāgatoṣṇīṣavijayānantacāriṇi|  
+śeṣapāramitāprāptajinaputraniṣevite|| 4||
 
-namastutārahuṃkārapūritāśādigantare|saptalokakramākrā[nte] aśeṣakaruṇā(ṇe)kṣaṇe
+namastutārahuṃkārapūritāśādigantare|  
+saptalokakramākrā[nte] aśeṣakaruṇā(ṇe)kṣaṇe|| 5||
 
-namaḥ śakrānalabrahmamarudviśveśvarārcite|bhūtavetālagandharvagaṇayakṣapuraskṛte
+namaḥ śakrānalabrahmamarudviśveśvarārcite|  
+bhūtavetālagandharvagaṇayakṣapuraskṛte || 6||
 
-namaḥ straditi phaṭkāra parajatra(yantra)pramardini|pratyālīḍhapadanyāse śikhī(khi)jvālākulojjvale
+namaḥ straditi phaṭkāra parajatra(yantra)pramardini|  
+pratyālīḍhapadanyāse śikhī(khi)jvālākulojjvale|| 7||
 
-namasture mahāghore mālavīravināśini|bhṛkuṭīkṛtavaktrābjasarvaśatrunisundanī(ṣūdini)
+namasture mahāghore mālavīravināśini|  
+bhṛkuṭīkṛtavaktrābjasarvaśatrunisundanī(ṣūdini)|| 8||
 
-namaḥ strīratnamudrāṅkahṛdayāṅgulibhūṣite|bhūṣitāśeṣadikcakranikarasvakarākule
+namaḥ strīratnamudrāṅkahṛdayāṅgulibhūṣite|  
+bhūṣitāśeṣadikcakranikarasvakarākule|| 9||
 
-namaḥ pramuditāśeṣamuktākṣīraprasāriṇi|hasatprahasatuttāre māralolavaśaṅkari
+namaḥ pramuditāśeṣamuktākṣīraprasāriṇi|  
+hasatprahasatuttāre māralolavaśaṅkari|| 10||
 
-namaḥ samantabhūpālapata(ṭa)lākarṣaṇa(ṇe)kṣaṇe|carabhṛkuṭihūṃkārasarvāpadavimocanī(cini)
+namaḥ samantabhūpālapata(ṭa)lākarṣaṇa(ṇe)kṣaṇe|  
+carabhṛkuṭihūṃkārasarvāpadavimocanī(cini) || 11||
 
-namaḥ śrīkhaṇḍakhaṇḍendu[su]muktābharaṇa(ṇo)jjvale|amitābhajitābhārabhāsure kiraṇoddhruve(ddhure)
+namaḥ śrīkhaṇḍakhaṇḍendu[su]muktābharaṇa(ṇo)jjvale|  
+amitābhajitābhārabhāsure kiraṇoddhruve(ddhure) || 12||
 
-namaḥ kalpāntahutabhugajvālāmālāntare(ra)sthite|ālīḍhamudi(dri)tābaddharipucakravināśinī(ni)
+namaḥ kalpāntahutabhugajvālāmālāntare(ra)sthite|  
+ālīḍhamudi(dri)tābaddharipucakravināśinī(ni)|| 13||
 
-namaḥ karatarā(lā)ghāṭa(ta)caraṇāhatabhūtale|bhṛkuṭīkṛtahukārasaptapātālabhedinī(ni)
+namaḥ karatarā(lā)ghāṭa(ta)caraṇāhatabhūtale|  
+bhṛkuṭīkṛtahukārasaptapātālabhedinī(ni)|| 14||
 
-namaḥ śive śubhe śānte śāntanirvāṇagocare|svāhāpraṇavasaṃyukte mahāpātakanāśanī(śini)
+namaḥ śive śubhe śānte śāntanirvāṇagocare|  
+svāhāpraṇavasaṃyukte mahāpātakanāśanī(śini)|| 15||
 
-namaḥ pramuditābaddharigātraprabhedini|daśākṣarapadanyāse vidyāhuṃkāradīpite
+namaḥ pramuditābaddharigātraprabhedini|  
+daśākṣarapadanyāse vidyāhuṃkāradīpite|| 16||
 
-nama[stāre] ture pādaghātahuṃkāravījite|merumaṇḍalakailāśabhuvanatrayacāriṇī(ṇi)
+nama[stāre] ture pādaghātahuṃkāravījite|  
+merumaṇḍalakailāśabhuvanatrayacāriṇī(ṇi) || 17||
 
-namaḥ sure sa(śa)rākārahariṇāṅkakare(ra)sthite|haridviruktaphaṭkāra(re) aśeṣaviṣanāśiṇī(ni)
+namaḥ sure sa(śa)rākārahariṇāṅkakare(ra)sthite|  
+haridviruktaphaṭkāra(re) aśeṣaviṣanāśiṇī(ni)|| 18||
 
-namaḥ surāsuragaṇayakṣakinnarasevite |abuddhamuditābhogakarī(ri) duḥsvapnanāśinī(ni)
+namaḥ surāsuragaṇayakṣakinnarasevite |  
+abuddhamuditābhogakarī(ri) duḥsvapnanāśinī(ni) || 19 ||
 
-namaścandrārkasampūrṇanayanadyutibhāsvare|tārādviruktatuttāre viṣamajvala(ra)nāśini
+namaścandrārkasampūrṇanayanadyutibhāsvare|  
+tārādviruktatuttāre viṣamajvala(ra)nāśini|| 20||
 
-namaḥ strītattvavinyāse śivaśaktisamanvite|grahavetāra(la)yakṣoṣmanāśini pravare ture
+namaḥ strītattvavinyāse śivaśaktisamanvite|  
+grahavetāra(la)yakṣoṣmanāśini pravare ture|| 21||
 
-mantramūlamidaṃ stotraṃ namaskāraikaviṃśatiḥ(ti)|yaḥ paṭhetprātaḥ (paṭhet prayataḥ) dhīmān devyābhaktisamanvite(taḥ)
+mantramūlamidaṃ stotraṃ namaskāraikaviṃśatiḥ(ti)|  
+yaḥ paṭhetprātaḥ (paṭhet prayataḥ) dhīmān devyābhaktisamanvite(taḥ)||22||
 
-sāyaṃ vā prātarutthāya smaret sarvābhayapradam|sarvapāpapraśamanaṃ sarvadurgatināśanam
+sāyaṃ vā prātarutthāya smaret sarvābhayapradam|  
+sarvapāpapraśamanaṃ sarvadurgatināśanam|| 23||
 
-abhiṣikto bhavet tūrṇaṃ saptabhirjinakoṭibhiḥ|māsamātreṇa caivāsau sukhaṃ bauddhapadaṃ vrajet
+abhiṣikto bhavet tūrṇaṃ saptabhirjinakoṭibhiḥ|  
+māsamātreṇa caivāsau sukhaṃ bauddhapadaṃ vrajet|| 24||
 
-viṣaṃ tasya mahāghoraṃ sthāvaraṃ cātha jaṅgamam|smaraṇānna padaṃ yāti khāditaṃ pi(pī)tameva
-vā
+viṣaṃ tasya mahāghoraṃ sthāvaraṃ cātha jaṅgamam|  
+smaraṇānna padaṃ yāti khāditaṃ pi(pī)tameva vā|| 25||
 
-grahajo(jā)laviṣārtānāṃ parastrīviṣanāśanam|anyeṣāṃ caiva sattvānāṃ dvisaptamabhivartitam
+grahajo(jā)laviṣārtānāṃ parastrīviṣanāśanam|  
+anyeṣāṃ caiva sattvānāṃ dvisaptamabhivartitam|| 26||
 
-putrakāmo labhet putraṃ ghanakāmo labheddhanam|sarvakāmānavāpnoti na vighnaiḥ pratihanyate
+putrakāmo labhet putraṃ ghanakāmo labheddhanam|  
+sarvakāmānavāpnoti na vighnaiḥ pratihanyate|| 27||
 
-iti śrīsamyaksaṃbuddhavailo(ro)canabhāṣitaṃ bhagavatyāryatārādevyānamaskāraikaviṃśatināmāṣṭottaraśatakaṃ
-buddhabhāṣitaṃ parisamāptam
+iti śrīsamyaksaṃbuddhavailo(ro)canabhāṣitaṃ bhagavatyāryatārādevyā  
+namaskāraikaviṃśatināmāṣṭottaraśatakaṃ buddhabhāṣitaṃ parisamāptam

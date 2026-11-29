@@ -9,96 +9,113 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PDC5A256D"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PDC5A256D"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/sarvatathāgata/Kamalākarasarvatathāgatastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-kamalākarasarvatathāgatastotramatha khalu kamalavane sarvatathāgatastavenātītānāgatapratyutpannānāṃ
-buddhānāṃ bhagavato'tyastāvīt—ye jinapūrvakāye bhavanti ye ca dhriyanti daśadiśi loke|tān
-hi jināṃśca karomi praṇāmaṃ taṃ jinasaṃghamahaṃ prabhijaṣye
+kamalākarasarvatathāgatastotram
 
-śāntapraśāntaviśuddhamunīndraṃ svarṇasuvarṇaprabhāsitagātram|sarvasurāsurasusvaraghoṣaṃ brahmarutasvaragarjitaghoṣam
+atha khalu kamalavane sarvatathāgatastavenātītānāgatapratyutpannānāṃ buddhānāṃ bhagavato'tyastāvīt—
 
-ṣaṭpadabhauṃramahīruhakeśaṃ nīlasukuñcitakāśanikāśam|śaṅkhatuṣārasupāṇḍaradantaṃ hemavirājitabhāṣitanābham
+ye jinapūrvakāye bhavanti ye ca dhriyanti daśadiśi loke|  
+tān hi jināṃśca karomi praṇāmaṃ taṃ jinasaṃghamahaṃ prabhijaṣye|| 1||
 
-nīlaviśālaviśuddhasunetraṃ nīlamivotpalaphullitakṣetram|padmasuvarṇavibhāntasujihvaṃ padmaprabhāṣitapadmasukhābham
+śāntapraśāntaviśuddhamunīndraṃ svarṇasuvarṇaprabhāsitagātram|  
+sarvasurāsurasusvaraghoṣaṃ brahmarutasvaragarjitaghoṣam|| 2||
 
-śaṅkhamṛṇālanibhaṃ sukhatārṇaṃ dakṣiṇavartitaveḍulitarṇam|sūkṣmaniśākarakṣīṇaśaśīva mātrasumantrasarojasunābham
+ṣaṭpadabhauṃramahīruhakeśaṃ nīlasukuñcitakāśanikāśam|  
+śaṅkhatuṣārasupāṇḍaradantaṃ hemavirājitabhāṣitanābham|| 3||
 
-kāñcanakoṭisuvarṇasunāsamunnatamṛdutarapādapapatram|agradharāgraviśiṣṭanāsāgraṃ mṛdukarasarvajinaṃ
-satataṃ tam
+nīlaviśālaviśuddhasunetraṃ nīlamivotpalaphullitakṣetram|  
+padmasuvarṇavibhāntasujihvaṃ padmaprabhāṣitapadmasukhābham|| 4||
 
-ekasamekataromamukhāgraṃ bālasuromapradakṣiṇavartam|nīlanibhojjvalakuṇḍalajātaṃ nīlavirājitamaulasugrīvam
+śaṅkhamṛṇālanibhaṃ sukhatārṇaṃ dakṣiṇavartitaveḍulitarṇam|  
+sūkṣmaniśākarakṣīṇaśaśīva mātrasumantrasarojasunābham|| 5||
 
-jātasamānaprabhāṣitagātraṃ pūjitasarvadaśadiśi loke|duḥkhamanantaṃ praśamitalokaṃ sarvasukhena
-ca tarpitalokam
+kāñcanakoṭisuvarṇasunāsamunnatamṛdutarapādapapatram|  
+agradharāgraviśiṣṭanāsāgraṃ mṛdukarasarvajinaṃ satataṃ tam|| 6||
 
-narakasthāsu ca tiryaggatiṣu pretasurāsuramanujagatīṣu|sarvapiśācasukhārpitasattvaṃ sarvapraśāntamapāyagatīṣu
+ekasamekataromamukhāgraṃ bālasuromapradakṣiṇavartam|  
+nīlanibhojjvalakuṇḍalajātaṃ nīlavirājitamaulasugrīvam|| 7||
 
-varṇasuvarṇaṃ kanakanibhāsaṃ kāñcanataptaprabhāsitagātram|saumyaśaśāṅkasuvimalavaktraṃ vikasitarājitasuvimalavadanam
+jātasamānaprabhāṣitagātraṃ pūjitasarvadaśadiśi loke|  
+duḥkhamanantaṃ praśamitalokaṃ sarvasukhena ca tarpitalokam|| 8||
 
-taruṇaruhāgrakakomalagātraṃ siṃhavivādakavikramanādam|lambitahastapralambitabāhuṃ mārutapreritasālalajihvam
+narakasthāsu ca tiryaggatiṣu pretasurāsuramanujagatīṣu|  
+sarvapiśācasukhārpitasattvaṃ sarvapraśāntamapāyagatīṣu|| 9||
 
-vyomaprabhojjvalamuṃcitaraśmiṃ sūryamiva prabhayā pratapantam|nirmalagātravarebhi munīndraṃ
-sarvaprabhāsitakṣetramanantam
+varṇasuvarṇaṃ kanakanibhāsaṃ kāñcanataptaprabhāsitagātram|  
+saumyaśaśāṅkasuvimalavaktraṃ vikasitarājitasuvimalavadanam|| 10||
 
-candraniśākarabhāskarajālaṃ kṣetramanantasahasragateṣu|te'pi ca niścitasarvi babhūva buddhaprabhāsavirocanatāyai
+taruṇaruhāgrakakomalagātraṃ siṃhavivādakavikramanādam|  
+lambitahastapralambitabāhuṃ mārutapreritasālalajihvam|| 11||
 
-buddhadivākaralokapradīpaṃ buddhadivākararaśmisahasram|kṣetramanantasahasragateṣu paśyatu lokatathāgatasūryam
+vyomaprabhojjvalamuṃcitaraśmiṃ sūryamiva prabhayā pratapantam|  
+nirmalagātravarebhi munīndraṃ sarvaprabhāsitakṣetramanantam|| 12||
 
-puṇyaśatāni sahasra ca kṛtvā sarvaguṇebhiralaṃkṛtagātram|sauragajendranibhaṃ jitabāhuṃ vimalarakṣitamaṇḍitabāhum
+candraniśākarabhāskarajālaṃ kṣetramanantasahasragateṣu|  
+te'pi ca niścitasarvi babhūva buddhaprabhāsavirocanatāyai|| 13||
 
-bhūmitalopama śālitatulyaṃ sūkṣmarajopamamāgatabuddhāḥ|sūkṣmarajopama ye ca bhavanti sūkṣmarajopama
-ye tiṣṭhanti
+buddhadivākaralokapradīpaṃ buddhadivākararaśmisahasram|  
+kṣetramanantasahasragateṣu paśyatu lokatathāgatasūryam|| 14||
 
-tāṃśca jinān prakaromi praṇāmaṃ kāyena vācā manasā prasannā|puṣpapradāna sugandhapradānairvarṇaśatena
-śuciśca smarāmi
+puṇyaśatāni sahasra ca kṛtvā sarvaguṇebhiralaṃkṛtagātram|  
+sauragajendranibhaṃ jitabāhuṃ vimalarakṣitamaṇḍitabāhum|| 15||
 
-jihvaśatairapi buddhaguṇānāṃ kalpasahasraśatena hi vaktum|ye ca sunirvṛtasādhujinānāṃ sā ca
-lalāṭa vicitra anekaiḥ
+bhūmitalopama śālitatulyaṃ sūkṣmarajopamamāgatabuddhāḥ|  
+sūkṣmarajopama ye ca bhavanti sūkṣmarajopama ye tiṣṭhanti|| 16||
 
-ekajinasya guṇān nahi śakyo jihvasahasreṇa bhāṣitu kiṃcit|kāmamaśakti hi sarvajinānāṃ ekaguṇasya
-hi vistaravaktum
+tāṃśca jinān prakaromi praṇāmaṃ kāyena vācā manasā prasannā|  
+puṣpapradāna sugandhapradānairvarṇaśatena śuciśca smarāmi|| 17||
 
-sarva sadevakuloktasamūhaḥ sarvabhavāgra bhavajalapūrṇān|ye jalagrahaṇatu śakyapramāṇaṃ naiva
-tu ekaguṇā sugatāntam
+jihvaśatairapi buddhaguṇānāṃ kalpasahasraśatena hi vaktum|  
+ye ca sunirvṛtasādhujinānāṃ sā ca lalāṭa vicitra anekaiḥ|| 18||
 
-varṇitu sustutamajjinasarvaṃ kāyatu vāca prasannamanena|prameya saṃcita puṇyaphalāgraṃ tena
-ca sattva prabhotu jinatvam
+ekajinasya guṇān nahi śakyo jihvasahasreṇa bhāṣitu kiṃcit|  
+kāmamaśakti hi sarvajinānāṃ ekaguṇasya hi vistaravaktum|| 19||
 
-eva tu viśvaṃ narapatibuddhaṃ eva karomi nṛpaḥpraṇidhānam|yatra ca kutra ci mabhyabhaveta jāti
-anāgata kalpamanantā
+sarva sadevakuloktasamūhaḥ sarvabhavāgra bhavajalapūrṇān|  
+ye jalagrahaṇatu śakyapramāṇaṃ naiva tu ekaguṇā sugatāntam|| 20||
 
-īdṛśabherī paśyami svapne īdṛśanādaṃ tatra śṛṇomi|īdṛśa jinastuti kamalākareṇa jāti jarāsmara
-tatra labheyam
+varṇitu sustutamajjinasarvaṃ kāyatu vāca prasannamanena|  
+prameya saṃcita puṇyaphalāgraṃ tena ca sattva prabhotu jinatvam|| 21||
 
-buddhaguṇāni anantamatulyaṃ ye'pi ca durlabha kalpasahasram|anuśruta ye ca svapnagate'pi teṣu
-ca deśayi divasagato'pi
+eva tu viśvaṃ narapatibuddhaṃ eva karomi nṛpaḥpraṇidhānam|  
+yatra ca kutra ci mabhyabhaveta jāti anāgata kalpamanantā|| 22||
 
-duḥkhasamudra vimocayi sattvā pūrayi ṣaḍabhiḥ pāramitābhiḥ|bodhimanuttara puṇya labheyaṃ kṣatrabhavettamabhāsamapatthyā
+īdṛśabherī paśyami svapne īdṛśanādaṃ tatra śṛṇomi|  
+īdṛśa jinastuti kamalākareṇa jāti jarāsmara tatra labheyam|| 23||
 
-bheripradānavipākaphalena sarvajināna ca saṃstutihetoḥ|saṃmukhapaśyami śākyamunīndraṃ vyākaraṇaṃ
-hyahu tatra labheyam
+buddhaguṇāni anantamatulyaṃ ye'pi ca durlabha kalpasahasram|  
+anuśruta ye ca svapnagate'pi teṣu ca deśayi divasagato'pi|| 24||
 
-yau ima dārakadvau mama putrau kanakendra kanakaprabhāśvarau|tau ubhi dāraka tatra labheyaṃ
-bodhimanuttaravyākaraṇaṃ ca
+duḥkhasamudra vimocayi sattvā pūrayi ṣaḍabhiḥ pāramitābhiḥ|  
+bodhimanuttara puṇya labheyaṃ kṣatrabhavettamabhāsamapatthyā|| 25||
 
-ye pi ca sattva anekamanantā śaraṇavihīnā vyasanagatāśca|teṣu bhaveya anāgata sarvatrāṇaparāyaṇa
-śaraṇapradaśca
+bheripradānavipākaphalena sarvajināna ca saṃstutihetoḥ|  
+saṃmukhapaśyami śākyamunīndraṃ vyākaraṇaṃ hyahu tatra labheyam|| 26||
 
-duḥkhasamudbhava saṃkṣayakartā sarvasukhasya ca ākarabhaṃta|kalpa anāgata bodhi careyaṃ yattahu
-pūrvaṃ koṭi gatāśca
+yau ima dārakadvau mama putrau kanakendra kanakaprabhāśvarau|  
+tau ubhi dāraka tatra labheyaṃ bodhimanuttaravyākaraṇaṃ ca|| 27||
 
-svarṇaprabhāsottamadeśanatāya pāpasamudraṃ śoṣatu mahyam|karmasamudra vikīryatu mahyaṃ kleśasamudra
-vichidyatu mahyam
+ye pi ca sattva anekamanantā śaraṇavihīnā vyasanagatāśca|  
+teṣu bhaveya anāgata sarvatrāṇaparāyaṇa śaraṇapradaśca|| 28||
 
-puṇyasamudraṃ pūryatu mahyaṃ jñānasamudra viśodhyatu mahyam|vimalajñāna prabhāsavareṇa kāma
-prabhā ca bhaviṣyatu mahyam
+duḥkhasamudbhava saṃkṣayakartā sarvasukhasya ca ākarabhaṃta|  
+kalpa anāgata bodhi careyaṃ yattahu pūrvaṃ koṭi gatāśca|| 29||
 
-puṇyaprabhāsa vilocanatā ca sarvatriloki viśiṣṭa bhaveyam|puṇyavareṇa samanvita nityaṃ duḥkhasamudra
-uttārayitā ca
+svarṇaprabhāsottamadeśanatāya pāpasamudraṃ śoṣatu mahyam|  
+karmasamudra vikīryatu mahyaṃ kleśasamudra vichidyatu mahyam|| 30||
 
-sarvasukhasya ca sāgarakalpaṃ kalpamanāgata bodhi careyam|yatnata pūrvaka koṭigatāyā īdṛśakṣatraviśiṣṭa
-triloke
+puṇyasamudraṃ pūryatu mahyaṃ jñānasamudra viśodhyatu mahyam|  
+vimalajñāna prabhāsavareṇa kāma prabhā ca bhaviṣyatu mahyam|| 31||
+
+puṇyaprabhāsa vilocanatā ca sarvatriloki viśiṣṭa bhaveyam|  
+puṇyavareṇa samanvita nityaṃ duḥkhasamudra uttārayitā ca|| 32||
+
+sarvasukhasya ca sāgarakalpaṃ kalpamanāgata bodhi careyam|  
+yatnata pūrvaka koṭigatāyā īdṛśakṣatraviśiṣṭa triloke|| 33||
 
 śrīsuvarṇaprabhoktaṃ kamalākarasarvatathāgatastotraṃ samāptam|

@@ -9,83 +9,121 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PDB53E8BB"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PDB53E8BB"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Ratnamālāstotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-ratnamālāstotramācāryavanaratnapādaviracitamlokeśvaraṃ vimalaśūnyakṛpārdracittaṃmārgajñatāprathitadeśanayārthavācam
-|sarvajñatādiparipūrṇaviśuddhadehaṃjñānādhikāralalitaṃ śirasā namāmi
+ratnamālāstotram  
+ācāryavanaratnapādaviracitam
 
-vaineyabhedavaśato bahudhāvabhāsai-reko'pi pātragajaleṣu śaśīva yasmāt |saṃlakṣase parahitānugataiva
-tasmādbuddhistvaho paramavismayanīyarūpā
+lokeśvaraṃ vimalaśūnyakṛpārdracittaṃ  
+mārgajñatāprathitadeśanayārthavācam |  
+sarvajñatādiparipūrṇaviśuddhadehaṃ  
+jñānādhikāralalitaṃ śirasā namāmi || 1 ||
 
-saṃpūrṇacandravadane lalito lalāṭa-deśādvinirgatamaheśvaradevaputraḥ |vaineyaśāmbhavajanapratibodhanārthaṃdevādhidevapratimānuja
-īśvarastvam
+vaineyabhedavaśato bahudhāvabhāsai-  
+reko'pi pātragajaleṣu śaśīva yasmāt |  
+saṃlakṣase parahitānugataiva tasmād  
+buddhistvaho paramavismayanīyarūpā || 2 ||
 
-vaineyakomalabhavapratibodhanāyakiṃ dhāma saṃbhṛta mahāśubhalakṣaṇaṃ te |niryāta eva hi pitāmahadevapūjāṃlokeśvareśvaraparaṃ
-śirasā namāmi
+saṃpūrṇacandravadane lalito lalāṭa-  
+deśādvinirgatamaheśvaradevaputraḥ |  
+vaineyaśāmbhavajanapratibodhanārthaṃ  
+devādhidevapratimānuja īśvarastvam || 3 ||
 
-vaineyavaiṣṇavajanapratibodhanāyarājīvapāṇihṛdayāt pratiniḥsṛto'sau |nārāyaṇo'pi bhuvaneśvara
-eva tasmātpuṃsāṃ tvameva paramottama eva nānyaḥ
+vaineyakomalabhavapratibodhanāya  
+kiṃ dhāma saṃbhṛta mahāśubhalakṣaṇaṃ te |  
+niryāta eva hi pitāmahadevapūjāṃ  
+lokeśvareśvaraparaṃ śirasā namāmi || 4 ||
 
-candrārkasādarabalāhitabhaktibhājāṃsaṃdarśanārthamibhanīlasulocanābhyām |yanniḥsṛtau śaśiravī
-bhuvi locanābhyāṃdhvastāntarālatamasaṃ tamahaṃ namāmi
+vaineyavaiṣṇavajanapratibodhanāya  
+rājīvapāṇihṛdayāt pratiniḥsṛto'sau |  
+nārāyaṇo'pi bhuvaneśvara eva tasmāt  
+puṃsāṃ tvameva paramottama eva nānyaḥ || 5 ||
 
-sārasvatīvinayayojitabhaktibhājāṃbodhāya vai bhagavatīha sarasvatīyam |dṛṣṭāgratastava jinātmajapaprasūtāprajñābhilāṣiphaladaṃ
-tamahaṃ namāmi
+candrārkasādarabalāhitabhaktibhājāṃ  
+saṃdarśanārthamibhanīlasulocanābhyām |  
+yanniḥsṛtau śaśiravī bhuvi locanābhyāṃ  
+dhvastāntarālatamasaṃ tamahaṃ namāmi || 6 ||
 
-vaineyavāyujanitākṣaramārgasiddhyaiyo lokanātha sugato'tha viniḥsṛto'sau |devaḥ samīraṇavaro
-bhuvi janmabhājā-mīryāpathārthaphaladaṃ tamahaṃ namāmi
+sārasvatīvinayayojitabhaktibhājāṃ  
+bodhāya vai bhagavatīha sarasvatīyam |  
+dṛṣṭāgratastava jinātmajapaprasūtā  
+prajñābhilāṣiphaladaṃ tamahaṃ namāmi || 7 ||
 
-vaineyavāruṇaśivāyanamīpsitānāṃsaṃbodhanārthamudarātsugatātmajānām |yanniḥsṛto varuṇadevavaro'pyakasmā-daiśvaryasiddhi
-phaladaṃ tamahaṃ namāmi
+vaineyavāyujanitākṣaramārgasiddhyai  
+yo lokanātha sugato'tha viniḥsṛto'sau |  
+devaḥ samīraṇavaro bhuvi janmabhājā-  
+mīryāpathārthaphaladaṃ tamahaṃ namāmi || 8 ||
 
-vaineyasaṃmataphalādyabhilāṣiṇo vaisaṃsiddhaye pravaralakṣaṇapādapadme |yanniḥsṛtā bhagavatī
-dharaṇī prasiddhātrailokyanāthamasamaṃ satataṃ namāmi
+vaineyavāruṇaśivāyanamīpsitānāṃ  
+saṃbodhanārthamudarātsugatātmajānām |  
+yanniḥsṛto varuṇadevavaro'pyakasmā-  
+daiśvaryasiddhi phaladaṃ tamahaṃ namāmi || 9 ||
 
-saṃsāramuktamapi susthitameva tatrakāruṇyataśca bhavacāriṇi sattvavarge |bhūyāt sthitirmama
-sadāsthirasā bhavanta-mevaṃ mahāśayavaraṃ paramaṃ namāmi
+vaineyasaṃmataphalādyabhilāṣiṇo vai  
+saṃsiddhaye pravaralakṣaṇapādapadme |  
+yanniḥsṛtā bhagavatī dharaṇī prasiddhā  
+trailokyanāthamasamaṃ satataṃ namāmi || 10 ||
 
-ekena pādatalakena bhavatsvakenacakrāntasaṃvaramanantaralokadhātau |kalpāntadagdhabhuvane jvalitogravahni-rniḥśvāsavāyubalatastava
-nirvṛtaḥ syāt
+saṃsāramuktamapi susthitameva tatra  
+kāruṇyataśca bhavacāriṇi sattvavarge |  
+bhūyāt sthitirmama sadāsthirasā bhavanta-  
+mevaṃ mahāśayavaraṃ paramaṃ namāmi || 11 ||
 
-svāṃ tarjanīṃ mukhadhṛto'hitatarjanenasaṃcālitāśca bahumerugaṇā nakhasya |koṣoddhṛtaṃ jaladhitoyamaśeṣataḥ
-syātsāmarthyamīdṛśamaho bhavataḥ kuto'nyat
+ekena pādatalakena bhavatsvakena  
+cakrāntasaṃvaramanantaralokadhātau |  
+kalpāntadagdhabhuvane jvalitogravahni-  
+rniḥśvāsavāyubalatastava nirvṛtaḥ syāt || 12 ||
 
-kvedaṃ ca śaiśavaparaṃ nanu cārurupaṃsaṃdarśanīyavarakomalabālacandram |durvāramāramathanaṃ
-ca mayaikasahyaṃvikrāntaduḥsahaparaṃ kva ca ceṣṭitaṃ te
+svāṃ tarjanīṃ mukhadhṛto'hitatarjanena  
+saṃcālitāśca bahumerugaṇā nakhasya |  
+koṣoddhṛtaṃ jaladhitoyamaśeṣataḥ syāt  
+sāmarthyamīdṛśamaho bhavataḥ kuto'nyat || 13 ||
 
-eṣā batāñjananibhorujanāvalī sākauṭilyacāruvikaṭā svaśiroruhāgre |kleśendhane jvalitavisphuritatvavahne-rdhūmāvalīva
-vimalā nanu lakṣyate te
+kvedaṃ ca śaiśavaparaṃ nanu cārurupaṃ  
+saṃdarśanīyavarakomalabālacandram |  
+durvāramāramathanaṃ ca mayaikasahyaṃ  
+vikrāntaduḥsahaparaṃ kva ca ceṣṭitaṃ te || 14 ||
 
-tvatkāntileśavimalā daśadikpratānaiḥpakṣāsitakṣayakṛśā sakalā suśobhā |paryanta iṣṭaśaśino bhavaneṣu
-yattemanye virāji nikhilaṃ tava kāntileśāt
+eṣā batāñjananibhorujanāvalī sā  
+kauṭilyacāruvikaṭā svaśiroruhāgre |  
+kleśendhane jvalitavisphuritatvavahne-  
+rdhūmāvalīva vimalā nanu lakṣyate te || 15 ||
 
-bandhurhi ko mārgikasaṃmataṃ mataṃ naro narī sā sa ca satpathaṃ patham |parārthasaṃpāditasaṃvaraṃ
-varaṃ namāmi bhūmīśvararājinaṃ jinam
+tvatkāntileśavimalā daśadikpratānaiḥ  
+pakṣāsitakṣayakṛśā sakalā suśobhā |  
+paryanta iṣṭaśaśino bhavaneṣu yatte  
+manye virāji nikhilaṃ tava kāntileśāt || 16 ||
 
-anityanirvāṇapade sthitaṃ sthitaṃ prabhāsvarādhiṣṭhitasaṃhitaṃ hitam |śamīkṛtāśeṣajanaṃ śivaṃ
-śivaṃ namāmi bhūmīśvararājinaṃ jinam
+bandhurhi ko mārgikasaṃmataṃ mataṃ naro narī sā sa ca satpathaṃ patham |  
+parārthasaṃpāditasaṃvaraṃ varaṃ namāmi bhūmīśvararājinaṃ jinam || 17 ||
 
-gabhastimālāmitasaṃkulaṃ kulaṃ tatra svapāṇau dhṛtapaṅkajaṃ kajam |ratānugāśobhitasaṃrataṃ rataṃ
-namāmi bhūmīśvararājinaṃ jinam
+anityanirvāṇapade sthitaṃ sthitaṃ prabhāsvarādhiṣṭhitasaṃhitaṃ hitam |  
+śamīkṛtāśeṣajanaṃ śivaṃ śivaṃ namāmi bhūmīśvararājinaṃ jinam || 18 ||
 
-svadharmadhātuṃ karuṇāparaṃ paraṃ śubhādisaṃbhārasusaṃbhṛtaṃ bhṛtam |vikalpahīnaṃ dhvanideśakaṃ
-śakaṃ namāmi bhūmīśvarājinaṃ jinam
+gabhastimālāmitasaṃkulaṃ kulaṃ tatra svapāṇau dhṛtapaṅkajaṃ kajam |  
+ratānugāśobhitasaṃrataṃ rataṃ namāmi bhūmīśvararājinaṃ jinam || 19 ||
 
-tathatātathatādvayaśātaśataṃ sadasatparipūritadharmakatham |kathanīyavirājitasatyaparaṃ praṇame
-dharaṇīśvararājavaram
+svadharmadhātuṃ karuṇāparaṃ paraṃ śubhādisaṃbhārasusaṃbhṛtaṃ bhṛtam |  
+vikalpahīnaṃ dhvanideśakaṃ śakaṃ namāmi bhūmīśvarājinaṃ jinam || 20 ||
 
-varavārijarūpi jagatprasaraṃ sarasīruhalocanacārutaram |tarasāpi rasatvaviśuddhiparaṃ praṇame
-dharaṇīścarājavaram
+tathatātathatādvayaśātaśataṃ sadasatparipūritadharmakatham |  
+kathanīyavirājitasatyaparaṃ praṇame dharaṇīśvararājavaram || 21 ||
 
-varanirmitabhogaparārtharataṃ rataśūnyanirañjanadharmadharam |dharaṇīndravibhūṣitasiddhiparaṃ
-praṇame dharaṇīśvararājavaram
+varavārijarūpi jagatprasaraṃ sarasīruhalocanacārutaram |  
+tarasāpi rasatvaviśuddhiparaṃ praṇame dharaṇīścarājavaram || 22 ||
 
-varasatsahajodadhicandramukhaṃ sukhabhāṣitasattvavimuktipadam |padabhūṣaṇalakṣaṇatānuparaṃ praṇame
-dharaṇīśvararājavaram
+varanirmitabhogaparārtharataṃ rataśūnyanirañjanadharmadharam |  
+dharaṇīndravibhūṣitasiddhiparaṃ praṇame dharaṇīśvararājavaram || 23 ||
 
-lokeśvareyaṃ (māṃ) tava ratnamālāmacīkaracchrīvanaratnapādaḥ |avāpi yattena śubhapraviṣṭaṃ tenaiva
-loko'stu samantabhadraḥ
+varasatsahajodadhicandramukhaṃ sukhabhāṣitasattvavimuktipadam |  
+padabhūṣaṇalakṣaṇatānuparaṃ praṇame dharaṇīśvararājavaram || 24 ||
 
-śrīmadāryāvalokiteśvarabhaṭṭārakasyaratnamālāstotraṃ samāptam |
+lokeśvareyaṃ (māṃ) tava ratnamālāmacīkaracchrīvanaratnapādaḥ |  
+avāpi yattena śubhapraviṣṭaṃ tenaiva loko'stu samantabhadraḥ || 25 ||
+
+śrīmadāryāvalokiteśvarabhaṭṭārakasya  
+ratnamālāstotraṃ samāptam |

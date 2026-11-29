@@ -9,46 +9,61 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/P2EB6F83F"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P2EB6F83F"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/ugratārā/Mahogratārāṣṭakastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-mahogratārāṣṭakastotrammātarnīlasarasvati praṇamatāṃ saubhāgyasampatpradepratyālīḍhapadasthite
-śavahṛdi smerānanāmbhoruhe |phullendīvaralocanatrayayute kartīkapālotpalekhaḍgaṃ cādadhatī
-tvameva śaraṇaṃ tvāmīśvarīmāśraye
+mahogratārāṣṭakastotram
 
-vācāmīśvari bhaktakalpalatike sarvārthasiddhīśvarisadyaḥ prākṛtagadyapadyaracanāsarvārthasiddhiprade
-|nīlendīvaralocanatrayayute kāruṇyavārāṃnidhesaubhāgyāmṛtavarṣaṇena kṛpayā siñca
-tvamasmādṛśam
+mātarnīlasarasvati praṇamatāṃ saubhāgyasampatprade  
+pratyālīḍhapadasthite śavahṛdi smerānanāmbhoruhe |  
+phullendīvaralocanatrayayute kartīkapālotpale  
+khaḍgaṃ cādadhatī tvameva śaraṇaṃ tvāmīśvarīmāśraye || 1 ||
 
-kharve garvasamahapūritatano sarpādibhūṣojjvalevyāghratvakparivītasundarakaṭivyādhūtaghaṇṭāṅkite
-|sadyaḥkṛttagaladrajaḥparilasanmuṇḍadvayīmūrdhaja-granthiśreṇinṛmuṇḍadāmalalite bhīme
-bhayaṃ nāśaya
+vācāmīśvari bhaktakalpalatike sarvārthasiddhīśvari  
+sadyaḥ prākṛtagadyapadyaracanāsarvārthasiddhiprade |  
+nīlendīvaralocanatrayayute kāruṇyavārāṃnidhe  
+saubhāgyāmṛtavarṣaṇena kṛpayā siñca tvamasmādṛśam || 2 ||
 
-māyānaṅgavikārarūpalalanābindvardhacandrātmikehuṃphaṭkāramayi tvameva śaraṇaṃ mantrātmike mādṛśaḥ
-|mūrtiste janani tridhāmaghaṭitā sthūlātisūkṣmā parāvedanāṃ nahi gocarā kathamapi prāptāṃ
-nu tāmāśraye
+kharve garvasamahapūritatano sarpādibhūṣojjvale  
+vyāghratvakparivītasundarakaṭivyādhūtaghaṇṭāṅkite |  
+sadyaḥkṛttagaladrajaḥparilasanmuṇḍadvayīmūrdhaja-  
+granthiśreṇinṛmuṇḍadāmalalite bhīme bhayaṃ nāśaya || 3 ||
 
-tvatpādāmbujasevayā sukṛtino gacchanti sāyujyatāṃtasya śrīparameśvarī trinayanabrahmādisaumyātmanaḥ
-|saṃsārāmbudhimajjane paṭutanūn devendramukhyān surānmātastvatpadasevane hi vimukhān
-ko mandadhīḥ sevate
+māyānaṅgavikārarūpalalanābindvardhacandrātmike  
+huṃphaṭkāramayi tvameva śaraṇaṃ mantrātmike mādṛśaḥ |  
+mūrtiste janani tridhāmaghaṭitā sthūlātisūkṣmā parā  
+vedanāṃ nahi gocarā kathamapi prāptāṃ nu tāmāśraye || 4 ||
 
-mātastvatpadapaṅkajadvayarajomudrāṅkakoṭīriṇa-ste devāsurasaṃgare vijayino niḥśaṅkamaṅke gatāḥ
-|devo'haṃ bhuvane na me sama iti sparddhāṃ vahantaḥ paretattulyā niyataṃ tathā ciramamī
-nāśaṃ vrajanti svayam
+tvatpādāmbujasevayā sukṛtino gacchanti sāyujyatāṃ  
+tasya śrīparameśvarī trinayanabrahmādisaumyātmanaḥ |  
+saṃsārāmbudhimajjane paṭutanūn devendramukhyān surān  
+mātastvatpadasevane hi vimukhān ko mandadhīḥ sevate || 5 ||
 
-tvannāmasmaraṇāt palāyanaparā draṣṭuṃ ca śaktā na tebhūtapretapiśācarākṣasagaṇā yakṣāśca nāgādhipāḥ
-|daityā dānavapuṅgavāśca khacarā vyāghrādikā jantavoḍākinyaḥ kupitāntakāśca manujā
-mātaḥ kṣaṇaṃ bhūtale
+mātastvatpadapaṅkajadvayarajomudrāṅkakoṭīriṇa-  
+ste devāsurasaṃgare vijayino niḥśaṅkamaṅke gatāḥ |  
+devo'haṃ bhuvane na me sama iti sparddhāṃ vahantaḥ pare  
+tattulyā niyataṃ tathā ciramamī nāśaṃ vrajanti svayam || 6 ||
 
-lakṣmīḥ siddhagaṇāśca pādukamukhāḥ siddhāstathā vāriṇāṃstambhaścāpi raṇāṅgaṇe gajaghaṭāstambhastathā
-mohanam |mātastvatpadasevayā khalu nṛṇāṃ siddhyanti te te guṇāḥkāntiḥ kāntatarā bhavecca
-mahatī mūḍho'pi vācaspatiḥ
+tvannāmasmaraṇāt palāyanaparā draṣṭuṃ ca śaktā na te  
+bhūtapretapiśācarākṣasagaṇā yakṣāśca nāgādhipāḥ |  
+daityā dānavapuṅgavāśca khacarā vyāghrādikā jantavo  
+ḍākinyaḥ kupitāntakāśca manujā mātaḥ kṣaṇaṃ bhūtale || 7 ||
 
-tārāṣṭakamidaṃ ramyaṃ bhaktimān yaḥ paṭhennaraḥ |prātarmadhyāhnakāle ca sāyāhne niyataḥ śuciḥ
+lakṣmīḥ siddhagaṇāśca pādukamukhāḥ siddhāstathā vāriṇāṃ  
+stambhaścāpi raṇāṅgaṇe gajaghaṭāstambhastathā mohanam |  
+mātastvatpadasevayā khalu nṛṇāṃ siddhyanti te te guṇāḥ  
+kāntiḥ kāntatarā bhavecca mahatī mūḍho'pi vācaspatiḥ || 8 ||
 
-labhate kavitāṃ divyāṃ sarvaśāstrārthavid bhavet |lakṣmīmanaśvarāṃ prāpya bhuktvā bhogān yathepsitān
+tārāṣṭakamidaṃ ramyaṃ bhaktimān yaḥ paṭhennaraḥ |  
+prātarmadhyāhnakāle ca sāyāhne niyataḥ śuciḥ || 9 ||
 
-kīrti kāntiṃ ca nairujyaṃ sarveṣāṃ priyatāṃ vrajet |vikhyātiṃ caiva lokeṣu prāpyānte mokṣamāpnuyāt
+labhate kavitāṃ divyāṃ sarvaśāstrārthavid bhavet |  
+lakṣmīmanaśvarāṃ prāpya bhuktvā bhogān yathepsitān || 10 ||
+
+kīrti kāntiṃ ca nairujyaṃ sarveṣāṃ priyatāṃ vrajet |  
+vikhyātiṃ caiva lokeṣu prāpyānte mokṣamāpnuyāt || 11 ||
 
 śrīmahogratārāṣṭakastotraṃ samāptam |

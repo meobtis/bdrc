@@ -8,10 +8,9 @@ access: AccessOpen
 sanskrit_lines: 31
 total_lines: 74724
 source_repository: "https://github.com/Openpecha-Data/IDFD8384D"
+source_url: "https://github.com/Openpecha-Data/IDFD8384D"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # བོད་ཀྱི་བརྡ་སྤྲོད་ཕྱོགས་བསྒྲིགས།
 
 ནི༑ བྱཱ་ཀ་ར་ཎའི་སོགས་སོ། །
@@ -62,13 +61,13 @@ guj- #Y # 4Enཧཱུྃug-Eg - ཝཱ-%Dr
 
 ཀཱ ཁྭ གྲྭ ༣ དཱ ཙཱ ཚྭ ཛཱ ཞྭ ༔ རྭ ལཱ ཤཱ སྭ ཧཱ ཨཱ་
 
-༄༅།། ཀཱ རཱ ནཾ ཡོ ག སུ བྲྀ ཀྵ སྱ མ ཀྵ རི
+༄༅།། ཀཱ རཱ ནཾ ཡོ ག སུ བྲྀ ཀྵ སྱ མ ཀྵ རི  
 ཧི མ ཐཾ བྷོ ནཱ ནཾ སཾ ཀེ ཏསཾ སྱ ཀླུ བ
 
 རྟེ ཥཱ ཀ རོ ཏི སྱ བི ཛཱ ཧ ར ཏི སྨ
 
-བུ ཏྲ ཛི ནཾ པ དྷུ ཏ ལཱ །
+བུ ཏྲ ཛི ནཾ པ དྷུ ཏ ལཱ །  
 བུ ནྟི བི ཙཱ ར སྨ གྲོ ཎ
 
-སྲི ཀྵ བ དཱི སི དྷ པ ར ༔
+སྲི ཀྵ བ དཱི སི དྷ པ ར ༔  
 བོ དྷི ས ཁཱ ད བྷ ཛ ནཾ། །

@@ -10,15 +10,14 @@ access: AccessOpen
 sanskrit_lines: 46
 total_lines: 2717
 source_repository: "https://github.com/Openpecha-Data/IA6D16EF8"
+source_url: "https://github.com/Openpecha-Data/IA6D16EF8"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # ཐུན་མོང་ཞེས་པ་ལྕགས་ཕོ་ཁྱི་ལོའི་ལོ་ཐོ།
 
 ༄༅f།ཞེམོག རོམ ཀྵ གྷོ ༢ཡཾ fi་
 
-འཊིན ིa ,གིའལི་ཝཾ འོན, ལེའ༴ ཏཱ ལེན, ཀོནཎཾ
+འཊིན ིa ,གིའལི་ཝཾ འོན, ལེའ༴ ཏཱ ལེན, ཀོནཎཾ  
 ཋིན ཕྱིནjབོའི ཞི ལི ཁོR, མེs. n– རཱཆེའཁོཊཾམི
 
 བའི ། ག་མེན་ལྕཊ་ཨཱལཾ
@@ -39,14 +38,14 @@ plain: true
 
 ཏུ་ ” ༧ི་ལཱནཱ་མ་མཱ ཡྻོ ་ ་ཁྲི་ལྡེར་ལྡད།
 
-ལྕལུགལོའབཱིནཱལམ ཨཱཎྞཾ མའོ*
+ལྕལུགལོའབཱིནཱལམ ཨཱཎྞཾ མའོ\*
 
 འབམ ༀམཾ ཨཱ ཝན ཡཧཱུྃབུམ ཨཱསྨོན ” མོན ཝཱ གཏིང , ཙྪÉ ཨམྨོ་ ༡༧ཉྙོ དོར མེཎྜ མདུང དུnf
 
-བིཌིཨཱམིབར
+བིཌིཨཱམིབར  
 གཉེ༣ ལྕཌ ཌྷ ༧༢
 
-མཁན གཏུཾརཱ
+མཁན གཏུཾརཱ  
 ལྕཊྛསྙོག་ ར
 
 ཡཱམཱི་ནཱམབྱའི་པར་
@@ -71,8 +70,7 @@ plain: true
 
 ཨཱལཾ སྨོ༢
 
-གདཞུ ：༣ ལྕཊ༔ ཧཱུྃ༢ ཆར་
-ཝིའི་བྱིནམ་ལསཱུ་བནཾ
+གདཞུ ：༣ ལྕཊ༔ ཧཱུྃ༢ ཆར་ཝིའི་བྱིནམ་ལསཱུ་བནཾ
 
 ཝིཌི་གླང་གཱིནམ
 

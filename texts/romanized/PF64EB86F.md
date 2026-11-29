@@ -9,47 +9,69 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PF64EB86F"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PF64EB86F"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/śākyamuni/Buddhabhaṭṭārakastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-buddhabhaṭṭārakastotramom namo buddhāyasaṃbuddhaṃ puṇḍarīkākṣaṃ sarvajñaṃ karuṇātmakam |samantabhadraṃ
-śāstāraṃ śākyasiṃhaṃ namāmyaham
+buddhabhaṭṭārakastotram  
+om namo buddhāya  
+saṃbuddhaṃ puṇḍarīkākṣaṃ sarvajñaṃ karuṇātmakam |  
+samantabhadraṃ śāstāraṃ śākyasiṃhaṃ namāmyaham || 1 ||
 
-śrīghanaṃ śrīmatiṃ śreṣṭhaṃ śītarāśiṃ śivaṃkaram |śrīmantaṃ śrīkaraṃ śāntaṃ śāntamūrtiṃ namāmyaham
+śrīghanaṃ śrīmatiṃ śreṣṭhaṃ śītarāśiṃ śivaṃkaram |  
+śrīmantaṃ śrīkaraṃ śāntaṃ śāntamūrtiṃ namāmyaham || 2 ||
 
-nairātmyavādinaminduṃ niravadyaṃ nirāśrayam |śrutijñaṃ nirmalātmānaṃ nisthūlakaṃ namāmyaham
+nairātmyavādinaminduṃ niravadyaṃ nirāśrayam |  
+śrutijñaṃ nirmalātmānaṃ nisthūlakaṃ namāmyaham || 3 ||
 
-nirodhakaṃ nityajñānaṃ nirvikalpaṃ tathāgatam |niyataṃ nidhinākeśaṃ niṣprapañcaṃ namāmyaham
+nirodhakaṃ nityajñānaṃ nirvikalpaṃ tathāgatam |  
+niyataṃ nidhinākeśaṃ niṣprapañcaṃ namāmyaham || 4 ||
 
-viśveśvaraṃ vimuktijñaṃ viśvarupaṃ vināyakam |viśvabrahma susampannaṃ vītarāgaṃ namāmyaham
+viśveśvaraṃ vimuktijñaṃ viśvarupaṃ vināyakam |  
+viśvabrahma susampannaṃ vītarāgaṃ namāmyaham || 5 ||
 
-vidyācaraṇasaṃpannaṃ viśveśaṃ vimalaprabham |vinimajñaṃ saviṣṭambhaṃ vītamohaṃ namāmyaham
+vidyācaraṇasaṃpannaṃ viśveśaṃ vimalaprabham |  
+vinimajñaṃ saviṣṭambhaṃ vītamohaṃ namāmyaham || 6 ||
 
-durdāntadamakaṃ śāntaṃ śuddhaṃ śauddhodaniṃ munim |sugataṃ sugatiṃ saumyaṃ śubhrakīrtiṃ namāmyaham
+durdāntadamakaṃ śāntaṃ śuddhaṃ śauddhodaniṃ munim |  
+sugataṃ sugatiṃ saumyaṃ śubhrakīrtiṃ namāmyaham || 7 ||
 
-yogeśvaraṃ daśabalaṃ lokajñaṃ lokapūjitam |lokācāryaṃ lokamūrtiṃ lokanāthaṃ namāmyaham
+yogeśvaraṃ daśabalaṃ lokajñaṃ lokapūjitam |  
+lokācāryaṃ lokamūrtiṃ lokanāthaṃ namāmyaham || 8 ||
 
-kanakamūrtiṃ karmābdhimakalaṅkaṃ kalādharam |kāntamūrtiṃ dayāpātraṃ kanakābhaṃ namāmyaham
+kanakamūrtiṃ karmābdhimakalaṅkaṃ kalādharam |  
+kāntamūrtiṃ dayāpātraṃ kanakābhaṃ namāmyaham || 9 ||
 
-mahāmatiṃ mahāvīryaṃ mahāvijñaṃ mahābalam |mahāmahaṃ mahādhairyaṃ mahābāhuṃ namāmyaham
+mahāmatiṃ mahāvīryaṃ mahāvijñaṃ mahābalam |  
+mahāmahaṃ mahādhairyaṃ mahābāhuṃ namāmyaham || 10 ||
 
-ādyaṃ pavitraṃ tadbrahmamaparājitamadbhutam |āryaṃ parahitaṃ nāthamamitābhaṃ namāmyaham
+ādyaṃ pavitraṃ tadbrahmamaparājitamadbhutam |  
+āryaṃ parahitaṃ nāthamamitābhaṃ namāmyaham || 11 ||
 
-devadevaṃ mahādevaṃ divyaṃ vanditamavyayam |pramāṇabhūtaṃ deveśaṃ divyarūpaṃ namāmyaham
+devadevaṃ mahādevaṃ divyaṃ vanditamavyayam |  
+pramāṇabhūtaṃ deveśaṃ divyarūpaṃ namāmyaham || 12 ||
 
-paramārthaṃ parajyotiṃ paramaṃ parameśvaram |bhāvābhāvakaraṃ śreṣṭhaṃ bhagavantaṃ namāmyaham
+paramārthaṃ parajyotiṃ paramaṃ parameśvaram |  
+bhāvābhāvakaraṃ śreṣṭhaṃ bhagavantaṃ namāmyaham || 13 ||
 
-caturmārādivijitaṃ tattvajñaṃ śaṃkaraṃ śivam |tattvasāraṃ sadācāraṃ sārthavāhaṃ namāmyaham
+caturmārādivijitaṃ tattvajñaṃ śaṃkaraṃ śivam |  
+tattvasāraṃ sadācāraṃ sārthavāhaṃ namāmyaham || 14 ||
 
-jitendriyaṃ jitakleśaṃ jinendraṃ puruṣottamam |uttamaṃ satpadaṃ brahma puṇyakṣetraṃ namāmyaham
+jitendriyaṃ jitakleśaṃ jinendraṃ puruṣottamam |  
+uttamaṃ satpadaṃ brahma puṇyakṣetraṃ namāmyaham || 15 ||
 
-etaiḥ stutvā muniśreṣṭhaṃ narā vigatakalmaṣāḥ |prāpnuvanti padaṃ mokṣaṃ divyaṃ tvatha sanātanam
+etaiḥ stutvā muniśreṣṭhaṃ narā vigatakalmaṣāḥ |  
+prāpnuvanti padaṃ mokṣaṃ divyaṃ tvatha sanātanam || 16 ||
 
-yastvidaṃ paṭhate nityaṃ prātarūtthāya paṇḍitaḥ |nāmnāmaṣṭottaraśataṃ pavitraṃ pāpanāśanam
+yastvidaṃ paṭhate nityaṃ prātarūtthāya paṇḍitaḥ |  
+nāmnāmaṣṭottaraśataṃ pavitraṃ pāpanāśanam || 17 ||
 
-labhate cepsitān bhogān saumanasyena varṇitān |vyādhayo'pi na bādhyante pātakaṃ ca vinaśyati
+labhate cepsitān bhogān saumanasyena varṇitān |  
+vyādhayo'pi na bādhyante pātakaṃ ca vinaśyati || 18 ||
 
-āyurārogyamaiśvaryasarvamokṣasamanvitaḥ |medhāvī ca tathā vāgmī jāyate janmajanmani
+āyurārogyamaiśvaryasarvamokṣasamanvitaḥ |  
+medhāvī ca tathā vāgmī jāyate janmajanmani || 19 ||
 
 buddhabhaṭṭārakasya brahmāviracitaṃ stotraṃ samāptam |

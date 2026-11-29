@@ -10,10 +10,9 @@ access: AccessOpen
 sanskrit_lines: 28
 total_lines: 23796
 source_repository: "https://github.com/Openpecha-Data/ICDAC3F54"
+source_url: "https://github.com/Openpecha-Data/ICDAC3F54"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # ཁང་དཀར་ཚུལ་ཁྲིམས་སྐལ་བཟང་གི་གསུང་རྩོམ་ཕྱོགས་བསྒྲིགས།
 
 ༣. ཀཱཎ་ཝའི་རྒྱལ་རབས། ...........................
@@ -54,7 +53,7 @@ hydyavinaya(+ ། #))ནི་པཎྜི་ཏ་པུཎ་ཡ་ཏ་ར�
 
 ཋི་པུ་ཏ་ཤི་ར་ཎཱ་ཏ་མཱུ་ལ་(vstsithiputa siri Catamula) ཡི་མཚན་ཡང་
 
-རཱ་ཛ་ཡ་པཱ་ལ་(Rdjyapola)དང་། ཝི་གྲ་ཧ་པཱ་ལ་(V1grahapala)དང༌།
+རཱ་ཛ་ཡ་པཱ་ལ་(Rdjyapola)དང་། ཝི་གྲ་ཧ་པཱ་ལ་(V1grahapala)དང༌།  
 མ་ཧི་པཱ་ལ་(Mahipala)དང་། རཱ་མ་པཱ་ལ་(Romapala)སོགས་ཀྱིས་་་་
 
 ཏཱ་ར་བི་ཧཱ་ར་སྒྲོལ་མའི་་

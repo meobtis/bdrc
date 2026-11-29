@@ -7,17 +7,16 @@ buddhist: true
 sanskrit_lines: 20
 total_lines: 1984
 source_repository: "https://github.com/Openpecha-Data/D94A7CE6F"
+source_url: "https://github.com/Openpecha-Data/D94A7CE6F"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # དེ་བཞིན་གཤེགས་པ་བདུན་གྱི་སྔོན་གྱི་སྨོན་ལམ་གྱི་ཁྱད་པར་རྒྱས་པའི་མདོ་སྡེའི་མན་ངག།
 
 ཥཱ་པ་རཱ་ཛི་ཏེ། སརྦ་ཏྲ་ཨ་པྲ་ཏི་ཧ་ཏ། ཙ་ཏུཥྚི་བུདྡྷ། ཀོ་ཊི་བྷ་ཥི་ཏེ། ན་
 
 ཏི་མ་ཏི་སཔྟ་ཏ་ཐཱ་ག་ཏ་:ས་མཱ་དྷྱདྷིཥྛི་ཏེ། ཨ་ཏེ་མ་ཏེ། པཱ་ལེ་པཱ་པཾ་ཤོ་དྷ་ནི།
 
-ཤ་མནྟུ་མེ། སརྦ་ཨི་ཏྱུ་པ་དྲ་བ་བྱཱ་དྷཱ་ཡ། པཱ་ར་ཎི་པཱུ་ར་ཎི། པཱུ་ར་ཡ་མེ།
+ཤ་མནྟུ་མེ། སརྦ་ཨི་ཏྱུ་པ་དྲ་བ་བྱཱ་དྷཱ་ཡ། པཱ་ར་ཎི་པཱུ་ར་ཎི། པཱུ་ར་ཡ་མེ།  
 སརྦ་ཨཱ་ཤ་བཻ་ཌཱུརྱ་པྲ་ཏི་བྷ་སེ། སརྦ་པཱ་པཀྵ་ཡཾ་ཀ་རི་སྭཱ་ཧཱ། བདག་ཅག་ལ་
 
 པཱ་ལེ་པཱ་པཾ་ཤོ་དྷ་ནི། སརྦ་པཱ་:པཾ་ན་ནཱ་ཤ་ཡ། མ་མ་བུདྡྷེ། བུདྡྷོཏྟ་མེ།

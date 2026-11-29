@@ -10,15 +10,14 @@ access: AccessOpen
 sanskrit_lines: 30
 total_lines: 21131
 source_repository: "https://github.com/Openpecha-Data/IF4D4AA79"
+source_url: "https://github.com/Openpecha-Data/IF4D4AA79"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # སྡོམ་གསུམ་རྣམ་ངེས་ཀྱི་འགྲེལ་པ་དཔག་བསམ་སྙེ་མ།
 
 ། དོ་བོ་སྟོང་ཊྛཱ་
 
-ཨ4ནས་=, ་--/=rr"" pr， ，#4. ་， r , y='p ན * ཙ མ = e +****#' ༩ +F%+ vཏཱ་ཀཾ N* » -?rr', .:****, ཨེ་པ་ཐ མས་
+ཨ4ནས་=, ་--/=rr"" pr， ，#4. ་， r , y='p ན \* ཙ མ = e +\*\*\*\*#' ༩ +F%+ vཏཱ་ཀཾ N\* » -?rr', .:\*\*\*\*, ཨེ་པ་ཐ མས་
 
 ནཱམསྶཙཱ་ཛཱ་ཡ།
 
@@ -30,11 +29,11 @@ plain: true
 
 ཝཾ་༥དམནོསཾ། །
 
-ཏྟཾ༔_ །དུvནརཾརྣཆེད་བ
+ཏྟཾ༔\_ །དུvནརཾརྣཆེད་བ
 
 ཧཱུྃ གྱིས་བསྐྱད་པན།
 
-མ༑ ༔ ཨ ་ཏ i༌ཊྛཱ:-ཝ ༤ ༥༩+ '༩ ཀཀ ཀྐ rས*, = -,-ཀཀ ནr rལ
+མ༑ ༔ ཨ ་ཏ i༌ཊྛཱ:-ཝ ༤ ༥༩+ '༩ ཀཀ ཀྐ rས\*, = -,-ཀཀ ནr rལ
 
 ཊྛཱསྤྱད་སྡ་དྲོ་སྐྱིད་པ་དང་།
 
@@ -46,13 +45,13 @@ plain: true
 
 ཞིབཞཡཾཏཱཧོ༑ །་
 
-igཊྛིཏཾ དྷ་. ་ཏཥཊྛཙམ*་...་ -བ་
+igཊྛིཏཾ དྷ་. ་ཏཥཊྛཙམ\*་...་ -བ་
 
 ཉས་པཎཱཀྱ་རུང
 
 ས་སྤྱོདིཔཱ་ཎོ་ངོ་
 
-* =f; , 'pཏྟཾ *, f,ཀ་:རྨ་ཆ . ...， ， ཨཱཏ;
+\* =f; , 'pཏྟཾ \*, f,ཀ་:རྨ་ཆ . ...， ， ཨཱཏ;
 
 འཎཱ་བདྲཏདང་hàng
 

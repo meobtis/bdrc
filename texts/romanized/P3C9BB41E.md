@@ -9,46 +9,74 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/P3C9BB41E"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P3C9BB41E"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Saptavidhānuttarastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-saptavidhānuttarastotramnamaḥ śrīlokanāthāyaamitaruciśiraḥsthaṃ padmapatrāyatākṣaṃduritakṛtavināśaṃ
-mohamāyā'hitākṣam |karadhṛtakanakābjaṃ lokapālaikadakṣaṃpraṇamitaśirasā'haṃ naumi
-taṃ lokanātham
+saptavidhānuttarastotram
 
-aruṇavaruṇaśobhābodhivijñānahetuṃmaṇimayamukuṭaṃ saṃsārakāmbhodhisetum |kṛtamanasijanāśaṃ bodhisattvādiketuṃpraṇamitaśirasā'haṃ
-naumi taṃ lokanātham
+namaḥ śrīlokanāthāya
 
-sarasijakṛtavāsaṃ dūrakandarpapāśaṃsuranaradanujāśaṃ pūrṇacandraprakāśam |sukṛtajanavilāsaṃ
-koṭisūryāvabhāsaṃpraṇamitaśirasā'haṃ naumi taṃ lokanātham
+amitaruciśiraḥsthaṃ padmapatrāyatākṣaṃ  
+duritakṛtavināśaṃ mohamāyā'hitākṣam |  
+karadhṛtakanakābjaṃ lokapālaikadakṣaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 1 ||
 
-urasi vihitanāgaṃ mocitāśeṣarāgaṃbhavajaladhivibhāgaṃ mokṣasaukhyaikamārgam |pratapitakanakāṅgaṃ
-bodhibodhaikarāgaṃpraṇamitaśirasā'haṃ naumi taṃ lokanātham
+aruṇavaruṇaśobhābodhivijñānahetuṃ  
+maṇimayamukuṭaṃ saṃsārakāmbhodhisetum |  
+kṛtamanasijanāśaṃ bodhisattvādiketuṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 2 ||
 
-jinavarasutarājaṃ muktimālāvirājaṃsulalitaphaṇirājaṃ kīrṇitācābhirājam |pramuditavalirājaṃ pālitāmartyarājaṃpraṇamitaśirasā'haṃ
-naumi taṃ lokanātham
+sarasijakṛtavāsaṃ dūrakandarpapāśaṃ  
+suranaradanujāśaṃ pūrṇacandraprakāśam |  
+sukṛtajanavilāsaṃ koṭisūryāvabhāsaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 3 ||
 
-dhṛtamadhukararūpaṃ kṣuptipāsāntakūpaṃsucaritahayarūpaṃ siṃhalādantabhūpam |agurusurabhidhūpaṃ
-dhāritāśeṣarūpaṃpraṇamitaśirasā'haṃ naumi taṃ lokanātham
+urasi vihitanāgaṃ mocitāśeṣarāgaṃ  
+bhavajaladhivibhāgaṃ mokṣasaukhyaikamārgam |  
+pratapitakanakāṅgaṃ bodhibodhaikarāgaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 4 ||
 
-trividhavidhṛtapāpaṃ me harantaṃ tritāpaṃpratidinamitijāpaṃ devacakre vilāpam |nirayabhayakalāpaṃ
-bhedakājñānacāpaṃpraṇamitaśirasā'haṃ naumi taṃ lokanātham
+jinavarasutarājaṃ muktimālāvirājaṃ  
+sulalitaphaṇirājaṃ kīrṇitācābhirājam |  
+pramuditavalirājaṃ pālitāmartyarājaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 5 ||
 
-vihitaśubhajanānāṃ muktitāpodyatānāṃvigalitakaluṣāṇāṃ bhaktipūjāratānām |varakuśalasamūhaṃ saṃprapede
-svabhaktyāpraṇamitaśirasā'haṃ naumi taṃ lokanātham
+dhṛtamadhukararūpaṃ kṣuptipāsāntakūpaṃ  
+sucaritahayarūpaṃ siṃhalādantabhūpam |  
+agurusurabhidhūpaṃ dhāritāśeṣarūpaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 6 ||
 
-daśabalakṛtasiddhiṃ saṃvadhe buddhabodhiṃjananamaraṇabhītaṃ mārapāśābhinītam |manasi malinavṛtte
-pūritājñānavittepraṇamitaśirasā'haṃ naumi taṃ lokanātham
+trividhavidhṛtapāpaṃ me harantaṃ tritāpaṃ  
+pratidinamitijāpaṃ devacakre vilāpam |  
+nirayabhayakalāpaṃ bhedakājñānacāpaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 7 ||
 
-pravarasugataratnaṃ dharmakāyaṃ saṃsaṃghaṃkṣaraṇamiha prayāmi kāritānaṅgabhaṅgam |pramuditamanasāptaṃ
-bodhilābhaikayatnaṃpraṇamitaśirasā'haṃ naumi taṃ lokanātham
+vihitaśubhajanānāṃ muktitāpodyatānāṃ  
+vigalitakaluṣāṇāṃ bhaktipūjāratānām |  
+varakuśalasamūhaṃ saṃprapede svabhaktyā  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 8 ||
 
-śrīlokanāthacaraṇāmbujabhaktipadma-pīyūṣanandaracitānativistarāḍhyam |yatsaptadhārcanayutaṃ
-sarasātihṛdyaṃsaukhyāvatīgamanamārgakaraṃ tu sadyaḥ
+daśabalakṛtasiddhiṃ saṃvadhe buddhabodhiṃ  
+jananamaraṇabhītaṃ mārapāśābhinītam |  
+manasi malinavṛtte pūritājñānavitte  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 9 ||
 
-stutvā lokaguruṃ munīśvaramimaṃ sarvārthasiddhipradaṃyatpuṇyaṃ samupārjitaṃ vrajatu tatpuṇyena
-saukhyāvatīm |śrīlokeśvarapādapaṅkajarasollāsaikaharṣoditaṃlokakleśaharaṃ sudurjayavaraṃ
-jitvā pramuktāmalam
+pravarasugataratnaṃ dharmakāyaṃ saṃsaṃghaṃ  
+kṣaraṇamiha prayāmi kāritānaṅgabhaṅgam |  
+pramuditamanasāptaṃ bodhilābhaikayatnaṃ  
+praṇamitaśirasā'haṃ naumi taṃ lokanātham || 10 ||
+
+śrīlokanāthacaraṇāmbujabhaktipadma-  
+pīyūṣanandaracitānativistarāḍhyam |  
+yatsaptadhārcanayutaṃ sarasātihṛdyaṃ  
+saukhyāvatīgamanamārgakaraṃ tu sadyaḥ || 11 ||
+
+stutvā lokaguruṃ munīśvaramimaṃ sarvārthasiddhipradaṃ  
+yatpuṇyaṃ samupārjitaṃ vrajatu tatpuṇyena saukhyāvatīm |  
+śrīlokeśvarapādapaṅkajarasollāsaikaharṣoditaṃ  
+lokakleśaharaṃ sudurjayavaraṃ jitvā pramuktāmalam || 12 ||
 
 śrīmadāryāvalokiteśvarasya saptavidhānuttararastotraṃ samāptam |

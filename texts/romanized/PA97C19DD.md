@@ -7,14 +7,14 @@ original_collection: GRETIL
 data_entry: "Takuya Ono"
 buddhist: false
 source_repository: "https://github.com/Openpecha-Data/PA97C19DD"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PA97C19DD"
 ---
 # Tarkasaṃgraha
 
-nidhāya hṛdi viśveśaṃ vidhāya guruvandanam /
+nidhāya hṛdi viśveśaṃ vidhāya guruvandanam /  
 bālānāṃ sukhabodhāya kriyate tarkasaṃgrahaḥ //
 
-nidhāya hṛdi viśveśaṃ vidhāya guru-vandanam /
+nidhāya hṛdi viśveśaṃ vidhāya guru-vandanam /  
 bālānāṃ sukha-bodhāya kriyate tarka-saṃgrahaḥ //
 
 dravyaguṇakarmasāmānyaviśeṣasamavāyābhāvāḥ sapta padārthāḥ //
@@ -337,8 +337,8 @@ sarveṣāṃ padārthānāṃ yathāyatham ukteṣv antarbhāvāt saptaiva pad�
 
 sarveṣāṃ pada-arthānāṃ yathā-yatham ukteṣv antarbhāvāt sapta eva pada-arthā iti siddham //
 
-kāṇādanyāyamatayor bālāvyutpattisiddhaye /
+kāṇādanyāyamatayor bālāvyutpattisiddhaye /  
 annaṃbhaṭṭena viduṣā racitas tarkasaṃgrahaḥ //
 
-kāṇāda-nyāya-matayor bālā-vyutpatti-siddhaye /
+kāṇāda-nyāya-matayor bālā-vyutpatti-siddhaye /  
 annaṃbhaṭṭena viduṣā racitas tarkasaṃgrahaḥ //

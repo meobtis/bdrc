@@ -9,40 +9,52 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/P2DE1D2CF"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P2DE1D2CF"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/aṣṭamahābodhisattva/Maṅgalāṣṭakam.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-maṅgalāṣṭakammañjuśrīrlokanātho jinavaramakuṭo jambhalo vajrasattvaḥmaitreyo vajrapāṇiḥ sukhakarakamalo
-rāhulo bhadrapālaḥ |buddho vairocanādyastribhuvananamitaḥ kṣīṇaniḥśeṣadoṣa-stuṣṭāḥ
-sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ
+maṅgalāṣṭakam
 
-hṛṣṭo hūkāravajraḥ paśupatidamako vajraghaṇṭā ca hṛṣṭāpīto hālāhalāsyo ripugaṇamathano ṭakkirājo
-mahātmā |akṣobhyo ratnaketuḥ pratidinamacalo gaṇḍahastiryamāri-stuṣṭāḥ sarvārthasiddhiṃ
-dadatu samarasā maṅgalaṃ bodhisattvāḥ
+mañjuśrīrlokanātho jinavaramakuṭo jambhalo vajrasattvaḥ  
+maitreyo vajrapāṇiḥ sukhakarakamalo rāhulo bhadrapālaḥ |  
+buddho vairocanādyastribhuvananamitaḥ kṣīṇaniḥśeṣadoṣa-  
+stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 1||
 
-saṃghastrailokyabandhurguṇagaṇanilayo bodhicittaḥ sucittaḥbodhiścānandasiddho vijitakalimalo
-heruko nīladaṇḍaḥ |buddhaḥ sāraṅgarājo vijitajinaguṇo sarvasattvānukampītuṣṭāḥ sarvārthasiddhiṃ
-dadatu samarasā maṅgalaṃ bodhisattvāḥ
+hṛṣṭo hūkāravajraḥ paśupatidamako vajraghaṇṭā ca hṛṣṭā  
+pīto hālāhalāsyo ripugaṇamathano ṭakkirājo mahātmā |  
+akṣobhyo ratnaketuḥ pratidinamacalo gaṇḍahastiryamāri-  
+stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 2 ||
 
-prajñā candrāvatārā tadanujabhṛkuṭī jñānasaṃbhārabhārāmārīcī māramārā sakalabhayaharā pītavarṇā
-trivaktrā |māyūrī māmakī ca kṣapitaripugaṇā pāṇḍarā rocanādyā-stuṣṭāḥ sarvārthasiddhiṃ
-dadatu samarasā maṅgalaṃ bodhisattvāḥ
+saṃghastrailokyabandhurguṇagaṇanilayo bodhicittaḥ sucittaḥ  
+bodhiścānandasiddho vijitakalimalo heruko nīladaṇḍaḥ |  
+buddhaḥ sāraṅgarājo vijitajinaguṇo sarvasattvānukampī  
+tuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 3 ||
 
-gāndhārī jāṅgulī ca bhujagahṛtaphaṇā khaḍgapāśāṅkuśogrāvārāhī vajrahastā asiparaśudharā dharmadhātvīśvarī
-ca |keyūrī jñānasārā dhvajanihitakarā ṣaṭkarā śābarī catuṣṭāḥ sarvārthasiddhiṃ
-dadatu samarasā maṅgalaṃ bodhisattvāḥ
+prajñā candrāvatārā tadanujabhṛkuṭī jñānasaṃbhārabhārā  
+mārīcī māramārā sakalabhayaharā pītavarṇā trivaktrā |  
+māyūrī māmakī ca kṣapitaripugaṇā pāṇḍarā rocanādyā-  
+stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 4 ||
 
-vaiṇyā mālyā sugītā prathitajinavare śābarī dhūpavajrāvaitālī gandhavajrā prahasitavadanā svargatirāryatārā
-|lakṣmīrbuddhasya bodhiḥ sakalabhayaharā śāradā dīpavajrātuṣṭāḥ sarvārthasiddhiṃ
-dadatu samarasā maṅgalaṃ bodhisattvāḥ
+gāndhārī jāṅgulī ca bhujagahṛtaphaṇā khaḍgapāśāṅkuśogrā  
+vārāhī vajrahastā asiparaśudharā dharmadhātvīśvarī ca |  
+keyūrī jñānasārā dhvajanihitakarā ṣaṭkarā śābarī ca  
+tuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 5 ||
 
-vaiśālyāṃ dharmacakre prathitanijabale parvate gṛdhrakūṭeśrāvastyāṃ lumbinīke kṣitinihitakarā
-koṃkaṇe bodhivṛkṣā |śrīvatsāśvatthapatraṃ suravaranamitaṃ śrīphalaṃ śaṅkhacakraṃtuṣṭāḥ sarvārthasiddhiṃ
-dadatu samarasā maṅgalaṃ bodhisattvāḥ
+vaiṇyā mālyā sugītā prathitajinavare śābarī dhūpavajrā  
+vaitālī gandhavajrā prahasitavadanā svargatirāryatārā |  
+lakṣmīrbuddhasya bodhiḥ sakalabhayaharā śāradā dīpavajrā  
+tuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 6 ||
 
-chatraṃ dūrvā ca padmaṃ dhvajamapi nihitaṃ lo(ro)canā matsyakūrmauvārāhaḥ pūrṇakumbho munivaravacanaṃ
-vajraghaṇṭāninādaḥ |buddhānāṃ prātihāryaṃ suravaranamitaṃ hāsyalāsye vilāsā-stuṣṭāḥ
-sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ
+vaiśālyāṃ dharmacakre prathitanijabale parvate gṛdhrakūṭe  
+śrāvastyāṃ lumbinīke kṣitinihitakarā koṃkaṇe bodhivṛkṣā |  
+śrīvatsāśvatthapatraṃ suravaranamitaṃ śrīphalaṃ śaṅkhacakraṃ  
+tuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 7 ||
+
+chatraṃ dūrvā ca padmaṃ dhvajamapi nihitaṃ lo(ro)canā matsyakūrmau  
+vārāhaḥ pūrṇakumbho munivaravacanaṃ vajraghaṇṭāninādaḥ |  
+buddhānāṃ prātihāryaṃ suravaranamitaṃ hāsyalāsye vilāsā-  
+stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 8 ||
 
 maṅgalāṣṭakaṃ samāptam |

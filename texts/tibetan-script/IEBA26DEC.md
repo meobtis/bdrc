@@ -10,19 +10,18 @@ access: AccessOpen
 sanskrit_lines: 28
 total_lines: 10135
 source_repository: "https://github.com/Openpecha-Data/IEBA26DEC"
+source_url: "https://github.com/Openpecha-Data/IEBA26DEC"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
-plain: true
 ---
-
 # གསུང་འབུམ། བློ་བཟང་བསྟན་པའི་རྒྱལ་མཚན།
 
 བཞེསྒོམཛོ་སྣསgejནཾག་གཎྜི་རུ = = ga
 
 ས་སཱཙན: ཝཱ ; =' ''' ་་
 
-ལ་ཀཾ་. : *སྨིཾ་
+ལ་ཀཾ་. : \*སྨིཾ་
 
-，， ་E ，- p : : , " . " :Tr F a ,, 1 : སཾ + +.:- , # #-, བསམ ས * ༑ ༑དཎ ཏ - ཆ - མ ༨ བཀས * r', • • – *#* སཟ=
+，， ་E ，- p : : , " . " :Tr F a ,, 1 : སཾ + +.:- , # #-, བསམ ས \* ༑ ༑དཎ ཏ - ཆ - མ ༨ བཀས \* r', • • – \*#\* སཟ=
 
 བ 1 xi༤ པ གgr= 1:: ས| བr ཟླཎཥ 1 ,- : A •
 
@@ -50,10 +49,10 @@ plain: true
 
 : [ དཙོདཙན༽སོཊྛཀར་དརགི
 
-ཨཱརཱིཀྐལ༌
+ཨཱརཱིཀྐལ༌  
 ཁཊིཀ་ཤུན་ཙྪཱཀླུང་
 
-~ ས་ཆ སཱཝཔོསཾམག་
+\~ ས་ཆ སཱཝཔོསཾམག་
 
 ནམོ་གུ་རུ་བཛྲ་པཱ་ཎི་ཡ།
 

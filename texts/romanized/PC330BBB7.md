@@ -9,135 +9,203 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PC330BBB7"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PC330BBB7"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/bodhisattvacaryā/Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-daśabhūmīśvaro nāma mahāyānasūtraratnarājastotramśamadamaniratānāṃ śāntadāntāśayānāṃkhagapathasadṛśānāmantarīkṣasamānām|khilamalavidhutanāṃ
-mārgajñānasthitānāṃśṛṇuta varaviśeṣaṃ bodhisattvāṃśca
-śreṣṭhān
+daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram
 
-kuśalasatasahasraṃ saṃcitaṃ kalpakoṭayāsubuddhaśatasahasraṃ pūjayitvā gṛhītam|pratyekajinavarānvai
-pūjayitvā tvanantānsakalajagahitāya jāyate bodhicittam
+śamadamaniratānāṃ śāntadāntāśayānāṃ  
+khagapathasadṛśānāmantarīkṣasamānām|  
+khilamalavidhutanāṃ mārgajñānasthitānāṃ  
+śṛṇuta varaviśeṣaṃ bodhisattvāṃśca śreṣṭhān|| 1||
 
-uta tapatapitānāṃ kṣāntipāraṃgatānāṃhṛtaśritacaritānāṃ puṇyajñānodgatānām|vipulagatimatīnāṃ
-puṇyajñānāśayānāṃdaśabalasamatulyaṃ jāyate bodhicittam
+kuśalasatasahasraṃ saṃcitaṃ kalpakoṭayā  
+subuddhaśatasahasraṃ pūjayitvā gṛhītam|  
+pratyekajinavarānvai pūjayitvā tvanantān  
+sakalajagahitāya jāyate bodhicittam|| 2||
 
-pramuditasumatīnāṃ dānadharme ratānāṃsakalajagahitārthaṃ nityamevodyatānām|jinaguṇaniratānāṃ
-sattvarakṣāvratānāṃtribhuvanahitakartṛ jāyate bodhicittam
+uta tapatapitānāṃ kṣāntipāraṃgatānāṃ  
+hṛtaśritacaritānāṃ puṇyajñānodgatānām|  
+vipulagatimatīnāṃ puṇyajñānāśayānāṃ  
+daśabalasamatulyaṃ jāyate bodhicittam|| 3||
 
-akuśalaviratānāṃ śuddhamārge sthitānāṃvrataniyamaratānāṃ śāntasaumyendriyāṇām|jinaśaraṇagatānāṃ
-bodhicaryāśayānāṃtribhuvanahitasādhyaṃ jāyate bodhicittam
+pramuditasumatīnāṃ dānadharme ratānāṃ  
+sakalajagahitārthaṃ nityamevodyatānām|  
+jinaguṇaniratānāṃ sattvarakṣāvratānāṃ  
+tribhuvanahitakartṛ jāyate bodhicittam|| 4||
 
-anugatakuśalānāṃ kṣāntisvārasyabhājāṃviditaguṇarasānāṃ tyaktamānotsavānām|nihitaśubhamatīnāṃ
-dānasaumyāśayānāṃsakalahitavidhānaṃ jāyate bodhicittam
+akuśalaviratānāṃ śuddhamārge sthitānāṃ  
+vrataniyamaratānāṃ śāntasaumyendriyāṇām|  
+jinaśaraṇagatānāṃ bodhicaryāśayānāṃ  
+tribhuvanahitasādhyaṃ jāyate bodhicittam|| 5||
 
-pracalati śubhakārye dhīravīryāḥ sahāyānikhilajanahitārthaṃ prodyate mānasiṃhaḥ|avirataguṇasādhyā
-nirjitakleśasaṃdhājhaṭiti manasi teṣāṃ jāyate bodhicittam
+anugatakuśalānāṃ kṣāntisvārasyabhājāṃ  
+viditaguṇarasānāṃ tyaktamānotsavānām|  
+nihitaśubhamatīnāṃ dānasaumyāśayānāṃ  
+sakalahitavidhānaṃ jāyate bodhicittam|| 6||
 
-susamavahitacittā dhvastamohāndhakārāvigalitamadamānā tyaktasaṃkliṣṭamārgāḥ|samasukhaniratā
-ye tyaktasaṃsārasaṃgājhaṭiti manasi teṣāṃ jāyate bodhicittam
+pracalati śubhakārye dhīravīryāḥ sahāyā  
+nikhilajanahitārthaṃ prodyate mānasiṃhaḥ|  
+avirataguṇasādhyā nirjitakleśasaṃdhā  
+jhaṭiti manasi teṣāṃ jāyate bodhicittam|| 7||
 
-vimalakhasamacittā jñānavijñānavijñānihatanamucimārā vāntakleśābhimānāḥ|jinapadaśaraṇasthā labdhatattvārthakāyesapadi
-manasi teṣāṃ jāyate bodhicittam
+susamavahitacittā dhvastamohāndhakārā  
+vigalitamadamānā tyaktasaṃkliṣṭamārgāḥ|  
+samasukhaniratā ye tyaktasaṃsārasaṃgā  
+jhaṭiti manasi teṣāṃ jāyate bodhicittam|| 8||
 
-tribhuvanaśivasādhyopāyavijñānadhīrāḥkaribalaparihāropāyavidṛddhimantaḥ|sugataguṇasamīhā ye
-ca puṇyānurāgāsapadi manasi teṣāṃ jāyate bodhicittam
+vimalakhasamacittā jñānavijñānavijñā  
+nihatanamucimārā vāntakleśābhimānāḥ|  
+jinapadaśaraṇasthā labdhatattvārthakāye  
+sapadi manasi teṣāṃ jāyate bodhicittam|| 9||
 
-tribhuvanahitakāmā bodhisaṃbhārapūrtyaipraṇihitamanasā ye duṣkare'pi caranti|avirataśubhakarma
-prodyatāṃ bodhisattvāḥsapadi manasi teṣāṃ jāyate bodhicittam
+tribhuvanaśivasādhyopāyavijñānadhīrāḥ  
+karibalaparihāropāyavidṛddhimantaḥ|  
+sugataguṇasamīhā ye ca puṇyānurāgā  
+sapadi manasi teṣāṃ jāyate bodhicittam|| 10||
 
-daśabalaguṇakāmā bodhicaryānuraktāvijitakaribalaughāstyaktamānānuṣaṅgāḥ|anugataśubhamārgā labdhadharmārthakāmājhaṭiti
-manasi teṣāṃ jāyate bodhicittam
+tribhuvanahitakāmā bodhisaṃbhārapūrtyai  
+praṇihitamanasā ye duṣkare'pi caranti|  
+avirataśubhakarma prodyatāṃ bodhisattvāḥ  
+sapadi manasi teṣāṃ jāyate bodhicittam|| 11||
 
-iti gaṇitaguṇāṃśā bodhicaryāścarantujinapadapraṇidhānā satsamṛddhiṃ labhantu|tribhuvanapariśuddhā
-bodhicittaṃ labhantutriśaraṇapariśuddhā bodhisattvā bhavantu
+daśabalaguṇakāmā bodhicaryānuraktā  
+vijitakaribalaughāstyaktamānānuṣaṅgāḥ|  
+anugataśubhamārgā labdhadharmārthakāmā  
+jhaṭiti manasi teṣāṃ jāyate bodhicittam|| 12||
 
-daśapāramitāḥ pūrya daśabhūmīśvaro bhavet|bhūyo'pi kathyate hyetacchṛṇutaivaṃ samāsataḥ
+iti gaṇitaguṇāṃśā bodhicaryāścarantu  
+jinapadapraṇidhānā satsamṛddhiṃ labhantu|  
+tribhuvanapariśuddhā bodhicittaṃ labhantu  
+triśaraṇapariśuddhā bodhisattvā bhavantu|| 13||
 
-bodhicittaṃ yadāsādya saṃpradānaṃ karoti yaḥ|tadā pramuditāṃ prāpto jambūdvīpeśvaro bhavet
+daśapāramitāḥ pūrya daśabhūmīśvaro bhavet|  
+bhūyo'pi kathyate hyetacchṛṇutaivaṃ samāsataḥ|| 14||
 
-tatrasthaḥ pālayet sattvān yathecchapratipādanaiḥ|svayaṃ dāne pratiṣṭhitvā parāṃścāpi niyojayet
+bodhicittaṃ yadāsādya saṃpradānaṃ karoti yaḥ|  
+tadā pramuditāṃ prāpto jambūdvīpeśvaro bhavet|| 15||
 
-sarvān bodhau pratiṣṭhāpya saṃpūrṇadānapāragaḥ|etatkarmānubhāvena saṃvaraṃ samupācaret
+tatrasthaḥ pālayet sattvān yathecchapratipādanaiḥ|  
+svayaṃ dāne pratiṣṭhitvā parāṃścāpi niyojayet|| 16||
 
-sampacchīlaṃ samādhāya saṃvaraṃ kuśalī bhavet|tataḥ sa vimalāṃ prāptaścāturdvīpeśvaro bhavet
+sarvān bodhau pratiṣṭhāpya saṃpūrṇadānapāragaḥ|  
+etatkarmānubhāvena saṃvaraṃ samupācaret|| 17||
 
-tatrasthaḥ pālayet sattvānakuśalaṃ nivārayet|svayaṃ śīle pratiṣṭhitvā parāṃścāpi niyojayet
+sampacchīlaṃ samādhāya saṃvaraṃ kuśalī bhavet|  
+tataḥ sa vimalāṃ prāptaścāturdvīpeśvaro bhavet|| 18||
 
-sarvān bodhau pratiṣṭhāpya sampūrṇakuśalī bhavet|etaddharmavipākena kṣāntivratamupāśrayet
+tatrasthaḥ pālayet sattvānakuśalaṃ nivārayet|  
+svayaṃ śīle pratiṣṭhitvā parāṃścāpi niyojayet|| 19||
 
-samyak kṣāntivrataṃ dhṛtvā kṣāntibhṛt kuśalī bhavet|tataḥ prābhākarīṃ prāptastrayastriṃśādhipo
-bhavet
+sarvān bodhau pratiṣṭhāpya sampūrṇakuśalī bhavet|  
+etaddharmavipākena kṣāntivratamupāśrayet|| 20||
 
-tatrasthaḥ pālayet satvān kleśamārganivāraṇaiḥ|svayaṃ kṣāntivrate sthitvā parāṃścāpi niyojayet
+samyak kṣāntivrataṃ dhṛtvā kṣāntibhṛt kuśalī bhavet|  
+tataḥ prābhākarīṃ prāptastrayastriṃśādhipo bhavet|| 21||
 
-sattvān bodhau pratiṣṭhāpya śāntipāraṃgato bhavet|etatpuṇyavipākena vīryabalamupāśrayet
+tatrasthaḥ pālayet satvān kleśamārganivāraṇaiḥ|  
+svayaṃ kṣāntivrate sthitvā parāṃścāpi niyojayet|| 22||
 
-samyag vīryaṃ samādhāya vīryabhṛtkuśalī bhavet|tataścārciṣmatīṃ prāpya sudhāmādhipatirbhavet
+sattvān bodhau pratiṣṭhāpya śāntipāraṃgato bhavet|  
+etatpuṇyavipākena vīryabalamupāśrayet|| 23||
 
-tatrasthaḥ pālayan sarvān kudṛṣṭīḥ saṃnivārayet|samyagdṛṣṭau pratiṣṭhāya bodhayitvā prayatnataḥ
+samyag vīryaṃ samādhāya vīryabhṛtkuśalī bhavet|  
+tataścārciṣmatīṃ prāpya sudhāmādhipatirbhavet|| 24||
 
-svayaṃ dhyānavrate sthitvā parāṃścāpi niyojayet|sarvān bodhau pratiṣṭhāpya dhyānapāraṃgato bhavet
+tatrasthaḥ pālayan sarvān kudṛṣṭīḥ saṃnivārayet|  
+samyagdṛṣṭau pratiṣṭhāya bodhayitvā prayatnataḥ|| 25||
 
-etatpuṇyavipākena dhyānapāraṃ samārabhet|sarvakleśān vinirjitya samādhisusthito bhavet
+svayaṃ dhyānavrate sthitvā parāṃścāpi niyojayet|  
+sarvān bodhau pratiṣṭhāpya dhyānapāraṃgato bhavet|| 26||
 
-samyagdhyānaṃ samādhāya samādhikuśalī bhavet|tataḥ sudurjayāṃ prāptaḥ sa tuṣitādhipo bhavet
+etatpuṇyavipākena dhyānapāraṃ samārabhet|  
+sarvakleśān vinirjitya samādhisusthito bhavet|| 27||
 
-tatrasthaḥ pālayetsattvāṃstīrthyamārganivāraṇaiḥ|sattvadharmaṃ pratiṣṭhāpya bodhayitvā prayatnataḥ
+samyagdhyānaṃ samādhāya samādhikuśalī bhavet|  
+tataḥ sudurjayāṃ prāptaḥ sa tuṣitādhipo bhavet|| 28||
 
-svayaṃ dhyānavrate sthitvā parāṃścāpi niyojayet|sarvān bodhau pratiṣṭhāpya dhyānapāraṃgato bhavet
+tatrasthaḥ pālayetsattvāṃstīrthyamārganivāraṇaiḥ|  
+sattvadharmaṃ pratiṣṭhāpya bodhayitvā prayatnataḥ|| 29||
 
-etatpuṇyavipākena prajñāvratamupāśrayet|sarvānmārān vinirjitya prajñābhijñāsamṛddhimān
+svayaṃ dhyānavrate sthitvā parāṃścāpi niyojayet|  
+sarvān bodhau pratiṣṭhāpya dhyānapāraṃgato bhavet|| 30||
 
-samyak prajñāṃ samādhāya svābhijñākuśalī bhavet|tataścābhimukhīṃ prāptaḥ sunirmitādhipo bhavet
+etatpuṇyavipākena prajñāvratamupāśrayet|  
+sarvānmārān vinirjitya prajñābhijñāsamṛddhimān|| 31||
 
-tatrasthaḥ pālayet sattvānabhimānanivāraṇaiḥ|śūnyatāṃ supratiṣṭhāpya bodhayitvā prayatnataḥ
+samyak prajñāṃ samādhāya svābhijñākuśalī bhavet|  
+tataścābhimukhīṃ prāptaḥ sunirmitādhipo bhavet|| 32||
 
-svayaṃ prajñāvrate sthitvā parāṃścāpi niyojayet|sarvān bodhau pratiṣṭhāpya prajñāpāraṃgato bhavet
+tatrasthaḥ pālayet sattvānabhimānanivāraṇaiḥ|  
+śūnyatāṃ supratiṣṭhāpya bodhayitvā prayatnataḥ|| 33||
 
-etatpuṇyavipākaiśca samupāyavrataṃ caret|sarvaduṣṭān vinirjitya saddharmakuśalī sudhīḥ
+svayaṃ prajñāvrate sthitvā parāṃścāpi niyojayet|  
+sarvān bodhau pratiṣṭhāpya prajñāpāraṃgato bhavet|| 34||
 
-samupāyavidhānena sattvān bodhau niyojayet|tato dūraṅgamāṃ prāpto vaśavartīśvaro bhavet
+etatpuṇyavipākaiśca samupāyavrataṃ caret|  
+sarvaduṣṭān vinirjitya saddharmakuśalī sudhīḥ|| 35||
 
-tatrasthaḥ pālayetsattvānabhisamayabodhanaiḥ|bodhisattvaniyāmeṣu pratiṣṭhāya prabodhayet
+samupāyavidhānena sattvān bodhau niyojayet|  
+tato dūraṅgamāṃ prāpto vaśavartīśvaro bhavet|| 36||
 
-tatropāye svayaṃ sthitvā parāṃścāpi niyojayet|sarvān bodhau pratiṣṭhāpya upāyapārago bhavet
+tatrasthaḥ pālayetsattvānabhisamayabodhanaiḥ|  
+bodhisattvaniyāmeṣu pratiṣṭhāya prabodhayet|| 37||
 
-etatpuṇyānubhāvaśca supraṇidhīnupāśrayet|mithyādṛṣṭiṃ vinirjitya samyagdṛṣṭiḥ kṛto budhaiḥ
+tatropāye svayaṃ sthitvā parāṃścāpi niyojayet|  
+sarvān bodhau pratiṣṭhāpya upāyapārago bhavet|| 38||
 
-supratiṣṭhitacittena samyagbodhau pratiṣṭhitaḥ|tataścāpyacalāṃ prāpto buddhayā sāhasrikādhipaḥ
+etatpuṇyānubhāvaśca supraṇidhīnupāśrayet|  
+mithyādṛṣṭiṃ vinirjitya samyagdṛṣṭiḥ kṛto budhaiḥ|| 39||
 
-tatrasthaḥ pālayetsattvān tripānaṃ saṃpibet śanaiḥ|lokadhātau parijñāne pratiṣṭhāpya prabodhayet
+supratiṣṭhitacittena samyagbodhau pratiṣṭhitaḥ|  
+tataścāpyacalāṃ prāpto buddhayā sāhasrikādhipaḥ|| 40||
 
-supraṇidhau svayaṃ sthitvā parāṃścāpi niyojayen|sarvān bodhau pratiṣṭhāpya prāṇiṣu pārago bhavet
+tatrasthaḥ pālayetsattvān tripānaṃ saṃpibet śanaiḥ|  
+lokadhātau parijñāne pratiṣṭhāpya prabodhayet|| 41||
 
-etatpuṇyānusāraiśca balavratamupāśrayet|sarvaduṣṭān vinirjitya sambodhikṛtaniścayaḥ
+supraṇidhau svayaṃ sthitvā parāṃścāpi niyojayen|  
+sarvān bodhau pratiṣṭhāpya prāṇiṣu pārago bhavet|| 42||
 
-samyagyatnasamutsāhaiḥ sarvatīrthyān vinirjayet|tataḥ sādhumatīṃ prāpto mahābrahmā bhavet kṛtī
+etatpuṇyānusāraiśca balavratamupāśrayet|  
+sarvaduṣṭān vinirjitya sambodhikṛtaniścayaḥ|| 43||
 
-tatrasthaḥ pālayan sattvān buddhayānopadeśanaiḥ|sattvāsamaparijñāne samyagbodhau prabodhayet
+samyagyatnasamutsāhaiḥ sarvatīrthyān vinirjayet|  
+tataḥ sādhumatīṃ prāpto mahābrahmā bhavet kṛtī|| 44||
 
-svayaṃ bale pratiṣṭhitvā parāṃścāpi niyojayet|sarvān bodhau pratiṣṭhāpya balapāraṃgato bhavet
+tatrasthaḥ pālayan sattvān buddhayānopadeśanaiḥ|  
+sattvāsamaparijñāne samyagbodhau prabodhayet|| 45||
 
-etatpuṇyavipākaiśca jñānavratamupāśrayet|caturmārān vinirjitya bodhisattvaguṇākaraḥ
+svayaṃ bale pratiṣṭhitvā parāṃścāpi niyojayet|  
+sarvān bodhau pratiṣṭhāpya balapāraṃgato bhavet|| 46||
 
-samyagjñānaṃ samādhāya saddharmakuśalo bhavet|dharmameghāṃ tataḥ prāpto maheśvaro bhavet kṛtī
+etatpuṇyavipākaiśca jñānavratamupāśrayet|  
+caturmārān vinirjitya bodhisattvaguṇākaraḥ|| 47||
 
-tatrasthaḥ pālayan sarvān sarvākārānubodhanaiḥ|sarvākāravare jñāne pratiṣṭhāpya prabodhayet
+samyagjñānaṃ samādhāya saddharmakuśalo bhavet|  
+dharmameghāṃ tataḥ prāpto maheśvaro bhavet kṛtī|| 48||
 
-svayaṃ jñāne pratiṣṭhitvā parāṃścāpi niyojayet|sarvān bodhau pratiṣṭhāpya jñānapāraṃgato bhavet
+tatrasthaḥ pālayan sarvān sarvākārānubodhanaiḥ|  
+sarvākāravare jñāne pratiṣṭhāpya prabodhayet|| 49||
 
-etatpuṇyānubhāvaiśca daśabhūmīśvaro jinaḥ|sarvākāraguṇādhāraḥ sarvajño dharmalābhavit
+svayaṃ jñāne pratiṣṭhitvā parāṃścāpi niyojayet|  
+sarvān bodhau pratiṣṭhāpya jñānapāraṃgato bhavet|| 50||
 
-iti matvā bhuvabhiśca sambuddhapadalabdhaye|daśapāramitārūpe caritavyaṃ samāhitaiḥ
+etatpuṇyānubhāvaiśca daśabhūmīśvaro jinaḥ|  
+sarvākāraguṇādhāraḥ sarvajño dharmalābhavit|| 51||
 
-tathā bodhiṃ śivāṃ prāpya caturmārān vinirjayet|sarvān bodhau pratiṣṭhāpya nirvṛtiṃ samavāpsyatha
+iti matvā bhuvabhiśca sambuddhapadalabdhaye|  
+daśapāramitārūpe caritavyaṃ samāhitaiḥ|| 52||
 
-etajjñātvā paricchāyāṃ caradhvaṃ bodhiśāsane|nirvidhnaṃ bodhimāsādya labhadhvaṃ saugataṃ padam
+tathā bodhiṃ śivāṃ prāpya caturmārān vinirjayet|  
+sarvān bodhau pratiṣṭhāpya nirvṛtiṃ samavāpsyatha|| 53||
 
-etāstā khalvāha jinaputro daśabodhisattvabhūmayaḥ samāsato nirdiṣṭāḥ sarvākāravaropetāḥ sarvajñānānugatā
-draṣṭavyāḥ| tasyāṃ velāyāmayaṃ trisāhasralokadhātuṣaḍvikāraṃ prākampata vividhāni
-ca puṇyāni viyatto nyapatan| divyamānuṣakāṇi ca bhūtāni saṃpravāditānyabhūvan, anumodanāṃśagena
-ca yāvadakaniṣṭhabhuvanaṃ vijñaptamabhūt||śrībodhisattvacaryāprasthānād daśabhūmīśvaro
-nāmamahāyānasūtraratnarājastotraṃ samāptam|
+etajjñātvā paricchāyāṃ caradhvaṃ bodhiśāsane|  
+nirvidhnaṃ bodhimāsādya labhadhvaṃ saugataṃ padam|| 54||
+
+etāstā khalvāha jinaputro daśabodhisattvabhūmayaḥ samāsato nirdiṣṭāḥ sarvākāravaropetāḥ sarvajñānānugatā draṣṭavyāḥ| tasyāṃ velāyāmayaṃ trisāhasralokadhātuṣaḍvikāraṃ prākampata vividhāni ca puṇyāni viyatto nyapatan| divyamānuṣakāṇi ca bhūtāni saṃpravāditānyabhūvan, anumodanāṃśagena ca yāvadakaniṣṭhabhuvanaṃ vijñaptamabhūt||
+
+śrībodhisattvacaryāprasthānād daśabhūmīśvaro nāma  
+mahāyānasūtraratnarājastotraṃ samāptam|

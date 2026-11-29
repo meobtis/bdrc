@@ -9,112 +9,168 @@ publisher: "Central Institute of Higher Tibetan Studies,"
 year: "1997"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PDF994FFF"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PDF994FFF"
+source_edition: "ed. Pandey, Janardan. Central Institute of Higher Tibetan Studies,, 1997."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/darśana/Gurupañcāśikā.md"
 ---
 # Bauddhalaghugrangtha-sangraha
 
-gurupañcāśikāom namo buddhāya|śrīvajrasattvapadavīpratilambhaheto-rnatvā yathāvidhi guroścaraṇāravindam|tatparyupāstiramalā
-bahutantragītāsaṃkṣipya kathyata iyaṃ śṛṇutādareṇa
+gurupañcāśikā  
+om namo buddhāya|  
+śrīvajrasattvapadavīpratilambhaheto-  
+rnatvā yathāvidhi guroścaraṇāravindam|  
+tatparyupāstiramalā bahutantragītā  
+saṃkṣipya kathyata iyaṃ śṛṇutādareṇa||1||
 
-abhiṣekāgralabdho hi vajrācāryastathāgataiḥ|daśadiglokadhātusthaistrikālametya vandyate
+abhiṣekāgralabdho hi vajrācāryastathāgataiḥ|  
+daśadiglokadhātusthaistrikālametya vandyate||2||
 
-trikālaṃ parayā bhaktyā sapuṣpāñjalimaṇḍalaiḥ|paryupāsyo guruḥ śāstā śirasā pādavandanāt
+trikālaṃ parayā bhaktyā sapuṣpāñjalimaṇḍalaiḥ|  
+paryupāsyo guruḥ śāstā śirasā pādavandanāt||3||
 
-saddharmādīn puraskṛtya gṛhī vā navako'pi vā|vandyo vratadharairbuddhyā lokāvadyāvahānaye
+saddharmādīn puraskṛtya gṛhī vā navako'pi vā|  
+vandyo vratadharairbuddhyā lokāvadyāvahānaye||4||
 
-sukhāsanaṃ samutthānamarthakriyādigauravam|sarvameva vratī kuryāt tyaktvā cārcanavandanam
+sukhāsanaṃ samutthānamarthakriyādigauravam|  
+sarvameva vratī kuryāt tyaktvā cārcanavandanam||5||
 
-prāk śiṣyācāryasaṃbandhaḥ kāryaḥ parīkṣya sūribhiḥ|samānasamayabhraṃśo doṣo hi guruśiṣyayoḥ
+prāk śiṣyācāryasaṃbandhaḥ kāryaḥ parīkṣya sūribhiḥ|  
+samānasamayabhraṃśo doṣo hi guruśiṣyayoḥ||6||
 
-niṣkṛpaṃ krodhanaṃ krūraṃ stabdhaṃ laghumasaṃyatam|svotkarṣakaṃ ca no kuryād guruṃ śiṣyaṃ ca
-buddhimān
+niṣkṛpaṃ krodhanaṃ krūraṃ stabdhaṃ laghumasaṃyatam|  
+svotkarṣakaṃ ca no kuryād guruṃ śiṣyaṃ ca buddhimān||7||
 
-dhīro vinīto matimān kṣamāvānārjavo'śaṭhaḥ|mantratantraprayogajñaḥ kṛpāluḥ śāstrakovidaḥ
+dhīro vinīto matimān kṣamāvānārjavo'śaṭhaḥ|  
+mantratantraprayogajñaḥ kṛpāluḥ śāstrakovidaḥ||8||
 
-daśatattvaparijñātā maṇḍalālekhyakarmavit|mantravyākhyākṛdācāryaḥ prasannaḥ syājjitendriyaḥ
+daśatattvaparijñātā maṇḍalālekhyakarmavit|  
+mantravyākhyākṛdācāryaḥ prasannaḥ syājjitendriyaḥ||9||
 
-taṃ nāthaṃ yo'vamanyeta śiṣyo bhūtvā sacetanaḥ|sarvabuddhāpamānena sa nityaṃ duḥkhamāpnuyāt
+taṃ nāthaṃ yo'vamanyeta śiṣyo bhūtvā sacetanaḥ|  
+sarvabuddhāpamānena sa nityaṃ duḥkhamāpnuyāt||10||
 
-ītyupadravacauraiśca grahajvaraviṣādibhiḥ|mriyate'sau mahāmūḍho gurupādābhinindakaḥ
+ītyupadravacauraiśca grahajvaraviṣādibhiḥ|  
+mriyate'sau mahāmūḍho gurupādābhinindakaḥ||11||
 
-rājavātānalavyālairḍākinījalataskaraiḥ|vighnairvināyakaiścāpi mārito narakaṃ vrajet
+rājavātānalavyālairḍākinījalataskaraiḥ|  
+vighnairvināyakaiścāpi mārito narakaṃ vrajet||12||
 
-na kuryāccittasaṃkṣobhamācāryasya kadācana|yadā karoti duṣprajño narake pacyate dhruvam
+na kuryāccittasaṃkṣobhamācāryasya kadācana|  
+yadā karoti duṣprajño narake pacyate dhruvam||13||
 
-narakā ye samākhyātā avīcyādyā bhayānakāḥ|tatra vāsaḥ samākhyāta ācāryasya hi nindanāt
+narakā ye samākhyātā avīcyādyā bhayānakāḥ|  
+tatra vāsaḥ samākhyāta ācāryasya hi nindanāt||14||
 
-tasmāt sarvaprayatnena vajrācāryaṃ mahāgurum|pracchannavarakalyāṇaṃ nāvamanyet kadācana
+tasmāt sarvaprayatnena vajrācāryaṃ mahāgurum|  
+pracchannavarakalyāṇaṃ nāvamanyet kadācana||15||
 
-yatheṣṭadakṣiṇādānād gurubhaktaṃ sagauravam|uktā jvarādayastāpā na bhūyaḥ prabhavanti hi
+yatheṣṭadakṣiṇādānād gurubhaktaṃ sagauravam|  
+uktā jvarādayastāpā na bhūyaḥ prabhavanti hi ||16||
 
-adeyaiḥ putradārādyairasubhirvā nijairapi|sevyaḥ svasaṃvarācārya kiṃ punarvibhavaiścalaiḥ
+adeyaiḥ putradārādyairasubhirvā nijairapi|  
+sevyaḥ svasaṃvarācārya kiṃ punarvibhavaiścalaiḥ||17||
 
-yataḥ sudurlabhaṃ vastu kalpāsaṃkhyeyakoṭibhiḥ|buddhatvamudyogavate dadātīhaiva janmani
+yataḥ sudurlabhaṃ vastu kalpāsaṃkhyeyakoṭibhiḥ|  
+buddhatvamudyogavate dadātīhaiva janmani ||18||
 
-nityaṃ svasamayaḥ sādhyo nityaṃ pūjyāstathāgatāḥ|nityaṃ ca gurave deyaṃ sarvabuddhasamo hyasau
+nityaṃ svasamayaḥ sādhyo nityaṃ pūjyāstathāgatāḥ|  
+nityaṃ ca gurave deyaṃ sarvabuddhasamo hyasau||19||
 
-yadyadiṣṭataraṃ loke viśiṣṭarameva vā|tattaddhi gurave deyaṃ sadaivākṣayamicchatā
+yadyadiṣṭataraṃ loke viśiṣṭarameva vā|  
+tattaddhi gurave deyaṃ sadaivākṣayamicchatā||20||
 
-datte'smai sarvabuddhebhyo dattaṃ bhavati śāśvatam|tasmācca puṇyasaṃbhāraḥ saṃbhārād bodhiruttamā
+datte'smai sarvabuddhebhyo dattaṃ bhavati śāśvatam|  
+tasmācca puṇyasaṃbhāraḥ saṃbhārād bodhiruttamā||21||
 
-te śiṣyāḥ karuṇotsargaśīlakṣāntiguṇānvitāḥ|ye nānyatvaṃ kalpayanti gurorvajradharasya ca
+te śiṣyāḥ karuṇotsargaśīlakṣāntiguṇānvitāḥ|  
+ye nānyatvaṃ kalpayanti gurorvajradharasya ca||22||
 
-caityabhaṅgādibhītyā'pi gurośchāyāṃ na laṅghayet|pādukā''sanayānāderlaṅghanasya tu kā kathā
+caityabhaṅgādibhītyā'pi gurośchāyāṃ na laṅghayet|  
+pādukā''sanayānāderlaṅghanasya tu kā kathā||23||
 
-śrūyād yatnād gurorājñāṃ hṛṣṭacitto mahāmatiḥ|aśaktaḥ śrāvayet tasmā upapattyā tvaśaktitām
+śrūyād yatnād gurorājñāṃ hṛṣṭacitto mahāmatiḥ|  
+aśaktaḥ śrāvayet tasmā upapattyā tvaśaktitām||24||
 
-guroḥ siddhiṃ samāpnoti guroḥ svargaṃ guroḥ sukham|tasmāt sarvaprayatnena gurorājñāṃ na laṅghayet
+guroḥ siddhiṃ samāpnoti guroḥ svargaṃ guroḥ sukham|  
+tasmāt sarvaprayatnena gurorājñāṃ na laṅghayet||25||
 
-svātmavacca gurordravyaṃ guruvacca tadaṅganām|svajanāniva tallokān paśyennityaṃ samāhitaḥ
+svātmavacca gurordravyaṃ guruvacca tadaṅganām|  
+svajanāniva tallokān paśyennityaṃ samāhitaḥ||26||
 
-śayyārohamagrayānamuṣṇīṣādyupabandhanam|na kuryādāsane pādaṃ kaṭihastaṃ ca sannidhau
+śayyārohamagrayānamuṣṇīṣādyupabandhanam|  
+na kuryādāsane pādaṃ kaṭihastaṃ ca sannidhau||27||
 
-suptena vā niṣaṇṇena na stheyamutthite gurau|dakṣaścotsāhasampannastatkāryeṣu sadā bhavet
+suptena vā niṣaṇṇena na stheyamutthite gurau|  
+dakṣaścotsāhasampannastatkāryeṣu sadā bhavet||28||
 
-śleṣmādīnāṃ parityāgaḥ pādaprasāraṇaṃ tathā|caṅkramaṇaṃ vivādaṃ ca na kuryāt purato guroḥ
+śleṣmādīnāṃ parityāgaḥ pādaprasāraṇaṃ tathā|  
+caṅkramaṇaṃ vivādaṃ ca na kuryāt purato guroḥ||29||
 
-saṃvāhanaṃ nartanaṃ ca na gānaṃ na ca bādanam|bahu saṃlapanaṃ cāpi na kuryāt purato guroḥ
+saṃvāhanaṃ nartanaṃ ca na gānaṃ na ca bādanam|  
+bahu saṃlapanaṃ cāpi na kuryāt purato guroḥ||30||
 
-natvā''sanāt samuttheyaṃ niṣattavyaṃ ca bhaktitaḥ|niśyapsu sabhaye mārge prārthyāgre gamanaṃ
-caret
+natvā''sanāt samuttheyaṃ niṣattavyaṃ ca bhaktitaḥ|  
+niśyapsu sabhaye mārge prārthyāgre gamanaṃ caret||31||
 
-nāṅgāni cālayed dhīmān na jṛmbhādi samāśrayet|nāṅgulisphoṭanaṃ kuryāt puraḥ paśyati śāstari
+nāṅgāni cālayed dhīmān na jṛmbhādi samāśrayet|  
+nāṅgulisphoṭanaṃ kuryāt puraḥ paśyati śāstari||32||
 
-pādayoḥ kṣālanaṃ cāṅgaproñchābhyañjanamardanam|pūrvaṃ praṇamya kartavyaṃ tataḥ kuryād yadādiśet
+pādayoḥ kṣālanaṃ cāṅgaproñchābhyañjanamardanam|  
+pūrvaṃ praṇamya kartavyaṃ tataḥ kuryād yadādiśet||33||
 
-[āvhānādau gurornāmni pūjyapādādi yojayet|anyadā śraddhayā brūyāt sādaraistu viśeṣaṇaiḥ
+[āvhānādau gurornāmni pūjyapādādi yojayet|  
+anyadā śraddhayā brūyāt sādaraistu viśeṣaṇaiḥ||34||
 
-ādiśyatām, kariṣyāmi, pravadet sāñjalirgurum|śrutvā''deśaṃ cāvicālya yathā''diṣṭaṃ tathā caret
+ādiśyatām, kariṣyāmi, pravadet sāñjalirgurum|  
+śrutvā''deśaṃ cāvicālya yathā''diṣṭaṃ tathā caret||35||
 
-hāse kāse samutpanne kareṇācchādayenmukham|tadante mṛdubhirvarṇaiḥ svābhiprāyaṃ nivedayet
+hāse kāse samutpanne kareṇācchādayenmukham|  
+tadante mṛdubhirvarṇaiḥ svābhiprāyaṃ nivedayet||36||
 
-vinītaḥ purato bhūyāt sajjo vastrādibandhanaiḥ|bhūjānuḥ sāñjaliḥ śrotuṃ yācayet tu trivārakam
+vinītaḥ purato bhūyāt sajjo vastrādibandhanaiḥ|  
+bhūjānuḥ sāñjaliḥ śrotuṃ yācayet tu trivārakam||37||
 
-satkāryaṃ sarvadā kuryānnirahaṅkāracetasā|trapayā pāpabhītyā saṃvṛto navavadhūriva
+satkāryaṃ sarvadā kuryānnirahaṅkāracetasā|  
+trapayā pāpabhītyā saṃvṛto navavadhūriva||38||
 
-na vilāsamayīṃ ceṣṭāṃ kuryāt śāstari saṃmukhe|anyaccaivaṃvidhaṃ karma suparīkṣya tyajed bhṛśam
+na vilāsamayīṃ ceṣṭāṃ kuryāt śāstari saṃmukhe|  
+anyaccaivaṃvidhaṃ karma suparīkṣya tyajed bhṛśam||39||
 
-pratiṣṭhāyāṃ maṇḍale ca home vā śiṣyasaṃgrahe|ākhyānādau gurorvāse nityaṃ kuryācca sannidhim
+pratiṣṭhāyāṃ maṇḍale ca home vā śiṣyasaṃgrahe|  
+ākhyānādau gurorvāse nityaṃ kuryācca sannidhim||40||
 
-pratiṣṭhādau labhyate yat tatsarvaṃ gurave'rpayet|tena dattaṃ ca gṛṇhīyāt svayaṃ cānyāṃśca toṣayet
+pratiṣṭhādau labhyate yat tatsarvaṃ gurave'rpayet|  
+tena dattaṃ ca gṛṇhīyāt svayaṃ cānyāṃśca toṣayet||41||
 
-guruśiṣye svaśiṣyatvaṃ na vidadhyāt kadācan|svaśiṣyaṃ vyāvṛtaṃ kuryāt satkārāderguroḥ puraḥ
+guruśiṣye svaśiṣyatvaṃ na vidadhyāt kadācan|  
+svaśiṣyaṃ vyāvṛtaṃ kuryāt satkārāderguroḥ puraḥ||42||
 
-ācāryo yatsvayaṃ dadyād gururvā yat pradāpayet|praṇamya dhīmatā grāhyaṃ baddhāñjalipuṭena tat
+ācāryo yatsvayaṃ dadyād gururvā yat pradāpayet|  
+praṇamya dhīmatā grāhyaṃ baddhāñjalipuṭena tat||43||
 
-avismṛtaḥ sarvacaryāṃ yatnāt kurvan svabāndhavān|avismṛternirākuryāt premṇā hṛṣṭena cetasā
+avismṛtaḥ sarvacaryāṃ yatnāt kurvan svabāndhavān|  
+avismṛternirākuryāt premṇā hṛṣṭena cetasā||44||
 
-anujñāto guroḥ kāryaṃ śraddhālurnācared yadi|rugṇastu kuśale citte naivaṃ bhavati pāpabhāk
+anujñāto guroḥ kāryaṃ śraddhālurnācared yadi|  
+rugṇastu kuśale citte naivaṃ bhavati pāpabhāk||45||
 
-kimanyad, gurutoṣāya yacchakyaṃ tatsamācaret|caryā kāryā prayatnena na kadāpyavahelayet
+kimanyad, gurutoṣāya yacchakyaṃ tatsamācaret|  
+caryā kāryā prayatnena na kadāpyavahelayet||46||
 
-sarvathā sarvadā siddhirācārya yānugāminī|gururvajradharasyokterārādhyaḥ sarvavastubhiḥ
+sarvathā sarvadā siddhirācārya yānugāminī|  
+gururvajradharasyokterārādhyaḥ sarvavastubhiḥ||47||
 
-śiṣyaḥ śuddhāśayo bhūtvā triratnaṃ śaraṇaṃ vrajet|guroradhītyānupaṭhet kuryādutsargameva ca
+śiṣyaḥ śuddhāśayo bhūtvā triratnaṃ śaraṇaṃ vrajet|  
+guroradhītyānupaṭhet kuryādutsargameva ca||48||
 
-tato mantrādidānena kṛtvā saddharmapātrakam|paṭhecca dhārayeccāpi mūlāpattīścaturdaśa
+tato mantrādidānena kṛtvā saddharmapātrakam|  
+paṭhecca dhārayeccāpi mūlāpattīścaturdaśa||49||
 
-gurumanugataśiṣyasyānavadyasya kṛtvāsakalasuhitavṛddhiṃ saṃcitaṃ yanmayedam|kuśalapadamanantaṃ
-tena vai sarvasatvāḥvijitasugatabhāvā drāk susiddhiṃ labheyuḥ
+gurumanugataśiṣyasyānavadyasya kṛtvā  
+sakalasuhitavṛddhiṃ saṃcitaṃ yanmayedam|  
+kuśalapadamanantaṃ tena vai sarvasatvāḥ  
+vijitasugatabhāvā drāk susiddhiṃ labheyuḥ||50||]
 
-]||iti gurupañcāśikā samāptā|||kṛtiriyaṃ mahācāryāśvaghoṣasya||
+|| iti gurupañcāśikā samāptā||
+
+|kṛtiriyaṃ mahācāryāśvaghoṣasya||

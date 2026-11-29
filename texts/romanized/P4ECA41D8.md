@@ -9,66 +9,96 @@ publisher: "Motilal Banarsidass"
 year: "1994"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/P4ECA41D8"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P4ECA41D8"
+source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/madhyamaka/Lokātītastavaḥ.md"
 ---
 # Bauddha Stotra Saṃgraha
 
-lokātītastavaḥlokātīta namastubhyaṃ viviktajñānavedine |yastvaṃ jagaddhitāyaiva khinnaḥ karuṇayā
-ciram
+lokātītastavaḥ
 
-skandhamātravinirmukto na sattvo'stīti tena tam |sattvārthaṃ ca parikhedamagamastvaṃ mahāmune
+lokātīta namastubhyaṃ viviktajñānavedine |  
+yastvaṃ jagaddhitāyaiva khinnaḥ karuṇayā ciram || 1 ||
 
-te'pi skandhāstvayā dhīman dhīmadbhayaḥ saṃprakāśitāḥ |māyāmarīcigandharvanagarasvapnasannibhāḥ
+skandhamātravinirmukto na sattvo'stīti tena tam |  
+sattvārthaṃ ca parikhedamagamastvaṃ mahāmune || 2 ||
 
-hetutaḥ saṃbhavo yeṣāṃ tadabhāvānna santi ye |kathaṃ nāma na tatspaṣṭaṃ pratibimbasamāgatāḥ
+te'pi skandhāstvayā dhīman dhīmadbhayaḥ saṃprakāśitāḥ |  
+māyāmarīcigandharvanagarasvapnasannibhāḥ || 3||
 
-bhūtānyacakṣurgrāhyāṇi tanmayaṃ cākṣuṣaṃ katham |rūpaṃ tvayaivaṃ bruvatā rūpagrāho nivāritaḥ
+hetutaḥ saṃbhavo yeṣāṃ tadabhāvānna santi ye |  
+kathaṃ nāma na tatspaṣṭaṃ pratibimbasamāgatāḥ || 4 ||
 
-vedanīyaṃ vinā nāsti vedanā'to nirātmikā |tacca vedyaṃ svabhāvena nāstītyabhimataṃ tava
+bhūtānyacakṣurgrāhyāṇi tanmayaṃ cākṣuṣaṃ katham |  
+rūpaṃ tvayaivaṃ bruvatā rūpagrāho nivāritaḥ || 5 ||
 
-saṃjñārthayorananyatve mukhaṃ dahyeta vahninā |anyatve'dhigamābhāvastvayokto bhūtavādinā
+vedanīyaṃ vinā nāsti vedanā'to nirātmikā |  
+tacca vedyaṃ svabhāvena nāstītyabhimataṃ tava || 6 ||
 
-kartā svatantraḥ karmā'pi tvayoktaṃ vyavahārataḥ |parasparāpekṣikī tu siddhiste'bhimatā'nayoḥ
+saṃjñārthayorananyatve mukhaṃ dahyeta vahninā |  
+anyatve'dhigamābhāvastvayokto bhūtavādinā || 7 ||
 
-na kartā'sti na bhoktā'sti puṇyāpuṇyaṃ pratītyajam |yatpratītya na tajjātaṃ proktaṃ vācaspate
-tvayā
+kartā svatantraḥ karmā'pi tvayoktaṃ vyavahārataḥ |  
+parasparāpekṣikī tu siddhiste'bhimatā'nayoḥ || 8 ||
 
-ajñāpyamānaṃ na jñeyaṃ vijñānaṃ tadvinā na ca |tasmāt svabhāvato na sto jñānajñeye tvamūcivān
+na kartā'sti na bhoktā'sti puṇyāpuṇyaṃ pratītyajam |  
+yatpratītya na tajjātaṃ proktaṃ vācaspate tvayā || 9 ||
 
-lakṣyāllakṣaṇamanyaccet syāttallakṣyamalakṣaṇam |tayorabhāvo'nanyatve vispaṣṭaṃ kathitaṃ tvayā
+ajñāpyamānaṃ na jñeyaṃ vijñānaṃ tadvinā na ca |  
+tasmāt svabhāvato na sto jñānajñeye tvamūcivān || 10 ||
 
-lakṣyalakṣaṇanirmuktaṃ vāgudāhāravarjitam |śāntaṃ jagadidaṃ dṛṣṭaṃ bhavatā jñānacakṣuṣā
+lakṣyāllakṣaṇamanyaccet syāttallakṣyamalakṣaṇam |  
+tayorabhāvo'nanyatve vispaṣṭaṃ kathitaṃ tvayā || 11 ||
 
-na sannutpadyate bhāvo nāpyasan sadasanna ca |na svato nāpi parato na dvābhyāṃ jāyate katham
+lakṣyalakṣaṇanirmuktaṃ vāgudāhāravarjitam |  
+śāntaṃ jagadidaṃ dṛṣṭaṃ bhavatā jñānacakṣuṣā || 12 ||
 
-na sataḥ sthitiyuktasya vināśa upapadyate |nāsato'śvaviṣāṇena samasya samatā katham
+na sannutpadyate bhāvo nāpyasan sadasanna ca |  
+na svato nāpi parato na dvābhyāṃ jāyate katham || 13 ||
 
-bhāvānnārthāntaraṃ nāśo nāpyanarthāntaraṃ matam |arthāntare bhavennityo nāpyanarthāntare bhavet
+na sataḥ sthitiyuktasya vināśa upapadyate |  
+nāsato'śvaviṣāṇena samasya samatā katham || 14 ||
 
-ekatve nahi bhāvasya vināśa upapadyate |pṛthaktvena hi bhāvasya vināśa upapadyate
+bhāvānnārthāntaraṃ nāśo nāpyanarthāntaraṃ matam |  
+arthāntare bhavennityo nāpyanarthāntare bhavet || 15 ||
 
-vinaṣṭāt kāraṇāttāvat kāryotpattirna yujyate |na vā'vinaṣṭāt svapnena tulyotpattirmatā tava
+ekatve nahi bhāvasya vināśa upapadyate |  
+pṛthaktvena hi bhāvasya vināśa upapadyate || 16 ||
 
-niruddhādvā'niruddhādvā bījādaṅkurasaṃbhavaḥ |māyotpādavadutpādaḥ sarva eva tvayocyate
+vinaṣṭāt kāraṇāttāvat kāryotpattirna yujyate |  
+na vā'vinaṣṭāt svapnena tulyotpattirmatā tava || 17 ||
 
-atastvayā jagadidaṃ parikalpasamudbhavam |parijñātamasadbhūtamanutpannaṃ na naśyati
+niruddhādvā'niruddhādvā bījādaṅkurasaṃbhavaḥ |  
+māyotpādavadutpādaḥ sarva eva tvayocyate || 18 ||
 
-nityasya saṃsṛtirnāsti naivānityasya saṃsṛtiḥ |svapnavat saṃsṛtiḥ proktā tvayā tattvavidāṃvara
+atastvayā jagadidaṃ parikalpasamudbhavam |  
+parijñātamasadbhūtamanutpannaṃ na naśyati || 19 ||
 
-svayaṃ kṛtaṃ parakṛtaṃ dvābhyāṃ kṛtamahetukam |tārkikairiṣyate duḥkhaṃ tvayātūktaṃ pratītyajam
+nityasya saṃsṛtirnāsti naivānityasya saṃsṛtiḥ |  
+svapnavat saṃsṛtiḥ proktā tvayā tattvavidāṃvara || 20 ||
 
-yaḥ pratītyasamutpādaḥ śūnyatā saiva te matā |bhāvaḥ svatantro nāstīti siṃhanādastavātulaḥ
+svayaṃ kṛtaṃ parakṛtaṃ dvābhyāṃ kṛtamahetukam |  
+tārkikairiṣyate duḥkhaṃ tvayātūktaṃ pratītyajam || 21 ||
 
-sarvasaṅkalpahānāya śūnyatāmṛtadeśanā |yasya tasyāmapi grāhastvayā'sāvavasāditaḥ
+yaḥ pratītyasamutpādaḥ śūnyatā saiva te matā |  
+bhāvaḥ svatantro nāstīti siṃhanādastavātulaḥ || 22 ||
 
-nirīhāvaśikāḥ śūnyā māyāvat pratyayodbhavāḥ |sarvadharmāstvayā nātha niḥsvabhāvāḥ prakāśitāḥ
+sarvasaṅkalpahānāya śūnyatāmṛtadeśanā |  
+yasya tasyāmapi grāhastvayā'sāvavasāditaḥ || 23 ||
 
-na tvayotpāditaṃ kiñcinna kiñcicca nirodhitam |yathā pūrvaṃ tathā paścāt tathatāṃ buddhavānasi
+nirīhāvaśikāḥ śūnyā māyāvat pratyayodbhavāḥ |  
+sarvadharmāstvayā nātha niḥsvabhāvāḥ prakāśitāḥ || 24 ||
 
-āryairniṣevitāmetāmanāgamya hi bhāvanām |animittasya vijñānaṃ bhavatīha kathaṃcana
+na tvayotpāditaṃ kiñcinna kiñcicca nirodhitam |  
+yathā pūrvaṃ tathā paścāt tathatāṃ buddhavānasi || 25 ||
 
-animittamanāgamya mokṣo nāsti tvamuktavān |atastvayā mahāyāne tat sākalyena darśitam
+āryairniṣevitāmetāmanāgamya hi bhāvanām |  
+animittasya vijñānaṃ bhavatīha kathaṃcana || 26 ||
 
-yadavāptaṃ mayā puṇyaṃ stutvā tvāṃ stutibhājanam |nimittabandhanāpetaṃ bhūyāt tenākhilaṃ jagat
+animittamanāgamya mokṣo nāsti tvamuktavān |  
+atastvayā mahāyāne tat sākalyena darśitam || 27 ||
+
+yadavāptaṃ mayā puṇyaṃ stutvā tvāṃ stutibhājanam |  
+nimittabandhanāpetaṃ bhūyāt tenākhilaṃ jagat || 28 ||
 
 śrīlokātītastavaḥ samāptaḥ |

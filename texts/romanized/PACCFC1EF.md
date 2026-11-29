@@ -9,429 +9,324 @@ publisher: "The Mithila Institute of Post-Graduate Studies and Research in Sansk
 year: "1961"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PACCFC1EF"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PACCFC1EF"
+source_edition: "ed. Vaidya, P.L. The Mithila Institute of Post-Graduate Studies and Research in Sanskrit, 1961."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Dharmasaṃgrahaḥ.md"
 ---
 # Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
 
-dharmasaṃgrahaḥdharmasaṃgrahaḥ||| namo ratnatrayāya||ratnatrayaṃ namaskṛtya sarvasattvahitodayam|kathyate
-mohanāśāya dharmasārasamuccayaḥ||
+dharmasaṃgrahaḥ  
+dharmasaṃgrahaḥ|  
+|| namo ratnatrayāya||
 
-tatra prathamaṃ tāvat trīṇi ratnāni| tathadyā- buddho dharmaḥ saṃghaśceti||
+ratnatrayaṃ namaskṛtya sarvasattvahitodayam|  
+kathyate mohanāśāya dharmasārasamuccayaḥ||
 
-trīṇi yānāni| [tadyathā-] śrāvakayānam, pratyekabuddhayānam, mahāyānaṃ ceti||
+1\. tatra prathamaṃ tāvat trīṇi ratnāni| tathadyā- buddho dharmaḥ saṃghaśceti||
 
-pañca buddhāḥ| tadyathā-vairocanaḥ, akṣobhyaḥ, ratnasaṃbhavaḥ, amitābhaḥ, amoghasiddhiśceti||
+2\. trīṇi yānāni| [tadyathā-] śrāvakayānam, pratyekabuddhayānam, mahāyānaṃ ceti||
 
-catasro devyaḥ| tadyathā- rocanī, māmakī, pāṇḍurā, tārā ceti||
+3\. pañca buddhāḥ| tadyathā-vairocanaḥ, akṣobhyaḥ, ratnasaṃbhavaḥ, amitābhaḥ, amoghasiddhiśceti||
 
-pañca rakṣā| tadyathā- pratisarā, sāhasrapramardanī, mārīcī, mantrānusāriṇī, śīlavatī ceti||
+4\. catasro devyaḥ| tadyathā- rocanī, māmakī, pāṇḍurā, tārā ceti||
 
-sapta tathāgatāḥ| tadyathā-vipaśyī, śikhī, viśvabhūḥ, krakucchandaḥ, kanakamuniḥ, kāśyapaḥ,
-śākyamuniśceti||
+5\. pañca rakṣā| tadyathā- pratisarā, sāhasrapramardanī, mārīcī, mantrānusāriṇī, śīlavatī ceti||
 
-catvāro lokapālāḥ| tadyathā-dhṛtarāṣṭraḥ, virūpākṣaḥ, virūḍhakaḥ, kuberaśceti||
+6\. sapta tathāgatāḥ| tadyathā-vipaśyī, śikhī, viśvabhūḥ, krakucchandaḥ, kanakamuniḥ, kāśyapaḥ, śākyamuniśceti||
 
-aṣṭau lokapālāḥ| tadyathā-indraḥ, yamaḥ, varaṇaḥ, kuberaḥ, īśānaḥ, agniḥ, nairṛtaḥ, vāyuriti||
+7\. catvāro lokapālāḥ| tadyathā-dhṛtarāṣṭraḥ, virūpākṣaḥ, virūḍhakaḥ, kuberaśceti||
 
-daśa lokapālāḥ| aṣṭalokapālādhikamūrdhvaṃ brahmā adhaḥ kṛṣṇaḥ||
+8\. aṣṭau lokapālāḥ| tadyathā-indraḥ, yamaḥ, varaṇaḥ, kuberaḥ, īśānaḥ, agniḥ, nairṛtaḥ, vāyuriti||
 
-caturdaśa lokapālāḥ| tadyathā-daśalokapālasakalam, candraḥ, sūryaḥ, pṛthvī, asuraḥ||
+9\. daśa lokapālāḥ| aṣṭalokapālādhikamūrdhvaṃ brahmā adhaḥ kṛṣṇaḥ||
 
-daśa krodhāḥ| tadyathā-yamāntakaḥ, prajñāntakaḥ, padmāntakaḥ, vighnāntakaḥ, acaraṭarkirājaḥ,
-nīladaṇḍaḥ, mahābalaḥ, uṣṇīṣaḥ, cakravartī, sambharājaśceti||
+10\. caturdaśa lokapālāḥ| tadyathā-daśalokapālasakalam, candraḥ, sūryaḥ, pṛthvī, asuraḥ||
 
-aṣṭau bodhisattvāḥ| tadyathā-maitreyaḥ, gaganagañjaḥ, samantabhadraḥ, vajrapāṇiḥ, mañjuśrīḥ,
-sarvanivaraṇaviṣkambhī, kṣitigarbhaḥ, khagarbhaśceti||
+11\. daśa krodhāḥ| tadyathā-yamāntakaḥ, prajñāntakaḥ, padmāntakaḥ, vighnāntakaḥ, acaraṭarkirājaḥ, nīladaṇḍaḥ, mahābalaḥ, uṣṇīṣaḥ, cakravartī, sambharājaśceti||
 
-ṣaḍyoginyaḥ| tadyathā-vajravārāhī, yāminī, saṃcāraṇī, saṃtrāsanī, cāṇḍikā ceti||
+12\. aṣṭau bodhisattvāḥ| tadyathā-maitreyaḥ, gaganagañjaḥ, samantabhadraḥ, vajrapāṇiḥ, mañjuśrīḥ, sarvanivaraṇaviṣkambhī, kṣitigarbhaḥ, khagarbhaśceti||
 
-saptavidhā anuttarapūjā| tadyathā-vandanā, pūjanā, pāpadeśanā, anumodanā, adhyeṣaṇā, bodhicittotpādaḥ,
-pariṇāmanā ceti||
+13\. ṣaḍyoginyaḥ| tadyathā-vajravārāhī, yāminī, saṃcāraṇī, saṃtrāsanī, cāṇḍikā ceti||
 
-trīṇi kuśalamūlāni| bodhicittotpādaḥ, āśayaviśuddhiḥ, ahaṃkāramamakāraparityāgaśceti||
+14\. saptavidhā anuttarapūjā| tadyathā-vandanā, pūjanā, pāpadeśanā, anumodanā, adhyeṣaṇā, bodhicittotpādaḥ, pariṇāmanā ceti||
 
-catvāro brahmavihārāḥ| maitrī, karuṇā, muditā, upekṣā ceti||
+15\. trīṇi kuśalamūlāni| bodhicittotpādaḥ, āśayaviśuddhiḥ, ahaṃkāramamakāraparityāgaśceti||
 
-ṣaṭ pāramitāḥ| dānapāramitā, śīlapāramitā, kṣāntipāramitā, vīryapāramitā, dhyānapāramitā, prajñāpāramitā
-ceti||
+16\. catvāro brahmavihārāḥ| maitrī, karuṇā, muditā, upekṣā ceti||
 
-daśa pāramitāḥ| ṣaṭpāramitāsakalam, upāyam, praṇidhiḥ, balam, jñānaṃ ceti||
+17\. ṣaṭ pāramitāḥ| dānapāramitā, śīlapāramitā, kṣāntipāramitā, vīryapāramitā, dhyānapāramitā, prajñāpāramitā ceti||
 
-catvāri saṃgrahavastūnī| dānam, priyavacanam, arthacaryā, samānārthatā ceti||
+18\. daśa pāramitāḥ| ṣaṭpāramitāsakalam, upāyam, praṇidhiḥ, balam, jñānaṃ ceti||
 
-pañcābhijñāḥ| divyacakṣuḥ, divyaśrotram, paracittajñānam, pūrvanivāsānusmṛtiḥ, ṛddhiśceti||
+19\. catvāri saṃgrahavastūnī| dānam, priyavacanam, arthacaryā, samānārthatā ceti||
 
-catvāryāryasatyāni| tadyathā-duḥkham, samudayaḥ, nirodhaḥ mārgaśceti||
+20\. pañcābhijñāḥ| divyacakṣuḥ, divyaśrotram, paracittajñānam, pūrvanivāsānusmṛtiḥ, ṛddhiśceti||
 
-pañca skandhāḥ| rūpam, vedanā, saṃjñā, saṃskārā, vijñānaṃ ceti||
+21\. catvāryāryasatyāni| tadyathā-duḥkham, samudayaḥ, nirodhaḥ mārgaśceti||
 
-lokottarapañcaskandhāḥ| śīlasamādhiprajñāvimuktivimuktijñānadarśanaskandhā iti||
+22\. pañca skandhāḥ| rūpam, vedanā, saṃjñā, saṃskārā, vijñānaṃ ceti||
 
-dvādaśāyatanāni| cakṣuḥśrotraghrāṇajihvākāyamanaāyatanāni rūpagandhaśabdarasasparśadharmāyatanāni
-ceti||
+23\. lokottarapañcaskandhāḥ| śīlasamādhiprajñāvimuktivimuktijñānadarśanaskandhā iti||
 
-aṣṭādaśa dhātavaḥ|| cakṣuḥśrotraghrāṇajihvākāyamanorūpagandhaśabdarasasparśadharmadhātavaḥ cakṣurvijñānaśrotravijñānaghrāṇavijñānajihvāvijñānakāyavijñānamanovijñānaghātavaśceti||
+24\. dvādaśāyatanāni| cakṣuḥśrotraghrāṇajihvākāyamanaāyatanāni rūpagandhaśabdarasasparśadharmāyatanāni ceti||
 
-tatraikādaśa rūpaskandhāḥ|| cakṣuḥ, śrotram, ghrāṇam, jihvā, kāyaḥ, rūpam, śabdaḥ, gandhaḥ,
-rasaḥ, sparśaḥ vijñaptiśceti||
+25\. aṣṭādaśa dhātavaḥ|| cakṣuḥśrotraghrāṇajihvākāyamanorūpagandhaśabdarasasparśadharmadhātavaḥ cakṣurvijñānaśrotravijñānaghrāṇavijñānajihvāvijñānakāyavijñānamanovijñānaghātavaśceti||
 
-vedanā trividhā| sukhāḥ, duḥkhā, aduḥkhāsukhā ceti||
+26\. tatraikādaśa rūpaskandhāḥ|| cakṣuḥ, śrotram, ghrāṇam, jihvā, kāyaḥ, rūpam, śabdaḥ, gandhaḥ, rasaḥ, sparśaḥ vijñaptiśceti||
 
-saṃjñāskandhaḥ| nimittodgahaṇātmikā||
+27\. vedanā trividhā| sukhāḥ, duḥkhā, aduḥkhāsukhā ceti||
 
-saṃskārā dvividhāḥ| tatra cittasaṃprayuktasaṃskārāḥ, cittaviprayuktasaṃskārāśceti||
+28\. saṃjñāskandhaḥ| nimittodgahaṇātmikā||
 
-cittasaṃprayuktasaṃskārāścatvāriṃśat| tadyathā-vedanā, saṃjñā, cetanā, chandaḥ, sparśaḥ, matiḥ,
-smṛtiḥ, manaskāraḥ, adhimokṣaḥ, samādhiḥ, śraddhā, apramādaḥ, prasrabdhiḥ, upekṣā, hrīḥ,
-apatrapā, alobhaḥ, adveṣaḥ, ahiṃsā, vīryam, mohaḥ, pramādaḥ, kausīdyam, aśrāddhyam, styānam,
-auddhatyam, ahrīkatā, anapatrapā, krodhaḥ, upanāhaḥ, śāṭhyam, īrṣyā, pradānaḥ, mrakṣaḥ,
-mātsaryam, māyā, madaḥ, vihiṃsā, vitarkaḥ, vicāraśceti||
+29\. saṃskārā dvividhāḥ| tatra cittasaṃprayuktasaṃskārāḥ, cittaviprayuktasaṃskārāśceti||
 
-tatra cittaviprayuktasaṃskārāsrayodaśa| prāptiḥ, aprāptiḥ, sabhāgatā, asaṃjñikam, samāptiḥ,
-jīvitam, jātiḥ, jarā, sthitiḥ, anityatā, nāmakāyaḥ, padakāyaḥ, vyañjanakāyaśceti||
+30\. cittasaṃprayuktasaṃskārāścatvāriṃśat| tadyathā-vedanā, saṃjñā, cetanā, chandaḥ, sparśaḥ, matiḥ, smṛtiḥ, manaskāraḥ, adhimokṣaḥ, samādhiḥ, śraddhā, apramādaḥ, prasrabdhiḥ, upekṣā, hrīḥ, apatrapā, alobhaḥ, adveṣaḥ, ahiṃsā, vīryam, mohaḥ, pramādaḥ, kausīdyam, aśrāddhyam, styānam, auddhatyam, ahrīkatā, anapatrapā, krodhaḥ, upanāhaḥ, śāṭhyam, īrṣyā, pradānaḥ, mrakṣaḥ, mātsaryam, māyā, madaḥ, vihiṃsā, vitarkaḥ, vicāraśceti||
 
-trīṇyasaṃskṛtāni| tadyathā-ākāśaḥ, pratisaṃkhyānirodhaḥ, apratisaṃkhyānirodhaśceti||
+31\. tatra cittaviprayuktasaṃskārāsrayodaśa| prāptiḥ, aprāptiḥ, sabhāgatā, asaṃjñikam, samāptiḥ, jīvitam, jātiḥ, jarā, sthitiḥ, anityatā, nāmakāyaḥ, padakāyaḥ, vyañjanakāyaśceti||
 
-ṣaḍ viṣayāḥ| tadyathā-rūpam, śabdaḥ, gandhaḥ, rasaḥ, sparśaḥ, dharmaśceti||
+32\. trīṇyasaṃskṛtāni| tadyathā-ākāśaḥ, pratisaṃkhyānirodhaḥ, apratisaṃkhyānirodhaśceti||
 
-tatra rūpaṃ viṣayasvabhāvam| nīlam, pītam, lohitam, avadātam, haritam, dīrgham, hrasvam, parimaṇḍalam,
-unnatam, avanatam, sātam, visātam, accham, dhūmaḥ, rajaḥ, mahikā, chāyā, ātapaḥ,
-ālokaḥ, andhakāraśceti||
+33\. ṣaḍ viṣayāḥ| tadyathā-rūpam, śabdaḥ, gandhaḥ, rasaḥ, sparśaḥ, dharmaśceti||
 
-aṣṭāviṃśatividhaḥ śabdaḥ| sapta puruṣavākśabdāḥ, sapta puruṣahastādiśabdāḥ| eta eva (manojñā)manojñabhedenāṣṭāviṃśatiḥ||
+34\. tatra rūpaṃ viṣayasvabhāvam| nīlam, pītam, lohitam, avadātam, haritam, dīrgham, hrasvam, parimaṇḍalam, unnatam, avanatam, sātam, visātam, accham, dhūmaḥ, rajaḥ, mahikā, chāyā, ātapaḥ, ālokaḥ, andhakāraśceti||
 
-rasaḥ ṣaḍvidhaḥ| tadyathā-madhuraḥ, amlaḥ, lavaṇaḥ, kaṭuḥ, tiktaḥ, kaṣāyaśceti||
+35\. aṣṭāviṃśatividhaḥ śabdaḥ| sapta puruṣavākśabdāḥ, sapta puruṣahastādiśabdāḥ| eta eva (manojñā)manojñabhedenāṣṭāviṃśatiḥ||
 
-catvāro gandhāḥ| tadyathā-sugandhaḥ, durgandhaḥ, samagandhaḥ, viṣamagandhaśceti||
+36\. rasaḥ ṣaḍvidhaḥ| tadyathā-madhuraḥ, amlaḥ, lavaṇaḥ, kaṭuḥ, tiktaḥ, kaṣāyaśceti||
 
-ekādaśa spraṣṭavyāni| pṛthvī, āpaḥ, tejaḥ, vāyuḥ, ślakṣṇatvam, karkaśatvam, laghutvam, gurutvam,
-śītam, jighatsā pipāsā ceti||
+37\. catvāro gandhāḥ| tadyathā-sugandhaḥ, durgandhaḥ, samagandhaḥ, viṣamagandhaśceti||
 
-pañca mahābhūtāni| pṛthvī, āpaḥ, tejaḥ, vāyuḥ, ākāśceti||
+38\. ekādaśa spraṣṭavyāni| pṛthvī, āpaḥ, tejaḥ, vāyuḥ, ślakṣṇatvam, karkaśatvam, laghutvam, gurutvam, śītam, jighatsā pipāsā ceti||
 
-pañca bhautikāni| rūpam, śabdaḥ, gandhaḥ, rasaḥ, sparśaśceti||
+39\. pañca mahābhūtāni| pṛthvī, āpaḥ, tejaḥ, vāyuḥ, ākāśceti||
 
-viṃśatiḥ śūnyatāḥ| tadyathā-adhyātmaśūnyatā, bahirdhāśūnyatā, adhyātmabahirdhāśūnyatā, śūnyatāśūnyatā,
-mahāśūnyatā, paramārthaśūnyatā, saṃskṛtaśūnyatā, asaṃskṛtaśūnyatā, atyantaśūnyatā,
-anavarāgraśūnyatā, anavakāraśūnyatā, prakṛtiśūnyatā, sarvadharmaśūnyatā, lakṣaṇaśūnyatā,
-alakṣaṇaśūnyatā, bhāvaśūnyatā, abhāvaśūnyatā, svabhāvaśūnyatā, abhāvasvabhāvaśūnyatā, parabhāvaśūnyatā
-ceti||
+40\. pañca bhautikāni| rūpam, śabdaḥ, gandhaḥ, rasaḥ, sparśaśceti||
 
-dvādaśāṅgapratītyasamutpādaḥ| avidyā, saṃskārāḥ, vijñānam, nāmarūpam, ṣaḍāyatanam, sparśaḥ,
-vedanā, tṛṣṇā, upādānam, bhavaḥ, jātiḥ, jarāmaraṇam, śokaparidevaduḥkhadaurmanasyopāyāsāśceti||
+41\. viṃśatiḥ śūnyatāḥ| tadyathā-adhyātmaśūnyatā, bahirdhāśūnyatā, adhyātmabahirdhāśūnyatā, śūnyatāśūnyatā, mahāśūnyatā, paramārthaśūnyatā, saṃskṛtaśūnyatā, asaṃskṛtaśūnyatā, atyantaśūnyatā, anavarāgraśūnyatā, anavakāraśūnyatā, prakṛtiśūnyatā, sarvadharmaśūnyatā, lakṣaṇaśūnyatā, alakṣaṇaśūnyatā, bhāvaśūnyatā, abhāvaśūnyatā, svabhāvaśūnyatā, abhāvasvabhāvaśūnyatā, parabhāvaśūnyatā ceti||
 
-saptatriṃśadbodhipākṣikā dharmāḥ| catvāri smṛtyupasthānāni||4|| catvāri samyakprahāṇāni||8||
-catvāra ṛddhipādāḥ||12|| pañcendriyāṇi||17|| pañca balāni||22|| sapta bodhyaṅgāni||29|| āryāṣṭāṅgikamārgaśceti||37||
+42\. dvādaśāṅgapratītyasamutpādaḥ| avidyā, saṃskārāḥ, vijñānam, nāmarūpam, ṣaḍāyatanam, sparśaḥ, vedanā, tṛṣṇā, upādānam, bhavaḥ, jātiḥ, jarāmaraṇam, śokaparidevaduḥkhadaurmanasyopāyāsāśceti||
 
-tatra katamāni smṛtyupasthānāni ? tadyathā-kāye kāyānudarśasmṛtyupasthānam, vedanāyāṃ vedanānudarśasmṛtyupasthānam,
-citte cittānudarśasmṛtyupasthānam, dharme dharmānudarśasmṛtyupasthānam||
+43\. saptatriṃśadbodhipākṣikā dharmāḥ| catvāri smṛtyupasthānāni||4|| catvāri samyakprahāṇāni||8|| catvāra ṛddhipādāḥ||12|| pañcendriyāṇi||17|| pañca balāni||22|| sapta bodhyaṅgāni||29|| āryāṣṭāṅgikamārgaśceti||37||
 
-katamāni catvāri samyakprahāṇāni ? tadyathā-utpannānāṃ kuśalamūlānāṃ saṃrakṣaṇam| anutpannānāṃ
-samutpādaḥ| utpannānāmakuśalānāṃ dharmāṇāṃ prahāṇam| anutpannānāṃ punaranutpādaśceti||
+44\. tatra katamāni smṛtyupasthānāni ? tadyathā-kāye kāyānudarśasmṛtyupasthānam, vedanāyāṃ vedanānudarśasmṛtyupasthānam, citte cittānudarśasmṛtyupasthānam, dharme dharmānudarśasmṛtyupasthānam||
 
-catvāraḥ ṛddhipādāḥ| tadyathā-chandasamādhiprahāṇāya saṃskārasamanvāgata ṛddhipādaḥ| evaṃ cittaṛddhipādaḥ|
-vīryaṛddhipādaḥ| mīmāṃsāsamādhiprahāṇāya saṃskārasamanvāgataṛddhipādaśceti||
+45\. katamāni catvāri samyakprahāṇāni ? tadyathā-utpannānāṃ kuśalamūlānāṃ saṃrakṣaṇam| anutpannānāṃ samutpādaḥ| utpannānāmakuśalānāṃ dharmāṇāṃ prahāṇam| anutpannānāṃ punaranutpādaśceti||
 
-pañcendriyāṇi| tadyathā- śraddhāsamādhivīryasmṛtiprajñendriyaṃ ceti||
+46\. catvāraḥ ṛddhipādāḥ| tadyathā-chandasamādhiprahāṇāya saṃskārasamanvāgata ṛddhipādaḥ| evaṃ cittaṛddhipādaḥ| vīryaṛddhipādaḥ| mīmāṃsāsamādhiprahāṇāya saṃskārasamanvāgataṛddhipādaśceti||
 
-pañca balāni| śraddhāvīryasmṛtisamādhiprajñābalaṃ ceti||
+47\. pañcendriyāṇi| tadyathā- śraddhāsamādhivīryasmṛtiprajñendriyaṃ ceti||
 
-sapta bodhyaṅgāni| tadyathā-smṛtisaṃbodhyaṅgam, dharmavicayasaṃbodhyaṅgam, vīryasaṃbodhyaṅgam,
-prītisaṃbodhyaṅgam, prasrabdhisaṃbodhyaṅgam, samādhisaṃbodhyaṅgam, upekṣāsaṃbodhyaṅgamiti||
+48\. pañca balāni| śraddhāvīryasmṛtisamādhiprajñābalaṃ ceti||
 
-āryāṣṭāṅgikamārgaḥ|| samyagdṛṣṭiḥ, samyaksaṃkalpaḥ, samyagvāk, samyakkarmāntaḥ, samyagvyāyāmaḥ,
-samyaksmṛtiḥ, samyaksamādhiśceti| ete saptatriṃśabdodhipākṣikā dharmāḥ||
+49\. sapta bodhyaṅgāni| tadyathā-smṛtisaṃbodhyaṅgam, dharmavicayasaṃbodhyaṅgam, vīryasaṃbodhyaṅgam, prītisaṃbodhyaṅgam, prasrabdhisaṃbodhyaṅgam, samādhisaṃbodhyaṅgam, upekṣāsaṃbodhyaṅgamiti||
 
-catasraḥ pratisaṃvidaḥ| tadyathā-dharmapratisaṃvit, arthapratisaṃvit, niruktipratisaṃvit, pratibhānapratisaṃvicceti||
+50\. āryāṣṭāṅgikamārgaḥ|| samyagdṛṣṭiḥ, samyaksaṃkalpaḥ, samyagvāk, samyakkarmāntaḥ, samyagvyāyāmaḥ, samyaksmṛtiḥ, samyaksamādhiśceti| ete saptatriṃśabdodhipākṣikā dharmāḥ||
 
-catasro dhāraṇyaḥ| tadyathā-ātmadhāraṇī, granthadhāraṇī, dharmadhāraṇī, mantradhāraṇī ceti||
+51\. catasraḥ pratisaṃvidaḥ| tadyathā-dharmapratisaṃvit, arthapratisaṃvit, niruktipratisaṃvit, pratibhānapratisaṃvicceti||
 
-catvāri pratiśaraṇāni| tadyathā-arthapratiśaraṇatā na vyañjanapratiśaraṇatā| jñānapratiśaraṇatā
-na vijñānapratiśaraṇatā| nītārthapratiśaraṇatā na neyārthapratiśaraṇatā| dharmapratiśaraṇatā
-na pudgalapratiśaraṇatā ceti||
+52\. catasro dhāraṇyaḥ| tadyathā-ātmadhāraṇī, granthadhāraṇī, dharmadhāraṇī, mantradhāraṇī ceti||
 
-ṣaḍanusmṛtayaḥ| buddhānusmṛtiḥ, dharmānusmṛtiḥ, saṃghānusmṛtiḥ, tyāgānusmṛtiḥ, śīlānusmṛtiḥ,
-devānusmṛtiśceti||
+53\. catvāri pratiśaraṇāni| tadyathā-arthapratiśaraṇatā na vyañjanapratiśaraṇatā| jñānapratiśaraṇatā na vijñānapratiśaraṇatā| nītārthapratiśaraṇatā na neyārthapratiśaraṇatā| dharmapratiśaraṇatā na pudgalapratiśaraṇatā ceti||
 
-catvāri dharmapadāni| tadyathā-anityāḥ sarvasaṃskārāḥ| duḥkhāḥ sarvasaṃskārāḥ| nirātmānaḥ sarvasaṃskārāḥ|
-śāntaṃ nirvāṇaṃ ceti||
+54\. ṣaḍanusmṛtayaḥ| buddhānusmṛtiḥ, dharmānusmṛtiḥ, saṃghānusmṛtiḥ, tyāgānusmṛtiḥ, śīlānusmṛtiḥ, devānusmṛtiśceti||
 
-daśākuśalāni| tadyathā-prāṇātipātaḥ, adattādānam, kāmamithyācāraḥ, mṛṣāvādaḥ, paiśunyam, pāruṣyam,
-saṃbhinnapralāpaḥ, abhidhyā, vyāpādaḥ, mithyādṛṣṭiśceti||
+55\. catvāri dharmapadāni| tadyathā-anityāḥ sarvasaṃskārāḥ| duḥkhāḥ sarvasaṃskārāḥ| nirātmānaḥ sarvasaṃskārāḥ| śāntaṃ nirvāṇaṃ ceti||
 
-gatayaḥ ṣaṭ| tadyathā-narakaḥ, tiryak, pretaḥ, asuraḥ, manuṣyaḥ, devaśceti||
+56\. daśākuśalāni| tadyathā-prāṇātipātaḥ, adattādānam, kāmamithyācāraḥ, mṛṣāvādaḥ, paiśunyam, pāruṣyam, saṃbhinnapralāpaḥ, abhidhyā, vyāpādaḥ, mithyādṛṣṭiśceti||
 
-ṣaḍ dhātavaḥ| pṛthvī, āpaḥ, tejaḥ, vāyuḥ, ākāśaḥ, vijñānaṃ ceti||
+57\. gatayaḥ ṣaṭ| tadyathā-narakaḥ, tiryak, pretaḥ, asuraḥ, manuṣyaḥ, devaśceti||
 
-aṣṭau vimokṣāḥ| tadyathā-rūpī rūpāṇī paśyati śūnyam| ādhyātmārūpasaṃjñī bahirdhārūpāṇi paśyati
-śūnyam| ākāśānantyāyatanaṃ paśyati śūnyam| vijñānānantyāyatanaṃ paśyati śūnyam| ākiṃcanyāyatanaṃ
-paśyati śūnyam| naivasaṃjñānāsaṃjñāyatanaṃ paśyati śūnyam| saṃjñāvedayitanirodhaṃ
-paśyati śūnyaṃ ceti||
+58\. ṣaḍ dhātavaḥ| pṛthvī, āpaḥ, tejaḥ, vāyuḥ, ākāśaḥ, vijñānaṃ ceti||
 
-pañcānantaryāṇi| tadyathā-mātṛvadhaḥ, pitṛvadhaḥ arhadvadhaḥ, tathāgataduṣṭacittarudhirotpādaḥ,
-saṃghabhedaśceti||
+59\. aṣṭau vimokṣāḥ| tadyathā-rūpī rūpāṇī paśyati śūnyam| ādhyātmārūpasaṃjñī bahirdhārūpāṇi paśyati śūnyam| ākāśānantyāyatanaṃ paśyati śūnyam| vijñānānantyāyatanaṃ paśyati śūnyam| ākiṃcanyāyatanaṃ paśyati śūnyam|
 
-aṣṭau lokadharmāḥ|| lābhaḥ, alābhaḥ, sukham, duḥkham, yaśaḥ, ayaśaḥ, nindā, praśaṃsā ceti||
+naivasaṃjñānāsaṃjñāyatanaṃ paśyati śūnyam|  
+saṃjñāvedayitanirodhaṃ paśyati śūnyaṃ ceti||
 
-navāṅgapravacanāni| tadyathā-sūtram, geyam, vyākaraṇam, gāthā, udānam, jātakam, vaipulyam, adbhutadharmaḥ,
-upadeśaśceti||
+60\. pañcānantaryāṇi| tadyathā-mātṛvadhaḥ, pitṛvadhaḥ arhadvadhaḥ, tathāgataduṣṭacittarudhirotpādaḥ, saṃghabhedaśceti||
 
-dvādaśa dhūtaguṇāḥ| paiṇḍapātikaḥ, traicīvarikaḥ, khalupaścādbhaktikaḥ, naiṣadyikaḥ, yathāsaṃstarikaḥ,
-vṛkṣamūlikaḥ, ekāsanikaḥ, ābhyavakāśikaḥ, āraṇyakaḥ, śmāśānikaḥ, pāṃśūkūlikaḥ,
-nāmantikaśceti||
+61\. aṣṭau lokadharmāḥ|| lābhaḥ, alābhaḥ, sukham, duḥkham, yaśaḥ, ayaśaḥ, nindā, praśaṃsā ceti||
 
-daśa bhūmayaḥ| pramuditā, vimalā, prabhākarī, arciṣmatī, sudurjayā, abhimukhī, dūraṃgamā, acalā,
-sādhumatī, dharmameghā ceti||
+62\. navāṅgapravacanāni| tadyathā-sūtram, geyam, vyākaraṇam, gāthā, udānam, jātakam, vaipulyam, adbhutadharmaḥ, upadeśaśceti||
 
-samantaprabhā, nirupamā, jñānavatī| etāḥ sahitāsrayodaśa bhūmayaḥ||
+63\. dvādaśa dhūtaguṇāḥ| paiṇḍapātikaḥ, traicīvarikaḥ, khalupaścādbhaktikaḥ, naiṣadyikaḥ, yathāsaṃstarikaḥ, vṛkṣamūlikaḥ, ekāsanikaḥ, ābhyavakāśikaḥ, āraṇyakaḥ, śmāśānikaḥ, pāṃśūkūlikaḥ, nāmantikaśceti||
 
-pañca cakṣūṃṣī| māṃsacakṣuḥ, dharmacakṣuḥ, prajñācakṣuḥ, divyacakṣuḥ, buddhacakṣuśceti||
+64\. daśa bhūmayaḥ| pramuditā, vimalā, prabhākarī, arciṣmatī, sudurjayā, abhimukhī, dūraṃgamā, acalā, sādhumatī, dharmameghā ceti||
 
-ṣaṭ kleśāḥ| rāgaḥ, pratighaḥ, mānaḥ, avidyā, kudṛṣṭiḥ, vicikitsā ceti||
+65\. samantaprabhā, nirupamā, jñānavatī| etāḥ sahitāsrayodaśa bhūmayaḥ||
 
-pañca dṛṣṭayaḥ| satkāyadṛṣṭiḥ, antagrāhadṛṣṭiḥ, mithyādṛṣṭiḥ, dṛṣṭiparāmarśaḥ, śīlaparāmarśaḥ||
+66\. pañca cakṣūṃṣī| māṃsacakṣuḥ, dharmacakṣuḥ, prajñācakṣuḥ, divyacakṣuḥ, buddhacakṣuśceti||
 
-catuviṃśatirupakleśāḥ| tadyathā-krodhaḥ, upanāhaḥ, mrakṣaḥ, pradāśaḥ, īrṣyāḥ, mātsaryam, śāṭhyam,
-māyā, madaḥ, vihiṃsā, hrīḥ, anapatrapā, styānam, aśrāddhyam, kausīdyam, pramādaḥ, muṣitasmṛtiḥ,
-vikṣepaḥ, asaṃprajanyam, kaukṛtyam, middham, vitarkaḥ, vicāraśceti||
+67\. ṣaṭ kleśāḥ| rāgaḥ, pratighaḥ, mānaḥ, avidyā, kudṛṣṭiḥ, vicikitsā ceti||
 
-pañcāhārāḥ| dhyānāhārāḥ, kavalīkārāhārāḥ, pratyāhārāḥ, sparśāhārāḥ, saṃcetanikāhārāśceti||
+68\. pañca dṛṣṭayaḥ| satkāyadṛṣṭiḥ, antagrāhadṛṣṭiḥ, mithyādṛṣṭiḥ, dṛṣṭiparāmarśaḥ, śīlaparāmarśaḥ||
 
-pañca bhayāni| ājīvikābhayam, śokabhayam, maraṇabhayam, durgatibhayam, parṣadasādyabhayaṃ ceti||
+69\. catuviṃśatirupakleśāḥ| tadyathā-krodhaḥ, upanāhaḥ, mrakṣaḥ, pradāśaḥ, īrṣyāḥ, mātsaryam, śāṭhyam, māyā, madaḥ, vihiṃsā, hrīḥ, anapatrapā, styānam, aśrāddhyam, kausīdyam, pramādaḥ, muṣitasmṛtiḥ, vikṣepaḥ, asaṃprajanyam, kaukṛtyam, middham, vitarkaḥ, vicāraśceti||
 
-catvāri dhyānāni| tadyathā-savitarkaṃ savicāraṃ vivekajaṃ prītisukhamiti prathamadhyānam| adhyātmapramodanātprītisukhamiti
-dvitīyam| upekṣāsmṛtisaṃprajanyaṃ sukhamiti tṛtīyam| upekṣāsmṛtipariśuddhiraduḥkhāsukhā
-vedaneti caturthaṃ dhyānamiti||
+70\. pañcāhārāḥ| dhyānāhārāḥ, kavalīkārāhārāḥ, pratyāhārāḥ, sparśāhārāḥ, saṃcetanikāhārāśceti||
 
-trayo vimokṣāḥ| śūnyatā, animittaḥ, apraṇihitaśceti||
+71\. pañca bhayāni| ājīvikābhayam, śokabhayam, maraṇabhayam, durgatibhayam, parṣadasādyabhayaṃ ceti||
 
-bodhisattvānāṃ daśa vaśitāḥ| āyurvaśitā, cittavaśitā, pariṣkāravaśitā, dharmavaśitā, ṛddhivaśitā,
-janmavaśitā, adhimuktivaśitā, praṇidhānavaśitā, karmavaśitā, jñānavaśitā ceti||
+72\. catvāri dhyānāni| tadyathā-savitarkaṃ savicāraṃ vivekajaṃ prītisukhamiti prathamadhyānam| adhyātmapramodanātprītisukhamiti dvitīyam| upekṣāsmṛtisaṃprajanyaṃ sukhamiti tṛtīyam| upekṣāsmṛtipariśuddhiraduḥkhāsukhā vedaneti caturthaṃ dhyānamiti||
 
-bodhisattvānāṃ daśa balāni| tadyathā-adhimuktibalam, pratisaṃkhyānabalam, bhāvabalam, kṣāntibalam,
-jñānabalam, prahāṇabalam, samādhibalam, pratibhānabalam, puṇyabalam, pratipattibalaṃ
-ceti||
+73\. trayo vimokṣāḥ| śūnyatā, animittaḥ, apraṇihitaśceti||
 
-tathāgatasya daśa balāni| tadyathā-sthānāsthānajñānabalam, karmavipākajñānabalam, nānādhātujñānabalam,
-nānadhimuktijñānabalam, sattvendriyaparāparajñānabalam, sarvatragāminīpratipattijñānabalam,
-dhyānavimokṣasamādhisamāpattisaṃkleśavyavadānavyutthānajñānabalam, pūrvanivāsānusmṛtijñānabalam,
-cyutyutpattijñānabalam, āsravakṣayajñānabalaṃ ceti||
+74\. bodhisattvānāṃ daśa vaśitāḥ| āyurvaśitā, cittavaśitā, pariṣkāravaśitā, dharmavaśitā, ṛddhivaśitā, janmavaśitā, adhimuktivaśitā, praṇidhānavaśitā, karmavaśitā, jñānavaśitā ceti||
 
-catvāri vaiśāradyāni| tadyathā-abhisaṃbodhivaiśāradyam, āsravakṣayajñānavaiśāradyam, nairvāṇikamārgāvataraṇavaiśāradyam
-[antarāyikadharmānanyathātvaniścitavyākaraṇavaiśāradyaṃ] ceti||
+75\. bodhisattvānāṃ daśa balāni| tadyathā-adhimuktibalam, pratisaṃkhyānabalam, bhāvabalam, kṣāntibalam, jñānabalam, prahāṇabalam, samādhibalam, pratibhānabalam, puṇyabalam, pratipattibalaṃ ceti||
 
-pañca mātsaryāṇi| dharmamātsaryam, lābhamātsaryam, āvāsamātsaryam, kuśalamātsaryam, varṇamātsaryaṃ
-ceti||
+76\. tathāgatasya daśa balāni| tadyathā-sthānāsthānajñānabalam, karmavipākajñānabalam, nānādhātujñānabalam, nānadhimuktijñānabalam, sattvendriyaparāparajñānabalam, sarvatragāminīpratipattijñānabalam, dhyānavimokṣasamādhisamāpattisaṃkleśavyavadānavyutthānajñānabalam, pūrvanivāsānusmṛtijñānabalam, cyutyutpattijñānabalam, āsravakṣayajñānabalaṃ ceti||
 
-aṣṭādaśāveṇikā buddhadharmāḥ| tadyathā-nāsti tathāgatasya skhalitam| nāsti ravitam| nāsti muṣitasmṛtitā|
-nāstyasamāhitacittam| nāsti nānātvasaṃjñā| nāstyapratisaṃkhyāyopekṣā| nāsti chandaparihāṇiḥ|
-nāsti vīryaparihāṇiḥ| nāsti smṛtiparihāṇiḥ| nāsti samādhiparihāṇiḥ| nāsti
-prajñāparihāṇiḥ| nāsti vimuktiparihāṇiḥ| nāsti vimuktijñānadarśanaparihāṇiḥ| sarvakāyakarmajñānapūrvagamajñānānuparivṛttiḥ|
-sarvavākkarmajñānapūrvaṃgamajñānānuparivṛttiḥ| sarvamanaskarmajñānapūrvaṃgamajñānānuparivṛttiḥ|
-atīte'dhvanyasaṅgamapratihatajñānam| pratyutpanne'dhvanyasaṅgamapratihatajñānadarśanaṃ
-ceti||
+77\. catvāri vaiśāradyāni| tadyathā-abhisaṃbodhivaiśāradyam, āsravakṣayajñānavaiśāradyam, nairvāṇikamārgāvataraṇavaiśāradyam [antarāyikadharmānanyathātvaniścitavyākaraṇavaiśāradyaṃ] ceti||
 
-catvāro mārāḥ| tadyathā-skandhamāraḥ, kleśamāraḥ, devaputramāraḥ, mṛtyumāraśceti||
+78\. pañca mātsaryāṇi| dharmamātsaryam, lābhamātsaryam, āvāsamātsaryam, kuśalamātsaryam, varṇamātsaryaṃ ceti||
 
-catvāri śraddhāṅgāni| tadyathā- āryasatyam, triratnam, karma, karmaphalaṃ ceti||
+79\. aṣṭādaśāveṇikā buddhadharmāḥ| tadyathā-nāsti tathāgatasya skhalitam| nāsti ravitam| nāsti muṣitasmṛtitā| nāstyasamāhitacittam| nāsti nānātvasaṃjñā| nāstyapratisaṃkhyāyopekṣā| nāsti chandaparihāṇiḥ| nāsti vīryaparihāṇiḥ| nāsti smṛtiparihāṇiḥ| nāsti samādhiparihāṇiḥ| nāsti prajñāparihāṇiḥ| nāsti vimuktiparihāṇiḥ| nāsti vimuktijñānadarśanaparihāṇiḥ| sarvakāyakarmajñānapūrvagamajñānānuparivṛttiḥ| sarvavākkarmajñānapūrvaṃgamajñānānuparivṛttiḥ| sarvamanaskarmajñānapūrvaṃgamajñānānuparivṛttiḥ| atīte'dhvanyasaṅgamapratihatajñānam| pratyutpanne'dhvanyasaṅgamapratihatajñānadarśanaṃ ceti||
 
-navānupūrvasamādhisamāpattayaḥ| tadyathā-catvāri dhyānāni, catasra ārūpyasamāpattayaḥ, nirodhasamāpattiśceti||
+80\. catvāro mārāḥ| tadyathā-skandhamāraḥ, kleśamāraḥ, devaputramāraḥ, mṛtyumāraśceti||
 
-dvātriṃśallakṣaṇāni| tadyathā-cakrāṅkitapāṇipādatalatā| supratiṣṭhitapāṇipādatalatā| jālābalabaddhā(vanaddhā
-?)ṅgulipāṇipādatalatā| mṛdutaruṇahastapādatalatā| saptotsadatā| dīrghāṅgulitā|
-āyatapārṣṇitā| ṛjugātratā| utsaṅgapādatā| urdhvāgraromatā| aiṇejayaṅghatā| pralambabāhutā|
-koṣagatabastiguhyatā| suvarṇavarṇatā| śuklacchavitā| pradakṣiṇāvartaikaromatā| ūrṇālaṃkṛtamukhatā|
-siṃhapūrvāntakāyatā| susaṃvṛttaskandhatā| citāntarāṃsatā| rasarasāgratā| nyagrodhaparimaṇḍalatā|
-uṣṇīṣaśiraskatā| prabhūtajivhatā| siṃhahanutā| śuklahanutā| samadantatā|
-haṃsavikrāntagāmitā| aviraladantatā| samacatvāriṃśaddantatā| abhinīlanetratā| gopakṣanetratā
-ceti||
+81\. catvāri śraddhāṅgāni| tadyathā- āryasatyam, triratnam, karma, karmaphalaṃ ceti||
 
-aśītyanuvyañjanāni| tadyathā-tāmranakhatā| srigdhanakhatā| tuṅganakhatā| chatrāṅgulitā| citrāṅgulitā|
-anupūrvāṅgulitā| gūḍhaśiratā| nigranthiśiratā| gūḍhagulphatā| aviṣamapādatā| siṃhavikrāntagāmitā|
-nāgavikrāntagāmitā| haṃsavikrāntagāmitā| vṛṣabhavikrāntagāmitā| pradakṣiṇagāmitā|
-cārugāmitā| avakragāmitā| vṛttagātratā| mṛṣṭagātratā| anupūrvagātratā| śucigātratā|
-mṛdugātratā| viśuddhagātratā| paripūrṇavyañjanatā| pṛthucārumaṇḍalagātratā| samakramatā|
-viśuddhanetratā| sukumāragātratā| adīnagātratā| utsāhagātratā| gambhīrakukṣitā| prasannagātratā|
-suvibhaktāṅgapratyaṅgatā| vitimiraśuddhālokatā| vṛttakukṣitā| mṛṣṭakukṣitā| abhugnakukṣitā
-kṣāmakukṣitā| pradakṣiṇāvartanābhitā| samantaprāsādikatā| śucisamudāratā| vyapagatatilakagātratā|
-tūlasadṛśasukumārapāṇitā| snigdhapāṇilekhatā| gambhīrapāṇilekhatā| āyatapāṇilekhatā|
-nātyāyatavacanatā| bimbapratibimboṣṭhatā| mṛdujivhatā| tanujivhatā| raktajihvatā|
-meghagarjitaghoṣatā| madhuracārumañjusvaratā| vṛttadaṃṣṭratā| tīkṣṇaṃdaṃṣṭratā| śūkladaṃṣṭratā|
-samadaṃṣṭratā| anupūrvadaṃṣṭratā| tuṅganāsatā| śucināsatā| viśālanayanatā| citrapakṣmatā|
-sitāsitakamaladalanayanatā| āyatabhrūkatā| śuklabhrūkatā| susnigdhabhrūkatā| pīnāyatabhujalatā|
-samakarṇatā| anupahatakarṇendriyatā| avimlānalalāṭatā| pṛthulalāṭatā| suparipūrṇottamāṅgatā|
-bhramarasadṛśakeśatā| citrakeśatā| guḍākeśatā| asaṃmuṇitakeśatā| aparuṣakeśatā|
-surabhikeśatā| śrīvatsamuktikanandyāvartalakṣitapāṇipādatalatā ceti||
+82\. navānupūrvasamādhisamāpattayaḥ| tadyathā-catvāri dhyānāni, catasra ārūpyasamāpattayaḥ, nirodhasamāpattiśceti||
 
-cakravartināṃ sapta ratnāni| tadyathā-cakraratnam, aśvaratnam, hastiratnam, maṇiratnam, strīratnam,
-khaṅgaratnam, pariṇāyakaratnaṃ ceti||
+83\. dvātriṃśallakṣaṇāni| tadyathā-cakrāṅkitapāṇipādatalatā| supratiṣṭhitapāṇipādatalatā| jālābalabaddhā(vanaddhā ?)ṅgulipāṇipādatalatā| mṛdutaruṇahastapādatalatā| saptotsadatā| dīrghāṅgulitā| āyatapārṣṇitā| ṛjugātratā| utsaṅgapādatā| urdhvāgraromatā| aiṇejayaṅghatā| pralambabāhutā| koṣagatabastiguhyatā| suvarṇavarṇatā| śuklacchavitā| pradakṣiṇāvartaikaromatā| ūrṇālaṃkṛtamukhatā| siṃhapūrvāntakāyatā| susaṃvṛttaskandhatā| citāntarāṃsatā| rasarasāgratā| nyagrodhaparimaṇḍalatā| uṣṇīṣaśiraskatā| prabhūtajivhatā| siṃhahanutā| śuklahanutā| samadantatā| haṃsavikrāntagāmitā| aviraladantatā| samacatvāriṃśaddantatā| abhinīlanetratā| gopakṣanetratā ceti||
 
-tatra trayo'dhvānaḥ| tadyathā-atīto'dhvā, anāgato'dhvā, pratyutpanno'dhvā ceti||
+84\. aśītyanuvyañjanāni| tadyathā-tāmranakhatā| srigdhanakhatā| tuṅganakhatā| chatrāṅgulitā| citrāṅgulitā| anupūrvāṅgulitā| gūḍhaśiratā| nigranthiśiratā| gūḍhagulphatā| aviṣamapādatā| siṃhavikrāntagāmitā| nāgavikrāntagāmitā| haṃsavikrāntagāmitā| vṛṣabhavikrāntagāmitā| pradakṣiṇagāmitā| cārugāmitā| avakragāmitā| vṛttagātratā| mṛṣṭagātratā| anupūrvagātratā| śucigātratā| mṛdugātratā| viśuddhagātratā| paripūrṇavyañjanatā| pṛthucārumaṇḍalagātratā| samakramatā| viśuddhanetratā| sukumāragātratā| adīnagātratā| utsāhagātratā| gambhīrakukṣitā| prasannagātratā| suvibhaktāṅgapratyaṅgatā| vitimiraśuddhālokatā|
 
-catvāraḥ kalpāḥ| tadyathā-antarakalpāḥ, mahākalpāḥ, śūnyakalpāḥ, sārakalpāśceti||
+vṛttakukṣitā| mṛṣṭakukṣitā| abhugnakukṣitā kṣāmakukṣitā| pradakṣiṇāvartanābhitā| samantaprāsādikatā| śucisamudāratā| vyapagatatilakagātratā| tūlasadṛśasukumārapāṇitā| snigdhapāṇilekhatā| gambhīrapāṇilekhatā| āyatapāṇilekhatā| nātyāyatavacanatā| bimbapratibimboṣṭhatā| mṛdujivhatā| tanujivhatā| raktajihvatā| meghagarjitaghoṣatā| madhuracārumañjusvaratā| vṛttadaṃṣṭratā| tīkṣṇaṃdaṃṣṭratā| śūkladaṃṣṭratā| samadaṃṣṭratā| anupūrvadaṃṣṭratā| tuṅganāsatā| śucināsatā| viśālanayanatā| citrapakṣmatā| sitāsitakamaladalanayanatā| āyatabhrūkatā| śuklabhrūkatā| susnigdhabhrūkatā| pīnāyatabhujalatā| samakarṇatā|
 
-catvāri yugāni| tadyathā-kṛtayugam, tretāyugam, dvāparam, kaliyugaṃ ceti||
+anupahatakarṇendriyatā| avimlānalalāṭatā| pṛthulalāṭatā| suparipūrṇottamāṅgatā| bhramarasadṛśakeśatā| citrakeśatā| guḍākeśatā| asaṃmuṇitakeśatā| aparuṣakeśatā| surabhikeśatā| śrīvatsamuktikanandyāvartalakṣitapāṇipādatalatā ceti||
 
-lokadvayam| tadyathā-sattvalokaḥ, bhājanalokaśceti||
+85\. cakravartināṃ sapta ratnāni| tadyathā-cakraratnam, aśvaratnam, hastiratnam, maṇiratnam, strīratnam, khaṅgaratnam, pariṇāyakaratnaṃ ceti||
 
-catvāro yonayaḥ| tadyathā-aṇḍajaḥ, saṃsvedajaḥ, jarāyujaḥ, upapādukaśceti||
+86\. tatra trayo'dhvānaḥ| tadyathā-atīto'dhvā, anāgato'dhvā, pratyutpanno'dhvā ceti||
 
-pañca kaṣāyāḥ| tadyathā-kleśakaṣāyaḥ, dṛṣṭikaṣāyaḥ, sattvakaṣāyaḥ, āyuḥkaṣāyaḥ, kalpakaṣāyaśceti||
+87\. catvāraḥ kalpāḥ| tadyathā-antarakalpāḥ, mahākalpāḥ, śūnyakalpāḥ, sārakalpāśceti||
 
-trayaḥ sattvādhyāḥ| tadyathā-pūrvāntakoṭiparijñāyāḥ, aparāntakoṭiparijñāyāḥ, caturmārakoṭiparijñāyāśceti||
+88\. catvāri yugāni| tadyathā-kṛtayugam, tretāyugam, dvāparam, kaliyugaṃ ceti||
 
-daśa jñānāni| tadyathā-duḥkhajñānam, samudayajñānam, nirodhajñānam, mārgajñānam, dharmajñānam,
-anvayajñānam, saṃvṛtijñānam, paracittajñānam, kṣayajñānam, anutpādajñānaṃ ceti||
+89\. lokadvayam| tadyathā-sattvalokaḥ, bhājanalokaśceti||
 
-pañca jñānāni| tadyathā-ādarśanajñānam, samatājñānam, pratyavekṣaṇājñānam, kṛtyānuṣṭhānajñānam,
-suviśuddhadharmadhātujñānaṃ ceti||
+90\. catvāro yonayaḥ| tadyathā-aṇḍajaḥ, saṃsvedajaḥ, jarāyujaḥ, upapādukaśceti||
 
-dve satye| tadyathā-saṃvṛtisatyam, paramārthasatyaṃ ceti||
+91\. pañca kaṣāyāḥ| tadyathā-kleśakaṣāyaḥ, dṛṣṭikaṣāyaḥ, sattvakaṣāyaḥ, āyuḥkaṣāyaḥ, kalpakaṣāyaśceti||
 
-caturāryasatyeṣu ṣoḍaśa kṣāntijñānalakṣaṇāḥ| tadyathā-duḥkhe dharmajñānakṣāntiḥ, duḥkhe dharmajñānam,
-duḥkhe'nvayajñānakṣāntiḥ, duḥkhe'nvayajñānam| samudaye dharmajñānakṣāntiḥ, samudaye
-dharmajñānam, samudaye'nvayajñānakṣāntiḥ, samudaye'nvayajñānam| nirodhe dharmajñānakṣāntiḥ,
-nirodhe dharmajñānam, nirodhe'nvayajñānakṣāntiḥ, nirodhe'nvayajñānam| mārge dharmajñānakṣāntiḥ,
-mārge dharmajñānam, mārge'nvayajñānakṣāntiḥ, mārge'nvayajñānaṃ ceti||
+92\. trayaḥ sattvādhyāḥ| tadyathā-pūrvāntakoṭiparijñāyāḥ, aparāntakoṭiparijñāyāḥ, caturmārakoṭiparijñāyāśceti||
 
-tatra duḥkhasatye catvāra ākārāḥ| tadyathā-anityataḥ, duḥkhataḥ, śūnyataḥ, anātmataśceti||
+93\. daśa jñānāni| tadyathā-duḥkhajñānam, samudayajñānam, nirodhajñānam, mārgajñānam, dharmajñānam, anvayajñānam, saṃvṛtijñānam, paracittajñānam, kṣayajñānam, anutpādajñānaṃ ceti||
 
-samudayasatye catvāra ākārāḥ| tadyathā-hetutaḥ, samudayataḥ, prabhavataḥ, pratyayataśceti||
+94\. pañca jñānāni| tadyathā-ādarśanajñānam, samatājñānam, pratyavekṣaṇājñānam, kṛtyānuṣṭhānajñānam, suviśuddhadharmadhātujñānaṃ ceti||
 
-nirodhasatye catvāra ākārāḥ| tadyathā-nirodhataḥ, śāntataḥ, praṇītataḥ, niḥsaraṇataśceti||
+95\. dve satye| tadyathā-saṃvṛtisatyam, paramārthasatyaṃ ceti||
 
-mārgasatye catvāra ākārāḥ| tadyathā-mārgataḥ, nyāyataḥ, pratipattitaḥ, nairyāṇika(ta)śceti||
+96\. caturāryasatyeṣu ṣoḍaśa kṣāntijñānalakṣaṇāḥ| tadyathā-duḥkhe dharmajñānakṣāntiḥ, duḥkhe dharmajñānam, duḥkhe'nvayajñānakṣāntiḥ, duḥkhe'nvayajñānam| samudaye dharmajñānakṣāntiḥ, samudaye dharmajñānam, samudaye'nvayajñānakṣāntiḥ, samudaye'nvayajñānam| nirodhe dharmajñānakṣāntiḥ, nirodhe dharmajñānam, nirodhe'nvayajñānakṣāntiḥ, nirodhe'nvayajñānam| mārge dharmajñānakṣāntiḥ, mārge dharmajñānam, mārge'nvayajñānakṣāntiḥ, mārge'nvayajñānaṃ ceti||
 
-catvāraḥ samādhayaḥ| tadyathā-ālokasamādhiḥ, vṛtāsamādhiḥ, ekādaśapratiṣṭhasamādhiḥ, ānantaryasamādhiśceti||
+97\. tatra duḥkhasatye catvāra ākārāḥ| tadyathā-anityataḥ, duḥkhataḥ, śūnyataḥ, anātmataśceti||
 
-tatrāṣṭau [puruṣa]-pugdalāḥ| tadyathā-srotaāpannaphalapratipannakaḥ, srotaāpannaḥ, sakṛdāgāmiphalapratipannakaḥ,
-sakṛdāgāmī, anāgāmiphalapratipannakaḥ, anāgāmī, arhatphalapratipannakaḥ,
-arhaṃśceti||
+98\. samudayasatye catvāra ākārāḥ| tadyathā-hetutaḥ, samudayataḥ, prabhavataḥ, pratyayataśceti||
 
-tathāṣṭau pratipugdalāḥ| tadyathā-śraddhānusārī, dharmānusārī, srotaāpannaḥ, devakulaṃkulaḥ,
-manuṣyakulaṃkulaḥ, sakṛdāgāmiphalaḥ, śraddhavimuktirdṛṣṭiprāpta ekavīcīko'nāgāmyantarāparinirvāyī
-upahatyaparinirvāyī abhisaṃskāraparinirvāyī pluto'rddhaplutaḥ sarvāstānapluto dṛṣṭadharmasamaḥ
-kāyasākṣī khaṅgaśceti||
+99\. nirodhasatye catvāra ākārāḥ| tadyathā-nirodhataḥ, śāntataḥ, praṇītataḥ, niḥsaraṇataśceti||
 
-[tadanu dvādaśākaradharmacakrapravartakaṃ(naṃ) katamat ? tadyathā-idaṃ duḥkhamāryasatyamiti
-bhikṣavaḥ pūrvamanuśrutya teṣu dharmeṣu yoniśo manasiṃgavataḥ(?) cakṣurudapādi| jñānamutpādi
-cintotpādi| cutrirudapādi| ityekaparicatakaḥ 1 idaṃ duḥkhamārya sa tatra khalvabhijñātaṃ
-iti bhikṣavaḥ| ityādi pūrvavaditiyaḥ|| idaṃ duḥkhasamudayamāryasatvaṃ tava khalvabhijñāya
-prahīṇamiti hityādi tṛtīyaḥ| tathā idaṃ duḥkhanirodha āryasatyamiti hipratyekaḥ|| idaṃ duḥkhanirodhaāryyasatyaṃ
-tatra khalvabhijñāya śākṣāt kartavyamiti hitya dvitīyaḥ| idaṃ duḥkhanirodhaāryasatya
-tatra khalu bhijñāya śākṣāt dvitīya| tadyathā idaṃ duḥkhamārgagāminī pratipadāryasatyemiti
-tyeka|| idaṃ duḥkhamokṣagāmini pratipa ityāryyasatyaṃ tatra khalu bhijñāya
-bhāvayitavyamiti hi bhikṣava ityādi tṛtīyaḥ| parivarta ityeva dvādaśākāradharmacakrapravarttanamiti||]Ms.
-C.tadanu dvādaśākāradharmacakrapravartakaḥ| katamat| idaṃ duḥkhamāryasatyamiti
-bhikṣavaḥ| pūrvamanuśrutya teṣu dharmeṣu yoniśo manasigavataḥ cakṣurudapādi| jñānamutpādi
-cittotpādi| cutrirutpādi|| ityekaparivartaka idaṃ duḥkhamāryasatyaṃ tatra khalvabhijñāya
-parijñātamiti hi bhikṣavaḥ| pūrvamanuśruya teṣu yoniso manasiṅgarvutaḥ|| iti dvitīyaḥ||
-idamāryasatyaṃ tatra khalvabhijñātaṃ iti bhikṣavaḥ| ityādi pūrvavaditi yaḥ||idaṃ duḥkhasamudayamāryasatyaṃ
-tava khalvabhijñāya prahīṇamiti hītyādi tṛtīyam||tathā idaṃ duḥkhanirodha
-āryasatyamiti hi pratyekaḥ|| idaṃ duḥkhanirodha āryasatyaṃ tatra khalvabhijñāya sākṣāt
-kartavyamiti hityādi| dvitīyaḥ| idaṃ duḥkhanirodha āryasatyaṃ tatra khalvabhijñāya sākṣāt
-kṛtamiti dvitīyaḥ|tathā idaṃ duḥkhamārgagāmini pratipadāryasatyamiti pratyeka| idaṃ duḥkhamokṣagāminī
-pratipat|| ityāryasatyaṃ tatra khalvabhijñāya bhātavyamiti hi bhikṣavaḥ ityādi
-tṛtīyaḥ| parivartta ityevaṃ dvādaśākāradharmacakrapravartanamiti|| ||Restored Text.tadatra
-dvādaśākāradharmacakrapravartakaṃ (naṃ ?) katamat ? idaṃ duḥkhamāryasatyamiti (me)
-bhikṣavaḥ pūrvamananuśruteṣu dharmeṣu yoniśo manasikurvataḥ cakṣurudapādi jñānamudapādi vidyodapādi
-bhūrirudapādītyekaṃ parivartakam| idaṃ duḥkhamāryasatyaṃ tatra khalvabhijñāya parijñātamiti
-hi (me) bhikṣavaḥ pūrvamananuśruteṣu dharmeṣu yoniśo manasikurvata iti dvitīyam|
-idaṃ duḥkhamāryasatyaṃ tatra khalvabhijñāya parijñātamiti bhikṣavaḥ ityādi pūrvavaditi
-tṛtīyam||[tathedaṃ duḥkhasamudayamāryasatyamiti pratyekam| idaṃ duḥkhasamudayamāryasatyaṃ
-tatra khalvabhijñāya prahātavyamiti dvitīyam|] idaṃ duḥkhasamudayamāryasatyaṃ tatra khalvabhijñāya
-prahīṇamiti hītyādi tṛtīyam|tathedaṃ duḥkhanirodhamāryasatyamiti hi pratyekam| idaṃ
-duḥkhanirodhamāryasatyaṃ tatra khalvabhijñāya sākṣātkartavyamiti hītyādi dvitīyam| idaṃ
-duḥkhanirodhamāryasatyaṃ tatra khalvabhijñāya sākṣātkṛtamiti tṛtīyam||tatheyaṃ duḥkhamārgagāminī
-pratipadityāryasatyamiti pratyekam| iyaṃ duḥkhamokṣagāminī pratipadityāryasatyaṃ tatra
-khalvabhivijñāya bhāvayitavyamiti hi bhikṣava ityādi dvitīyam|[idaṃ duḥkhamokṣagāminī
-pratipadityāryasatyaṃ tatra khalvabhijñāya bhāvitamiti tṛtīyam||]
+100\. mārgasatye catvāra ākārāḥ| tadyathā-mārgataḥ, nyāyataḥ, pratipattitaḥ, nairyāṇika(ta)śceti||
 
-tatra dānaṃ trividham| tadyathā-dharmadānam, āmiṣadānam, maitrīdānaṃ ceti||
+101\. catvāraḥ samādhayaḥ| tadyathā-ālokasamādhiḥ, vṛtāsamādhiḥ, ekādaśapratiṣṭhasamādhiḥ, ānantaryasamādhiśceti||
 
-śīlaṃ trividham| tadyathā- saṃbhāraśīlam, kuśalasaṃgrāhaśīlam, sattvārthakriyāśīlaṃ ceti||
+102\. tatrāṣṭau [puruṣa]-pugdalāḥ| tadyathā-srotaāpannaphalapratipannakaḥ, srotaāpannaḥ, sakṛdāgāmiphalapratipannakaḥ, sakṛdāgāmī, anāgāmiphalapratipannakaḥ, anāgāmī, arhatphalapratipannakaḥ, arhaṃśceti||
 
-kṣāntistrividhā| tadyathā-dharmanidhyānakṣāntiḥ, duḥkhādhivāsanākṣāntiḥ, paropakāradharmakṣāntiśceti||
+103\. tathāṣṭau pratipugdalāḥ| tadyathā-śraddhānusārī, dharmānusārī, srotaāpannaḥ, devakulaṃkulaḥ, manuṣyakulaṃkulaḥ, sakṛdāgāmiphalaḥ, śraddhavimuktirdṛṣṭiprāpta ekavīcīko'nāgāmyantarāparinirvāyī upahatyaparinirvāyī abhisaṃskāraparinirvāyī pluto'rddhaplutaḥ sarvāstānapluto dṛṣṭadharmasamaḥ kāyasākṣī khaṅgaśceti||
 
-vīryaṃ trividham| tadyathā-saṃnāhavīryam, prayogavīryam, para(ri)niṣṭhāvīryaṃ ceti||
+104\. [tadanu dvādaśākaradharmacakrapravartakaṃ(naṃ) katamat ? tadyathā-idaṃ duḥkhamāryasatyamiti bhikṣavaḥ pūrvamanuśrutya teṣu dharmeṣu yoniśo manasiṃgavataḥ(?) cakṣurudapādi| jñānamutpādi cintotpādi| cutrirudapādi| ityekaparicatakaḥ 1 idaṃ duḥkhamārya sa tatra khalvabhijñātaṃ iti bhikṣavaḥ| ityādi pūrvavaditiyaḥ|| idaṃ duḥkhasamudayamāryasatvaṃ tava khalvabhijñāya prahīṇamiti hityādi tṛtīyaḥ| tathā idaṃ duḥkhanirodha āryasatyamiti hipratyekaḥ|| idaṃ duḥkhanirodhaāryyasatyaṃ tatra khalvabhijñāya śākṣāt kartavyamiti hitya dvitīyaḥ| idaṃ duḥkhanirodhaāryasatya tatra khalu bhijñāya śākṣāt dvitīya| tadyathā idaṃ duḥkhamārgagāminī pratipadāryasatyemiti tyeka|| idaṃ duḥkhamokṣagāmini pratipa ityāryyasatyaṃ tatra khalu bhijñāya bhāvayitavyamiti hi bhikṣava ityādi tṛtīyaḥ| parivarta ityeva dvādaśākāradharmacakrapravarttanamiti||]
 
-dhyānaṃ trividham| tadyathā-sadoṣāpakarṣadhyānam, sukhavaihārikadhyānam, aśeṣavaibhūṣitadhyānaṃ
-ceti||
+Ms. C.
 
-prajñā trividhā| tadyathā-śrutamayī, cintāmayī, bhāvanāmayī ceti||
+tadanu dvādaśākāradharmacakrapravartakaḥ| katamat| idaṃ duḥkhamāryasatyamiti bhikṣavaḥ| pūrvamanuśrutya teṣu dharmeṣu yoniśo manasigavataḥ cakṣurudapādi| jñānamutpādi cittotpādi| cutrirutpādi|| ityekaparivartaka idaṃ duḥkhamāryasatyaṃ tatra khalvabhijñāya parijñātamiti hi bhikṣavaḥ| pūrvamanuśruya teṣu yoniso manasiṅgarvutaḥ|| iti dvitīyaḥ|| idamāryasatyaṃ tatra khalvabhijñātaṃ iti bhikṣavaḥ| ityādi pūrvavaditi yaḥ||
 
-upāyastrividhaḥ| tadyathā-sarvasattvāvabodhakaḥ, sattvārthābhāvakaḥ, kṣiprasukhābhisaṃbodhiśceti||
+idaṃ duḥkhasamudayamāryasatyaṃ tava khalvabhijñāya prahīṇamiti hītyādi tṛtīyam||
 
-praṇidhānaṃ trividham| tadyathā-susthānaprābandhikam, sattvārthaprabandhikam, buddhakṣetrapariśodhakaṃ
-ceti||
+tathā idaṃ duḥkhanirodha āryasatyamiti hi pratyekaḥ|| idaṃ duḥkhanirodha āryasatyaṃ tatra khalvabhijñāya sākṣāt kartavyamiti hityādi| dvitīyaḥ| idaṃ duḥkhanirodha āryasatyaṃ tatra khalvabhijñāya sākṣāt kṛtamiti dvitīyaḥ|
 
-balaṃ trividham| tadyathā-karmavyāvartakam, kleśāpakarṣakam, mānapramādādivyāvartakaṃ ceti||
+tathā idaṃ duḥkhamārgagāmini pratipadāryasatyamiti pratyeka| idaṃ duḥkhamokṣagāminī pratipat|| ityāryasatyaṃ tatra khalvabhijñāya bhātavyamiti hi bhikṣavaḥ ityādi tṛtīyaḥ| parivartta ityevaṃ dvādaśākāradharmacakrapravartanamiti|| ||
 
-jñānaṃ trividham| tadyathā-avikalpakam, vikalpasamabhāvabodhakam, satyārthopāyaparokṣaṃ ceti||
+Restored Text.
 
-tatrāvaraṇe dve| tadyathā-kleśavaraṇam, jñeyāvaraṇaṃ ceti||
+tadatra dvādaśākāradharmacakrapravartakaṃ (naṃ ?) katamat ? idaṃ duḥkhamāryasatyamiti (me) bhikṣavaḥ pūrvamananuśruteṣu dharmeṣu yoniśo manasikurvataḥ cakṣurudapādi jñānamudapādi vidyodapādi bhūrirudapādītyekaṃ parivartakam| idaṃ duḥkhamāryasatyaṃ tatra khalvabhijñāya parijñātamiti hi (me) bhikṣavaḥ pūrvamananuśruteṣu dharmeṣu yoniśo manasikurvata iti dvitīyam| idaṃ duḥkhamāryasatyaṃ tatra khalvabhijñāya parijñātamiti bhikṣavaḥ ityādi pūrvavaditi tṛtīyam||
 
-nairātmyaṃ dvividham| tadyathā-dharmanairātmyam, pugdalanairātmyaṃ ceti||
+[tathedaṃ duḥkhasamudayamāryasatyamiti pratyekam| idaṃ duḥkhasamudayamāryasatyaṃ tatra khalvabhijñāya prahātavyamiti dvitīyam|] idaṃ duḥkhasamudayamāryasatyaṃ tatra khalvabhijñāya prahīṇamiti hītyādi tṛtīyam|
 
-saṃbhāro dvividhaḥ| tadyathā-puṇyasaṃbhāraḥ, jñānasaṃbhāraśceti||
+tathedaṃ duḥkhanirodhamāryasatyamiti hi pratyekam| idaṃ duḥkhanirodhamāryasatyaṃ tatra khalvabhijñāya sākṣātkartavyamiti hītyādi dvitīyam| idaṃ duḥkhanirodhamāryasatyaṃ tatra khalvabhijñāya sākṣātkṛtamiti tṛtīyam||
 
-tatra ṣaṭ samādhyāvaraṇāni| tadyathā-kausīdyam, mānam, śāṭhyam, auddhatyam, anābhogaḥ, satyābhogaśceti||
+tatheyaṃ duḥkhamārgagāminī pratipadityāryasatyamiti pratyekam| iyaṃ duḥkhamokṣagāminī pratipadityāryasatyaṃ tatra khalvabhivijñāya bhāvayitavyamiti hi bhikṣava ityādi dvitīyam|  
+[idaṃ duḥkhamokṣagāminī pratipadityāryasatyaṃ tatra khalvabhijñāya bhāvitamiti tṛtīyam||]
 
-tatra pratipattyāṣṭau prahāṇasaṃskārāḥ| tadyathā-śraddhā, buddhaḥ(ddhiḥ), vyāyāmaḥ, prasrabdhiḥ,
-smṛtiḥ, saṃprajanyam, cetanā, upekṣā ceti||
+105\. tatra dānaṃ trividham| tadyathā-dharmadānam, āmiṣadānam, maitrīdānaṃ ceti||
 
-tatra catvāro dvīpāḥ| tadyathā-pūrvavidehaḥ, jambudvīpaḥ, aparagodāniḥ(nīyaḥ), uttarakurudvīpaśceti||
+106\. śīlaṃ trividham| tadyathā- saṃbhāraśīlam, kuśalasaṃgrāhaśīlam, sattvārthakriyāśīlaṃ ceti||
 
-aṣṭāvuṣṇanarakāḥ| tadyathā-saṃjīvaḥ, kālasūtraḥ, saṃghātaḥ, rauravaḥ, mahārauravaḥ, tapanaḥ,
-pratāpanaḥ, avīciśceti||
+107\. kṣāntistrividhā| tadyathā-dharmanidhyānakṣāntiḥ, duḥkhādhivāsanākṣāntiḥ, paropakāradharmakṣāntiśceti||
 
-aṣṭau śītanarakāḥ| tadyathā-arbudaḥ, nirarbudaḥ, aṭaṭaḥ, apapaḥ, hāhādharaḥ, utpalaḥ, padmaḥ,
-mahāpadmaśceti||
+108\. vīryaṃ trividham| tadyathā-saṃnāhavīryam, prayogavīryam, para(ri)niṣṭhāvīryaṃ ceti||
 
-sapta pātālāni| tadyathā-dharaṇītalaḥ, acalaḥ, mahācalaḥ, āpaḥ, kāñcanaḥ, saṃjīvaḥ, narakaśceti|
+109\. dhyānaṃ trividham| tadyathā-sadoṣāpakarṣadhyānam, sukhavaihārikadhyānam, aśeṣavaibhūṣitadhyānaṃ ceti||
 
-dvau cakravālau| tadyathā-cakravālamahācakravālau ceti||
+110\. prajñā trividhā| tadyathā-śrutamayī, cintāmayī, bhāvanāmayī ceti||
 
-aṣṭāṅgaparvatāḥ| tadyathā-yugaṃdharaḥ, īśādharaḥ, khadirakaḥ, sudarśanaḥ, vinatakaḥ, aśvakarṇaḥ,
-nemiṃdharagiriḥ, sumeruśceti||
+111\. upāyastrividhaḥ| tadyathā-sarvasattvāvabodhakaḥ, sattvārthābhāvakaḥ, kṣiprasukhābhisaṃbodhiśceti||
 
-sapta sāgarāḥ| tadyathā-kṣāraḥ, kṣīraḥ, dadhi, udadhiḥ, ghṛtam, madhuḥ, surā ceti||
+112\. praṇidhānaṃ trividham| tadyathā-susthānaprābandhikam, sattvārthaprabandhikam, buddhakṣetrapariśodhakaṃ ceti||
 
-tatra ṣaṭ kāmāvacarā devāḥ| tadyathā-cāturmahārājakāyikāḥ, trāyastriṃśāḥ, tuṣitāḥ, yāmāḥ, nirmāṇaratayaḥ,
-paranirmitavaśavartinaśceti||
+113\. balaṃ trividham| tadyathā-karmavyāvartakam, kleśāpakarṣakam, mānapramādādivyāvartakaṃ ceti||
 
-aṣṭādaśa rūpāvacarā devāḥ| tadyathā-brahmakāyikāḥ, brahmapurohitāḥ, brahmapārṣadyāḥ, mahābrahmāṇaḥ,
-parīttābhāḥ, apramāṇābhāḥ, ābhāsvarāḥ, parīttaśubhāḥ, śubhakṛtsnāḥ, anabhrakāḥ, puṇyaprasavāḥ,
-bṛhatphalāḥ, asaṃjñisattvāḥ, avṛhāḥ, atapāḥ, sudṛśāḥ, sudarśanāḥ, akaniṣṭhāśceti||
+114\. jñānaṃ trividham| tadyathā-avikalpakam, vikalpasamabhāvabodhakam, satyārthopāyaparokṣaṃ ceti||
 
-catvāro'rūpāvacarā devāḥ| ākāśānantyāyatanopagāḥ, vijñānānantyāyatanopagāḥ, ākiṃcanyāyatanopagāḥ,
-naivasaṃjñānāsaṃjñāyatanopagāśceti||
+115\. tatrāvaraṇe dve| tadyathā-kleśavaraṇam, jñeyāvaraṇaṃ ceti||
 
-trividhā ālaṅghanāḥ| tadyathā-satyālaṅghanā, dharmālaṅghanā, anālaṅghanā ceti||
+116\. nairātmyaṃ dvividham| tadyathā-dharmanairātmyam, pugdalanairātmyaṃ ceti||
 
-trividhā mahāmaitrī| tadyathā-satyālaṅgha(mba)nā, dharmalaṅgha(rmālamba)nā, anālaṅgha(mba)nā
-ceti||
+117\. saṃbhāro dvividhaḥ| tadyathā-puṇyasaṃbhāraḥ, jñānasaṃbhāraśceti||
 
-trividhaṃ karma| tadyathā-dṛṣṭadharmavedanīyam, utpadyavedanīyam, aparavedanīyaṃ ceti||
+118\. tatra ṣaṭ samādhyāvaraṇāni| tadyathā-kausīdyam, mānam, śāṭhyam, auddhatyam, anābhogaḥ, satyābhogaśceti||
 
-trividhaṃ prātihāryam| tadyathā-ṛddhiprātihāryam, ādeśanāprātihāryam, anuśāsanīprātihāryaṃ ceti||
+119\. tatra pratipattyāṣṭau prahāṇasaṃskārāḥ| tadyathā-śraddhā, buddhaḥ(ddhiḥ), vyāyāmaḥ, prasrabdhiḥ, smṛtiḥ, saṃprajanyam, cetanā, upekṣā ceti||
 
-aṣṭāvakṣaṇāḥ| tadyathā-narakopapattiḥ, tiryagupapattiḥ, yamalokopapattiḥ, pratyantajanapadopapattiḥ,
-dīrghāyuṣadevopapattiḥ, indriyavikalatā, mithyādṛṣṭiḥ, cittotpādavirāgitatā ceti||
+120\. tatra catvāro dvīpāḥ| tadyathā-pūrvavidehaḥ, jambudvīpaḥ, aparagodāniḥ(nīyaḥ), uttarakurudvīpaśceti||
 
-trividhā vikalpāḥ| tadyathā-anusmaraṇavikalpaḥ, saṃtirana(tīraṇa)vikalpaḥ, sahajavikalpaśceti||
+121\. aṣṭāvuṣṇanarakāḥ| tadyathā-saṃjīvaḥ, kālasūtraḥ, saṃghātaḥ, rauravaḥ, mahārauravaḥ, tapanaḥ, pratāpanaḥ, avīciśceti||
 
-catvāraḥ samādhayaḥ| tadyathā-śūraṃgamaḥ, gaganagañjaḥ vimalaprabhaḥ, siṃhavikrīḍitaśceti|
+122\. aṣṭau śītanarakāḥ| tadyathā-arbudaḥ, nirarbudaḥ, aṭaṭaḥ, apapaḥ, hāhādharaḥ, utpalaḥ, padmaḥ, mahāpadmaśceti||
 
-caturdaśāvyākṛtavastūni| tadyathā-śāśvato lokaḥ, aśāśvato lokaḥ, śāśvataścāśāśvataśca, naiva
-śāśvato nāśāśvataśca| antavāllokaḥ, anantavāllokaḥ, antavāṃścānantavāllokaśca, naivāntavānnānantavāṃśca|
-bhavati tathāgataḥ paraṃ maraṇāt, na bhavati tathāgataḥ paraṃ maraṇāt,
-bhavati na ca bhavati ca tathāgataḥ paraṃ maraṇāt, naiva bhavati na bhavati tathāgataḥ paraṃ
-maraṇāt| sa jīvastaccharīram, anyo jīvo'nyaccharīraṃ ceti||
+123\. sapta pātālāni| tadyathā-dharaṇītalaḥ, acalaḥ, mahācalaḥ, āpaḥ, kāñcanaḥ, saṃjīvaḥ, narakaśceti|  
+124\. dvau cakravālau| tadyathā-cakravālamahācakravālau ceti||
 
-trīṇi kuśalamūlāni| tadyathā-adveṣaḥ, alobhaḥ, amohaśceti||
+125\. aṣṭāṅgaparvatāḥ| tadyathā-yugaṃdharaḥ, īśādharaḥ, khadirakaḥ, sudarśanaḥ, vinatakaḥ, aśvakarṇaḥ, nemiṃdharagiriḥ, sumeruśceti||
 
-etadviparyayāntrīṇyakuśalamūlāni| tadyathā-lobhaḥ, mohaḥ, dveṣaśceti||
+126\. sapta sāgarāḥ| tadyathā-kṣāraḥ, kṣīraḥ, dadhi, udadhiḥ, ghṛtam, madhuḥ, surā ceti||
 
-tisraḥ śikṣāḥ| tadyathā-adhicittaśikṣā, adhiśīlaśikṣā, adhiprajñāśikṣā ceti||iti nāgārjunapādaviracito'yaṃ
-dharmasaṃgrahaḥ samāptaḥ||
+127\. tatra ṣaṭ kāmāvacarā devāḥ| tadyathā-cāturmahārājakāyikāḥ, trāyastriṃśāḥ, tuṣitāḥ, yāmāḥ, nirmāṇaratayaḥ, paranirmitavaśavartinaśceti||
+
+128\. aṣṭādaśa rūpāvacarā devāḥ| tadyathā-brahmakāyikāḥ, brahmapurohitāḥ, brahmapārṣadyāḥ, mahābrahmāṇaḥ, parīttābhāḥ, apramāṇābhāḥ, ābhāsvarāḥ, parīttaśubhāḥ, śubhakṛtsnāḥ, anabhrakāḥ, puṇyaprasavāḥ, bṛhatphalāḥ, asaṃjñisattvāḥ, avṛhāḥ, atapāḥ, sudṛśāḥ, sudarśanāḥ, akaniṣṭhāśceti||
+
+129\. catvāro'rūpāvacarā devāḥ| ākāśānantyāyatanopagāḥ, vijñānānantyāyatanopagāḥ, ākiṃcanyāyatanopagāḥ, naivasaṃjñānāsaṃjñāyatanopagāśceti||
+
+130\. trividhā ālaṅghanāḥ| tadyathā-satyālaṅghanā, dharmālaṅghanā, anālaṅghanā ceti||
+
+131\. trividhā mahāmaitrī| tadyathā-satyālaṅgha(mba)nā, dharmalaṅgha(rmālamba)nā, anālaṅgha(mba)nā ceti||
+
+132\. trividhaṃ karma| tadyathā-dṛṣṭadharmavedanīyam, utpadyavedanīyam, aparavedanīyaṃ ceti||
+
+133\. trividhaṃ prātihāryam| tadyathā-ṛddhiprātihāryam, ādeśanāprātihāryam, anuśāsanīprātihāryaṃ ceti||
+
+134\. aṣṭāvakṣaṇāḥ| tadyathā-narakopapattiḥ, tiryagupapattiḥ, yamalokopapattiḥ, pratyantajanapadopapattiḥ, dīrghāyuṣadevopapattiḥ, indriyavikalatā, mithyādṛṣṭiḥ, cittotpādavirāgitatā ceti||
+
+135\. trividhā vikalpāḥ| tadyathā-anusmaraṇavikalpaḥ, saṃtirana(tīraṇa)vikalpaḥ, sahajavikalpaśceti||
+
+136\. catvāraḥ samādhayaḥ| tadyathā-śūraṃgamaḥ, gaganagañjaḥ vimalaprabhaḥ, siṃhavikrīḍitaśceti|
+
+137\. caturdaśāvyākṛtavastūni| tadyathā-śāśvato lokaḥ, aśāśvato lokaḥ, śāśvataścāśāśvataśca, naiva śāśvato nāśāśvataśca| antavāllokaḥ, anantavāllokaḥ, antavāṃścānantavāllokaśca, naivāntavānnānantavāṃśca| bhavati tathāgataḥ paraṃ maraṇāt, na bhavati tathāgataḥ paraṃ maraṇāt, bhavati na ca bhavati ca tathāgataḥ paraṃ maraṇāt, naiva bhavati na bhavati tathāgataḥ paraṃ maraṇāt| sa jīvastaccharīram, anyo jīvo'nyaccharīraṃ ceti||
+
+138\. trīṇi kuśalamūlāni| tadyathā-adveṣaḥ, alobhaḥ, amohaśceti||
+
+139\. etadviparyayāntrīṇyakuśalamūlāni| tadyathā-lobhaḥ, mohaḥ, dveṣaśceti||
+
+140\. tisraḥ śikṣāḥ| tadyathā-adhicittaśikṣā, adhiśīlaśikṣā, adhiprajñāśikṣā ceti||
+
+iti nāgārjunapādaviracito'yaṃ dharmasaṃgrahaḥ samāptaḥ||

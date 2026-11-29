@@ -7,7 +7,7 @@ original_collection: GRETIL
 data_entry: "Somadeva Vasudeva"
 buddhist: false
 source_repository: "https://github.com/Openpecha-Data/P48BD8BE9"
-plain: true
+source_url: "https://github.com/Openpecha-Data/P48BD8BE9"
 ---
 # Saṃvitsiddhi
 
@@ -213,7 +213,7 @@ saṅkhyā pṛthaksatī tatra saṅkhyeyānyapadārthatvat //
 
 saṅkhyā pṛthaksatī tatra saṅkhyeyānyapadārthatvat //
 
-tathā 
+tathā
 
 tathā -
 
@@ -225,7 +225,7 @@ iti bruvañ jagat sarvam itthambhāve nyaveśayat //
 
 iti bruvañ jagat sarvam itthambhāve nyaveśayat //
 
-tathā 
+tathā
 
 tathā -
 
@@ -1017,7 +1017,7 @@ pratyaktvenāśrayo brahmarūpeṇa pratiyogi cet //
 
 pratyaktvenāśrayo brahmarūpeṇa pratiyogi cet //
 
-(em.; pratyaktatvenāśrayo Ed \unmetrical)
+(em.; pratyaktatvenāśrayo Ed \\unmetrical)
 
 rūpabhedaḥ kutastyo 'yaṃ yady avidyāprasādajaḥ //
 

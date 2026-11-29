@@ -9,69 +9,105 @@ publisher: "Motilal Banarsidass"
 year: "1984"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PBD202F4D"
-plain: true
+source_url: "https://github.com/Openpecha-Data/PBD202F4D"
+source_edition: "ed. Anacker, Stephan. Motilal Banarsidass, 1984."
+rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogācāra/Triṃśikāvijñaptikārikāḥ.md"
 ---
 # Seven Works of Vasubandhu
 
-triṃśikāvijñaptikārikāḥ|ṃamaḥ sarvabuddhabodhisattvebhyaḥ||ātmadharmopacāro hi vividho yaḥ pravartate|vijñānapariṇāme'sau
-pariṇāmaḥ sa ca tridhā
+triṃśikāvijñaptikārikāḥ  
+|ṃamaḥ sarvabuddhabodhisattvebhyaḥ||
 
-vipāko mananākhyaśca vijñaptirviṣayasya ca|tatrālayākhyaṃ vijñānaṃ vipākaḥ sarvabījakam
+ātmadharmopacāro hi vividho yaḥ pravartate|  
+vijñānapariṇāme'sau pariṇāmaḥ sa ca tridhā||1||
 
-asaṃviditakopādisthānavijñaptikaṃ ca tat|sadā sparśamanaskāravitsaṃjñācetanānvitam
+vipāko mananākhyaśca vijñaptirviṣayasya ca|  
+tatrālayākhyaṃ vijñānaṃ vipākaḥ sarvabījakam||2||
 
-upekṣā vedanā tatrānivṛtāvyākṛtaṃ ca tat|tathā sparśādayastacca vartate srotasaughavat
+asaṃviditakopādisthānavijñaptikaṃ ca tat|  
+sadā sparśamanaskāravitsaṃjñācetanānvitam||3||
 
-tasya vyāvṛttirarhattve tadāśritya pravartate|tadālambaṃ manonāma vijñānaṃ mananātmakam
+upekṣā vedanā tatrānivṛtāvyākṛtaṃ ca tat|  
+tathā sparśādayastacca vartate srotasaughavat||4||
 
-kleśaiścaturbhiḥ sahitaṃ nivṛtāvyākṛtaiḥ sadā|ātmadṛṣṭyātmamohātmamānātmasnehasaṃjñitaiḥ
+tasya vyāvṛttirarhattve tadāśritya pravartate|  
+tadālambaṃ manonāma vijñānaṃ mananātmakam||5||
 
-yatrajastanmayairanyaiḥ sparśādyaiścārhato na tat|na nirodhasamāpattau mārge lokottare na ca
+kleśaiścaturbhiḥ sahitaṃ nivṛtāvyākṛtaiḥ sadā|  
+ātmadṛṣṭyātmamohātmamānātmasnehasaṃjñitaiḥ||6||
 
-dvitīyaḥ pariṇāmo'yaṃ tṛtīyaḥ ṣaḍvidhasya yā|viṣayasyopalabdhiḥ sā kuśalākuśalādvayā
+yatrajastanmayairanyaiḥ sparśādyaiścārhato na tat|  
+na nirodhasamāpattau mārge lokottare na ca||7||
 
-sarvatragairviniyataiḥ kuśalaiścaitasairasau|samprayuktā tathā kleśairupakleśaistrivedanā
+dvitīyaḥ pariṇāmo'yaṃ tṛtīyaḥ ṣaḍvidhasya yā|  
+viṣayasyopalabdhiḥ sā kuśalākuśalādvayā||8||
 
-ādyāḥ sparśādayaśchandādhimokṣasmṛtayaḥ saha|samādhidhībhyāṃ niyatāḥ śraddātha hrīrapatrapā
+sarvatragairviniyataiḥ kuśalaiścaitasairasau|  
+samprayuktā tathā kleśairupakleśaistrivedanā||9||
 
-alobhāditrayaṃ vīryaṃ praśrabdhiḥ sāpramādikā|ahiṃsā kuśalāḥ kleśā rāgapratighamūḍhayaḥ
+ādyāḥ sparśādayaśchandādhimokṣasmṛtayaḥ saha|  
+samādhidhībhyāṃ niyatāḥ śraddātha hrīrapatrapā||10||
 
-mānadṛgvicikitsāśca krodhopanahane punaḥ|mrakṣaḥ pradāśa īrṣyātha mātsaryaṃ saha māyayā
+alobhāditrayaṃ vīryaṃ praśrabdhiḥ sāpramādikā|  
+ahiṃsā kuśalāḥ kleśā rāgapratighamūḍhayaḥ||11||
 
-śāṭhyaṃ mado'vihiṃsā hrīratrapā styānamuddhavaḥ|āśraddhyamatha kausīdyaṃ pramādo muṣitā smṛtiḥ
+mānadṛgvicikitsāśca krodhopanahane punaḥ|  
+mrakṣaḥ pradāśa īrṣyātha mātsaryaṃ saha māyayā||12||
 
-vikṣepo'samprajanyaṃ ca kaukṛtyaṃ middhameva ca|vitarkaśca vicāraścetyupakleśā dvaye dvidhā
+śāṭhyaṃ mado'vihiṃsā hrīratrapā styānamuddhavaḥ|  
+āśraddhyamatha kausīdyaṃ pramādo muṣitā smṛtiḥ||13||
 
-pañcānāṃ mūlavijñāne yathāpratyayamudbhavaḥ|vijñānānāṃ saha na vā taraṅgāṇāṃ yathā jale
+vikṣepo'samprajanyaṃ ca kaukṛtyaṃ middhameva ca|  
+vitarkaśca vicāraścetyupakleśā dvaye dvidhā||14||
 
-manovijñānasaṃbhūtiḥ sarvadāsaṃjñikādṛte|samāpattidvayānmiddhānmūrcchanādapyacittakāt
+pañcānāṃ mūlavijñāne yathāpratyayamudbhavaḥ|  
+vijñānānāṃ saha na vā taraṅgāṇāṃ yathā jale||15||
 
-vijñānapariṇāmo'yaṃ vikalpo yad vikalpyate|tena tannāsti tenedaṃ sarvaṃ vijñaptimātrakam
+manovijñānasaṃbhūtiḥ sarvadāsaṃjñikādṛte|  
+samāpattidvayānmiddhānmūrcchanādapyacittakāt||16||
 
-sarvabījaṃ hi vijñānaṃ pariṇāmastathā tathā|yātyanyo'nyavaśād yena vikalpaḥ sa sa jāyate
+vijñānapariṇāmo'yaṃ vikalpo yad vikalpyate|  
+tena tannāsti tenedaṃ sarvaṃ vijñaptimātrakam||17||
 
-karmaṇo vāsanā grāhadvayavāsanayā saha|kṣīṇe pūrvavipāke'nyad vipākaṃ janayanti tat
+sarvabījaṃ hi vijñānaṃ pariṇāmastathā tathā|  
+yātyanyo'nyavaśād yena vikalpaḥ sa sa jāyate||18||
 
-yena yena vikalpena yad yad vastu vikalpyate|parikalpita evāsau svabhāvo na sa vidyate
+karmaṇo vāsanā grāhadvayavāsanayā saha|  
+kṣīṇe pūrvavipāke'nyad vipākaṃ janayanti tat||19||
 
-paratantrasvabhāvastu vikalpaḥ pratyayodbhavaḥ|niṣpannastasya pūrveṇa sadā rahitatā tu yā
+yena yena vikalpena yad yad vastu vikalpyate|  
+parikalpita evāsau svabhāvo na sa vidyate||20||
 
-ata eva sa naivānyo nānanyaḥ paratantrataḥ|anityatādivad vācyo nādṛṣṭe'smin sa dṛśyate
+paratantrasvabhāvastu vikalpaḥ pratyayodbhavaḥ|  
+niṣpannastasya pūrveṇa sadā rahitatā tu yā||21||
 
-trividhasya svabhāvasya trividhāṃ niḥsvabhāvatām|sandhāya sarvadharmāṇāṃ deśitā niḥsvabhāvatā
+ata eva sa naivānyo nānanyaḥ paratantrataḥ|  
+anityatādivad vācyo nādṛṣṭe'smin sa dṛśyate||22||
 
-prathamo lakṣaṇenaiva niḥsvabhāvo'paraḥ punaḥ|na svayaṃbhāva etasyetyaparā niḥsvabhāvatā
+trividhasya svabhāvasya trividhāṃ niḥsvabhāvatām|  
+sandhāya sarvadharmāṇāṃ deśitā niḥsvabhāvatā||23||
 
-dharmāṇāṃ paramārthaśca sa yatastathatā'pi saḥ|sarvakālaṃ tathābhāvāt saiva vijñaptimātratā
+prathamo lakṣaṇenaiva niḥsvabhāvo'paraḥ punaḥ|  
+na svayaṃbhāva etasyetyaparā niḥsvabhāvatā||24||
 
-yāvad vijñaptimātratve vijñānaṃ nāvatiṣṭhati|grāhadvayasyānuśayastāvanna vinivartate
+dharmāṇāṃ paramārthaśca sa yatastathatā'pi saḥ|  
+sarvakālaṃ tathābhāvāt saiva vijñaptimātratā||25||
 
-vijñaptimātramevedamityapi hyupalambhataḥ|sthāpayannagrataḥ kiñcit tanmātre nāvatiṣṭhate
+yāvad vijñaptimātratve vijñānaṃ nāvatiṣṭhati|  
+grāhadvayasyānuśayastāvanna vinivartate||26||
 
-yadālambanaṃ jñānaṃ naivopalabhate tadā|sthitaṃ vijñānamātratve grāhyābhāve tadagrahāt
+vijñaptimātramevedamityapi hyupalambhataḥ|  
+sthāpayannagrataḥ kiñcit tanmātre nāvatiṣṭhate||27||
 
-acitto'nupalambho'sau jñānaṃ lokottaraṃ ca tat|āśrayasya parāvṛttirdvidhā dauṣṭhulyahānitaḥ
+yadālambanaṃ jñānaṃ naivopalabhate tadā|  
+sthitaṃ vijñānamātratve grāhyābhāve tadagrahāt||28||
 
-sa evānāsravo dhāturacintyaḥ kuśalo dhruvaḥ|sukho vimuktikāyo'sau dharmākhyo'yaṃ mahāmuneḥ
+acitto'nupalambho'sau jñānaṃ lokottaraṃ ca tat|  
+āśrayasya parāvṛttirdvidhā dauṣṭhulyahānitaḥ||29||
 
-||triṃśikāvijñaptikārikāḥ samāptāḥ|||kṛtiriyamācāryavasubandhoḥ||
+sa evānāsravo dhāturacintyaḥ kuśalo dhruvaḥ|  
+sukho vimuktikāyo'sau dharmākhyo'yaṃ mahāmuneḥ||30||
+
+|| triṃśikāvijñaptikārikāḥ samāptāḥ||
+
+|kṛtiriyamācāryavasubandhoḥ||
