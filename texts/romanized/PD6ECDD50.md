@@ -1,5 +1,5 @@
 ---
-title: "Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy"
+title: "Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy (appended at the end)"
 bdrc_id: PD6ECDD50
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/PD6ECDD50"
 source_url: "https://github.com/Openpecha-Data/PD6ECDD50"
 ---
-# Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy
+# Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy (appended at the end)
 
 viṣayādhyāyaḥ atha trividhaduḥkhātyantanivṛttiḥ atyanta puruṣārthaḥ | 1.1 | (paramapuruṣārthasvarūpaṃ) na dṛṣṭāt tatsiddhiḥ, nivṛtte 'pyanuvṛtti darśanāt | 1.2 | (laukikopāyaiḥ duḥkhanivṛttyanupapattiḥ) prātyahika kṣutpratīkāravat tatpratīkāra ceṣṭanāt puruṣārthatvaṃ | 1.3 | (laukikopāyaiḥ duḥkhanivṛttyanupapattiḥ) sarvāsambhavāt, sambhave 'pi sattāsambhavāt heyaḥ pramāṇakuśalaiḥ | 1.4 | (laukikopāyaiḥ duḥkhanivṛttyanupapattiḥ) utkarṣādapi mokṣasya sarvotkarṣaśruteḥ | 1.5 | (laukikopāyaiḥ duḥkhanivṛttyanupapattiḥ) aviśeṣaścobhayoḥ | 1.6 | (vaidikopāyānāmapi duḥkhanivṛttyanupāyatā) na svabhāvato baddhasya mokṣasādhanopadeśavidhiḥ | 1.7 |
 

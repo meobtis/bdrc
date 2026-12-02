@@ -4,6 +4,7 @@ bdrc_id: D40D2E8CE
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "D370470D3"
 sanskrit_lines: 54
 total_lines: 13286
 source_repository: "https://github.com/Openpecha-Data/D40D2E8CE"

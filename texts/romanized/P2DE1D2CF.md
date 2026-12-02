@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Maṅgalāṣṭakam"
 bdrc_id: P2DE1D2CF
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P2DE1D2CF"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/aṣṭamahābodhisattva/Maṅgalāṣṭakam.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Maṅgalāṣṭakam
 
 maṅgalāṣṭakam
 
@@ -22,7 +22,7 @@ maitreyo vajrapāṇiḥ sukhakarakamalo rāhulo bhadrapālaḥ |
 buddho vairocanādyastribhuvananamitaḥ kṣīṇaniḥśeṣadoṣa-  
 stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 1||
 
-hṛṣṭo hūkāravajraḥ paśupatidamako vajraghaṇṭā ca hṛṣṭā  
+hṛṣṭo hūm̐kāravajraḥ paśupatidamako vajraghaṇṭā ca hṛṣṭā  
 pīto hālāhalāsyo ripugaṇamathano ṭakkirājo mahātmā |  
 akṣobhyo ratnaketuḥ pratidinamacalo gaṇḍahastiryamāri-  
 stuṣṭāḥ sarvārthasiddhiṃ dadatu samarasā maṅgalaṃ bodhisattvāḥ || 2 ||

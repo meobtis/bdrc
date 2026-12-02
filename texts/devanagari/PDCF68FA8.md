@@ -1,5 +1,5 @@
 ---
-title: "Dhīh Journal"
+title: "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā"
 bdrc_id: PDCF68FA8
 language: sa
 script: deva
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PDCF68FA8"
 source_edition: "ed. Prof. Geshe Ngawang Samten. Central University of Tibetan Studies, 2013."
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/महायोगतन्त्रटिका/गुह्यासमाजतन्त्रप्रदीपोद्योतनटीका षट्कोटिव्याख्या.md"
 ---
-# Dhīh Journal
+# Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
 
 आचार्यचन्द्रकीर्तिकृता
 

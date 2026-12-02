@@ -7,6 +7,7 @@ original_collection: DSBC
 editor: "Luo Hong & Toru Tomabechi"
 publisher: "China Tibetology Publishing House"
 buddhist: true
+author: Candrakīrti
 source_repository: "https://github.com/Openpecha-Data/PFCED252A"
 source_url: "https://github.com/Openpecha-Data/PFCED252A"
 source_edition: "ed. Luo Hong & Toru Tomabechi. China Tibetology Publishing House."
@@ -91,18 +92,14 @@ khacitaṃ vajraratnaistu dvāraniryūhasandhiṣu||
 kumbhastambhamahāvajraṃ kramaśīrṣastu pakṣiṇī|  
 ghaṇṭāpatākasaṃśobhaṃ cāmarādivibhūṣitam||
 
-iti| asya sūtramaṣṭamapaṭale-
-
-yojanaśatavistāraṃ caturasraṃ suśobhanam|  
-catūratnamayaṃ caityaṃ svacchaṃ prakṛtinirmalam||
+iti| asya sūtramaṣṭamapaṭaleyojanaśatavistāraṃ caturasraṃ suśobhanam| catūratnamayaṃ caityaṃ svacchaṃ prakṛtinirmalam||
 
 iti||
 
 evaṅguṇaviśiṣṭaṃ devamanuṣyātikrāntaṃ prāsādavaraṃ pṛthivīmaṇḍalopari vicintya candrasūryādyāsanaṃ saṃsthāpya svayaṃ prākṛtāhaṅkāramapanīya jhaṭiti mahāvajradhararūpamātmānamindranīlavarṇaṃ trimukhaṃ ṣaḍbhujaṃ dakṣiṇe vajraṃ cakraṃ padmaṃ vāme ghaṇṭāṃ cintāmaṇiṃ khadgaṃ sampuṭayogena madhyamaṇḍale padmacandrāsane sattvaparyaṅkeṇopaviṣṭaṃ vicintayet||
 
-tataḥ pūrve vairocanam dakṣiṇe ratnasambhavam paścime'mitābham uttare'moghasiddhim agnikoṇe locanām nairṛtyāṃ māmakīm vāyavyāṃ pāṇḍaravāsinīm aiśānyāṃ tārāṃ garbhamaṇḍale pravicintya dvitīyapuṭe'gnikoṇe rūpavajrām nairṛtyāṃ śabdavajrām vāyavyāṃ gandhavajrām aiśānyāṃ rasavajrām madhye sparśavajrāṃ vajrasattvaṃ samāliṅgya sthitāṃ cintayet| tathā tṛtīye puṭe pūrvapaṭṭikāyāṃ maitreyaṃ kṣitigarbham dakṣiṇapaṭṭikāyāṃ vajrapāṇiṃ khagarbham paścimapaṭṭikāyāṃ lokeśvaraṃ mañjughoṣam uttarapaṭṭikāyāṃ sarvanivaraṇaviṣkambhiṇaṃ samantabhadram pūrvadvāre yamāntakam dakṣiṇadvāre'parājitam paścimadvāre hayagrīvam uttaradvāre'mṛtakuṇḍalim agnikoṇe'calam nairṛtyāṃ ṭakkirājam vāyavyāṃ nīladaṇḍam aiśānyāṃ mahābalam ūrdhvamuṣṇīṣacakravartinam adho nisumbharājaṃ dhyāyāt| asya sūtram prathamapaṭale-
+tataḥ pūrve vairocanam dakṣiṇe ratnasambhavam paścime'mitābham uttare'moghasiddhim agnikoṇe locanām nairṛtyāṃ māmakīm vāyavyāṃ pāṇḍaravāsinīm aiśānyāṃ tārāṃ garbhamaṇḍale pravicintya dvitīyapuṭe'gnikoṇe rūpavajrām nairṛtyāṃ śabdavajrām vāyavyāṃ gandhavajrām aiśānyāṃ rasavajrām madhye sparśavajrāṃ vajrasattvaṃ samāliṅgya sthitāṃ cintayet| tathā tṛtīye puṭe pūrvapaṭṭikāyāṃ maitreyaṃ kṣitigarbham dakṣiṇapaṭṭikāyāṃ vajrapāṇiṃ khagarbham paścimapaṭṭikāyāṃ lokeśvaraṃ mañjughoṣam uttarapaṭṭikāyāṃ sarvanivaraṇaviṣkambhiṇaṃ samantabhadram pūrvadvāre yamāntakam dakṣiṇadvāre'parājitam paścimadvāre hayagrīvam uttaradvāre'mṛtakuṇḍalim agnikoṇe'calam nairṛtyāṃ ṭakkirājam vāyavyāṃ nīladaṇḍam aiśānyāṃ mahābalam ūrdhvamuṣṇīṣacakravartinam adho nisumbharājaṃ dhyāyāt| asya sūtram prathamapaṭalesvacchaṃ ca tatsvabhāvaṃ ca nānārūpaṃ samantataḥ|
 
-svacchaṃ ca tatsvabhāvaṃ ca nānārūpaṃ samantataḥ|  
 buddhameghasamākīrṇaṃ sphuliṅgagahanākulam|  
 svacchādimaṇḍalairyuktaṃ sarvatāthāgataṃ puram||
 
@@ -157,18 +154,12 @@ thlīṃ kṣitigarbhaṃ cakṣurāyatanasvabhāvena oṃ vajrapāṇiṃ śrot
 
 evaṃ mantrādhiṣṭhāne skandhadhātvāyatanamāpūrya dīrghahūṃkārāndaśakrodhānbhujādyavayave vinyasedanena krameṇa- tatra dakṣiṇabhuje yamāntakam vāmabhuje'parājitam mukhe hayagrīvam guhye'mṛtakuṇḍalim dakṣiṇabāhāvacalam vāmabāhau ṭakkirājam dakṣiṇajānau nīladaṇḍam vāmajānau mahābalam mūrdhnyuṣṇīṣacakravartinam pādayorni sumbharājaṃ vinyasya daśadiśo'nupraveśayediti| asya sūtraṃ prathamapaṭale - mahāvidyāpuruṣamūrtiṃ sarvatathāgatamantrādhiṣṭhānamadhiṣṭhāpayāmāsa| samanantarādhiṣṭhitamātre sa eva bhagavānbodhicittavajrastathāgatastrimukhākāreṇa sarvatathāgataiḥ sandṛśyate smeti| tṛtīyo'tiyogaḥ||
 
-evaṃ sādhako yogatrayeṇātmanaḥ prākṛtāhaṅkāramapanīya śrīvajrasattvarūpaṃ niṣpādya punarghaṭamānaniṣpannadevatāvikalpāpanayanārthaṃ caturthaṃ mahāyogaṃ kuryāt| tatra oṃkāraṃ śuklavarṇaṃ mastake dhyātvā tajjanitalocanāvyūhamādhipatyaprayogeṇa gaganakuhare vicintayet| tato jhaṭiti vairocanavyūhamādhipatyaprayogeṇāntarīkṣe dṛṣṭvā dvādaśapaṭaloktagāthādvayenādhyeṣayet| tatreyaṃ gāthā-
-
-buddhakāyadharaḥ śrīmāṃstrivajrābhedyabhāvitaḥ|  
-adhiṣṭhānapadaṃ me'dya karotu kāyavajriṇaḥ||
+evaṃ sādhako yogatrayeṇātmanaḥ prākṛtāhaṅkāramapanīya śrīvajrasattvarūpaṃ niṣpādya punarghaṭamānaniṣpannadevatāvikalpāpanayanārthaṃ caturthaṃ mahāyogaṃ kuryāt| tatra oṃkāraṃ śuklavarṇaṃ mastake dhyātvā tajjanitalocanāvyūhamādhipatyaprayogeṇa gaganakuhare vicintayet| tato jhaṭiti vairocanavyūhamādhipatyaprayogeṇāntarīkṣe dṛṣṭvā dvādaśapaṭaloktagāthādvayenādhyeṣayet| tatreyaṃ gāthābuddhakāyadharaḥ śrīmāṃstrivajrābhedyabhāvitaḥ| adhiṣṭhānapadaṃ me'dya karotu kāyavajriṇaḥ||
 
 daśadiksaṃsthitā buddhāstrivajrābhedyabhāvitāḥ|  
 adhiṣṭhānapadaṃ me'dya kurvantu kāyavajriṇaḥ||
 
-adhyeṣaṇānantaraṃ devatāvyūhamanyonyānurāgaṇapūrvakaṃ paramānandasukhamanubhūya śvetaśmisvabhāvena jñānasattvavadvairocanadvāreṇa praviśya jñānabhūmiṃ prāpya samastakāyamāpūrya prīṇayantaṃ vicintya saptamapaṭaloktagāthayā dṛḍhīkuryāt| tatreyaṃ gāthā-
-
-yatkāyaṃ sarvabuddhānāṃ pañcaskandhaprapūrītam|  
-buddhakāyasvabhāvena mamāpi tādṛśaṃ bhavet||
+adhyeṣaṇānantaraṃ devatāvyūhamanyonyānurāgaṇapūrvakaṃ paramānandasukhamanubhūya śvetaśmisvabhāvena jñānasattvavadvairocanadvāreṇa praviśya jñānabhūmiṃ prāpya samastakāyamāpūrya prīṇayantaṃ vicintya saptamapaṭaloktagāthayā dṛḍhīkuryāt| tatreyaṃ gāthāyatkāyaṃ sarvabuddhānāṃ pañcaskandhaprapūrītam| buddhakāyasvabhāvena mamāpi tādṛśaṃ bhavet||
 
 iti| tataḥ ṣaṣṭhapaṭaloktamantreṇādvayāhaṅkāraṃ kuryāt- oṃ sarvatathāgatakāyavajrasvabhāvātmako'hamiti||
 
@@ -295,6 +286,6 @@ iti||
 
 evamādikarmikeṇa pratiṣṭhāpitasamayasaṃvareṇābhiṣekaprāptena prākṛtāhaṅkārāpagatena catuḥsandhyādevatāyogābhyāsena svaparārthasampādanotsukena śāntikarmādiviśiṣṭataramapi kartavyam| sādhanoktakrameṇāhāraśodhanaṃ kaṇṭhaśodhanaṃ hṛdayaśodhanaṃ ca kṛtvāhārakṛtyaṃ kuryāt sukhena pariṇamati| bāhyādhyātmikahomena tryakṣareṇa mālāmantreṇa vā mantrauṣadhiyogenenāpi padmavajrasamāyogena ca sarvakarma prasādhayet| iti karmarājāgrī nāma tṛtīyaḥ samādhiḥ||
 
-śrīguhyasamājamahāyogatantre bhavotpattikrameṇa vajrasattvaniṣpādanasūtraṃ samāptam|| ||
+śrīguhyasamājamahāyogatantre bhavotpattikrameṇa vajrasattvaniṣpādanasūtraṃ samāptam||||
 
-kṛtiriyamācāryacandrakīrtipādānām|| ||
+kṛtiriyamācāryacandrakīrtipādānām||||

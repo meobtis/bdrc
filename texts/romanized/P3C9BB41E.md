@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Saptavidhānuttarastotram"
 bdrc_id: P3C9BB41E
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P3C9BB41E"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Saptavidhānuttarastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Saptavidhānuttarastotram
 
 saptavidhānuttarastotram
 

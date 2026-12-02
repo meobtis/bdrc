@@ -10,8 +10,12 @@ Three kinds of file under texts/:
 * All other e-texts, formatted in place. A file still as converted from BDRC has `plain: true` in its front matter and
   is formatted once; a formatted file no longer has the key and is left as it is.
 
-Running the script again therefore changes nothing. Without ../dsbc the first two kinds are left as they are.
-The rules for Markdown itself are in readable.py.
+Running the script again therefore changes nothing. Without ../dsbc the first two kinds are left as they are. After
+changing a rule or a data file that applies to an e-text formatted in place, run it with `--redo ID`.
+
+sections.py puts sections in order (section_order.json), repairs.py mends defects of single e-texts (repairs.json), and
+corrections.py applies titles and other front matter (corrections.json) and writes CATALOG.md. The rules for Markdown
+itself are in readable.py.
 """
 
 from __future__ import annotations
@@ -27,11 +31,15 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import corrections  # noqa: E402
 import readable  # noqa: E402
+import repairs  # noqa: E402
+import sections  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DSBC = ROOT.parent / "dsbc"
 REBUILD = Path(__file__).resolve().parent / "dsbc_rebuild.json"
+PLAIN = "88ffbf5"  # the commit that holds every e-text as first converted
 
 STATS: Counter = Counter()
 REMOVED: dict[str, list[str]] = {}
@@ -54,7 +62,7 @@ PAGE = [
     r"(?m)^[ \t]*p\.\s?\d+[ \t]*$",  # a page number on a line of its own
 ]
 PAREN_PAGE = r"\(p\.\s?\d+\)"  # (p.9): a page marker in GRETIL's texts and the files listed in PAREN_PAGE_ALSO
-PAREN_PAGE_ALSO = {"P2CB5C9CD"}
+PAREN_PAGE_ALSO = {"P2CB5C9CD", "P2FFF2552"}
 # (134b1), [3a], [[128b.1]], (S15b), (294v1 = GBM 901): a manuscript or block-print folio, with its side and line
 FOLIO = (
     r"[(\[]{1,2}\(?\s*(?:[A-Z]\.?\s?)?\d{1,4}\s?(?:[abrv](?:\.?\s?\d{1,2})?|[AB]\d{1,2})\.?"
@@ -63,6 +71,7 @@ FOLIO = (
 FOLIO_KEPT = {"P6F8A5FB9", "P90C4A964", "PB4A49AD3"}  # there (15a), (9a), (V. 27b) are verses and their quarters
 # Page and folio references particular to one file; each runs in sequence through it.
 FILE_PAGES = {
+    "P2FFF2552": [r"(?<![\w(])p\.\s?\d+(?![\d)])"],  # bare page marks of the edition
     "P200C1848": [r"\(Abhidh-s \d+\)"],
     "P4393139B": [r"\(Rgv \d+\)"],
     "P446F0F53": [r"\(Bcp \d+\)"],
@@ -76,6 +85,8 @@ FILE_PAGES = {
     "PB45C75B4": [r"\(Htu \d+\)"],
     "P6F41A143": [r"\(Ts \d+\)"],
     "PB4A49AD3": [r"\(Mvbh \d+\)"],
+    "P5CE8E219": [r"\(Vv \d+\)", r"(?m)^Vv \d+[ \t]*$"],
+    "PA444E331": [r"\(Vvs_\d+\)", r"(?m)^Vvs_\d+[ \t]*$"],  # page codes
     "PF88FBAEE": [r"\(Abhidh-s-bh \d+\)"],
     "PFE84A2FF": [r"\(SSS_\d+\)", r"(?m)^SSS_\d+[ \t]*$"],
     "P90C4A964": [r"\[Tvbh_\d+\]", r"(?m)^Tvbh_\d+[ \t]*$"],
@@ -113,24 +124,27 @@ DSBC_PAGES = [r"p\.\s?\d+", r"\[(?:83|८३)\]", r"(?m)^[ \t]*\([\d०-९]+\)[
 
 
 def cut(pattern: str, text: str, removed: list[str]) -> str:
-    """Take marks out, joining a word they stand inside; a line left empty is dropped."""
-    marked = re.compile(pattern)
+    """Take marks out, joining a word they stand inside; a line left empty is dropped. A mark may be divided between
+    two lines, where BDRC wrapped the text inside it."""
+
+    def replace(m: re.Match) -> str:
+        found = m.group(0)
+        if "\n\n" in found.strip("\n") or "\n#" in found:
+            return found  # not one mark: it would run into another paragraph or a heading
+        removed.append(" ".join(found.split()))
+        before, after = m.string[max(0, m.start() - 1) : m.start()], m.string[m.end() : m.end() + 1]
+        if before == " " and after == " ":
+            return "\x03"  # one of the two spaces goes
+        return "\x04"
+
     out = []
-    for line in text.split("\n"):
-        if not marked.search(line):
-            out.append(line)
-            continue
-
-        def replace(m: re.Match) -> str:
-            removed.append(m.group(0).strip())
-            before, after = m.string[: m.start()], m.string[m.end() :]
-            if before[-1:] == " " and after[:1] == " ":
-                return "\x03"  # one of the two spaces goes
-            return ""
-
-        new = marked.sub(replace, line).replace("\x03 ", "").replace("\x03", "")
-        if new.strip():
-            out.append(new.rstrip())
+    for line in re.sub(pattern, replace, text).split("\n"):
+        if "\x03" in line or "\x04" in line:
+            line = line.replace("\x03 ", "").replace("\x03", "").replace("\x04", "")
+            if not line.strip():
+                continue
+            line = line.rstrip()
+        out.append(line)
     return "\n".join(out)
 
 
@@ -323,7 +337,9 @@ def word_index_codes(ident: str, body: str) -> str:
 # Footnotes: GRETIL's "__________NOTES__________" blocks
 
 NOTE_MARK = re.compile(r"^_+NOTES_+\s*$")
-NOTE_LINE = re.compile(r"^\[(\d+\*?)\] +(?=\S)")
+NOTE_LINE = re.compile(r"^\[(\d+[a-z]?\*?)\] *(?=\S)")
+# After a blank line the block goes on only with a mark set off by a space: "[5]ti …" there is the text again.
+NOTE_AGAIN = re.compile(r"^\[(\d+[a-z]?\*?)\] +(?=\S)")
 
 
 def footnotes(body: str) -> tuple[str, list[str]]:
@@ -345,7 +361,7 @@ def footnotes(body: str) -> tuple[str, list[str]]:
                 j = i
                 while j < len(lines) and not lines[j].strip():
                     j += 1
-                if j < len(lines) and NOTE_LINE.match(lines[j]):
+                if j < len(lines) and NOTE_AGAIN.match(lines[j]):
                     i = j
                     continue
                 break
@@ -653,14 +669,17 @@ def blocks_of(body: str, style: str, keep_hyphens: bool) -> tuple[str | None, li
 
 
 def format_sanskrit(ident: str, meta: dict, body: str) -> str:
+    body = repairs.source(ident, body)
+    body = sections.arrange(ident, body)
     if meta.get("original_collection") != "DSBC":
         entities = len(re.findall(r"&#?\w+;", body))
         if entities:
             STATS["character references decoded"] += entities
             body = html.unescape(body)
     # What is left of HTML mark-up whose angle brackets were lost.
-    body = cut(r"^[ \t]*/?blockquote[ \t]*$", body, REMOVED.setdefault(ident, []))
+    body = cut(r"(?m)^[ \t]*/?blockquote[ \t]*$", body, REMOVED.setdefault(ident, []))
     body, notes = footnotes(body)
+    body = repairs.apparatus(ident, body, notes)
     if ident in PAGE_LINE_CODES | VERSE_CODES:
         body = word_index_codes(ident, body)
     body = remove_numbers(ident, meta, body)
@@ -691,6 +710,7 @@ def format_tibetan(ident: str, body: str) -> str:
     removed = REMOVED.setdefault(ident, [])
     removed.extend(m.strip() for m in re.findall(TIBETAN_PAGE, body))
     body = re.sub(TIBETAN_PAGE, "", body)
+    body = repairs.controls(body)
     lines = body.split("\n")
     while lines and not lines[0].strip():
         lines.pop(0)
@@ -755,8 +775,9 @@ def front(head: list[str], rebuilt_from: str | None = None) -> str:
     add("source_url", meta.get("source_repository", ""), "source_repository")
     editor, publisher, year = (meta.get(k, "") for k in ("editor", "publisher", "year"))
     if editor or publisher:
+        editor, publisher, year = (v.strip(" .,;") for v in (editor, publisher, year))
         parts = [f"ed. {editor}" if editor else "", ", ".join(x for x in (publisher, year) if x)]
-        add("source_edition", ". ".join(p.rstrip(".") for p in parts if p) + ".", "source_url")
+        add("source_edition", ". ".join(p for p in parts if p) + ".", "source_url")
     if rebuilt_from:
         out.append(f"rebuilt_from: {json.dumps(rebuilt_from, ensure_ascii=False)}")
     return "---\n" + "\n".join(out) + "\n---\n"
@@ -776,8 +797,10 @@ def rebuild(path: Path, source: str) -> None:
     title = re.search(r"(?m)^# (.*)$", body)[1]
     if "plain: true" in head:
         title = escape(readable.clean_spaces(title))
-    _, _, text = (DSBC / source).read_text(encoding="utf-8").split("---\n", 2)
+    _, theirs, text = (DSBC / source).read_text(encoding="utf-8").split("---\n", 2)
     text = re.sub(r"\A\n*# .*\n", "", text)
+    # What dsbc records about the text itself holds for this copy of it.
+    head = corrections.inherit(head, theirs)
     write(path, f"{front(head, f'dsbc: {source}')}# {title}\n{text}")
     STATS["files rebuilt from dsbc"] += 1
 
@@ -796,7 +819,9 @@ def transliterate(paths: list[Path], rebuilt: dict[str, str]) -> None:
     for path in paths:
         head, _ = read(path)
         source = values(head)["transliterated_from"]
-        jobs.append((path, head, source, read(ROOT / source)[1]))
+        source_head, source_body = read(ROOT / source)
+        head = corrections.inherit(head, "\n".join(source_head))
+        jobs.append((path, head, source, source_body))
     result = subprocess.run(
         ["uv", "run", "--quiet", "--project", str(DSBC), "python", "-c", TRANSLITERATE],
         input=json.dumps([job[3] for job in jobs]),
@@ -810,10 +835,32 @@ def transliterate(paths: list[Path], rebuilt: dict[str, str]) -> None:
         STATS["transliterations made again"] += 1
 
 
+def restore(ident: str) -> None:
+    """The plain files of an e-text, as first converted from BDRC, back from git."""
+    names = [f"texts/{folder}/{ident}.md" for folder in ("devanagari", "romanized", "tibetan-script")]
+    found = 0
+    for name in names:
+        result = subprocess.run(["git", "-C", str(ROOT), "show", f"{PLAIN}:{name}"], capture_output=True)
+        if result.returncode == 0:
+            (ROOT / name).write_bytes(result.stdout)
+            found += 1
+    if not found:
+        sys.exit(f"{ident}: no file in commit {PLAIN}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--removed", type=Path, help="write the numbers and codes removed, per file, to this JSON file")
+    parser.add_argument(
+        "--redo",
+        nargs="+",
+        metavar="ID",
+        default=[],
+        help=f"format these e-texts again from the plain files of commit {PLAIN} (after changing a rule or a data file)",
+    )
     args = parser.parse_args()
+    for ident in args.redo:
+        restore(ident)
 
     rebuilt = json.loads(REBUILD.read_text(encoding="utf-8"))["files"]
     sibling = DSBC.is_dir() and shutil.which("uv") is not None
@@ -843,6 +890,8 @@ def main() -> None:
             STATS["files already formatted"] += 1
     if translations:
         transliterate(translations, rebuilt)
+    corrections.apply(ROOT, read, write)
+    corrections.write_catalog(ROOT, read, values)
 
     if args.removed:
         args.removed.write_text(json.dumps({k: v for k, v in REMOVED.items() if v}, ensure_ascii=False), encoding="utf-8")

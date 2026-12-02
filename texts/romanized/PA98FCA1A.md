@@ -1,13 +1,14 @@
 ---
-title: "MSV 5,00: Uttaragrantha 1"
+title: "Uttaragrantha 1"
 bdrc_id: PA98FCA1A
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 5,00"
 source_repository: "https://github.com/Openpecha-Data/PA98FCA1A"
 source_url: "https://github.com/Openpecha-Data/PA98FCA1A"
 ---
-# MSV 5,00: Uttaragrantha 1
+# Uttaragrantha 1
 
 [Kaśmīr Upāliparipṛcchā]saṅs rgyas bcom ldan ’das mñan yod na rgyal bu rgyal byed kyi tshal mgon med zas sbyin gyi kun dga’ ra ba na bźugs so ||
 
@@ -1647,22 +1648,23 @@ dge slob ma daṅ | dge tshul daṅ | dge tshul ma skrod dam | skrod du stsol ba
 
 sdom la | skyon pa daṅ ni sems ’khrugs daṅ ||
 
-< br/>tshor ba ’on pa glen pa daṅ ||
+tshor ba ’on pa glen pa daṅ ||
 
-< br/>gñid log ra ro rab myos daṅ ||
+gñid  
+log ra ro rab myos daṅ ||
 
-< br/>sñoms źugs ’gro ba tha ma’o ||
+sñoms źugs ’gro ba tha ma’o ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa ñe ba ’khor gyis źus pa | btsun pa bcom ldan ’das kyis yaṅ dge sloṅ dge bdun gyi gtsug lag khaṅ na dge sloṅ dag sṅa na ’khod pa rnams la śes bźin du phyis ’oṅs nas su la gnod pa de ’gro bar gyur pa de ñid rkyen du byas te phyis gnon byas nas stan la ñal lam ’dug na ltuṅ byed do źes gsuṅs pa gaṅ lags pa | btsun pa re źig dge sloṅ gis dge sloṅ smyon pa la phyis gnon bgyis te stan la mchis sam | ñal bar bgyid na cir ’gyur lags | ñes byas so || de bźin du sems ’khrugs pa daṅ | tshor bas ñam thag pa daṅ | glen pa daṅ | ’on pa daṅ | gñid kyis log pa daṅ | phyag las khom pa daṅ | rab tu myos pa daṅ | sñoms par źugs pa daṅ | ’gro ba gźan du gnas pa’i dge sloṅ la phyis gnon bgyis te stan la mchis sam | ñal bar bgyid na cir ’gyur lags | ñes byas so || ||
 
-sdom la |  
-gaṅ zag daṅ ni dge ’dun daṅ ||
+sdom la | gaṅ zag daṅ ni dge ’dun daṅ ||
 
-< br/>de bźin mtshan daṅ bźi tshan daṅ ||
+de bźin mtshan daṅ bźi tshan daṅ ||
 
-< br/>khyim pa dag la sogs pa daṅ ||
+khyim  
+pa dag la sogs pa daṅ ||
 
-< br/>mi ruṅ bslab byin dge sloṅ ma ||
+mi ruṅ bslab byin dge sloṅ ma ||
 
 btsun pa re źig dge sloṅ gis gaṅ zag gi gtsug lag khaṅ du dge sloṅ dag sṅa na mchis par ’tshal bźin du phyis gnon bgyis te stan la mchis sam | ñal bar bgyid na cir ’gyur lags | ñes byas so || btsun pa re źig dge sloṅ gis dge ’dun gyi gtsug lag khaṅ ma gtogs par de las gźan ba’i gnas dag tu sṅa na mchis pa’i dge sloṅ rnams la phyis gnon bgyis te stan la mchis sam | ñal bar bgyid na ci re ’gyur lags | ñes byas so || btsun pa re źig dge sloṅ gis dge ’dun gyi gtsug lag khaṅ du sṅan mchis pa’i dge sloṅ rnams la phyis gnon bgyis te stan la mchis sam | ñal bar bgyid pa na mtshan gyur te | dge sloṅ mar red na cir ’gyur lags |
 

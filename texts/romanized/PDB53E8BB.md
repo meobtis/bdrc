@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Ratnamālāstotram"
 bdrc_id: PDB53E8BB
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PDB53E8BB"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Ratnamālāstotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Ratnamālāstotram
 
 ratnamālāstotram  
 ācāryavanaratnapādaviracitam

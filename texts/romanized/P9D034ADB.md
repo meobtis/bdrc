@@ -1,5 +1,5 @@
 ---
-title: "Six Buddhist Nyaya tracts in Sanskrit"
+title: "Apohasiddhiḥ"
 bdrc_id: P9D034ADB
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P9D034ADB"
 source_edition: "ed. Shastri, Haraprasad. The Asiatic Society, 1989."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Apohasiddhiḥ.md"
 ---
-# Six Buddhist Nyaya tracts in Sanskrit
+# Apohasiddhiḥ
 
 apohasiddhiḥ|
 

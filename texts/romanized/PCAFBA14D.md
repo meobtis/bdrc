@@ -1,17 +1,14 @@
 ---
-title: "MSV 1,04: Varṣāvastu"
+title: "Varṣāvastu"
 bdrc_id: PCAFBA14D
 language: sa
 script: iast
 buddhist: true
+series_code: "MSV 1,04"
 source_repository: "https://github.com/Openpecha-Data/PCAFBA14D"
 source_url: "https://github.com/Openpecha-Data/PCAFBA14D"
 ---
-# MSV 1,04: Varṣāvastu
-
-## Piṇḍoddāna
-
-Chapter Empty
+# Varṣāvastu
 
 ## Uddāna 1
 

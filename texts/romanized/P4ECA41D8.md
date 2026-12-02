@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Lokātītastavaḥ"
 bdrc_id: P4ECA41D8
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P4ECA41D8"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/madhyamaka/Lokātītastavaḥ.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Lokātītastavaḥ
 
 lokātītastavaḥ
 

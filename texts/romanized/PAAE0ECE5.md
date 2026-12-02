@@ -1,13 +1,14 @@
 ---
-title: "MSV 6,06: Nidāna"
+title: "Nidāna"
 bdrc_id: PAAE0ECE5
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 6,06"
 source_repository: "https://github.com/Openpecha-Data/PAAE0ECE5"
 source_url: "https://github.com/Openpecha-Data/PAAE0ECE5"
 ---
-# MSV 6,06: Nidāna
+# Nidāna
 
 [Nidāna] sgo rnams kyi mdo bsdus pa ste |
 

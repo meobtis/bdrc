@@ -9,10 +9,6 @@ source_url: "https://github.com/Openpecha-Data/PC4C73EEC"
 ---
 # Maitreyavyākaraṇa
 
-## colophon
-
-iti maitreyavyākaraṇaṃ nāma mahāyānasūtraṃ samāptaṃ || ye dharmā hetuprabhavā hetu 1 teṣāṃ tathāgato | hy avadat teṣāṃ ca yo nirodha evaṃ vādī mahāśramaṇaḥ || śubham astu || abde glāvagnidvirade śita māghe guhānane | pūṣāyāṃ pūṣṇadivase sarvvānanda samāpta kṛt ||
-
 ## nidāna
 
 evaṃ mayā śrutam ekasmiṃ samaye bhagavān rājagṛhe viharati sma | veṇuvane kalandakanivāpe mahatā bhikṣusaṃghena sārdham ardhatrayodaśabhir bhikṣuśataiḥ || atha khalv āyuṣmāñ
@@ -338,3 +334,7 @@ ko vidvān na prasīdeta api kṛṣṇābhijātikaḥ || 99 ||
 
 tasmād ihātmakāmena mahātmyam abhikāṃkṣatā |  
 saddharmo gurukartavyaḥ smaratāṃ buddhaśāsanam || 100 ||
+
+## colophon
+
+iti maitreyavyākaraṇaṃ nāma mahāyānasūtraṃ samāptaṃ || ye dharmā hetuprabhavā hetu 1 teṣāṃ tathāgato | hy avadat teṣāṃ ca yo nirodha evaṃ vādī mahāśramaṇaḥ || śubham astu || abde glāvagnidvirade śita māghe guhānane | pūṣāyāṃ pūṣṇadivase sarvvānanda samāpta kṛt ||

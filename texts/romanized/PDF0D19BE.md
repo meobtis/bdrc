@@ -1,24 +1,14 @@
 ---
-title: "MSV 1,04: Varṣāvastu"
+title: "Varṣāvastu"
 bdrc_id: PDF0D19BE
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 1,04"
 source_repository: "https://github.com/Openpecha-Data/PDF0D19BE"
 source_url: "https://github.com/Openpecha-Data/PDF0D19BE"
 ---
-# MSV 1,04: Varṣāvastu
-
-## Piṇḍoddāna
-
-dbyar gnas kyi gźi’i bsdus pa’i sdom la |  
-dbyar gnas pa daṅ zas daṅ ni ||
-
-dbyar ral pa daṅ lṅa po daṅ ||
-
-smig daṅ lo ma rtswa mchil lham ||
-
-dbyar daṅ ko lpags bźi dag go ||
+# Varṣāvastu
 
 ## Uddāna 1
 
@@ -160,6 +150,17 @@ gźan yaṅ dge tshul gyi bya ba gaṅ źe na | ’di lta ste | dge tshul lo ñi
 dge tshul ma’i bya ba gaṅ źe na | de dag thams cad dge tshul ma’i bya ba yin no ||
 
 gźan yaṅ dge tshul ma’i bya ba’i lta ste | dge tshul ma khyim so bzuṅ ba lo bcu gñis lon pa’am | gźon nu ma lo bcwa brgyad lon nas des dge sloṅ dag la pho ña btaṅ ste | ’phags pa dag lo gñis kyi bar du chos drug daṅ rjes su mthun pa’i chos drug gi bslab pa stsal du gsol tshur spyon cig ces spriṅ na | źag bdun byin gyis brlabs la dge tshul ma’i bya ba’i phyir dge sloṅ ’gro bar bya ste | ’di ni dge tshul ma’i bya ba yin no || ||
+
+## Piṇḍoddāna
+
+dbyar gnas kyi gźi’i bsdus pa’i sdom la |  
+dbyar gnas pa daṅ zas daṅ ni ||
+
+dbyar ral pa daṅ lṅa po daṅ ||
+
+smig daṅ lo ma rtswa mchil lham ||
+
+dbyar daṅ ko lpags bźi dag go ||
 
 ## Uddāna 2
 

@@ -1,5 +1,5 @@
 ---
-title: "Essays on the History of Buddhism"
+title: "Kalpoktamārīcīsādhanam"
 bdrc_id: PC2B1A4D2
 language: sa
 script: iast
@@ -7,6 +7,7 @@ original_collection: DSBC
 publisher: "Kyoto University"
 year: "1961"
 buddhist: true
+author: Garbhapāda
 source_repository: "https://github.com/Openpecha-Data/PC2B1A4D2"
 source_url: "https://github.com/Openpecha-Data/PC2B1A4D2"
 source_edition: "Kyoto University, 1961."
@@ -18,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/तन्त्र/क्रियातन्त्रटिका/कल्पोक्तमारीचीसाधनम्.md"
 ---
-# Essays on the History of Buddhism
+# Kalpoktamārīcīsādhanam
 
 kalpokta-mārīcī-sādhanam
 
@@ -64,9 +65,7 @@ tatra pūrvvena oṃ mārīcyai varttāli vadāli varāli varāhamukhi siddhim �
 
 oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭa-praduṣṭānāṃ mukhaṃ bandha bandha huṃ svāhā| vadālīṃ devīṃ pūrvvokta-vastrābharaṇa-tad-rūpāṃ pīta-varṇāṃ vāme paśa-vajra-dharāṃ dakṣiṇe pallava-sūcī-dharāṃ duṣṭānāṃ mukha-cakṣuṣī sīvantīṃ dakṣiṇa-to bhāvayet|
 
-oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭān stambhaya vam̐ svāheti varālīṃ devīṃ tadvat vastrābharaṇa-varṇaṃ tu dakṣiṇe vajra-sūci-hastāṃ
-
-vāme pācāśoka-dharāṃ sarvva-duṣṭān stambhayantīṃ paścime nyaset|
+oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-duṣṭān stambhaya vam̐ svāheti varālīṃ devīṃ tadvat vastrābharaṇa-varṇaṃ tu dakṣiṇe vajra-sūci-hastāṃ vāme pācāśoka-dharāṃ sarvva-duṣṭān stambhayantīṃ paścime nyaset|
 
 oṃ mārīcyai varttāli vadāli varāli varāhamukhi sarvva-satvtān me vaśam ānaya hoḥ svāheti varāha-mukhīṃ devīṃ rakta-varṇāṃ tathā-vastrābharaṇaṃ ca savyena vajra-śara-dhāriṇīṃ vāme aśoka-cāpa-dharāṃ sarvva-sattvān upasarpayantīṃ uttarasyāṃ diśi nyaset|
 

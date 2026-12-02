@@ -1,5 +1,5 @@
 ---
-title: "jiangkangyur"
+title: "Jiang Kangyur (e-text P1E4C99CE)"
 bdrc_id: P1E4C99CE
 language: sa
 script: tibt
@@ -10,7 +10,7 @@ source_repository: "https://github.com/Openpecha-Data/P1E4C99CE"
 source_url: "https://github.com/Openpecha-Data/P1E4C99CE"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# jiangkangyur
+# Jiang Kangyur (e-text P1E4C99CE)
 
 བའི་གཎ་ཌཱི་དང་། ལས་ཀྱི་གཎ་ཌཱི་དང་། ཤི་བའི་གཎ་ཌཱི་དང་། སྤོང་བའི་གཎ་ཌཱི་དང་། གནོད་པ་བྱུང་བའི་གཎ་ཌཱིའོ། །དེ་ལ་དགེ་འདུན་བསྡུ་བའི་གཎ་ཌཱི་དེ་ནི་རྒྱུད་གསུམ་དང་ཏོག་གསུམ་མོ། །ལས་ཀྱི་གཎ་ཌཱི་དེ་ནི་རྒྱུད་གཅིག་དང་
 

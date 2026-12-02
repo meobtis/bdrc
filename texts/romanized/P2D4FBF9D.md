@@ -1,13 +1,14 @@
 ---
-title: "BA: Daśabhūmikasūtra"
+title: "Daśabhūmikasūtra"
 bdrc_id: P2D4FBF9D
 language: sa
 script: iast
 buddhist: true
+series_code: "BA"
 source_repository: "https://github.com/Openpecha-Data/P2D4FBF9D"
 source_url: "https://github.com/Openpecha-Data/P2D4FBF9D"
 ---
-# BA: Daśabhūmikasūtra
+# Daśabhūmikasūtra
 
 || daśabhūmīśvaro nāma mahāyānasūtram ||
 

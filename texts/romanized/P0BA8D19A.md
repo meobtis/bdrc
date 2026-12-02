@@ -1,13 +1,14 @@
 ---
-title: "BA: Daśabhūmikasūtra"
+title: "Daśabhūmikasūtra"
 bdrc_id: P0BA8D19A
 language: bo
 script: iast
 buddhist: true
+series_code: "BA"
 source_repository: "https://github.com/Openpecha-Data/P0BA8D19A"
 source_url: "https://github.com/Openpecha-Data/P0BA8D19A"
 ---
-# BA: Daśabhūmikasūtra
+# Daśabhūmikasūtra
 
 || rgya gar skad du | ārya daśabhūmibyākhyāna | bod skad du | ’phags pa sa bcu pa’i rnam par bśad pa | ’jam dpal gźon nur gyur pa la phyag ’tshal lo ||
 

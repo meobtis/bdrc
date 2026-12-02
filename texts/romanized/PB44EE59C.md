@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Mahāpratisarāstotram"
 bdrc_id: PB44EE59C
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PB44EE59C"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/pañcarakṣādevī/Mahāpratisarāstotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Mahāpratisarāstotram
 
 mahāpratisarāstotram
 

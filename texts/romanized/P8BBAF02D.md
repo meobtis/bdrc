@@ -9,125 +9,13 @@ source_url: "https://github.com/Openpecha-Data/P8BBAF02D"
 ---
 # Mātṛceṭa: Śatapañcāśatka
 
-## Chapter 10: Mārgaāvatārastavaḥ
+## Title
 
-|| khyod ni rṅan then bgyid la skul | | chom rkun bgyid pa tshar yaṅ gcod || gya gyu can rnams rnal du ’god | | dal bus bgyid la gźen skul ’debs |
+|| rgya gar skad du | śa ta pañtsa śa ti ka n’a ma sya sto tra | | bod skad du | | brgya lṅa bcu pa źes bya ba’i bstod pa |
 
-| dul ba rnams ni lam la sbyor | | dmu rgod rnams la btaṅ sñoms mdzad || de slad skyes bu ’dul ba yi | | kha lo sgyur ba bla med mchog |
+## Preface
 
-| khyod ni ñam thag rnams la brtse | | bde bar gnas la phan par dgyes || phoṅs par gnas la thugs rje bas | | kun la phan par bźed pa lags |
-
-| khyod ni dgra bo rnams la’aṅ byams | | ñams par gyur la phan ’dogs mdzad || gtum po rnams la thugs brtse bas | | khyod ni ya rabs rmad cig lags |
-
-| phan ’dogs bgyid slad pha ma dag | | gal te bla mar ’tshal na go || khyod ni lhag par phan ’dogs pas | | bla ma ñid gyur smos ci ’tshal |
-
-| raṅ gi don la mi lta bas | | ñid kyi dgra bo ltar gyur ciṅ || g-yaṅ sa’i mun na gnas rnams la | | ra ba lta bur gyur pa’aṅ khyod |
-
-| ’jig rten gñis kar sman gdags daṅ | | ’jig rten las ni ’da’ slad du || mun par gyur pa’i ’jig rten la | | khyod kyis śes rab snaṅ bar mdzad |
-
-| yul la ñe bar spyod pa na | | lha mi’i spyod pa tha dad kyaṅ || chos kyi loṅs spyod thun moṅ bas | | khyod la dbye ba mi mṅa’o |
-
-| bcom ldan khyod kyis skye ba daṅ | | na tshod rigs daṅ yul daṅ ni || dus kyi skyon med chos rnams kyis | | ’di dag kun la sman yon btags |
-
-| khyod kyi ñan thos srid bral źiṅ | | ya mtshan ’dzin pa med rnams la’aṅ || lha rnams thal sbyar smon bgyid ciṅ | | ya mtshan che ba lta bur mchod |
-
-| e ma’o saṅs rgyas ’khor ba yi | | ñid gur gyur pa byuṅ ba brjid || des ni mi yaṅ lha rnams kyis | | smon par bya ba ñid du gyur |
-
-| lam la ’jug pa la bstod pa ste le’u bcu pa’o ||
-
-## Chapter 11: Duṣkarastavaḥ
-
-|| mñel daṅ źe bde ñams gyur daṅ | | skye bo ṅan daṅ ’grogs pa daṅ || mi mthun pa daṅ maṅ po yi | | skyon yaṅ yon tan bźin dgoṅs śiṅ |
-
-| ’gro ba’i don slad ma chags pa’i | | thugs kyis brtson pa gaṅ mdzad pa || saṅs rgyas rnams kyi saṅs rgyas kyi | | chos ñid bcom ldan de rmad do |
-
-| bśos kyaṅ phal pa gsol mdzad ciṅ | | res ’ga’ smyuṅ ba dag kyaṅ mdzad || ñam ṅa’i śul du’aṅ gśegs mdzad ciṅ | | rad rod can du’aṅ mnan la mdzad |
-
-| mgon khyod gtso bor gyur lags kyaṅ | | gdul bya rnams la byams slad du || sku ṅas brṅo daṅ gcam tshul daṅ | | skad daṅ cha lugs sgyur ba’aṅ mdzad |
-
-| kun gyis dga’ mgur raṅ don phyir | | bran bźin bskor bar bsgrims pa las || mgon khyod rtag tu bdag ñid la | | mṅa’ ma mchis pa’aṅ ma lags so |
-
-| khyod la gaṅ daṅ gaṅ du yaṅ | | ji skad bskul ba’aṅ mi spoṅ ste || ñid kyi sgrub pa bzaṅ po las | | ’da’ bar ’gyur ba ma mchis so |
-
-| ji ltar khyod ni gnod bgyid la | | phan pa lhur mdzad de lta bur || skye bo dag ni phan bgyid la’aṅ | | phan pa de ltar lhur mi bgyid |
-
-| khyod ni gnod bgyid dgra bo la | | phan pa mdzad pa’i bśes lags te || rtag tu skyon dag tshol ba la | | yon tan ’ba’ źig tshol ba lags |
-
-| khyod ni gaṅ na dug bcas śiṅ | | źugs daṅ bcas par spyan draṅs pa || der ni brtser bcas gśegs pa daṅ | | khyod la bdud rtsi can du gyur |
-
-| bzod pas mi sñan brjod pa daṅ | | ’khu ba dag ni bde legs kyis || mi sñan smra la bden pas te | | khyod kyis sdaṅ ba byams pas btul |
-
-| thog ma med dus goms pa yis | | mi yi raṅ bźin maṅ po yaṅ || khyod kyis ṅan soṅ rnam bzlog nas | | skad cig ñid la yoṅs su bsgyur |
-
-| dka’ ba mdzad pa bstod pa ste le’u bcu gcig pa’o ||
-
-## Chapter 12: Kauśalastavaḥ
-
-|| rtsub pa daṅ ’jam bgyis pa daṅ | | ’juṅs pa rnams ni gtoṅ phod daṅ || gtum pa des par bgyis pa gaṅ | | de ni khyod kyi thabs mkhas lags |
-
-| dga’ bo’i dbaṅ po ñer źi daṅ | | ṅa rgyal kheṅs pa ’dud pa daṅ || sor mo’i phreṅ ba’aṅ źi bgyis na | | su źig ṅo mtshar bskyed mi bgyid |
-
-| khyod kyi chos kyi ros tshim pas | | gser las bgyis pa’i lam spaṅs nas || ran maṅ btiṅ ba’i gnas mal du | | brten rnams bsod ñams ñal bar bgyid |
-
-| khyod kyis dus daṅ bsam mkhyen pas | | res ’ga’ źus na’aṅ mi gsuṅ la || spros gyur gźan la bstan pa daṅ | | druṅ du gśegs nas bśad pa’aṅ mdzad |
-
-| dri med gos la tshon bźin du | | thog mar sbyin sogs gtam dag gis || sems la spro ba bskyed nas ni | | phyi nas chos ni bstan pa mdzad |
-
-| ’khor ba mi bzad gtiṅ nas ni | | ’gro ba ñon moṅs draṅ slad du || khyod kyis gaṅ źig ma stsal ba’i | | thabs daṅ spyod pa de ma mchis |
-
-| sku yi cha lugs rnam maṅ daṅ | | gsuṅ gis so so’i skad bźin du || gdul bya’i bsam pa tha dad pa | | de daṅ der ni khyod kyis mdzad |
-
-| de dag kun kyaṅ dag pa daṅ | | mi ’gal ba daṅ mchod ’os daṅ || brjid daṅ lha mi rnams la ni | | sman ’dogs bkur ba śa stag lags |
-
-| smra daṅ bgyid pa phal cher ni | | legs par rdo thogs ma lags kyi || bden par gsuṅ ba khyod la ni | | de gñis gźan du gda’ ba lags |
-
-| bdag ñid dag pa ’ba’ źig gis | | khyod kyis ’gro ba’i dpal źiṅ mdzad || ’di ltar rnam pa ’di ’dra’i źiṅ | | ’jig rten gsum na mchis ma lags |
-
-| thog med srid pa ñam ṅa bar | | sṅa nas gcig tu ñams pa yi || sems can kun la sman slad du | | khyod ni de ltar brtson pa lags |
-
-| mkhas pa la bstod pa le’u bcu gñis pa’o ||
-
-## Chapter 13: Ānṛṇyastavaḥ
-
-|| gaṅ gis khyod drin lan lon pa’i | | sgrub de mchis sñam mi bgyid de || skye bo gaṅ dag mya ṅan ’das | | de dag gis kyaṅ lan ma lon |
-
-| khyod kyi chos la gnas de dag | | raṅ don kho na bgyid par bas || de yi slad du ’o brgyal gaṅ | | de la lan go ci źig lon |
-
-| khyod ni sems can gñid log pa’i | | rgyud la gzigs pa’i źugs tse ba || bag med gyur pa rnams kyi ni | | grogs bzaṅ bag daṅ bcas pa lags |
-
-| khyod kyis ñon moṅs gźom pa bśad | | bdud kyi g-yo dag bstan pa mdzad || ’khor ba’i raṅ bźin mi bzad brjod | | ’jigs pa med pa’i phyogs kyaṅ bstan |
-
-| phan dgoṅs thugs rje can gyis ni | | sems can rnams la bgyi ’tshal ba || gaṅ źig khyod kyis ma mdzad pa | | gźan go ci źig mchis lags kye |
-
-| gal te chos ni ’di dag daṅ | | spo ba źig tu btub na ni || gdon mi ’tshal bar khyod kyis ni | | lha sbyin la brten kun la’aṅ stsol |
-
-| de slad ’gro la brda sprod pa | | ’gro ba’i mgon po khyod kyis ni || ’di na phan tshun byed pa po | | med pa skad du ṅes par gsuṅs |
-
-| ’jig rten rnams la thugs brtse bas | | yun riṅs sa steṅs dam chos bśad || ’jig rten gsum phan ’dogs nus pa’i | | slob ma dam pa’aṅ maṅ du bskrun |
-
-| mṅon du gdul bya’i tshogs kyaṅ ni | | mdzes bzaṅs yan chad btul lags pas || da go khyod la sems can gyi | | bu lon lhag ma ci mchis na |
-
-| ’di ltar rdo rje’i tiṅ ’dzin gyis | | sku gduṅ til ’bru bźin blags nas || mjug tu’aṅ khyod kyis śin tu ni | | dka’ spyad yal bar ma dor ro |
-
-| gzugs kyi sku daṅ chos ’di dag | | gźan don kho nar mdzad do źes || ’jig rten yid ches dka’ ’di la | | khyod kyis mya ṅan ’das pa bstan |
-
-| de slad chos sku ma lus pa | | sras kyi mchog la gtad mdzad de || gzugs sku til ’bru ltar bśig nas | | khyod ni yoṅs su mya ṅan ’das |
-
-| e ma’o gnas pa e ma’o tshul | | e ma’o yon tan e ma’o sku || saṅs rgyas kyi ni chos rnams la | | ya mtshan mi che ’ga’ ma mchis |
-
-| phan ’dogs mdzad ciṅ blta na sdug | | sku gsuṅ phrin las źi gyur pa || khyod la’aṅ sdaṅ bar rab bgyid pa’i | | rmoṅs pa mi bzad pa la gzigs |
-
-| bsod nams rgya mtsho rin chen gter | | yon tan ’byuṅ gnas chos kyi tshogs || khyod la sems can gaṅ ’dud pa | | de dag la yaṅ phyag ’tshal legs |
-
-| mgon khyod yon tan mi bas kyaṅ | | bdag gi źo śa bas ’tshal bas || des na ’jigs pa mchis slad du | | glo ba la ni bcags bźin mchis |
-
-| khyod kyi raṅ gi ṅo bo ñid | | tshad ma mchis la bsam mi khyab || bstan min graṅs kyaṅ ma mchis pa | | khyod bdag ñid kyis mkhyen lags graṅ |
-
-| mtsho chen chab ni bas par ma gyur kyaṅ | | skye bo’i gduṅ ba rab tu źi bgyid ltar || khyod kyi yon tan cha tsam ma bsgrags kyaṅ | | bdag ni mchog tu glo pa dga’ źiṅ mchis |
-
-| bdag gis thub la dad pas spobs skyes pa’i | | dge ba’i las ’di’i ’bras bu ’khruṅs pa yis || ṅan rtog rluṅ dmar ’tshubs pas dkrugs pa yi | | ’gro ba’i sems ni rnal du gnas par śog |
-
-| bu lon med par bstod pa ste le’u bcu gsum pa’o ||
+| dkon mchog gsum la phyag ’tshal lo |
 
 ## Chapter 1: Upodghātaḥ
 
@@ -367,14 +255,126 @@ source_url: "https://github.com/Openpecha-Data/P8BBAF02D"
 
 | smon lam la bstod pa ste le’u dgu pa’o ||
 
+## Chapter 10: Mārgaāvatārastavaḥ
+
+|| khyod ni rṅan then bgyid la skul | | chom rkun bgyid pa tshar yaṅ gcod || gya gyu can rnams rnal du ’god | | dal bus bgyid la gźen skul ’debs |
+
+| dul ba rnams ni lam la sbyor | | dmu rgod rnams la btaṅ sñoms mdzad || de slad skyes bu ’dul ba yi | | kha lo sgyur ba bla med mchog |
+
+| khyod ni ñam thag rnams la brtse | | bde bar gnas la phan par dgyes || phoṅs par gnas la thugs rje bas | | kun la phan par bźed pa lags |
+
+| khyod ni dgra bo rnams la’aṅ byams | | ñams par gyur la phan ’dogs mdzad || gtum po rnams la thugs brtse bas | | khyod ni ya rabs rmad cig lags |
+
+| phan ’dogs bgyid slad pha ma dag | | gal te bla mar ’tshal na go || khyod ni lhag par phan ’dogs pas | | bla ma ñid gyur smos ci ’tshal |
+
+| raṅ gi don la mi lta bas | | ñid kyi dgra bo ltar gyur ciṅ || g-yaṅ sa’i mun na gnas rnams la | | ra ba lta bur gyur pa’aṅ khyod |
+
+| ’jig rten gñis kar sman gdags daṅ | | ’jig rten las ni ’da’ slad du || mun par gyur pa’i ’jig rten la | | khyod kyis śes rab snaṅ bar mdzad |
+
+| yul la ñe bar spyod pa na | | lha mi’i spyod pa tha dad kyaṅ || chos kyi loṅs spyod thun moṅ bas | | khyod la dbye ba mi mṅa’o |
+
+| bcom ldan khyod kyis skye ba daṅ | | na tshod rigs daṅ yul daṅ ni || dus kyi skyon med chos rnams kyis | | ’di dag kun la sman yon btags |
+
+| khyod kyi ñan thos srid bral źiṅ | | ya mtshan ’dzin pa med rnams la’aṅ || lha rnams thal sbyar smon bgyid ciṅ | | ya mtshan che ba lta bur mchod |
+
+| e ma’o saṅs rgyas ’khor ba yi | | ñid gur gyur pa byuṅ ba brjid || des ni mi yaṅ lha rnams kyis | | smon par bya ba ñid du gyur |
+
+| lam la ’jug pa la bstod pa ste le’u bcu pa’o ||
+
+## Chapter 11: Duṣkarastavaḥ
+
+|| mñel daṅ źe bde ñams gyur daṅ | | skye bo ṅan daṅ ’grogs pa daṅ || mi mthun pa daṅ maṅ po yi | | skyon yaṅ yon tan bźin dgoṅs śiṅ |
+
+| ’gro ba’i don slad ma chags pa’i | | thugs kyis brtson pa gaṅ mdzad pa || saṅs rgyas rnams kyi saṅs rgyas kyi | | chos ñid bcom ldan de rmad do |
+
+| bśos kyaṅ phal pa gsol mdzad ciṅ | | res ’ga’ smyuṅ ba dag kyaṅ mdzad || ñam ṅa’i śul du’aṅ gśegs mdzad ciṅ | | rad rod can du’aṅ mnan la mdzad |
+
+| mgon khyod gtso bor gyur lags kyaṅ | | gdul bya rnams la byams slad du || sku ṅas brṅo daṅ gcam tshul daṅ | | skad daṅ cha lugs sgyur ba’aṅ mdzad |
+
+| kun gyis dga’ mgur raṅ don phyir | | bran bźin bskor bar bsgrims pa las || mgon khyod rtag tu bdag ñid la | | mṅa’ ma mchis pa’aṅ ma lags so |
+
+| khyod la gaṅ daṅ gaṅ du yaṅ | | ji skad bskul ba’aṅ mi spoṅ ste || ñid kyi sgrub pa bzaṅ po las | | ’da’ bar ’gyur ba ma mchis so |
+
+| ji ltar khyod ni gnod bgyid la | | phan pa lhur mdzad de lta bur || skye bo dag ni phan bgyid la’aṅ | | phan pa de ltar lhur mi bgyid |
+
+| khyod ni gnod bgyid dgra bo la | | phan pa mdzad pa’i bśes lags te || rtag tu skyon dag tshol ba la | | yon tan ’ba’ źig tshol ba lags |
+
+| khyod ni gaṅ na dug bcas śiṅ | | źugs daṅ bcas par spyan draṅs pa || der ni brtser bcas gśegs pa daṅ | | khyod la bdud rtsi can du gyur |
+
+| bzod pas mi sñan brjod pa daṅ | | ’khu ba dag ni bde legs kyis || mi sñan smra la bden pas te | | khyod kyis sdaṅ ba byams pas btul |
+
+| thog ma med dus goms pa yis | | mi yi raṅ bźin maṅ po yaṅ || khyod kyis ṅan soṅ rnam bzlog nas | | skad cig ñid la yoṅs su bsgyur |
+
+| dka’ ba mdzad pa bstod pa ste le’u bcu gcig pa’o ||
+
+## Chapter 12: Kauśalastavaḥ
+
+|| rtsub pa daṅ ’jam bgyis pa daṅ | | ’juṅs pa rnams ni gtoṅ phod daṅ || gtum pa des par bgyis pa gaṅ | | de ni khyod kyi thabs mkhas lags |
+
+| dga’ bo’i dbaṅ po ñer źi daṅ | | ṅa rgyal kheṅs pa ’dud pa daṅ || sor mo’i phreṅ ba’aṅ źi bgyis na | | su źig ṅo mtshar bskyed mi bgyid |
+
+| khyod kyi chos kyi ros tshim pas | | gser las bgyis pa’i lam spaṅs nas || ran maṅ btiṅ ba’i gnas mal du | | brten rnams bsod ñams ñal bar bgyid |
+
+| khyod kyis dus daṅ bsam mkhyen pas | | res ’ga’ źus na’aṅ mi gsuṅ la || spros gyur gźan la bstan pa daṅ | | druṅ du gśegs nas bśad pa’aṅ mdzad |
+
+| dri med gos la tshon bźin du | | thog mar sbyin sogs gtam dag gis || sems la spro ba bskyed nas ni | | phyi nas chos ni bstan pa mdzad |
+
+| ’khor ba mi bzad gtiṅ nas ni | | ’gro ba ñon moṅs draṅ slad du || khyod kyis gaṅ źig ma stsal ba’i | | thabs daṅ spyod pa de ma mchis |
+
+| sku yi cha lugs rnam maṅ daṅ | | gsuṅ gis so so’i skad bźin du || gdul bya’i bsam pa tha dad pa | | de daṅ der ni khyod kyis mdzad |
+
+| de dag kun kyaṅ dag pa daṅ | | mi ’gal ba daṅ mchod ’os daṅ || brjid daṅ lha mi rnams la ni | | sman ’dogs bkur ba śa stag lags |
+
+| smra daṅ bgyid pa phal cher ni | | legs par rdo thogs ma lags kyi || bden par gsuṅ ba khyod la ni | | de gñis gźan du gda’ ba lags |
+
+| bdag ñid dag pa ’ba’ źig gis | | khyod kyis ’gro ba’i dpal źiṅ mdzad || ’di ltar rnam pa ’di ’dra’i źiṅ | | ’jig rten gsum na mchis ma lags |
+
+| thog med srid pa ñam ṅa bar | | sṅa nas gcig tu ñams pa yi || sems can kun la sman slad du | | khyod ni de ltar brtson pa lags |
+
+| mkhas pa la bstod pa le’u bcu gñis pa’o ||
+
+## Chapter 13: Ānṛṇyastavaḥ
+
+|| gaṅ gis khyod drin lan lon pa’i | | sgrub de mchis sñam mi bgyid de || skye bo gaṅ dag mya ṅan ’das | | de dag gis kyaṅ lan ma lon |
+
+| khyod kyi chos la gnas de dag | | raṅ don kho na bgyid par bas || de yi slad du ’o brgyal gaṅ | | de la lan go ci źig lon |
+
+| khyod ni sems can gñid log pa’i | | rgyud la gzigs pa’i źugs tse ba || bag med gyur pa rnams kyi ni | | grogs bzaṅ bag daṅ bcas pa lags |
+
+| khyod kyis ñon moṅs gźom pa bśad | | bdud kyi g-yo dag bstan pa mdzad || ’khor ba’i raṅ bźin mi bzad brjod | | ’jigs pa med pa’i phyogs kyaṅ bstan |
+
+| phan dgoṅs thugs rje can gyis ni | | sems can rnams la bgyi ’tshal ba || gaṅ źig khyod kyis ma mdzad pa | | gźan go ci źig mchis lags kye |
+
+| gal te chos ni ’di dag daṅ | | spo ba źig tu btub na ni || gdon mi ’tshal bar khyod kyis ni | | lha sbyin la brten kun la’aṅ stsol |
+
+| de slad ’gro la brda sprod pa | | ’gro ba’i mgon po khyod kyis ni || ’di na phan tshun byed pa po | | med pa skad du ṅes par gsuṅs |
+
+| ’jig rten rnams la thugs brtse bas | | yun riṅs sa steṅs dam chos bśad || ’jig rten gsum phan ’dogs nus pa’i | | slob ma dam pa’aṅ maṅ du bskrun |
+
+| mṅon du gdul bya’i tshogs kyaṅ ni | | mdzes bzaṅs yan chad btul lags pas || da go khyod la sems can gyi | | bu lon lhag ma ci mchis na |
+
+| ’di ltar rdo rje’i tiṅ ’dzin gyis | | sku gduṅ til ’bru bźin blags nas || mjug tu’aṅ khyod kyis śin tu ni | | dka’ spyad yal bar ma dor ro |
+
+| gzugs kyi sku daṅ chos ’di dag | | gźan don kho nar mdzad do źes || ’jig rten yid ches dka’ ’di la | | khyod kyis mya ṅan ’das pa bstan |
+
+| de slad chos sku ma lus pa | | sras kyi mchog la gtad mdzad de || gzugs sku til ’bru ltar bśig nas | | khyod ni yoṅs su mya ṅan ’das |
+
+| e ma’o gnas pa e ma’o tshul | | e ma’o yon tan e ma’o sku || saṅs rgyas kyi ni chos rnams la | | ya mtshan mi che ’ga’ ma mchis |
+
+| phan ’dogs mdzad ciṅ blta na sdug | | sku gsuṅ phrin las źi gyur pa || khyod la’aṅ sdaṅ bar rab bgyid pa’i | | rmoṅs pa mi bzad pa la gzigs |
+
+| bsod nams rgya mtsho rin chen gter | | yon tan ’byuṅ gnas chos kyi tshogs || khyod la sems can gaṅ ’dud pa | | de dag la yaṅ phyag ’tshal legs |
+
+| mgon khyod yon tan mi bas kyaṅ | | bdag gi źo śa bas ’tshal bas || des na ’jigs pa mchis slad du | | glo ba la ni bcags bźin mchis |
+
+| khyod kyi raṅ gi ṅo bo ñid | | tshad ma mchis la bsam mi khyab || bstan min graṅs kyaṅ ma mchis pa | | khyod bdag ñid kyis mkhyen lags graṅ |
+
+| mtsho chen chab ni bas par ma gyur kyaṅ | | skye bo’i gduṅ ba rab tu źi bgyid ltar || khyod kyi yon tan cha tsam ma bsgrags kyaṅ | | bdag ni mchog tu glo pa dga’ źiṅ mchis |
+
+| bdag gis thub la dad pas spobs skyes pa’i | | dge ba’i las ’di’i ’bras bu ’khruṅs pa yis || ṅan rtog rluṅ dmar ’tshubs pas dkrugs pa yi | | ’gro ba’i sems ni rnal du gnas par śog |
+
+| bu lon med par bstod pa ste le’u bcu gsum pa’o ||
+
 ## Colophon
 
 || brgya lṅa bcu pa’i bstod pa slob dpon mkhas pa chen po bram ze rta dbyaṅs kyis mdzad pa rdzogs so || || rgya gar gyi mkhan po śr’i śraddha ka ra wa rmma daṅ | | lo ts’a ś’akya blo gros kyis bsgyur ciṅ źus te gtan la phab pa’o ||
-
-## Preface
-
-| dkon mchog gsum la phyag ’tshal lo |
-
-## Title
-
-|| rgya gar skad du | śa ta pañtsa śa ti ka n’a ma sya sto tra | | bod skad du | | brgya lṅa bcu pa źes bya ba’i bstod pa |

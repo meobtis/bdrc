@@ -1,5 +1,5 @@
 ---
-title: "bo:"
+title: "Untitled e-text P254DAAC1"
 bdrc_id: P254DAAC1
 language: sa
 script: tibt
@@ -11,7 +11,7 @@ source_repository: "https://github.com/Openpecha-Data/P254DAAC1"
 source_url: "https://github.com/Openpecha-Data/P254DAAC1"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# bo:
+# Untitled e-text P254DAAC1
 
 ༵།༵ཏྲེཧཱུཾཥྚྲྀཡྂ་་།་་་་་རྟེ།་ཏཱརི་་་་ཙ་་རྡོ་ཕོ་།་ཤཱ་རྨྱོ་ ་སཽ་་་་་ ཀྵིཾ་་དཱུད།་་་་ ་ཙུ།ཧཱུཾ༷ཧོཧཱུཾ །—ཁྲིཔྱི—་ཀྵིཾ་་་སྣ།་་
 

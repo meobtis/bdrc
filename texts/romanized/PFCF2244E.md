@@ -9,6 +9,14 @@ source_url: "https://github.com/Openpecha-Data/PFCF2244E"
 ---
 # Bodhisatvapiṭaka
 
+## Title
+
+dkon mchog ’phags pa’i byaṅ chub sems dpa’i sde snod bźugs |
+
+## Preface
+
+oṃ namaḥ sarvabuddhabodhisatvebhyaḥ || nama āryamaṃjuśriye kumārabhūtāya ||
+
 aśrauṣīd bhadrapālo gṛhapatiḥ śramaṇo gautamaḥ śākyakulān niṣkramya pravrajitaḥ magadheṣu janapadeṣu cārikāṃ caran mahatā bhikṣusaṃghena sārddham ardhdhatrayodaśabhir bhikṣuśatai rājagṛhaṃ mahānagaram anuprāptaḥ ' sa iha rājagṛhe mahānagare viharati | gṛddhrakūṭe parvate | tasya khalu punaḥ śramaṇasya gautamasyāyam evaṃrūpa udāraḥ kalyāṇakīrttiśabdaśloko abhyudgataḥ | iti hi sa bhagavāṃs tathāgato ’rhan samyaksaṃbuddho vidyācaraṇasampannaḥ sugato lokavid anuttaraḥ puruṣadamyasārathiḥ śāstā devamanuṣyāṇāṃ buddho bhagavān\*saddharmaṃ deśayaty ādau kalyāṇaṃ madhye kalyāṇaṃ paryavasāne kalyāṇaṃ svarthaṃ suvyaṃjanaṃ kevalaṃ paripūrṇaṃ pariśuddhaṃ paryavadātaṃ brahmacaryaṃ saṃprakāśayati |
 
 tasyaitad abhavad yan nūnam ahaṃ taṃ śramaṇaṃ gautamaṃ darśanāyopasaṅkrameyaṃsādhu khalu punas tathārūpāṇān tathāgatānām arhatāṃ samyaksaṃbuddhānāṃ darśanaṃ bhavati | atha khalu bhadrapālaḥ śreṣṭhī gṛhapatiḥ paṃcamātrair gṛhapatiśataiḥ sārdhaṃ rājagṛhān mahānagarān niryayau bhagavato darśanāya '
@@ -359,110 +367,6 @@ punar aparaṃ gṛhapatayo moktukāmā yūyaṃ daśabhyaḥ śalyebhyaḥ kata
 
 punar aparaṃ gṛhapatayo moktukāmā yūyaṃ daśabhyas tṛṣṇāmūlakebhyo dharmebhyo katamebhyo daśabhyaḥ 'yad idaṃ tṛṣṇāṃ pratītyaparyeṣaṇāyāḥ paryeṣaṇāṃ pratītyalābhāt\* ' lābhaṃ pratītyamamakārāt\* ' mamakāraṃ pratītyaviniścayāt | viniścayaṃ pratītyacchandarāgāt\* | cchandarāgaṃ pratītyādhyavasānāt\* | adhyavasānaṃ pratītyamātsaryāt\* mātsaryaṃ pratītyaparigrahāt\* | parigrahaṃ pratītyārakṣāyāḥ | ārakṣāṃ pratītyaduḥkhād eva daśamāt\* |
 
-tatra katamā bodhisatvasya dhyānapāramitā ‘ yatrodyuktā bodhisatvā mahāsatvā bodhisatvacaryāṃ caranti
-
-iti hi śāriputra bodhisatvo viviktaṃ kāmair viviktaṃ pāpakair akuśalair dharmmaiḥ savitarkaṃ savicāraṃ savivekajaṃ prītisukhaṃ prathamaṃ dhyānam upasaṃpadya II II viharati II
-
-punar aparaṃ śāriputra bodhisa II II tvo vitarkavicāraṇāṃ vyupaśamād adhyātmasaṃprasādāc cetasa ekotībhāvād avitarkam avicāram samādhijāṃ prītisukhaṃ dvitīyaṃ dhyānam upasaṃpadya viharati II
-
-punar aparaṃ śāriputra bodhisatvaḥ prīter virāgād upekṣako viharati smṛtimāṃ saṃprajānaḥ sukhaṃ ca kāyena pratisaṃvedayate yat tad āryā ācakṣate upekṣakaḥ smṛtimāṃ sukhavihārī niṣprītikaṃ tṛtīyaṃ dhyānam upasaṃpadya viharati II
-
-punar aparaṃ śāriputra bodhisatvaḥ sukhasya ca prahāṇād duḥkhasya ca prahāṇāt pūrvam eva ca saumanasyadaurmanasyayor astagamād aduḥkhāsukham upekṣāsmṛtipariśuddhaṃ caturthaṃ dhyānam upasaṃpadya viharati ‘
-
-sa tathā samāhitacittaḥ pariśuddhaḥ paryavadāto naṃgaṇo vigatopakleśaḥ samādhiṃ ca na riṃcati dhyānakarma ca karoti II
-
-tatra katamad bodhisatvasya dhyānakarma yad abhijñājñānakarmaṇaḥ paripūriḥ
-
-tatra katamad bodhisatvasya pratisaraṇakauśalaṃ catvārīmāni bodhisatvānām\*
-
-pratisaraṇāni katamāni catvāri ' yad idam arthaṃ pratisarati na vyaṃjanaṃ ' jñānaṃ pratisarati na vijñānaṃ nītārthāni sūtrāṇi pratisarati na neyārthāni ' dharmatāṃ pratisarati na pudgalaṃ |
-
-tatra katamo rthaḥ katamad vyaṃjanaṃ vyaṃjanam ucyate yal lokadharmmakriyāvatāraḥ artha ucyate yal lokottaradharmaprativedhaḥ
-
-vyaṃjanam ucyate ' dānadamasaṃyamasauratyadeśanā artha ucyate dāntaśamathanirnavaniṣpurāṇajñānaṃ '
-
-vyaṃjanam ucyate saṃsāraparibhāṣāparikīrttanatā ' artha ucyate anupalambhanistīraṇatā '
-
-vyaṃjam ucyate nirvāṇaguṇānuśansaparikīrttanatā | artha ucyate prakṛtiparinirvṛtānāṃ dharmāṇām avikalpanatā |
-
-vyaṃjanam ucyate yathāyānavyavasthānadeśanā | artha ucyate ekanayadharmaprativedhajñānaṃ |
-
-vyaṃjanam ucyate sarvasatvāparityāgadeśanā | artha ucyate trimaṇḍalapariśuddhiḥ |
-
-vyaṃjanam ucyate kāyavāṅmanaḥsaṃvaraḥ sarvaśikṣādhutaguṇasamādānadeśanatā | artha ucyate kāyavāṅmanonupalabdhir anabhisaṃskārapariśuddhiḥ |
-
-vyaṃjanam ucyate vyāpādakhilakrodhamānamadadarpasamudghātakṣāntisauratyadeśanā | artha ucyate nutpattikadharmmakṣāntipratilaṃbhaḥ |
-
-vyaṃjanam ucyate sarvakuśalamūlavīryārambhadeśanā | artha ucyate anāyuhāniyūhāpratiṣṭhānavīryam\*
-
-vyaṃjanam ucyate dhyānavimokṣasamādhisamāpattideśanā ' artha ucyate nirodhasamāpattijñānam\*
-
-vyaṃjanam ucyate sarvaśrutādhāraṇatā prajñāmūlaṃ | artha ucyate nabhilāpyārthaḥ
-
-vyaṃjanam ucyate yā saptatriṅśatāṃ bodhipakṣikāṇāṃ dharmāṇāṃ prakāśanā ' artha ucyate yā bodhipakṣyāṇān dharmmāṇāṃ pratipattiphalasākṣātkriyā
-
-vyaṃjanam ucyate duḥkhasamudayamārgaprakāśanatā ' artha ucyate nirodhasākṣātkriyā |
-
-vyaṃjanam ucyate avidyāpūrvaṃgamāyāvaj jarāmaraṇasaṃprakāśanatā | artha ucyate avidyanirodhād yāvaj jarāmaraṇanirodhaḥ
-
-vyaṃjanam ucyate śamathavipaśyanāsaṃbhāradeśanā ' artha ucyate vidyāvimuktijñānaṃ '
-
-vyaṃjanam ucyate yadrāgadveṣamohasamabhāgacaritānāṃ dharmadeśanā | artha ucyate akopyā cetovimuktiḥ
-
-vyaṃjanam ucyate sarveṣām āvaraṇīyānāṃ dharmmāṇāṃ prakāśanatā ' artha ucyate anāvaraṇajñānavimokṣaḥ
-
-vyaṃjanam ucyate trayāṇāṃ ratnānām anantaguṇavarṇasaṃprakāśanatā artha ucyate yo virāgadharmatā asaṃskṛtasaṃghaguṇapratipattiḥ
-
-vyaṃjanam ucyate ye bodhisatvasya prathamacittotpādād yāvad bodhimaṇḍaśikṣāguṇāraṃbhadeśanā | artha ucyate ekakṣaṇacittayogena sarvajñatājñānābhisaṃbodhanatā saṃkṣiptena yāvac caturaśiter dharmaskandhasahasrāṇāṃ deśanā idam ucyate vyaṃjanaṃ yaḥ sarvarutākṣaravyaṃjanasyānabhilāpyārthaḥ so rthaḥ ||
-
-tatra katamāni neyārthāni sūtrāṇi yad uktam\* vyaṃjanaṃ yathānirdiṣṭam\* vistareṇa boddhavyaṃ ' imāny ucyante neyārthāni sūtrāṇi || tatra katamāni nītārthāni sūtrāṇi yad ukto rtho yathānirdiṣṭo vistareṇāvagantavyaḥ | imāny ucyante nītārthāni sūtrāni ||
-
-tat kathaṃ dharmaṃ pratisarati na pudgalaṃ yo neyārthaḥ sa pudgalārthaḥ tan niḥsaraṇaṃ yo nitārthaḥ sa yathāvaddharmatā tat pratisaraṇaṃ2 imāni bodhisatvānāṃ catvāripratisaraṇāni | iti hi pratisaraṇakuśalo bodhisatvo mahāsatvaś carati prajñāpāramitāyāṃ ||
-
-tatra katamad bodhisatvānāṃ vyaṃjanakauśalam iha bodhisatvo dharmmadvaye kuśalaś carati prajñāpā3 ramitāyāṃ katamasmin dharmadvaye yad idaṃ vijñānakuśalaś ca bhavati jñānakuśalaś ca bhavati
-
-tatra katamad vijñānaṃ katamaj jñānaṃ vijñānam ucyate yad idaṃ catasro vijñānasthitayaḥ katamāś catasraḥ rūpagataṃ vijñānaṃ santiṣṭhamānaṃ tiṣṭhati vedanāgataṃ saṃjñāgataṃ saṃskāragataṃ vijñānaṃ saṃ(added below)tiṣṭhamānaṃ tiṣṭhati idam ucyate vijñānaṃ |
-
-tatra katamat\* jñānaṃ yā paṃcasūpādānaskandheṣv apratiṣṭhitatā jñānaskandhaparijñedam1 ucyate jñānaṃ ||
-
-punar aparaṃ vijñāna ucyate yat pṛthivīdhātuṃ vijānāti abdhātuṃ tejodhātuṃ vāyudhātuṃ vijānāti idam ucyate vijñānam\* || yat punaś caturṣu dhātuṣv apratiṣṭhitasya jñānasya dharmadhātv asaṃbhedajñānam idam ucyate jñānaṃ ||
-
-punar aparaṃ vijñānam ucyate ' yā cakṣurvijñeyeṣu rūpeṣu vijñaptiḥ śrotravijñeyeṣu śabdeṣu ghrāṇavijñeyeṣu gandheṣu ' jihvāvijñeyeṣu raseṣu kāyavijñeyeṣu sparśeṣu ' manovijñeyeṣu dharmeṣu vijñaptir idam ucyate vijñānaṃ || yat punar adhyātmam āyataneṣūpaśānto bahirdhāyataneṣv apracāraḥ jñānapratisaraṇatayā na kaṃcid dharmam arpayati idam ucyate jñānaṃ ||
-
-punar aparam vijñānam ucyate ārambaṇād vijñānam utpadyate parikalpād vijñānam utpadyate idam ucyate vijñānaṃ || yaḥ punar agrahaḥ aparāmarṣaḥ anāraṃbaṇam avijñaptir akopanatedam ucyate jñānaṃ ||
-
-punar aparaṃ saṃskṛtāvacareṣu dharmeṣu vijñānaṃ prativasati asaṃskṛte nāsti vijñānasya pracāraḥ yac cāsaṃskṛtajñānaṃ taj jñānaṃ || punar aparam utpādabhaṃgapratiṣṭhitaṃ vijñānaṃ yat punar anutpādo nirodhaḥ apratiṣṭhānam idam ucyate jñānaṃ ||
-
-tatra katamāni sūtrāṇi nītārthāni katamāni neyārthāni sūtrāṇi mārgāvatārāṇīmāny ucyaṃte neyārthāni yāni sūtrāṇi phalāvatārāṇīmāny ucyante nītārthāni yāni sūtrāṇi saṃvṛtinirhārāṇīmāny ucyante neyārthāni yāni sūtrāṇi paramārthanirdiṣṭānīmāny ucyaṃte nītārthāni || punar aparaṃ yāni sūtrāṇi karmakriyāvatārāṇīmāny u{ṃ}cyante neyārthāni sūtrāṇi karmakleśakṣayāya nirdiṣṭāni tāny ucyante nītārthāni ||
-
-punar aparaṃ yāni sūtrāṇi saṃkleśaparibhāṣāyair nirdiṣṭānīmāny ucyaṃte neyā(Img.51.4; MS124a1; D172b5)rthāni | yāni sūtrāṇi vyavadānaviśuddhyair nirdiṣṭānīmāny ucyante nītārthāni ' yāni sūtrāṇi saṃsārodvegakaraṇīmāny ucyaṃte neyārthāni | yāni sūtrāṇi saṃsāranirvāṇāvatāraṇīmāny(Tib: ’khor ba daṅ mya ṅan las ’das pa gñis su mi ’jug pa) ucyaṃte nītārthāni
-
-yāni sūtrāṇi vicitrapadavyaṃjanāni nirdiṣṭānīmāny ucyaṃte neyārthāni | yāni sūtrāṇi gaṃbhīradurdṛśadurānubodhanīmāny ucyaṃte nītārthāni | yāni sūtrāṇi bahuvyaṃjanāni satvānāṃ cittaudbilyākaraṇīmāny ucyaṃte neyārthāni yāni sūtrāṇi alpapadavyaṃjanāni cittanidhyaptikarāṇīmāny ucyante nītārthāni ||
-
-punar aparaṃ yāni sūtrāṇy ātmasatvajīvapuruṣapudgalamanujamānavakārakavedakanānārutāny asvāmikāni sasvāmikava{ka}nnirdiṣṭānīmāny ucyante neyārthāni yāni punaḥ sutrāṇi śūnyatānirmittāpraṇihitānutpādājātāsaṃbhavaniḥsatvaniḥpudgalatryadhvavimokṣamukhāni nirdiṣṭānīmāny ucyaṃte
-
-nītārthāni ||
-
-tatra katamo dharmaḥ katamaḥ pudgalaḥ yaḥ pudgaladṛṣṭiṃ samadhiṣṭhāya kvacid dharmeṣv āraṃbhaḥ | ayaṃ ucyate pudgalaḥ yasya ca pudgalasya dṛṣṭyāraṃbhasya yā dharmasthitiḥ dharmadhātur idam ucyate dharmajñānaṃ ||
-
-punar aparaṃ pudgalaḥ | pṛthagjanapudgalaḥ pṛthagjanakalyāṇaḥ pudgalaḥ śraddhānusārī pudgalaḥ dharmānusārī pudgalaḥ aṣṭamakaḥ pudgalaḥ srota-āpannaḥ pudgalaḥ sakṛdāgāmī pudgalaḥ anāgāmī pudgalaḥ {+++(numerals??)} arhan pudgalaḥ pratyekabuddhaḥ pudgalaḥ bodhisatvapudgalaḥ ekapudgalo loka utpadyamānaḥ utpadyate bahujanahitāya bahujanasukhāya lokānukaṃpāyai mahato janakāyasyārthāya hitāya sukhāya devānāṃ ca manuṣyāṇāṃ ca yad idaṃ tathāgato rhan samyaksaṃbuddhaḥsarva ete pudgalaśabdā tathāgatena saṃvṛtiprasthānena satvāvatāraṇārthena nirdiṣṭāḥ | (visarga and daṇḍa added in margin) tatra ye bhiviṣṭās te ’pratisaraṇā ity ucyante teṣāṃ pratisaraṇaniyojanārthaṃ bhagavān āha dharmatāṃ pratisaraṇa<ṃ na> pudgalaṃ(Tib: chos ñid la rton par bya’i gaṅ zag la ma yin no)tatra katarā dharmatā yad idam avikārāsamāropā akaraṇā avikaraṇā asthitā apratiṣṭhānamūlā(Tib: gnas med pa |
-
-rtsa ba med pa) sarvatra samā sameṣu samā viṣameṣu sāmā samaviṣameṣu samā ' avikalpā anāraṃbhā(Img.52.4; MS124b1; D173a7; scribe#2)niyām(D. adds: ṅes par gyur pa; Q: skyon med pa) aprāptā sarvadharmeṣv atyantam asvabhāvalakṣaṇā iyam ucyate dharmatā | tatradharmatāṃ pratisaraṃti na te kvacid dhātau pratisaraṃti tasmād anena dharmanayamukhapraveśena sarvadharmā evaṃ dharmatā bhavanti sarvadharmapratisaraṇāny upādāya imāny ucyaṃte bodhisatvānāṃ catvāri pratisaraṇāni idam ucyate bodhisatvasya pratisaraṇakauśalaṃ iti hi pratisaraṇakuśalo bodhisatvaś carati prajñāpāramitāyāṃ || tatra ka{ma(del.)}tamad bodhisatvasya saṃbhārakauśalaṃ dvāv imau bodhisatvānāṃ sambhārau katamau dvau yad idaṃ puṇyasaṃbhāro jñānasaṃbhāraś ca |
-
-tatra katamaḥ puṇyasaṃbhāraḥ dānamayaṃ puṇyakriyāvastu śīlamayaṃ puṇyakriyāvastu bhāvanāmayaṃ puṇyakriyāvastu maitrīcittasamāpattiḥ karuṇāprayogaḥ sarvakuśalamūlārambhaḥ ātmanaḥ pareṣāṃ ca pāpadeśanā tryadhvasamudānītānāṃ sarvasatvānāṃ sarvaśaikṣāśaikṣāṇāṃ sarvapratyekabuddhānāṃ prathamacittotpādikānāṃ caryapratipannānāṃ avaivarttikānām\* ekajātipratibaddhānāṃ bodhisatvānāṃ cittotpādānumodanā ’titānāgatapratyutpannānāṃ ca buddhānāṃ bhagavanāṃ sarvakuśalānumodanā sahagataṃ puṇyakriyāvastu sarvabuddhānāṃ sarvāryāṇāṃ dharmādhyeṣaṇā sahagataṃ puṇyakriyāvastu sarvakuśalamūlabodhipariṇāmanā sahagataṃ puṇyakriyāvastu anutpāditabodhicittānāṃ sarvānāṃ bodhicittotpādanatā ' utpāditabodhicittānāṃ pāramitāmārgopadeśaḥ darīdrāṇāṃ bhogasaṃgrahaḥ |
-
-glānānāṃ bhaiṣajyānupradānatā satkṛtyopasthānaṃ ' durbalānāṃ kṣāntyadhivāsanatā ' āpattiṣv apraticchādanatā ' vivṛtapāpatā ' tiṣṭhatāṃ parinirvṛtānāṃ ca buddhānāṃ bhagavatāṃ sarvopasthānagauravam ācāryopadhyāyeṣu śāstṛgauravaṃ ' dharmeṣv anargharatnaparyeṣṭivīryaṃ ' dharmabhāṇakeṣu prema yojanaśatam api gatvā dharmaśravaṇā tṛptatā ' nirāmiṣadharmadeśanā ' mātāpitror upasthānaṃ ' kṛtajñātā ' kṛtaveditā ' avipratisāritā ’tṛptapuṇyopacaya ' kāyasaṃvṛtasya kāyā(MS: ya)kuhanatā ' vāksaṃvṛtasya vāgakuhanatā ' manaḥ(visarga added below)saṃvṛtasya manokuhanatā ' tathāgatacaityapratiṣṭhāpanatā ' brāhmapuṇyaparigrahaḥ ' lakṣaṇapāripūriḥ nirargaḍayajñopacayenā’nuvyaṃjanapāripūriḥ (Img.51.5; MS125a1; D174a6) vicitrakuśalamūlasaṃbhāropacayena ' kāyālaṃkāratā nirmāṇatāyā ' vāgalaṃkāratā sarvavāgdoṣavivarjanatayā ' cittālaṃkāratā apratihatabuddhitayā ' buddhakṣetrālaṃkāratā ’bhijñāvikurvaṇatayā ' dharmalakṣaṇālaṃkāratā jñānapariśudhyā ' parṣatkāyālaṃkāratā paiśunyapāruṣyabhedavacanaparivarjanatayā virāgadharmālaṃkāradharmagrāhyatayā kathā’navamardakaraṇatā pramuditasya sādhukāradānena ' abaṃdhyadharmadeśanatā nivaraṇāvaraṇavivarjitasya satkṛtyadharmaśravaṇena ' bodhivṛkṣālaṃkāratā buddhānāṃ tapovanadānena ' bodhimaṃḍālaṃkāratā sarvakuśalamūlapurvaṃgamabodhicittānutsṛjanatayā ' janmacyutipariśuddhiḥ sarva(D: las)kleśānupalabdhitayā
-
-| ratnapāṇitā sarvaratnapriyavastuparityāgitayā ' akṣayabhogatā akṣayapraṇidhiprāpaṇatayā ' sahadarśanena sarvasatvānāṃ prasādanatā ' smitamukhā pūrvābhilāpitā vigatabhṛkuṭitayā ' samatālaṃkārapratilābhitā ' sarvasatveṣu samaraśmitā prabhāvyūhotsṛjanatā aśikṣi(added below)teṣv ajihmīkaraṇatayā upapattipariśuddhiḥ śīlapuṇyopacayena | garbhapariśuddhir āpattiś ca codanatayā ' devamanuṣyopapattiḥ daśakuśalakarmapariśuddhyā ' amoghavikrāmitā sarvānuśāsanāṣv avakalpanatayā dharmeśva(MS: jña)ratā dharmeṣv anācāryamuṣṭitayā sarvalokādhyakṣatā adhyāśayapariśudhyā ' udāradharmādhimuktiḥ prādeśikacaryāspṛhaṇatayā ' sarvapuṇyaparigrahaḥ sarvajñatācittānutsṛjanatayā ' saptadhanapāripūriḥ śraddhāpūrvaṃgamatayā ' sarvalokavisaṃvādanatā pūrvapratijñāpū(MS: bhū)raṇatayā(D: ñams su lon par byed pas; Q: sgrol bas; Dh: 開導; Xu: 令果遂) ' sarvabuddhadharmaparipūriḥ kuśaladharmapāripūryā idam ucyate bodhisatvasya puṇyasaṃbhārakauśalaṃ ||
-
-tatra katamad bodhisatvasya jñānasaṃbhārakauśalaṃ yena hetu{tu}nā jñānam utpadyate iti hi yair yair hetupratyayair jñānādhigamas tatra katamo hetuḥ katamaḥ pratyayaḥ | tīvracchanditā dharmaparyeṣṭyā jñānānugatānāṃ mitrāṇāṃ sevanā ' buddhajñānapratisaraṇatā na śrāvakapratyekabuddhajñānapratisaraṇatā ' teṣāṃ {ni(del.)} ca nirmānatā ' guruprema śāstṛprema tāni cāsya kalyāṇamitrāny āśa(MS: sa)yasaṃpanno yam iti viditvā nāsti kācij jñānaka{yā(del.)}thā ' yā {na??} pratisaṃharanti bhājanam iti viditvā niranta(MS: ntā??)rāvahitam asya dharmaṃ deśayanti sa taṃ dharmmaṃ śrutvā dharmasaṃbhāre yogaṃ karoti yaś ca dharmasaṃbhārayogaḥ sa evāsya jñānasaṃbhārayogaḥ tatra katamo dharmasaṃbhārayogaḥ yad ida{'(scribe #2 inserts daṇḍas in this particular way; see introduction)}m alpārthatā ' alpakṛtyatālpabhāṣyatā(item not in Tibetan)lpasvaratā (Img.52.5; MS125b1; D175a4) pūrvarātrāpararātra{ṃ(faint anusvāra)}jāgarikāyogam anuyuktā |
-
-yuktārthapratitulanatā bhūyo bhūya paryeṣaṇatā ' cittasyānāvilatā ' nivaraṇaviṣkambhaṇatā | āpattyāṃ niḥsaraṇajñāna{| }m akaukṛtyatā’paryutthānatā ' pratipattisāratā ' dharmanimnatā ' dharmapravaṇatā | dharmaprāgbhāratā | dharmaparākramaḥ | sadā dīptacailaśīrṣopamatā ' jñānaparyeṣṭyāṃ tanmayavihāritā | aśaithilyatā ’nikṣiptadhuratā | viśeṣagāmitā | saṃgaṇikāvivekatā | ekārāmatā ’raṇyasukhamanasikāratā | aryavaṃśasaṃtuṣṭitā | dhūtebhyaḥ acyavanatā | dharmārāmaratiratatā | lokāyatamantrāsatkaraṇatā ' lokottaradharmaparyeṣṭyāṃ smṛtyasaṃpramoṣatā | gatāv arthagatyanugamanatā ' matau mārgonulomanatā |
-
-dhṛtyāṃ saṃvaraḥ | pratyayair jñānānugamaḥ hryapatrāpyālaṃkāratā | buddhagatyanugacchanatā | ajñānavidhamanatā | avidyāmo{ha(del.)}hapaṭalāpa{ya}nayanatā | prajñācakṣurviśuddhiḥ | suviśuddhabuddhitā |
-
-buddhivistīrṇṇatā | buddhyasaṃkucanatā | buddhiprabhinnatā | pratyakṣajñānatā | aparādhīnaguṇatā | svaguṇeṣv anabhimanyanatā | paraguṇāvakalpanatā | sukṛtakarmakāritā | karmavipākāruddharatā | karmapariśuddhijñānaṃ ayam ucyate bodhisatvasya mahāsatvasya jñānasambhāraḥ || ratisaraṇakuśalo bodhisatvaś carati prajñāpāramitāyāṃ ||
-
 ## Chapter 10: Dhyānapāramitā
 
 tatra katamā bodhisatvasya dhyānapāramitā ‘ yatrodyuktā bodhisatvā mahāsatvā bodhisatvacaryāṃ caranti
@@ -553,38 +457,6 @@ nītārthāni ||
 
 tatra katamo dharmaḥ katamaḥ pudgalaḥ yaḥ pudgaladṛṣṭiṃ samadhiṣṭhāya kvacid dharmeṣv āraṃbhaḥ | ayaṃ ucyate pudgalaḥ yasya ca pudgalasya dṛṣṭyāraṃbhasya yā dharmasthitiḥ dharmadhātur idam ucyate dharmajñānaṃ ||
 
-## Chapter 2: Kimbhīrayakṣa
-
-Chapter Empty
-
-## Chapter 3: Bodhisatvaparīkṣā
-
-Chapter Empty
-
-## Chapter 4: Tathāgatācintya
-
-Chapter Empty
-
-## Chapter 5: Caturbrahmavihāra
-
-Chapter Empty
-
-## Chapter 6: Dānapāramitā
-
-Chapter Empty
-
-## Chapter 7: Śīlapāramitā
-
-Chapter Empty
-
-## Chapter 8: Kṣāntipāramitā
-
-Chapter Empty
-
-## Chapter 9: Vīryapāramitā
-
-Chapter Empty
-
 ## Colophon
 
 punar aparaṃ pudgalaḥ | pṛthagjanapudgalaḥ pṛthagjanakalyāṇaḥ pudgalaḥ śraddhānusārī pudgalaḥ dharmānusārī pudgalaḥ aṣṭamakaḥ pudgalaḥ srota-āpannaḥ pudgalaḥ sakṛdāgāmī pudgalaḥ anāgāmī pudgalaḥ {+++(numerals??)} arhan pudgalaḥ pratyekabuddhaḥ pudgalaḥ bodhisatvapudgalaḥ ekapudgalo loka utpadyamānaḥ utpadyate bahujanahitāya bahujanasukhāya lokānukaṃpāyai mahato janakāyasyārthāya hitāya sukhāya devānāṃ ca manuṣyāṇāṃ ca yad idaṃ tathāgato rhan samyaksaṃbuddhaḥsarva ete pudgalaśabdā tathāgatena saṃvṛtiprasthānena satvāvatāraṇārthena nirdiṣṭāḥ | (visarga and daṇḍa added in margin) tatra ye bhiviṣṭās te ’pratisaraṇā ity ucyante teṣāṃ pratisaraṇaniyojanārthaṃ bhagavān āha dharmatāṃ pratisaraṇa<ṃ na> pudgalaṃ(Tib: chos ñid la rton par bya’i gaṅ zag la ma yin no)tatra katarā dharmatā yad idam avikārāsamāropā akaraṇā avikaraṇā asthitā apratiṣṭhānamūlā(Tib: gnas med pa |
@@ -604,11 +476,3 @@ yuktārthapratitulanatā bhūyo bhūya paryeṣaṇatā ' cittasyānāvilatā ' 
 dhṛtyāṃ saṃvaraḥ | pratyayair jñānānugamaḥ hryapatrāpyālaṃkāratā | buddhagatyanugacchanatā | ajñānavidhamanatā | avidyāmo{ha(del.)}hapaṭalāpa{ya}nayanatā | prajñācakṣurviśuddhiḥ | suviśuddhabuddhitā |
 
 buddhivistīrṇṇatā | buddhyasaṃkucanatā | buddhiprabhinnatā | pratyakṣajñānatā | aparādhīnaguṇatā | svaguṇeṣv anabhimanyanatā | paraguṇāvakalpanatā | sukṛtakarmakāritā | karmavipākāruddharatā | karmapariśuddhijñānaṃ ayam ucyate bodhisatvasya mahāsatvasya jñānasambhāraḥ || ratisaraṇakuśalo bodhisatvaś carati prajñāpāramitāyāṃ ||
-
-## Preface
-
-oṃ namaḥ sarvabuddhabodhisatvebhyaḥ || nama āryamaṃjuśriye kumārabhūtāya ||
-
-## Title
-
-dkon mchog ’phags pa’i byaṅ chub sems dpa’i sde snod bźugs |

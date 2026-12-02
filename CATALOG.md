@@ -2,61 +2,99 @@
 
 | Title | Original collection | Script | Sanskrit lines (Tibetan-script extracts) | File |
 |---|---|---|---|---|
-| 1 nidānaparivartaḥ | DSBC | iast |  | [P6054AA51.md](texts/romanized/P6054AA51.md) |
-| 7E92 |  | deva |  | [I1187C7C4.md](texts/devanagari/I1187C7C4.md) |
-| 7E92 |  | iast |  | [I1187C7C4.md](texts/romanized/I1187C7C4.md) |
+| (Ārya) tārānamaskāraikaviṃśatistotram | DSBC | iast |  | [PEF90D5CA.md](texts/romanized/PEF90D5CA.md) |
+| (Ārya)tārāsragdharāstotram | DSBC | iast |  | [P1B957B9E.md](texts/romanized/P1B957B9E.md) |
+| (Ārya)tārāṣṭottaraśatanāmastotram | DSBC | iast |  | [PD57C715C.md](texts/romanized/PD57C715C.md) |
 | Abhayapaddhati | DSBC | deva |  | [PBD67401D.md](texts/devanagari/PBD67401D.md) |
 | Abhayapaddhati | DSBC | iast |  | [PBD67401D.md](texts/romanized/PBD67401D.md) |
 | Abhayapaddhati | DSBC | iast |  | [PE4D2F309.md](texts/romanized/PE4D2F309.md) |
-| Abhidharmadipa and its commentary called Vibhasaprabhavrtti | DSBC | iast |  | [P1B296122.md](texts/romanized/P1B296122.md) |
 | Abhidharmadīpa | GRETIL | iast |  | [PB14494EF.md](texts/romanized/PB14494EF.md) |
 | Abhidharmadīpa 1-383 | GRETIL | iast |  | [P0EB5A807.md](texts/romanized/P0EB5A807.md) |
-| Abhidharmadīpa with auto(?)entary Vibhāṣāprabhāvṛtti | GRETIL | iast |  | [P2C4DE236.md](texts/romanized/P2C4DE236.md) |
+| Abhidharmadipa and its commentary called Vibhasaprabhavrtti | DSBC | iast |  | [P1B296122.md](texts/romanized/P1B296122.md) |
+| Abhidharmadīpa with autocommentary Vibhāṣāprabhāvṛtti | GRETIL | iast |  | [P2C4DE236.md](texts/romanized/P2C4DE236.md) |
 | Abhidharmakośa | GRETIL | iast |  | [P954ECCAF.md](texts/romanized/P954ECCAF.md) |
 | Abhidharmakośabhāṣya | GRETIL | iast |  | [P46FA5001.md](texts/romanized/P46FA5001.md) |
-| Abhidharmakoṣabhāṣyam | DSBC | iast |  | [P046BC64C.md](texts/romanized/P046BC64C.md) |
+| Abhidharmakośakārikā | DSBC | iast |  | [P046BC64C.md](texts/romanized/P046BC64C.md) |
+| Abhidharmāmṛta |  | iast |  | [PEA241C92.md](texts/romanized/PEA241C92.md) |
 | Abhidharmasamuccaya | GRETIL | iast |  | [P200C1848.md](texts/romanized/P200C1848.md) |
 | Abhidharmasamuccaya | DSBC | iast |  | [PD3F009DD.md](texts/romanized/PD3F009DD.md) |
 | Abhidharmasamuccayabhāṣya | GRETIL | iast |  | [PF88FBAEE.md](texts/romanized/PF88FBAEE.md) |
 | Abhidharmasamuccayabhāṣyam | DSBC | iast |  | [PFB6D94AD.md](texts/romanized/PFB6D94AD.md) |
-| Abhidharmāmṛta |  | iast |  | [PEA241C92.md](texts/romanized/PEA241C92.md) |
-| Abhisamayalankarantah patinam | DSBC | iast |  | [P4FFB3922.md](texts/romanized/P4FFB3922.md) |
 | Abhisamayālaṃkāra | GRETIL | iast |  | [P2EE03CD4.md](texts/romanized/P2EE03CD4.md) |
+| Abhisamayālaṃkārāloka |  | iast |  | [PC922EF6A.md](texts/romanized/PC922EF6A.md) |
 | Abhisamayālaṃkāravivaraṇa | GRETIL | iast |  | [PC5DEE364.md](texts/romanized/PC5DEE364.md) |
 | Abhisamayālaṃkāravṛttiḥ sphuṭārthā | GRETIL | iast |  | [PF91999D2.md](texts/romanized/PF91999D2.md) |
+| Abhisamayalankarantah patinam | DSBC | iast |  | [P4FFB3922.md](texts/romanized/P4FFB3922.md) |
 | Abhisamayālaṅkāravṛttiḥ sphuṭārthā | DSBC | iast |  | [PDB6DBDBB.md](texts/romanized/PDB6DBDBB.md) |
-| Abhisamayālaṇkāraloka |  | iast |  | [PC922EF6A.md](texts/romanized/PC922EF6A.md) |
 | Acintyastava | GRETIL | iast |  | [PD8A5808E.md](texts/romanized/PD8A5808E.md) |
+| Adhikaraṇavastu | DSBC | deva |  | [PA0DB1B77.md](texts/devanagari/PA0DB1B77.md) |
+| Adhikaraṇavastu |  | iast |  | [P339173BD.md](texts/romanized/P339173BD.md) |
+| Adhikaraṇavastu | DSBC | iast |  | [P3D84FAAC.md](texts/romanized/P3D84FAAC.md) |
+| Adhikaraṇavastu | DSBC | iast |  | [PA0DB1B77.md](texts/romanized/PA0DB1B77.md) |
+| Adhyardhaśatakaṃ nāma stotram | DSBC | iast |  | [PB7EBD2BC.md](texts/romanized/PB7EBD2BC.md) |
 | Adhyardhaśatikā prajñāpāramitā | DSBC | deva |  | [P34A4B1D1.md](texts/devanagari/P34A4B1D1.md) |
 | Adhyardhaśatikā prajñāpāramitā | DSBC | iast |  | [P34A4B1D1.md](texts/romanized/P34A4B1D1.md) |
 | Adhyātmasāraśatakam(saṭīkam) | DSBC | deva |  | [P70FCD378.md](texts/devanagari/P70FCD378.md) |
 | Adhyātmasāraśatakam(saṭīkam) | DSBC | iast |  | [P4B2EABEE.md](texts/romanized/P4B2EABEE.md) |
 | Adhyātmasāraśatakam(saṭīkam) | DSBC | iast |  | [P70FCD378.md](texts/romanized/P70FCD378.md) |
+| Ādikarmapradīpa Bodhicaryāvatāraṭīkā | DSBC | deva |  | [PABFB6474.md](texts/devanagari/PABFB6474.md) |
+| Ādikarmapradīpa Bodhicaryāvatāraṭīkā | DSBC | iast |  | [PABFB6474.md](texts/romanized/PABFB6474.md) |
+| Ādikarmapradīpa Bodhicaryāvatāraṭīkā | DSBC | iast |  | [PBB70028E.md](texts/romanized/PBB70028E.md) |
+| Advayaparamārthā nāmasaṅgītiḥ | DSBC | iast |  | [P1745E595.md](texts/romanized/P1745E595.md) |
 | Advayasiddhiḥ |  | iast |  | [P4017BDA1.md](texts/romanized/P4017BDA1.md) |
 | Advayavajrasaṅgrahaḥ |  | iast |  | [P01DBCE0C.md](texts/romanized/P01DBCE0C.md) |
+| Āgamaśāstra (= Gauḍapādakārikā, Gauḍapādīyakārikā, a verse commentary on the Māṇḍūkya-Upaniṣad) | GRETIL | iast |  | [P11C3512C.md](texts/romanized/P11C3512C.md) |
 | Ajaḍapramātṛsiddhi | GRETIL | iast |  | [PF632953B.md](texts/romanized/PF632953B.md) |
+| Ajitasenavyākaraṇam | DSBC | iast |  | [PB2AAF555.md](texts/romanized/PB2AAF555.md) |
 | Akṣayamatinirdeśa |  | iast |  | [P1D3F6BAE.md](texts/romanized/P1D3F6BAE.md) |
 | Akṣayamatinirdeśa |  | iast |  | [P2CB5C9CD.md](texts/romanized/P2CB5C9CD.md) |
-| Akṣayamatinirdeśa |  | iast |  | [P2FFF2552.md](texts/romanized/P2FFF2552.md) |
 | Akṣayamatinirdeśa |  | iast |  | [PAE595996.md](texts/romanized/PAE595996.md) |
+| Akṣayamatinirdeśa (Sanskrit reconstruction) |  | iast |  | [P2FFF2552.md](texts/romanized/P2FFF2552.md) |
+| Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti | GRETIL | iast |  | [PB7271BD1.md](texts/romanized/PB7271BD1.md) |
+| Ālambanaparīkṣāvṛttiḥ | DSBC | iast |  | [P6706F664.md](texts/romanized/P6706F664.md) |
 | Amoghapāśakalparāja Part VI | DSBC | deva |  | [P4AA5D000.md](texts/devanagari/P4AA5D000.md) |
 | Amoghapāśakalparāja Part VI | DSBC | iast |  | [P4AA5D000.md](texts/romanized/P4AA5D000.md) |
 | Amoghapāśakalparāja Part VI | DSBC | iast |  | [PB0DC5D35.md](texts/romanized/PB0DC5D35.md) |
 | Amoghapāśakalparāja Part VII | DSBC | deva |  | [P17B04DB7.md](texts/devanagari/P17B04DB7.md) |
 | Amoghapāśakalparāja Part VII | DSBC | iast |  | [P17B04DB7.md](texts/romanized/P17B04DB7.md) |
 | Amoghapāśakalparāja Part VII | DSBC | iast |  | [P7D846399.md](texts/romanized/P7D846399.md) |
-| Antarvyāpti | DSBC | iast |  | [P6CD3C484.md](texts/romanized/P6CD3C484.md) |
+| Āṅgirasasmṛti | GRETIL | iast |  | [P723C293B.md](texts/romanized/P723C293B.md) |
 | Antarvyāptisamarthana | GRETIL | iast |  | [P5570048D.md](texts/romanized/P5570048D.md) |
 | Antarvyāptisamarthanam | DSBC | deva |  | [PF7181558.md](texts/devanagari/PF7181558.md) |
+| Antarvyāptisamarthanam | DSBC | iast |  | [P6CD3C484.md](texts/romanized/P6CD3C484.md) |
 | Antarvyāptisamarthanam | DSBC | iast |  | [PF7181558.md](texts/romanized/PF7181558.md) |
+| Anupalabdhirahasya | DSBC | deva |  | [P48254083.md](texts/devanagari/P48254083.md) |
+| Anupalabdhirahasya | DSBC | iast |  | [P48254083.md](texts/romanized/P48254083.md) |
+| Anupalabdhirahasya | DSBC | iast |  | [P599CC5E1.md](texts/romanized/P599CC5E1.md) |
 | Anuttaraprakāśapañcāśikā | GRETIL | iast |  | [P324E04AF.md](texts/romanized/P324E04AF.md) |
 | Anuvyākhyāna a Dvaita verse commentary on Bādarāyaṇa's Brahmasūtra | GRETIL | iast |  | [PBE95A459.md](texts/romanized/PBE95A459.md) |
+| Aparimitāyuḥ nāma mahāyāna sūtram | DSBC | iast |  | [P24B2B44D.md](texts/romanized/P24B2B44D.md) |
+| Āpastambadharmasūtra | GRETIL | iast |  | [P4FC86137.md](texts/romanized/P4FC86137.md) |
+| Āpastambagṛhyasūtra with Haradatta's Anākulāvṛtti and Sudarśana's Gṛhyatātparyadarśanavyākhyā | GRETIL | iast |  | [P5A8B849B.md](texts/romanized/P5A8B849B.md) |
+| Āpastambaśulbasūtra with the commentaries of Kapardin, Karavinda and Sundararāja | GRETIL | iast |  | [P3F4A48A7.md](texts/romanized/P3F4A48A7.md) |
 | Apohasiddhi | GRETIL | iast |  | [P1A1A407F.md](texts/romanized/P1A1A407F.md) |
-| Aririab | DSBC | deva |  | [P4CCCCB2A.md](texts/devanagari/P4CCCCB2A.md) |
-| Aririab | DSBC | iast |  | [P4CCCCB2A.md](texts/romanized/P4CCCCB2A.md) |
-| Aririab | DSBC | iast |  | [P51539269.md](texts/romanized/P51539269.md) |
+| Apohasiddhiḥ | DSBC | iast |  | [P9D034ADB.md](texts/romanized/P9D034ADB.md) |
+| Āptamīmāṃsā | GRETIL | iast |  | [P6C869751.md](texts/romanized/P6C869751.md) |
+| Arthaviniścayasūtram | DSBC | iast |  | [P5335EF9C.md](texts/romanized/P5335EF9C.md) |
+| Ārya advayaśatikā prajñāpāramitā sūtra | DSBC | iast |  | [P669EA080.md](texts/romanized/P669EA080.md) |
 | Arya Amoghpash hrdaya nama Mahayana Sutra | DSBC | iast |  | [PC5447014.md](texts/romanized/PC5447014.md) |
+| Ārya Maitreya-vyākaraṇam | DSBC | iast |  | [P5D79AAAA.md](texts/romanized/P5D79AAAA.md) |
 | Arya-samghata-sutra | DSBC | iast |  | [PCFF0E4D8.md](texts/romanized/PCFF0E4D8.md) |
+| Āryabuddhabalādhānaprātihāryavikurvaṇanirdeśa nāma mahāyānasūtram | DSBC | iast |  | [P58C3319C.md](texts/romanized/P58C3319C.md) |
+| Āryadharmadhātugarbhavivaraṇam | DSBC | iast |  | [PA10ED161.md](texts/romanized/PA10ED161.md) |
+| Āryamañjuśrīmūlakalpam | DSBC | iast |  | [PB436C8C0.md](texts/romanized/PB436C8C0.md) |
+| Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī | DSBC | deva |  | [P303FF3DF.md](texts/devanagari/P303FF3DF.md) |
+| Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī | DSBC | iast |  | [P0C464944.md](texts/romanized/P0C464944.md) |
+| Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī | DSBC | iast |  | [P303FF3DF.md](texts/romanized/P303FF3DF.md) |
+| Āryānityatā sūtram | DSBC | iast |  | [P221EF8EE.md](texts/romanized/P221EF8EE.md) |
+| Āryaprajñāpāramitāvajracchedikāṭīkā | DSBC | iast |  | [P09F660F4.md](texts/romanized/P09F660F4.md) |
+| Āryarāṣṭrapālaparipṛcchā nāma mahāyānasūtram | DSBC | iast |  | [PF9B3FB11.md](texts/romanized/PF9B3FB11.md) |
+| Āryaśālistamba sutra kātikā | DSBC | iast |  | [PF3E6088F.md](texts/romanized/PF3E6088F.md) |
+| Āryaśālistambakakārikā | DSBC | iast |  | [PA1E6F05D.md](texts/romanized/PA1E6F05D.md) |
+| Āryaśrī grahamātṛkā nāma dhāraṇī | DSBC | iast |  | [PE5FCCD8C.md](texts/romanized/PE5FCCD8C.md) |
+| Āryaśrīgrahamātṛkā nāma dhāraṇī | DSBC | iast |  | [PCDEFEDFB.md](texts/romanized/PCDEFEDFB.md) |
+| Āryaśrīmahādevīvyākaraṇam | DSBC | iast |  | [P921E7742.md](texts/romanized/P921E7742.md) |
+| Āryatriskandha sūtram | DSBC | iast |  | [P9FF05422.md](texts/romanized/P9FF05422.md) |
 | Asaṅga/Maitreya: Mahāyānasūtrālaṃkāra |  | iast |  | [P135698C4.md](texts/romanized/P135698C4.md) |
 | Asaṅga/Maitreya: Mahāyānasūtrālaṃkāra |  | iast |  | [P3088083F.md](texts/romanized/P3088083F.md) |
 | Asaṅga/Maitreya: Ratnagotravibhāga |  | iast |  | [P05A24182.md](texts/romanized/P05A24182.md) |
@@ -67,104 +105,67 @@
 | Asaṅga: Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ |  | iast |  | [P9D68CCE0.md](texts/romanized/P9D68CCE0.md) |
 | Asaṅga: Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ |  | iast |  | [PD6D83296.md](texts/romanized/PD6D83296.md) |
 | Asaṅga: Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ |  | iast |  | [PF12AFCAA.md](texts/romanized/PF12AFCAA.md) |
-| Atharvaprāyaścittāni | GRETIL | iast |  | [P9391FE07.md](texts/romanized/P9391FE07.md) |
-| Atharvavedapariśiṣṭas | GRETIL | iast |  | [PB6598976.md](texts/romanized/PB6598976.md) |
-| Atisha-virachita Ekadasagrantha | DSBC | iast |  | [P3A11A079.md](texts/romanized/P3A11A079.md) |
-| Atisha-virachita Ekadasagrantha | DSBC | iast |  | [P4486C68C.md](texts/romanized/P4486C68C.md) |
-| Atisha-virachita Ekadasagrantha | DSBC | iast |  | [P90D2383B.md](texts/romanized/P90D2383B.md) |
-| Atisha-virachita Ekadasagrantha | DSBC | iast |  | [PC7061990.md](texts/romanized/PC7061990.md) |
-| Atisha-virachita Ekadasagrantha | DSBC | iast |  | [PDD469540.md](texts/romanized/PDD469540.md) |
-| Avayavinirākaraṇa | GRETIL | iast |  | [PA54E8D15.md](texts/romanized/PA54E8D15.md) |
+| Aṣṭasāhasrikā prajñāpāramitā | DSBC | iast |  | [P329666C5.md](texts/romanized/P329666C5.md) |
+| Aṣṭasāhasrikā Prajñāpāramitā |  | iast |  | [P7EA81115.md](texts/romanized/P7EA81115.md) |
 | Aśvaghoṣa: Buddhacarita |  | iast |  | [P061CA6F6.md](texts/romanized/P061CA6F6.md) |
 | Aśvaghoṣa: Buddhacarita |  | iast |  | [P8C2257CB.md](texts/romanized/P8C2257CB.md) |
 | Aśvaghoṣa: Saundarananda |  | iast |  | [P6CE67BA2.md](texts/romanized/P6CE67BA2.md) |
 | Aśvaghoṣa: Saundarananda |  | iast |  | [P7D24DF3D.md](texts/romanized/P7D24DF3D.md) |
-| Aṣṭasāhasrikā prajñāpāramitā | DSBC | iast |  | [P329666C5.md](texts/romanized/P329666C5.md) |
-| Aṣṭasāhasrikā Prajñāpāramitā |  | iast |  | [P7EA81115.md](texts/romanized/P7EA81115.md) |
-| BA: Daśabhūmikasūtra |  | iast |  | [P0BA8D19A.md](texts/romanized/P0BA8D19A.md) |
-| BA: Daśabhūmikasūtra |  | iast |  | [P2D4FBF9D.md](texts/romanized/P2D4FBF9D.md) |
-| BA: Daśabhūmikasūtra |  | iast |  | [P6557BD6F.md](texts/romanized/P6557BD6F.md) |
-| BA: Daśabhūmikasūtra |  | iast |  | [P81AEF959.md](texts/romanized/P81AEF959.md) |
-| BA: Daśabhūmikasūtra |  | iast |  | [PE43394E0.md](texts/romanized/PE43394E0.md) |
-| BA: Daśabhūmikasūtra |  | iast |  | [PF580D20D.md](texts/romanized/PF580D20D.md) |
-| BA: Gaṇḍavyūhasūtra |  | iast |  | [P27DAA76A.md](texts/romanized/P27DAA76A.md) |
-| BA: Gaṇḍavyūhasūtra |  | iast |  | [P818FF122.md](texts/romanized/P818FF122.md) |
-| BA: Proto-BA (Buddhanāmanirdeśa) |  | iast |  | [P57EC2ACB.md](texts/romanized/P57EC2ACB.md) |
-| BA: Proto-BA (Buddhanāmanirdeśa) |  | iast |  | [PB8C2D4C4.md](texts/romanized/PB8C2D4C4.md) |
+| Āśvalāyanagṛhyasūtra | GRETIL | iast |  | [PFE458055.md](texts/romanized/PFE458055.md) |
+| Āśvalāyanaśrautasūtra | GRETIL | iast |  | [PFA11099F.md](texts/romanized/PFA11099F.md) |
+| Atharvaprāyaścittāni | GRETIL | iast |  | [P9391FE07.md](texts/romanized/P9391FE07.md) |
+| Atharvavedapariśiṣṭas | GRETIL | iast |  | [PB6598976.md](texts/romanized/PB6598976.md) |
+| Ātmasiddhi | GRETIL | iast |  | [P3094A6BE.md](texts/romanized/P3094A6BE.md) |
+| Ātreyatilaka |  | iast |  | [P499E311E.md](texts/romanized/P499E311E.md) |
+| Avalokiteśvarastotram (carapatipādaviracitam) | DSBC | iast |  | [PA87EDA48.md](texts/romanized/PA87EDA48.md) |
+| Avayavinirākaraṇa | GRETIL | iast |  | [PA54E8D15.md](texts/romanized/PA54E8D15.md) |
+| Avikalpapraveśadhāraṇī | DSBC | iast |  | [P5F4187BA.md](texts/romanized/P5F4187BA.md) |
+| Bāhyarthasiddhikārikānāma | DSBC | iast |  | [P85C25636.md](texts/romanized/P85C25636.md) |
 | Balimālikā | DSBC | deva |  | [PE3FBEFEF.md](texts/devanagari/PE3FBEFEF.md) |
 | Balimālikā | DSBC | iast |  | [P45074C92.md](texts/romanized/P45074C92.md) |
 | Balimālikā | DSBC | iast |  | [PE3FBEFEF.md](texts/romanized/PE3FBEFEF.md) |
+| Bauddha manīṣā- bauddheṣu pramāṇamīmāṃsā | DSBC | iast |  | [PDCEE288D.md](texts/romanized/PDCEE288D.md) |
 | Bauddha manīṣā- Bauddheṣu Pramāṇamīmāṃsā | DSBC | iast |  | [PDF54E249.md](texts/romanized/PDF54E249.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P09079547.md](texts/romanized/P09079547.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P1745E595.md](texts/romanized/P1745E595.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P1A3DB710.md](texts/romanized/P1A3DB710.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P1B957B9E.md](texts/romanized/P1B957B9E.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P27584B63.md](texts/romanized/P27584B63.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P2DE1D2CF.md](texts/romanized/P2DE1D2CF.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P2EB6F83F.md](texts/romanized/P2EB6F83F.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P333EE6AA.md](texts/romanized/P333EE6AA.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P3C9BB41E.md](texts/romanized/P3C9BB41E.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P4ECA41D8.md](texts/romanized/P4ECA41D8.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P4F212C76.md](texts/romanized/P4F212C76.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P4F817591.md](texts/romanized/P4F817591.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P59B63B7F.md](texts/romanized/P59B63B7F.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P5B59B54A.md](texts/romanized/P5B59B54A.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P624FCD40.md](texts/romanized/P624FCD40.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P62C5C44A.md](texts/romanized/P62C5C44A.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P6352295A.md](texts/romanized/P6352295A.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P6CDA9446.md](texts/romanized/P6CDA9446.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P7FB88E57.md](texts/romanized/P7FB88E57.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P83B64254.md](texts/romanized/P83B64254.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P888FF653.md](texts/romanized/P888FF653.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P93533EDF.md](texts/romanized/P93533EDF.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [P978A26FD.md](texts/romanized/P978A26FD.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PA43F7113.md](texts/romanized/PA43F7113.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PA4E64485.md](texts/romanized/PA4E64485.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PA87EDA48.md](texts/romanized/PA87EDA48.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PAE4D8494.md](texts/romanized/PAE4D8494.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PB44D1DA1.md](texts/romanized/PB44D1DA1.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PB44EE59C.md](texts/romanized/PB44EE59C.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PB5BF2B4F.md](texts/romanized/PB5BF2B4F.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PB7EBD2BC.md](texts/romanized/PB7EBD2BC.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PC330BBB7.md](texts/romanized/PC330BBB7.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PD3853117.md](texts/romanized/PD3853117.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PD4D5BEED.md](texts/romanized/PD4D5BEED.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PD57C715C.md](texts/romanized/PD57C715C.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PD5CC0CEE.md](texts/romanized/PD5CC0CEE.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PDB53E8BB.md](texts/romanized/PDB53E8BB.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PDC5A256D.md](texts/romanized/PDC5A256D.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PE1CC7030.md](texts/romanized/PE1CC7030.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PEF5454B3.md](texts/romanized/PEF5454B3.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PEF90D5CA.md](texts/romanized/PEF90D5CA.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PF1983FD9.md](texts/romanized/PF1983FD9.md) |
-| Bauddha Stotra Saṃgraha | DSBC | iast |  | [PF64EB86F.md](texts/romanized/PF64EB86F.md) |
+| Bauddha pāribhāṣikāḥ śabdāḥ | DSBC | deva |  | [P34DB0416.md](texts/devanagari/P34DB0416.md) |
+| Bauddha pāribhāṣikāḥ śabdāḥ | DSBC | iast |  | [P34DB0416.md](texts/romanized/P34DB0416.md) |
+| Bauddha pāribhāṣikāḥ śabdāḥ | DSBC | iast |  | [PB52CB2CB.md](texts/romanized/PB52CB2CB.md) |
+| Bauddha tantra kośa (1) | DSBC | iast |  | [P626AF4A6.md](texts/romanized/P626AF4A6.md) |
 | Bauddha Tantra Kośa (Part I) | DSBC | iast |  | [P27219E1F.md](texts/romanized/P27219E1F.md) |
 | Bauddhadharme tathā purāṇeṣu karuṇā | DSBC | iast |  | [PD4513D5D.md](texts/romanized/PD4513D5D.md) |
-| Bauddhalaghugrangtha-sangraha | DSBC | iast |  | [PDF994FFF.md](texts/romanized/PDF994FFF.md) |
 | Bauddhālaṅkāra-Śāstram | DSBC | iast |  | [P80CDD444.md](texts/romanized/P80CDD444.md) |
 | Baudhāyanadharmasūtra | GRETIL | iast |  | [P1CEE1431.md](texts/romanized/P1CEE1431.md) |
+| Bhadracarīpraṇidhānastotram | DSBC | iast |  | [P5B59B54A.md](texts/romanized/P5B59B54A.md) |
 | Bhadracaryādeśanā | DSBC | deva |  | [P08B35124.md](texts/devanagari/P08B35124.md) |
 | Bhadracaryādeśanā | DSBC | iast |  | [P08B35124.md](texts/romanized/P08B35124.md) |
 | Bhadracaryādeśanā | DSBC | iast |  | [PB6CE4460.md](texts/romanized/PB6CE4460.md) |
+| Bhagavadāśayānusaraṇabhāsya | GRETIL | iast |  | [PEE7B1EA2.md](texts/romanized/PEE7B1EA2.md) |
 | Bhagavadbhaktistotra | GRETIL | iast |  | [PCDC55C45.md](texts/romanized/PCDC55C45.md) |
 | Bhagavadgītā with the commentary ascribed to Śaṃkara (Adhyāyas 1-17) | GRETIL | iast |  | [PA1DBB43F.md](texts/romanized/PA1DBB43F.md) |
-| Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha | GRETIL | iast |  | [PFF833FC9.md](texts/romanized/PFF833FC9.md) |
+| Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva | GRETIL | iast |  | [PFF833FC9.md](texts/romanized/PFF833FC9.md) |
 | Bhagavadgītābhāṣya | GRETIL | iast |  | [PAAAAC2DB.md](texts/romanized/PAAAAC2DB.md) |
-| Bhagavadāśayānusaraṇabhāsya | GRETIL | iast |  | [PEE7B1EA2.md](texts/romanized/PEE7B1EA2.md) |
+| Bhagavatstutiḥ | DSBC | deva |  | [PC2BD44F9.md](texts/devanagari/PC2BD44F9.md) |
+| Bhagavatstutiḥ | DSBC | iast |  | [P4F57CD1E.md](texts/romanized/P4F57CD1E.md) |
+| Bhagavatstutiḥ | DSBC | iast |  | [PC2BD44F9.md](texts/romanized/PC2BD44F9.md) |
 | Bhairavānukaraṇastotra | GRETIL | iast |  | [P27F36406.md](texts/romanized/P27F36406.md) |
 | Bhaiṣajyagurupūrvapraṇidhānasūtra |  | iast |  | [PDF214891.md](texts/romanized/PDF214891.md) |
 | Bhaiṣajyagurupūrvapraṇidhānasūtra |  | iast |  | [PE2D2586F.md](texts/romanized/PE2D2586F.md) |
+| Bhaiṣajyaguruvaidūryaprabharājasūtram | DSBC | iast |  | [P8D2703DA.md](texts/romanized/P8D2703DA.md) |
+| Bhaktiśatakam | DSBC | iast |  | [PF1983FD9.md](texts/romanized/PF1983FD9.md) |
+| Bhāmati a commentary on Śaṃkara's Brahmasūtrabhāṣya | GRETIL | iast |  | [P1EA8FDDF.md](texts/romanized/P1EA8FDDF.md) |
+| Bhāvanākrama | GRETIL | iast |  | [P79437985.md](texts/romanized/P79437985.md) |
 | Bhavanakramaḥ | DSBC | iast |  | [P6E62AD11.md](texts/romanized/P6E62AD11.md) |
 | Bhavasaṃkrāntiṭīkā | GRETIL | iast |  | [P0D12A205.md](texts/romanized/P0D12A205.md) |
 | Bhavasaṅkrānti Śāstra | DSBC | iast |  | [PFBFA78E3.md](texts/romanized/PFBFA78E3.md) |
 | Bhavasaṅkrāntisūtram | DSBC | iast |  | [P66974443.md](texts/romanized/P66974443.md) |
+| Bhikṣukarmavākya | DSBC | iast |  | [P33932363.md](texts/romanized/P33932363.md) |
 | Bhikṣukarmavākya | GRETIL | iast |  | [P462C7195.md](texts/romanized/P462C7195.md) |
 | Bhikṣuṇī Vinaya | DSBC | iast |  | [PBF9B48A5.md](texts/romanized/PBF9B48A5.md) |
-| Bhāmati a commentary on Śaṃkara's Brahmasūtrabhāṣya | GRETIL | iast |  | [P1EA8FDDF.md](texts/romanized/P1EA8FDDF.md) |
-| Bhāvanākrama | GRETIL | iast |  | [P79437985.md](texts/romanized/P79437985.md) |
-| Bibliotheca Buddhica (Mahāvyutpatti) | DSBC | iast |  | [P4C667BBD.md](texts/romanized/P4C667BBD.md) |
+| Bhikṣuṇīprātimokṣa |  | iast |  | [PA0CB5F15.md](texts/romanized/PA0CB5F15.md) |
+| Bhikṣuṇīvibhaṅga |  | iast |  | [PD73539D4.md](texts/romanized/PD73539D4.md) |
 | Bodhasāra | GRETIL | iast |  | [PF26B8144.md](texts/romanized/PF26B8144.md) |
 | Bodhavilāsa | GRETIL | iast |  | [P92B9DB53.md](texts/romanized/P92B9DB53.md) |
+| Bodhicaryāvatāra |  | deva |  | [I1187C7C4.md](texts/devanagari/I1187C7C4.md) |
+| Bodhicaryāvatāra |  | iast |  | [I1187C7C4.md](texts/romanized/I1187C7C4.md) |
 | Bodhicaryāvatāra | GRETIL | iast |  | [PB997E889.md](texts/romanized/PB997E889.md) |
 | Bodhicaryāvatāra | GRETIL | iast |  | [PF0E2ADC8.md](texts/romanized/PF0E2ADC8.md) |
 | Bodhicaryāvatāra of Śāntideva with the Commentary Panjika of Prajnakaramati | DSBC | deva |  | [PA6676F62.md](texts/devanagari/PA6676F62.md) |
@@ -176,12 +177,12 @@
 | Bodhicittotpādasūtraśāstra | GRETIL | iast |  | [P5A4C6D6A.md](texts/romanized/P5A4C6D6A.md) |
 | Bodhipathapradīpa | GRETIL | iast |  | [PFBACB7E0.md](texts/romanized/PFBACB7E0.md) |
 | Bodhipathpradipa of Atisha | DSBC | iast |  | [P22BCE688.md](texts/romanized/P22BCE688.md) |
-| Bodhisattva-prātimokṣa-sūtram | DSBC | iast |  | [P55C7DD5F.md](texts/romanized/P55C7DD5F.md) |
 | Bodhisattva-prātimokṣa-sūtram | DSBC | iast |  | [P66C44766.md](texts/romanized/P66C44766.md) |
 | Bodhisattvabhūmi | GRETIL | iast |  | [PE0CFDAE4.md](texts/romanized/PE0CFDAE4.md) |
 | Bodhisattvabhūmiḥ | DSBC | iast |  | [PDE330C35.md](texts/romanized/PDE330C35.md) |
-| Bodhisattvayogācāracatuḥśatakaṭīkā | GRETIL | iast |  | [P737DC500.md](texts/romanized/P737DC500.md) |
+| Bodhisattvādikarmika-mārgāvatāra-deśanā | DSBC | iast |  | [P4486C68C.md](texts/romanized/P4486C68C.md) |
 | Bodhisattvādikarmikamārgāvatāradeśanā | GRETIL | iast |  | [P3273D4A3.md](texts/romanized/P3273D4A3.md) |
+| Bodhisattvayogācāracatuḥśatakaṭīkā | GRETIL | iast |  | [P737DC500.md](texts/romanized/P737DC500.md) |
 | Bodhisatvacaryānirdeśa |  | iast |  | [P69A95876.md](texts/romanized/P69A95876.md) |
 | Bodhisatvacaryānirdeśa |  | iast |  | [P8AD2334F.md](texts/romanized/P8AD2334F.md) |
 | Bodhisatvacaryānirdeśa |  | iast |  | [P92244E46.md](texts/romanized/P92244E46.md) |
@@ -193,326 +194,346 @@
 | Brahmasiddhi | GRETIL | iast |  | [P118AE749.md](texts/romanized/P118AE749.md) |
 | Brahmasūtra | GRETIL | iast |  | [P737A7D33.md](texts/romanized/P737A7D33.md) |
 | Brahmasūtra text extracted from Śaṃkara's Śārīrakamīmāṃsābhāṣya | GRETIL | iast |  | [P883745B2.md](texts/romanized/P883745B2.md) |
-| Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's | GRETIL | iast |  | [P3C8D7FF0.md](texts/romanized/P3C8D7FF0.md) |
+| Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's Śārīrakamīmāṃsābhāṣya | GRETIL | iast |  | [P3C8D7FF0.md](texts/romanized/P3C8D7FF0.md) |
 | Brahmasūtra with Śaṃkara's Śārīrakamīmāṃsābhāṣya | GRETIL | iast |  | [PEFEE4F4E.md](texts/romanized/PEFEE4F4E.md) |
+| Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā (subcommentary) | GRETIL | iast |  | [PBB7FC687.md](texts/romanized/PBB7FC687.md) |
 | Brahmasūtra2 with Vācaspati's Bhāmatī (a subcommentary on Śaṃkara's Śārīrakamīmāṃsābhāṣya) | GRETIL | iast |  | [PB43476E9.md](texts/romanized/PB43476E9.md) |
-| Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā | GRETIL | iast |  | [PBB7FC687.md](texts/romanized/PBB7FC687.md) |
-| Buddhacarita | DSBC | iast |  | [PA3960B88.md](texts/romanized/PA3960B88.md) |
-| Buddhist Himalaya | DSBC | iast |  | [P669EA080.md](texts/romanized/P669EA080.md) |
-| Buddhist Himalaya | DSBC | iast |  | [P9FF05422.md](texts/romanized/P9FF05422.md) |
-| Buddhist Himalaya Vol.1, No.2. | DSBC | iast |  | [P221EF8EE.md](texts/romanized/P221EF8EE.md) |
-| Buddhist Studies Review | DSBC | deva |  | [P6A52575C.md](texts/devanagari/P6A52575C.md) |
-| Buddhist Studies Review | DSBC | iast |  | [P6A52575C.md](texts/romanized/P6A52575C.md) |
-| Bulletin of the Research Institute of Bukkyo University | DSBC | iast |  | [P5F4187BA.md](texts/romanized/P5F4187BA.md) |
-| Bāhyarthasiddhikārikānāma | DSBC | iast |  | [P85C25636.md](texts/romanized/P85C25636.md) |
 | Bṛhaspatismṛti (vyavahārakaṇḍa) | GRETIL | iast |  | [PD271C155.md](texts/romanized/PD271C155.md) |
+| Buddhabhaṭṭārakastotram | DSBC | iast |  | [PF64EB86F.md](texts/romanized/PF64EB86F.md) |
+| Buddhacarita | DSBC | iast |  | [PA3960B88.md](texts/romanized/PA3960B88.md) |
+| Buddhagaṇḍīstavaḥ | DSBC | iast |  | [P888FF653.md](texts/romanized/P888FF653.md) |
+| Cakrasaṃvarastutiḥ | DSBC | iast |  | [P27584B63.md](texts/romanized/P27584B63.md) |
+| Cakrasaṃvaratantram [Vol.1] | DSBC | iast |  | [PDF28083A.md](texts/romanized/PDF28083A.md) |
+| Cakrasaṃvaratantram [Vol.2] | DSBC | iast |  | [PE5149640.md](texts/romanized/PE5149640.md) |
+| Caṇḍikādaṇḍakastotram | DSBC | iast |  | [P4F817591.md](texts/romanized/P4F817591.md) |
 | Candrakīrti: Madhyamakāvatāra |  | iast |  | [P7114A91B.md](texts/romanized/P7114A91B.md) |
+| Candrakīrti: Prasannapadā |  | iast |  | [P5D55E3DF.md](texts/romanized/P5D55E3DF.md) |
+| Carmavastu |  | iast |  | [P1BBB8BE4.md](texts/romanized/P1BBB8BE4.md) |
+| Carmavastu |  | iast |  | [P1EEE0E27.md](texts/romanized/P1EEE0E27.md) |
 | Caryāgitikoṣaḥ upodghātaḥ | DSBC | iast |  | [PF011F48D.md](texts/romanized/PF011F48D.md) |
 | Caryāmelāvaṇapradīpa | GRETIL | iast |  | [P92EE0406.md](texts/romanized/P92EE0406.md) |
-| Caryāsaṃgrahapradīpa | GRETIL | iast |  | [P8FAE6C0C.md](texts/romanized/P8FAE6C0C.md) |
 | Caryāsaṃgrahaḥ | DSBC | iast |  | [P44C7028A.md](texts/romanized/P44C7028A.md) |
+| Caryāsaṃgrahapradīpa | GRETIL | iast |  | [P8FAE6C0C.md](texts/romanized/P8FAE6C0C.md) |
+| Caryāsaṅgrahapradīpaḥ | DSBC | iast |  | [PB519CD94.md](texts/romanized/PB519CD94.md) |
+| Catuḥṣaṣṭisaṃvarastotram | DSBC | iast |  | [PB5BF2B4F.md](texts/romanized/PB5BF2B4F.md) |
 | Catuṣpariṣat sūtram | DSBC | iast |  | [PBC36540D.md](texts/romanized/PBC36540D.md) |
 | Chandoratnākaraḥ (svopajña samanvitaḥ) | DSBC | iast |  | [P49C85826.md](texts/romanized/P49C85826.md) |
+| choglenamgyal |  | tibt | 806 | [P0DF4AC43.md](texts/tibetan-script/P0DF4AC43.md) |
 | Citralakṣaṇam: an old text of Indian Art | DSBC | iast |  | [PF7FB411F.md](texts/romanized/PF7FB411F.md) |
-| Cittavisuddhiprakarna of Aryadeva | DSBC | iast |  | [P508E53E5.md](texts/romanized/P508E53E5.md) |
 | Cittaviśuddhiprakaraṇa | GRETIL | iast |  | [P6D343531.md](texts/romanized/P6D343531.md) |
+| Cittavisuddhiprakarna of Aryadeva | DSBC | iast |  | [P508E53E5.md](texts/romanized/P508E53E5.md) |
 | Cittotpādasaṃvaravidhikrama | GRETIL | iast |  | [PA16C5351.md](texts/romanized/PA16C5351.md) |
-| Dantyoṣṭhavidhi | GRETIL | iast |  | [P3B0E77E7.md](texts/romanized/P3B0E77E7.md) |
-| Daśabhūmikasūtram | DSBC | iast |  | [PFFFE88CE.md](texts/romanized/PFFFE88CE.md) |
-| Daśākuśalakarmapathadeśanā | GRETIL | iast |  | [PEEEA3B37.md](texts/romanized/PEEEA3B37.md) |
+| Cittotpādasaṃvaravidhikramaḥ | DSBC | iast |  | [P3A11A079.md](texts/romanized/P3A11A079.md) |
+| Cīvaravastu |  | iast |  | [P79A1EA21.md](texts/romanized/P79A1EA21.md) |
+| Cīvaravastu |  | iast |  | [P8894696E.md](texts/romanized/P8894696E.md) |
+| Commentaries on philosophical treatises |  | tibt | 30 | [P288F2D83.md](texts/tibetan-script/P288F2D83.md) |
+| Conclusion |  | iast |  | [P61D24912.md](texts/romanized/P61D24912.md) |
+| Ḍākārṇavaḥ | DSBC | deva |  | [PD2162A31.md](texts/devanagari/PD2162A31.md) |
+| Ḍākārṇavaḥ | DSBC | iast |  | [PC91CA882.md](texts/romanized/PC91CA882.md) |
+| Ḍākārṇavaḥ | DSBC | iast |  | [PD2162A31.md](texts/romanized/PD2162A31.md) |
+| Ḍākinījālasaṃvararahasyam | DSBC | iast |  | [PF48C8681.md](texts/romanized/PF48C8681.md) |
 | Daṇḍikathā | DSBC | deva |  | [PA5C7A8E2.md](texts/devanagari/PA5C7A8E2.md) |
 | Daṇḍikathā | DSBC | iast |  | [P5FCE6EE1.md](texts/romanized/P5FCE6EE1.md) |
 | Daṇḍikathā | DSBC | iast |  | [PA5C7A8E2.md](texts/romanized/PA5C7A8E2.md) |
+| Dantyoṣṭhavidhi | GRETIL | iast |  | [P3B0E77E7.md](texts/romanized/P3B0E77E7.md) |
+| Daśabhūmikasūtra |  | iast |  | [P0BA8D19A.md](texts/romanized/P0BA8D19A.md) |
+| Daśabhūmikasūtra |  | iast |  | [P2D4FBF9D.md](texts/romanized/P2D4FBF9D.md) |
+| Daśabhūmikasūtra |  | iast |  | [P6557BD6F.md](texts/romanized/P6557BD6F.md) |
+| Daśabhūmikasūtra |  | iast |  | [P81AEF959.md](texts/romanized/P81AEF959.md) |
+| Daśabhūmikasūtra |  | iast |  | [PE43394E0.md](texts/romanized/PE43394E0.md) |
+| Daśabhūmikasūtra |  | iast |  | [PF580D20D.md](texts/romanized/PF580D20D.md) |
+| Daśabhūmikasūtram | DSBC | iast |  | [PFFFE88CE.md](texts/romanized/PFFFE88CE.md) |
+| Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram | DSBC | iast |  | [PC330BBB7.md](texts/romanized/PC330BBB7.md) |
+| Daśākuśalakarmapathadeśanā | DSBC | iast |  | [P90D2383B.md](texts/romanized/P90D2383B.md) |
+| Daśākuśalakarmapathadeśanā | GRETIL | iast |  | [PEEEA3B37.md](texts/romanized/PEEEA3B37.md) |
+| Derge Kangyur (e-text P9D08A46B) |  | tibt | 2916 | [P9D08A46B.md](texts/tibetan-script/P9D08A46B.md) |
+| Derge Tengyur (e-text I5A3E81FD) |  | tibt | 9904 | [I5A3E81FD.md](texts/tibetan-script/I5A3E81FD.md) |
+| Derge Tengyur (e-text PB3CDCC7F) |  | tibt | 9713 | [PB3CDCC7F.md](texts/tibetan-script/PB3CDCC7F.md) |
+| Dhāraṇī Saṃgraha | DSBC | deva |  | [P0EA595AF.md](texts/devanagari/P0EA595AF.md) |
+| Dhāraṇī Saṃgraha | DSBC | iast |  | [P0EA595AF.md](texts/romanized/P0EA595AF.md) |
+| Dhāraṇī Saṃgraha | DSBC | iast |  | [P4A08ACAF.md](texts/romanized/P4A08ACAF.md) |
 | Dharmadhātugarbhavivaraṇa | GRETIL | iast |  | [PBE0C17D0.md](texts/romanized/PBE0C17D0.md) |
 | Dharmadhātustava | DSBC | deva |  | [P564BEFB5.md](texts/devanagari/P564BEFB5.md) |
 | Dharmadhātustava | DSBC | iast |  | [P564BEFB5.md](texts/romanized/P564BEFB5.md) |
 | Dharmadhātustava | DSBC | iast |  | [P6C0EBE08.md](texts/romanized/P6C0EBE08.md) |
+| Dharmadhātuvāgīśvaramaṇḍalastotram | DSBC | iast |  | [P09079547.md](texts/romanized/P09079547.md) |
+| Dharmasaṃgraha | GRETIL | iast |  | [P7545482F.md](texts/romanized/P7545482F.md) |
+| Dharmasaṃgrahaḥ | DSBC | iast |  | [PACCFC1EF.md](texts/romanized/PACCFC1EF.md) |
 | Dharmasamuccaya | DSBC | iast |  | [PB3B7AC47.md](texts/romanized/PB3B7AC47.md) |
 | Dharmasamuccaya | GRETIL | iast |  | [PFD34740D.md](texts/romanized/PFD34740D.md) |
-| Dharmasaṃgraha | GRETIL | iast |  | [P7545482F.md](texts/romanized/P7545482F.md) |
 | Dharmasūtra | GRETIL | iast |  | [P324F5A75.md](texts/romanized/P324F5A75.md) |
 | Dharmasūtra, 1-3 with Maskari's commentary Gautamasmṛtibhāṣya | GRETIL | iast |  | [P92AD2144.md](texts/romanized/P92AD2144.md) |
-| Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's | GRETIL | iast |  | [PE8547E02.md](texts/romanized/PE8547E02.md) |
-| Dhih Journal | DSBC | iast |  | [P0AD0B42F.md](texts/romanized/P0AD0B42F.md) |
-| Dhih Journal | DSBC | iast |  | [P655F0010.md](texts/romanized/P655F0010.md) |
-| Dhih Journal | DSBC | iast |  | [PEF2AD849.md](texts/romanized/PEF2AD849.md) |
-| Dhih Journal Vol.33 | DSBC | iast |  | [PA8ABFAA0.md](texts/romanized/PA8ABFAA0.md) |
-| Dhāraṇī Saṃgraha | DSBC | deva |  | [P0EA595AF.md](texts/devanagari/P0EA595AF.md) |
-| Dhāraṇī Saṃgraha | DSBC | iast |  | [P0EA595AF.md](texts/romanized/P0EA595AF.md) |
-| Dhāraṇī Saṃgraha | DSBC | iast |  | [P4A08ACAF.md](texts/romanized/P4A08ACAF.md) |
-| Dhīh Journal | DSBC | deva |  | [P34DB0416.md](texts/devanagari/P34DB0416.md) |
-| Dhīh Journal | DSBC | deva |  | [P572281BB.md](texts/devanagari/P572281BB.md) |
-| Dhīh Journal | DSBC | deva |  | [P78597666.md](texts/devanagari/P78597666.md) |
-| Dhīh Journal | DSBC | deva |  | [P828DE96D.md](texts/devanagari/P828DE96D.md) |
-| Dhīh Journal | DSBC | deva |  | [PC2BD44F9.md](texts/devanagari/PC2BD44F9.md) |
-| Dhīh Journal | DSBC | deva |  | [PDCF68FA8.md](texts/devanagari/PDCF68FA8.md) |
-| Dhīh Journal | DSBC | iast |  | [P34DB0416.md](texts/romanized/P34DB0416.md) |
-| Dhīh Journal | DSBC | iast |  | [P4F57CD1E.md](texts/romanized/P4F57CD1E.md) |
-| Dhīh Journal | DSBC | iast |  | [P572281BB.md](texts/romanized/P572281BB.md) |
-| Dhīh Journal | DSBC | iast |  | [P5C4B2B54.md](texts/romanized/P5C4B2B54.md) |
-| Dhīh Journal | DSBC | iast |  | [P78597666.md](texts/romanized/P78597666.md) |
-| Dhīh Journal | DSBC | iast |  | [P828DE96D.md](texts/romanized/P828DE96D.md) |
-| Dhīh Journal | DSBC | iast |  | [P9840D8D8.md](texts/romanized/P9840D8D8.md) |
-| Dhīh Journal | DSBC | iast |  | [PA5BDA4CE.md](texts/romanized/PA5BDA4CE.md) |
-| Dhīh Journal | DSBC | iast |  | [PB52CB2CB.md](texts/romanized/PB52CB2CB.md) |
-| Dhīh Journal | DSBC | iast |  | [PC2BD44F9.md](texts/romanized/PC2BD44F9.md) |
-| Dhīh Journal | DSBC | iast |  | [PDCF68FA8.md](texts/romanized/PDCF68FA8.md) |
-| DhīhJournal | DSBC | iast |  | [P23D2E732.md](texts/romanized/P23D2E732.md) |
+| Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's Nyāyabindu | GRETIL | iast |  | [PE8547E02.md](texts/romanized/PE8547E02.md) |
+| dolpopa |  | tibt | 972 | [P4D4DC90E.md](texts/tibetan-script/P4D4DC90E.md) |
+| dul ba ''au |  | tibt | 9380 | [P4FCF222F.md](texts/tibetan-script/P4FCF222F.md) |
+| Dvādaśakāranayastotram | DSBC | iast |  | [PB683998F.md](texts/romanized/PB683998F.md) |
 | Dvayasaṃpattivārttika | GRETIL | iast |  | [P4454CC46.md](texts/romanized/P4454CC46.md) |
-| Essays on the History of Buddhism | DSBC | deva |  | [PC2B1A4D2.md](texts/devanagari/PC2B1A4D2.md) |
-| Essays on the History of Buddhism | DSBC | iast |  | [P48836D23.md](texts/romanized/P48836D23.md) |
-| Essays on the History of Buddhism | DSBC | iast |  | [PC2B1A4D2.md](texts/romanized/PC2B1A4D2.md) |
+| Ekādaśamukham | DSBC | iast |  | [P6157506C.md](texts/romanized/P6157506C.md) |
+| Ekottara |  | iast |  | [P740FDF74.md](texts/romanized/P740FDF74.md) |
 | Gaganagañjaparipṛcchā |  | iast |  | [P4118BA5B.md](texts/romanized/P4118BA5B.md) |
 | Gaganagañjaparipṛcchā |  | iast |  | [P6EB98D99.md](texts/romanized/P6EB98D99.md) |
-| Garbhopaniṣad | GRETIL | iast |  | [P505A4254.md](texts/romanized/P505A4254.md) |
-| Gaṅgottaraparipṛcchā |  | iast |  | [P8CC4E1E4.md](texts/romanized/P8CC4E1E4.md) |
 | Gaṇakārikā 1 | GRETIL | iast |  | [P56FDE9D5.md](texts/romanized/P56FDE9D5.md) |
 | Gaṇḍavyūha Sūtram | DSBC | iast |  | [P23A0AE38.md](texts/romanized/P23A0AE38.md) |
+| Gaṇḍavyūhasūtra |  | iast |  | [P27DAA76A.md](texts/romanized/P27DAA76A.md) |
+| Gaṇḍavyūhasūtra |  | iast |  | [P818FF122.md](texts/romanized/P818FF122.md) |
+| Gaṇḍīstavaḥ | DSBC | iast |  | [PA4E64485.md](texts/romanized/PA4E64485.md) |
+| Gaṅgottaraparipṛcchā |  | iast |  | [P8CC4E1E4.md](texts/romanized/P8CC4E1E4.md) |
+| Garbhopaniṣad | GRETIL | iast |  | [P505A4254.md](texts/romanized/P505A4254.md) |
 | Gheraṇḍasaṃhitā | GRETIL | iast |  | [P443C4941.md](texts/romanized/P443C4941.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P1B2A721C.md](texts/romanized/P1B2A721C.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P466DD49E.md](texts/romanized/P466DD49E.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P58C3319C.md](texts/romanized/P58C3319C.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P5D79AAAA.md](texts/romanized/P5D79AAAA.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P6157506C.md](texts/romanized/P6157506C.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P921E7742.md](texts/romanized/P921E7742.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [P94323521.md](texts/romanized/P94323521.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [PB2AAF555.md](texts/romanized/PB2AAF555.md) |
-| Gilgit Manuscripts | DSBC | iast |  | [PB40BA377.md](texts/romanized/PB40BA377.md) |
-| Grammar of Buddhist Chinese |  | iast |  | [P4A94E0E4.md](texts/romanized/P4A94E0E4.md) |
-| Gurupañcāśikā | GRETIL | iast |  | [P7A4D9CA4.md](texts/romanized/P7A4D9CA4.md) |
-| Guṇakāraṇḍavyūha sūtram | DSBC | iast |  | [P5BC3454B.md](texts/romanized/P5BC3454B.md) |
 | Gītārthasaṃgraha | GRETIL | iast |  | [P83B4562F.md](texts/romanized/P83B4562F.md) |
+| gorampa |  | tibt | 114 | [P5838C333.md](texts/tibetan-script/P5838C333.md) |
+| Gorampa Sönam Senge |  | tibt | 116 | [P3B1B4FF1.md](texts/tibetan-script/P3B1B4FF1.md) |
+| Grammar of Buddhist Chinese |  | iast |  | [P4A94E0E4.md](texts/romanized/P4A94E0E4.md) |
+| Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā | DSBC | deva |  | [PDCF68FA8.md](texts/devanagari/PDCF68FA8.md) |
+| Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā | DSBC | iast |  | [P23D2E732.md](texts/romanized/P23D2E732.md) |
+| Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā | DSBC | iast |  | [PDCF68FA8.md](texts/romanized/PDCF68FA8.md) |
+| Guṇakāraṇḍavyūha sūtram | DSBC | iast |  | [P5BC3454B.md](texts/romanized/P5BC3454B.md) |
+| Gurupañcāśikā | GRETIL | iast |  | [P7A4D9CA4.md](texts/romanized/P7A4D9CA4.md) |
+| Gurupañcāśikā | DSBC | iast |  | [PDF994FFF.md](texts/romanized/PDF994FFF.md) |
+| Hāratīstotram | DSBC | iast |  | [P624FCD40.md](texts/romanized/P624FCD40.md) |
 | Harivaṃśa constituted text with star passages | GRETIL | iast |  | [P8F886A6F.md](texts/romanized/P8F886A6F.md) |
 | Haṭhayogapradīpikā | GRETIL | iast |  | [P0530C17C.md](texts/romanized/P0530C17C.md) |
+| Hayagrīvavidyā | DSBC | iast |  | [P94323521.md](texts/romanized/P94323521.md) |
 | Hetubindu | GRETIL | iast |  | [P83B58385.md](texts/romanized/P83B58385.md) |
 | Hetubindu of Dharmakirti | DSBC | iast |  | [PD87EB27B.md](texts/romanized/PD87EB27B.md) |
 | Hetubinduṭīkā | DSBC | iast |  | [P49737977.md](texts/romanized/P49737977.md) |
 | Hetubinduṭīkā | GRETIL | iast |  | [PF6119D65.md](texts/romanized/PF6119D65.md) |
 | Hetubinduṭīkā (commentary on Dharmakīrti's Hetubindu) | GRETIL | iast |  | [P91060FF0.md](texts/romanized/P91060FF0.md) |
-| Hetubinduṭīkāloka (subcommentary on Arcaṭa's Hetubinduṭīkā on Dharmakīrti's | GRETIL | iast |  | [P3B3631B7.md](texts/romanized/P3B3631B7.md) |
+| Hetubinduṭīkāloka (subcommentary on Arcaṭa's Hetubinduṭīkā on Dharmakīrti's Hetubindu) | GRETIL | iast |  | [P3B3631B7.md](texts/romanized/P3B3631B7.md) |
 | Hetutattvopadeśa | GRETIL | iast |  | [PB45C75B4.md](texts/romanized/PB45C75B4.md) |
 | Hetutattvopadeśa | GRETIL | iast |  | [PBBBE4B55.md](texts/romanized/PBBBE4B55.md) |
 | Hetutattvopadeśaḥ | DSBC | iast |  | [P5459BBE1.md](texts/romanized/P5459BBE1.md) |
+| Īśvarapratyabhijñākārikā with Vṛtti | GRETIL | iast |  | [P7F11CC9A.md](texts/romanized/P7F11CC9A.md) |
+| Īśvarapratyabhijñāvimarśinī | GRETIL | iast |  | [PDCFC45DD.md](texts/romanized/PDCFC45DD.md) |
+| Īśvarasiddhi | GRETIL | iast |  | [P29C3D39F.md](texts/romanized/P29C3D39F.md) |
 | Jaiminīyagṛhyasūtra | GRETIL | iast |  | [PB16E9B8F.md](texts/romanized/PB16E9B8F.md) |
-| Jaiminīyanyāyamālāvistara a metrical exposition of Jaimini's Mīmāṃsāsūtra, | GRETIL | iast |  | [PD593D9D9.md](texts/romanized/PD593D9D9.md) |
+| Jaiminīyanyāyamālāvistara a metrical exposition of Jaimini's Mīmāṃsāsūtra, with Mādhava's prose commentary | GRETIL | iast |  | [PD593D9D9.md](texts/romanized/PD593D9D9.md) |
+| Jamgön Amezhab Ngawang Kunga Sönam |  | tibt | 40 | [P2968E4A4.md](texts/tibetan-script/P2968E4A4.md) |
 | Janmamaraṇavicāra | GRETIL | iast |  | [PF085E99C.md](texts/romanized/PF085E99C.md) |
-| Journal of Indian Philosophy (Madhyamakāvatāra-kārikā Chapter 6) | DSBC | iast |  | [P4085FE01.md](texts/romanized/P4085FE01.md) |
-| Journal of the Royal Asiatic Society | DSBC | iast |  | [PA081D191.md](texts/romanized/PA081D191.md) |
-| Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā | DSBC | deva |  | [P48254083.md](texts/devanagari/P48254083.md) |
-| Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā | DSBC | deva |  | [P4BD8ADCB.md](texts/devanagari/P4BD8ADCB.md) |
-| Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā | DSBC | iast |  | [P48254083.md](texts/romanized/P48254083.md) |
-| Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā | DSBC | iast |  | [P4BD8ADCB.md](texts/romanized/P4BD8ADCB.md) |
-| Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā | DSBC | iast |  | [P599CC5E1.md](texts/romanized/P599CC5E1.md) |
-| Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā | DSBC | iast |  | [PFF8C7BE6.md](texts/romanized/PFF8C7BE6.md) |
-| Jñānālokālaṃkāra | DSBC | iast |  | [PB6D7DB90.md](texts/romanized/PB6D7DB90.md) |
 | Jātakamālā | DSBC | iast |  | [P7EBB55AB.md](texts/romanized/P7EBB55AB.md) |
+| Jiang Kangyur (e-text P1E4C99CE) |  | tibt | 7127 | [P1E4C99CE.md](texts/tibetan-script/P1E4C99CE.md) |
+| Jñānālokālaṃkāra | DSBC | iast |  | [PB6D7DB90.md](texts/romanized/PB6D7DB90.md) |
+| Jñānasiddhi | DSBC | iast |  | [P235363F4.md](texts/romanized/P235363F4.md) |
+| Jñānasiddhiḥ | DSBC | iast |  | [P006821F7.md](texts/romanized/P006821F7.md) |
 | Kaivalyopaniṣad | GRETIL | iast |  | [P3C93E5C0.md](texts/romanized/P3C93E5C0.md) |
-| Kauthumagṛhyasūtra | GRETIL | iast |  | [P12498A7C.md](texts/romanized/P12498A7C.md) |
-| Kauśikapaddhati | GRETIL | iast |  | [PEB0A4E44.md](texts/romanized/PEB0A4E44.md) |
-| Kauśikasūtra | GRETIL | iast |  | [P9B48B912.md](texts/romanized/P9B48B912.md) |
+| Kālacakrāvatāraḥ | DSBC | iast |  | [PAECAFAEB.md](texts/romanized/PAECAFAEB.md) |
+| Kālacakrāvatāraḥ | DSBC | iast |  | [PF7071344.md](texts/romanized/PF7071344.md) |
+| Kalpoktamārīcīsādhanam | DSBC | deva |  | [PC2B1A4D2.md](texts/devanagari/PC2B1A4D2.md) |
+| Kalpoktamārīcīsādhanam | DSBC | iast |  | [P48836D23.md](texts/romanized/P48836D23.md) |
+| Kalpoktamārīcīsādhanam | DSBC | iast |  | [PC2B1A4D2.md](texts/romanized/PC2B1A4D2.md) |
+| Kalyāṇapañcaviṃśatistotram | DSBC | iast |  | [P1A3DB710.md](texts/romanized/P1A3DB710.md) |
+| Kalyāṇatriṃśatikāstotram | DSBC | iast |  | [P62C5C44A.md](texts/romanized/P62C5C44A.md) |
+| Kamalākarasarvatathāgatastotram | DSBC | iast |  | [PDC5A256D.md](texts/romanized/PDC5A256D.md) |
+| Kangyur in Tibetan letters (e-text P9EDD7408) |  | tibt | 3618 | [P9EDD7408.md](texts/tibetan-script/P9EDD7408.md) |
+| Kāṇhapādasya dohākoṣaḥ | DSBC | iast |  | [PF9307F98.md](texts/romanized/PF9307F98.md) |
+| Kāraṇḍavyūhaḥ | DSBC | iast |  | [PD52692C3.md](texts/romanized/PD52692C3.md) |
+| Karmavibhaṅgopadeśaḥ | DSBC | iast |  | [PA8A7DE7A.md](texts/romanized/PA8A7DE7A.md) |
+| Karuṇāpuṇḍarīka | DSBC | iast |  | [P663F02E5.md](texts/romanized/P663F02E5.md) |
+| Kāśyapaparivarta |  | iast |  | [P6FED2336.md](texts/romanized/P6FED2336.md) |
+| Kāśyapaparivarta |  | iast |  | [PCC667C55.md](texts/romanized/PCC667C55.md) |
+| Kāśyapaparivarta-nāma-mahāyāna-sūtra | DSBC | iast |  | [P826AC407.md](texts/romanized/P826AC407.md) |
+| Kaṭhinavastu |  | iast |  | [PBFE6909C.md](texts/romanized/PBFE6909C.md) |
 | Kaṭhopaniṣadbhāṣya | GRETIL | iast |  | [P93337852.md](texts/romanized/P93337852.md) |
+| Kauśikapaddhati | GRETIL | iast |  | [PEB0A4E44.md](texts/romanized/PEB0A4E44.md) |
+| Kauśikaprajñāpāramitāsūtram | DSBC | iast |  | [PD362233D.md](texts/romanized/PD362233D.md) |
+| Kauśikasūtra | GRETIL | iast |  | [P9B48B912.md](texts/romanized/P9B48B912.md) |
+| Kauthumagṛhyasūtra | GRETIL | iast |  | [P12498A7C.md](texts/romanized/P12498A7C.md) |
 | Khaḍgaviṣāṇasūtra |  | iast |  | [P432B9EE8.md](texts/romanized/P432B9EE8.md) |
 | Khaḍgaviṣāṇasūtra |  | iast |  | [P6F8A5FB9.md](texts/romanized/P6F8A5FB9.md) |
+| Kośāmbakavastu |  | iast |  | [P8943C89F.md](texts/romanized/P8943C89F.md) |
 | Kramastotra | GRETIL | iast |  | [P34B9789A.md](texts/romanized/P34B9789A.md) |
 | Kriyāsaṁgrahapañjikā | DSBC | deva |  | [PE4758287.md](texts/devanagari/PE4758287.md) |
 | Kriyāsaṁgrahapañjikā | DSBC | iast |  | [PE4758287.md](texts/romanized/PE4758287.md) |
 | Kriyāsaṁgrahapañjikā | DSBC | iast |  | [PE9E89C89.md](texts/romanized/PE9E89C89.md) |
-| Kālacakrāvatāraḥ | DSBC | iast |  | [PAECAFAEB.md](texts/romanized/PAECAFAEB.md) |
-| Kāśyapaparivarta |  | iast |  | [P6FED2336.md](texts/romanized/P6FED2336.md) |
-| Kāśyapaparivarta |  | iast |  | [PCC667C55.md](texts/romanized/PCC667C55.md) |
-| Kāśyapaparivarta-nāma-mahāyāna-sūtra | DSBC | iast |  | [P826AC407.md](texts/romanized/P826AC407.md) |
-| Kāṇhapādasya dohākoṣaḥ | DSBC | iast |  | [PF9307F98.md](texts/romanized/PF9307F98.md) |
 | Kṣaṇabhaṅgasiddhi | GRETIL | iast |  | [PE9E096E9.md](texts/romanized/PE9E096E9.md) |
 | Kṣaṇabhaṅgasiddhi vyatirekātmikā | GRETIL | iast |  | [PBB50F23D.md](texts/romanized/PBB50F23D.md) |
 | Kṣaṇabhaṅgasiddhi vyatirekātmikā | GRETIL | iast |  | [PBBA685D6.md](texts/romanized/PBBA685D6.md) |
+| Kṣaṇabhaṅgasiddhiḥ | DSBC | iast |  | [PA88CBBEA.md](texts/romanized/PA88CBBEA.md) |
+| Kṣaṇabhaṅgasiddhiḥ vyatirekātmikā | DSBC | iast |  | [PB4FBD6C9.md](texts/romanized/PB4FBD6C9.md) |
+| Kṣudrakavastu |  | iast |  | [PA0E646F6.md](texts/romanized/PA0E646F6.md) |
 | Laghukaumudī | DSBC | deva |  | [P5F707700.md](texts/devanagari/P5F707700.md) |
 | Laghukaumudī | DSBC | iast |  | [P5F707700.md](texts/romanized/P5F707700.md) |
 | Laghukaumudīvyākaraṇam | DSBC | iast |  | [PAD84D6A2.md](texts/romanized/PAD84D6A2.md) |
 | Lalitavistaraḥ | DSBC | iast |  | [P324F447A.md](texts/romanized/P324F447A.md) |
 | Laṅkāvatārasūtra |  | iast |  | [P6CE36569.md](texts/romanized/P6CE36569.md) |
 | Laṅkāvatārasūtra |  | iast |  | [P8B6CC2EF.md](texts/romanized/P8B6CC2EF.md) |
-| Le Mahavastu | DSBC | deva |  | [PF6C8885B.md](texts/devanagari/PF6C8885B.md) |
-| Le Mahavastu | DSBC | iast |  | [P040BF068.md](texts/romanized/P040BF068.md) |
-| Le Mahavastu | DSBC | iast |  | [PF6C8885B.md](texts/romanized/PF6C8885B.md) |
-| Le Mahâvastu | DSBC | deva |  | [P853E7A5C.md](texts/devanagari/P853E7A5C.md) |
-| Le Mahâvastu | DSBC | iast |  | [P853E7A5C.md](texts/romanized/P853E7A5C.md) |
-| Le Mahâvastu | DSBC | iast |  | [PD75D724D.md](texts/romanized/PD75D724D.md) |
+| Lhasa Kangyur (e-text P44A597FA) |  | tibt | 3925 | [P44A597FA.md](texts/tibetan-script/P44A597FA.md) |
+| lodropal |  | tibt | 611 | [PC2E25449.md](texts/tibetan-script/PC2E25449.md) |
+| logrosgragspa |  | tibt | 256 | [P94129529.md](texts/tibetan-script/P94129529.md) |
 | Lokātītastava | GRETIL | iast |  | [P9773819C.md](texts/romanized/P9773819C.md) |
+| Lokātītastavaḥ | DSBC | iast |  | [P4ECA41D8.md](texts/romanized/P4ECA41D8.md) |
+| Lokesh Chandra, batch 1 (e-text I8E5FEE8D) |  | tibt | 139 | [I8E5FEE8D.md](texts/tibetan-script/I8E5FEE8D.md) |
+| Lokeśvara-pārājikā | DSBC | deva |  | [PD039A665.md](texts/devanagari/PD039A665.md) |
+| Lokeśvara-pārājikā | DSBC | iast |  | [P6C779CF6.md](texts/romanized/P6C779CF6.md) |
+| Lokeśvara-pārājikā | DSBC | iast |  | [PD039A665.md](texts/romanized/PD039A665.md) |
+| Lokeśvaraśatakam | DSBC | iast |  | [PD3853117.md](texts/romanized/PD3853117.md) |
+| Lupta bauddhavacana saṃgraha | DSBC | deva |  | [P572281BB.md](texts/devanagari/P572281BB.md) |
+| Lupta bauddhavacana saṃgraha | DSBC | iast |  | [P572281BB.md](texts/romanized/P572281BB.md) |
+| Lupta bauddhavacana saṃgraha | DSBC | iast |  | [P5C4B2B54.md](texts/romanized/P5C4B2B54.md) |
+| Madhyamaka-śālistambasūtram | DSBC | iast |  | [P004BD2EB.md](texts/romanized/P004BD2EB.md) |
 | Madhyamakahṛdayaḥ |  | iast |  | [PAE4EE59E.md](texts/romanized/PAE4EE59E.md) |
-| Madhyamakavataraḥ | DSBC | iast |  | [P78188E74.md](texts/romanized/P78188E74.md) |
-| Madhyamakaśāstra | GRETIL | iast |  | [P964F06E4.md](texts/romanized/P964F06E4.md) |
-| Madhyamakaśāstra of Nāgārjuna | DSBC | iast |  | [P06445FF2.md](texts/romanized/P06445FF2.md) |
-| Madhyamakaśāstra of Nāgārjuna | DSBC | iast |  | [P2E32E332.md](texts/romanized/P2E32E332.md) |
-| Madhyamakaśāstra of Nāgārjuna | DSBC | iast |  | [P4464A6F8.md](texts/romanized/P4464A6F8.md) |
-| Madhyamakaśāstravṛtti | DSBC | iast |  | [P0B31B28B.md](texts/romanized/P0B31B28B.md) |
 | Madhyamakāloka | GRETIL | iast |  | [P38FD6E20.md](texts/romanized/P38FD6E20.md) |
 | Madhyamakālokaḥ | DSBC | iast |  | [P9C2664C4.md](texts/romanized/P9C2664C4.md) |
+| Madhyamakaśāstra | GRETIL | iast |  | [P964F06E4.md](texts/romanized/P964F06E4.md) |
+| Madhyamakaśāstram | DSBC | iast |  | [P2E32E332.md](texts/romanized/P2E32E332.md) |
+| Madhyamakaśāstrastutiḥ | DSBC | iast |  | [PA43F7113.md](texts/romanized/PA43F7113.md) |
+| Madhyamakaśāstravṛtti | DSBC | iast |  | [P0B31B28B.md](texts/romanized/P0B31B28B.md) |
 | Madhyamakāvatāra 1-5 | GRETIL | iast |  | [PCF2F5F50.md](texts/romanized/PCF2F5F50.md) |
-| Madhyanatavibhagashastram | DSBC | iast |  | [PE55079DD.md](texts/romanized/PE55079DD.md) |
+| Madhyamakāvatāra-kārikā | DSBC | iast |  | [P7DB27B29.md](texts/romanized/P7DB27B29.md) |
+| Madhyamakavataraḥ | DSBC | iast |  | [P78188E74.md](texts/romanized/P78188E74.md) |
+| Madhyamakāvatārakārikā | DSBC | iast |  | [P4085FE01.md](texts/romanized/P4085FE01.md) |
 | Madhyāntavibhāgakārikā | GRETIL | iast |  | [PABC8F761.md](texts/romanized/PABC8F761.md) |
-| Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās | GRETIL | iast |  | [PB4A49AD3.md](texts/romanized/PB4A49AD3.md) |
-| Mahakarunapundarika Sutra | DSBC | iast |  | [P663F02E5.md](texts/romanized/P663F02E5.md) |
-| Mahayana sutralankara of Asanga with its Svavrtti | DSBC | iast |  | [PADF677B3.md](texts/romanized/PADF677B3.md) |
+| Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha | GRETIL | iast |  | [PB4A49AD3.md](texts/romanized/PB4A49AD3.md) |
+| Madhyāntavibhāgaśāstra | DSBC | iast |  | [PE55079DD.md](texts/romanized/PE55079DD.md) |
 | Mahābhāratatātparyanirṇaya | GRETIL | iast |  | [P3967717C.md](texts/romanized/P3967717C.md) |
-| Mahāmegha Sūtra | DSBC | iast |  | [PE6545A8A.md](texts/romanized/PE6545A8A.md) |
+| Mahāmāyātantram [guṇavatiṭikāsahitam] | DSBC | iast |  | [PFBCCE3DE.md](texts/romanized/PFBCCE3DE.md) |
 | Mahāmāyātantram with Guṇāvatī | DSBC | iast |  | [PEAEA1373.md](texts/romanized/PEAEA1373.md) |
+| Mahāmegha Sūtra | DSBC | iast |  | [PE6545A8A.md](texts/romanized/PE6545A8A.md) |
 | Mahāparinirvāṇa Sūtra | DSBC | iast |  | [P8A802645.md](texts/romanized/P8A802645.md) |
+| Mahāpratisarāstotram | DSBC | iast |  | [PB44EE59C.md](texts/romanized/PB44EE59C.md) |
+| Mahāsannipātaratnaketudhāraṇī sūtraṃ | DSBC | iast |  | [PB40BA377.md](texts/romanized/PB40BA377.md) |
+| Mahāsattvamaṇicūḍamahārājabodhisattvāvadānam | DSBC | iast |  | [PF37F967F.md](texts/romanized/PF37F967F.md) |
+| Mahāvastu Avadāna (Vol 1) | DSBC | deva |  | [P853E7A5C.md](texts/devanagari/P853E7A5C.md) |
+| Mahāvastu Avadāna (Vol 1) | DSBC | iast |  | [P853E7A5C.md](texts/romanized/P853E7A5C.md) |
+| Mahāvastu Avadāna (Vol 1) | DSBC | iast |  | [PD75D724D.md](texts/romanized/PD75D724D.md) |
+| Mahāvastu Avadāna (Vol 2) | DSBC | deva |  | [PF6C8885B.md](texts/devanagari/PF6C8885B.md) |
+| Mahāvastu Avadāna (Vol 2) | DSBC | iast |  | [P040BF068.md](texts/romanized/P040BF068.md) |
+| Mahāvastu Avadāna (Vol 2) | DSBC | iast |  | [PF6C8885B.md](texts/romanized/PF6C8885B.md) |
+| Mahāvyutpatti | DSBC | iast |  | [P4C667BBD.md](texts/romanized/P4C667BBD.md) |
 | Mahāvyutpatti with sGra sbyor bam po gñis pa |  | iast |  | [P53B02084.md](texts/romanized/P53B02084.md) |
 | Mahāvyutpatti with sGra sbyor bam po gñis pa |  | iast |  | [P9241F2C5.md](texts/romanized/P9241F2C5.md) |
 | Mahāvyutpatti with sGra sbyor bam po gñis pa |  | iast |  | [PA7706902.md](texts/romanized/PA7706902.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P004BD2EB.md](texts/romanized/P004BD2EB.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P313A41B3.md](texts/romanized/P313A41B3.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P43822424.md](texts/romanized/P43822424.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P4F9408FE.md](texts/romanized/P4F9408FE.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P5335EF9C.md](texts/romanized/P5335EF9C.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P6C666651.md](texts/romanized/P6C666651.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P8D2703DA.md](texts/romanized/P8D2703DA.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P9495C957.md](texts/romanized/P9495C957.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [P9876C343.md](texts/romanized/P9876C343.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PA8A7DE7A.md](texts/romanized/PA8A7DE7A.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PACCFC1EF.md](texts/romanized/PACCFC1EF.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PAF111408.md](texts/romanized/PAF111408.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PC13CD916.md](texts/romanized/PC13CD916.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PC9BF44FB.md](texts/romanized/PC9BF44FB.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PD362233D.md](texts/romanized/PD362233D.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PD52692C3.md](texts/romanized/PD52692C3.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PD64F151D.md](texts/romanized/PD64F151D.md) |
-| Mahāyāna-sūtra-saṃgrahaḥ ( part 1) | DSBC | iast |  | [PF9B3FB11.md](texts/romanized/PF9B3FB11.md) |
+| Mahayana sutralankara of Asanga with its Svavrtti | DSBC | iast |  | [PADF677B3.md](texts/romanized/PADF677B3.md) |
 | Mahāyānasaṃgraha | DSBC | iast |  | [P0DD06AFA.md](texts/romanized/P0DD06AFA.md) |
-| Mahāyānasutrālaṅkāra | DSBC | iast |  | [PA55D5512.md](texts/romanized/PA55D5512.md) |
+| Mahāyānasaṃgraha | DSBC | iast |  | [PC1884667.md](texts/romanized/PC1884667.md) |
 | Mahāyānasūtrālaṃkāra | GRETIL | iast |  | [P9808EA80.md](texts/romanized/P9808EA80.md) |
-| Mahāyānaviṁśikā | DSBC | iast |  | [PDB5C4CC1.md](texts/romanized/PDB5C4CC1.md) |
+| Mahāyānasutrālaṅkāra | DSBC | iast |  | [PA55D5512.md](texts/romanized/PA55D5512.md) |
 | Mahāyānaviṃśikā | GRETIL | iast |  | [P670D4201.md](texts/romanized/P670D4201.md) |
+| Mahāyānaviṁśikā | DSBC | iast |  | [PDB5C4CC1.md](texts/romanized/PDB5C4CC1.md) |
+| Mahogratārāṣṭakastotram | DSBC | iast |  | [P2EB6F83F.md](texts/romanized/P2EB6F83F.md) |
+| Maitreyavyākaraṇa | DSBC | deva |  | [P4CCCCB2A.md](texts/devanagari/P4CCCCB2A.md) |
+| Maitreyavyākaraṇa | DSBC | iast |  | [P4CCCCB2A.md](texts/romanized/P4CCCCB2A.md) |
+| Maitreyavyākaraṇa | DSBC | iast |  | [P51539269.md](texts/romanized/P51539269.md) |
 | Maitreyavyākaraṇa |  | iast |  | [P692047DE.md](texts/romanized/P692047DE.md) |
 | Maitreyavyākaraṇa |  | iast |  | [PC4C73EEC.md](texts/romanized/PC4C73EEC.md) |
 | Maitreyavyākaraṇa |  | iast |  | [PFB7A4F47.md](texts/romanized/PFB7A4F47.md) |
-| Mantroddhāra | DSBC | deva |  | [P8F410404.md](texts/devanagari/P8F410404.md) |
-| Mantroddhāra | DSBC | iast |  | [P6B4C62AD.md](texts/romanized/P6B4C62AD.md) |
-| Mantroddhāra | DSBC | iast |  | [P8F410404.md](texts/romanized/P8F410404.md) |
-| Manuscripts Remains of Buddhist literature found in Eastern Turkestan | DSBC | iast |  | [P24B2B44D.md](texts/romanized/P24B2B44D.md) |
-| Manusmṛti | GRETIL | iast |  | [P05D44F31.md](texts/romanized/P05D44F31.md) |
-| Marmakālikā |  | iast |  | [P54856EDB.md](texts/romanized/P54856EDB.md) |
-| Mañjuvajramukhyākhyāna | DSBC | deva |  | [P949AF17B.md](texts/devanagari/P949AF17B.md) |
-| Mañjuvajramukhyākhyāna | DSBC | iast |  | [P1545B659.md](texts/romanized/P1545B659.md) |
-| Mañjuvajramukhyākhyāna | DSBC | iast |  | [P949AF17B.md](texts/romanized/P949AF17B.md) |
-| Mañjuśrīvikrīḍitasūtra |  | iast |  | [P705A4FCF.md](texts/romanized/P705A4FCF.md) |
-| Mañjuśrīvikrīḍitasūtra |  | iast |  | [P73BBA0F5.md](texts/romanized/P73BBA0F5.md) |
-| Minor Buddhist Texts | DSBC | iast |  | [PB519CD94.md](texts/romanized/PB519CD94.md) |
-| Mitākṣarā, a commentary on the Yājñavalkya-dharmaśāstra | GRETIL | iast |  | [PF726C391.md](texts/romanized/PF726C391.md) |
-| Mokṣopāya | GRETIL | iast |  | [P4EAF822A.md](texts/romanized/P4EAF822A.md) |
-| MSV 1,01: Pravrajyāvastu |  | iast |  | [P07DCCE3D.md](texts/romanized/P07DCCE3D.md) |
-| MSV 1,01: Pravrajyāvastu |  | iast |  | [PF1C00644.md](texts/romanized/PF1C00644.md) |
-| MSV 1,02: Poṣadhavastu |  | iast |  | [P7AD3904D.md](texts/romanized/P7AD3904D.md) |
-| MSV 1,02: Poṣadhavastu |  | iast |  | [P9FF403FA.md](texts/romanized/P9FF403FA.md) |
-| MSV 1,03: Pravāraṇāvastu |  | iast |  | [P557F46A8.md](texts/romanized/P557F46A8.md) |
-| MSV 1,03: Pravāraṇāvastu |  | iast |  | [PF314F7D4.md](texts/romanized/PF314F7D4.md) |
-| MSV 1,04: Varṣāvastu |  | iast |  | [PCAFBA14D.md](texts/romanized/PCAFBA14D.md) |
-| MSV 1,04: Varṣāvastu |  | iast |  | [PDF0D19BE.md](texts/romanized/PDF0D19BE.md) |
-| MSV 1,05: Carmavastu |  | iast |  | [P1BBB8BE4.md](texts/romanized/P1BBB8BE4.md) |
-| MSV 1,05: Carmavastu |  | iast |  | [P1EEE0E27.md](texts/romanized/P1EEE0E27.md) |
-| MSV 1,07: Cīvaravastu |  | iast |  | [P79A1EA21.md](texts/romanized/P79A1EA21.md) |
-| MSV 1,07: Cīvaravastu |  | iast |  | [P8894696E.md](texts/romanized/P8894696E.md) |
-| MSV 1,08: Kaṭhinavastu |  | iast |  | [PBFE6909C.md](texts/romanized/PBFE6909C.md) |
-| MSV 1,09: Kośāmbakavastu |  | iast |  | [P8943C89F.md](texts/romanized/P8943C89F.md) |
-| MSV 1,11: Pāṇḍulohitakavastu |  | iast |  | [P16826675.md](texts/romanized/P16826675.md) |
-| MSV 1,11: Pāṇḍulohitakavastu |  | iast |  | [PA05B1ACA.md](texts/romanized/PA05B1ACA.md) |
-| MSV 1,14: Poṣadhasthāpanavastu |  | iast |  | [P5BE616F9.md](texts/romanized/P5BE616F9.md) |
-| MSV 1,14: Poṣadhasthāpanavastu |  | iast |  | [P5DDD01BB.md](texts/romanized/P5DDD01BB.md) |
-| MSV 1,15: Śayanāsanavastu |  | iast |  | [P81B615D1.md](texts/romanized/P81B615D1.md) |
-| MSV 1,16: Adhikaraṇavastu |  | iast |  | [P339173BD.md](texts/romanized/P339173BD.md) |
-| MSV 1,17: Saṃghabhedavastu |  | iast |  | [P0111781C.md](texts/romanized/P0111781C.md) |
-| MSV 2,01: Vinayavibhaṅga |  | iast |  | [PCAE050CC.md](texts/romanized/PCAE050CC.md) |
-| MSV 2,0: Prātimokṣasūtra |  | iast |  | [P649939EE.md](texts/romanized/P649939EE.md) |
-| MSV 2,0: Prātimokṣasūtra |  | iast |  | [P7FE00277.md](texts/romanized/P7FE00277.md) |
-| MSV 2,0: Prātimokṣasūtra |  | iast |  | [P9A49B482.md](texts/romanized/P9A49B482.md) |
-| MSV 3,01: Bhikṣuṇīvibhaṅga |  | iast |  | [PD73539D4.md](texts/romanized/PD73539D4.md) |
-| MSV 3,0: Bhikṣuṇīprātimokṣa |  | iast |  | [PA0CB5F15.md](texts/romanized/PA0CB5F15.md) |
-| MSV 4,00: Kṣudrakavastu |  | iast |  | [PA0E646F6.md](texts/romanized/PA0E646F6.md) |
-| MSV 5,00: Uttaragrantha 1 |  | iast |  | [PA98FCA1A.md](texts/romanized/PA98FCA1A.md) |
-| MSV 6,01: Upāliparipṛcchā |  | iast |  | [PC8DEAD65.md](texts/romanized/PC8DEAD65.md) |
-| MSV 6,02: Vinītakā |  | iast |  | [P785EFEE8.md](texts/romanized/P785EFEE8.md) |
-| MSV 6,03: Ekottara |  | iast |  | [P740FDF74.md](texts/romanized/P740FDF74.md) |
-| MSV 6,04: Pañcaka |  | iast |  | [PCF523200.md](texts/romanized/PCF523200.md) |
-| MSV 6,05: Ṣoḍaśaka |  | iast |  | [P64DDF66D.md](texts/romanized/P64DDF66D.md) |
-| MSV 6,06: Nidāna |  | iast |  | [PAAE0ECE5.md](texts/romanized/PAAE0ECE5.md) |
-| MSV 6,07: Muktaka |  | iast |  | [PED4AE681.md](texts/romanized/PED4AE681.md) |
-| MSV 6,09: Māṇavikā |  | iast |  | [P4366D8A0.md](texts/romanized/P4366D8A0.md) |
-| MSV 6,09: Māṇavikā |  | iast |  | [P80484769.md](texts/romanized/P80484769.md) |
-| MSV 6,09: Māṇavikā |  | iast |  | [PBB225E8E.md](texts/romanized/PBB225E8E.md) |
-| MSV 6,10: Mātṛkā |  | iast |  | [P1D643E51.md](texts/romanized/P1D643E51.md) |
-| MSV 7,00: Conclusion |  | iast |  | [P61D24912.md](texts/romanized/P61D24912.md) |
-| Munimatālaṁkāra | DSBC | deva |  | [PE4382737.md](texts/devanagari/PE4382737.md) |
-| Munimatālaṁkāra | DSBC | iast |  | [P573A1719.md](texts/romanized/P573A1719.md) |
-| Munimatālaṁkāra | DSBC | iast |  | [PE4382737.md](texts/romanized/PE4382737.md) |
 | Mālinīślokavārttika | GRETIL | iast |  | [P5022C2DA.md](texts/romanized/P5022C2DA.md) |
 | Mānamanohara | GRETIL | iast |  | [P13D881CD.md](texts/romanized/P13D881CD.md) |
 | Mānavagṛhyasūtra (= Maitrāyaṇīyamānavagṛhyasūtra) | GRETIL | iast |  | [PC053E1C1.md](texts/romanized/PC053E1C1.md) |
-| Mātṛceṭa: Varṇārhavarṇastotra |  | iast |  | [P7ADD2815.md](texts/romanized/P7ADD2815.md) |
-| Mātṛceṭa: Varṇārhavarṇastotra |  | iast |  | [PC6FBCCB8.md](texts/romanized/PC6FBCCB8.md) |
+| Māṇavikā |  | iast |  | [P4366D8A0.md](texts/romanized/P4366D8A0.md) |
+| Māṇavikā |  | iast |  | [P80484769.md](texts/romanized/P80484769.md) |
+| Māṇavikā |  | iast |  | [PBB225E8E.md](texts/romanized/PBB225E8E.md) |
+| Maṅgalāṣṭakam | DSBC | iast |  | [P2DE1D2CF.md](texts/romanized/P2DE1D2CF.md) |
+| Mañjuśrīpārājikā | DSBC | deva |  | [P15E29212.md](texts/devanagari/P15E29212.md) |
+| Mañjuśrīpārājikā | DSBC | iast |  | [P15E29212.md](texts/romanized/P15E29212.md) |
+| Mañjuśrīpārājikā | DSBC | iast |  | [P94B6BE96.md](texts/romanized/P94B6BE96.md) |
+| Mañjuśrīvikrīḍitasūtra |  | iast |  | [P705A4FCF.md](texts/romanized/P705A4FCF.md) |
+| Mañjuśrīvikrīḍitasūtra |  | iast |  | [P73BBA0F5.md](texts/romanized/P73BBA0F5.md) |
+| Mañjuvajramukhyākhyāna | DSBC | deva |  | [P949AF17B.md](texts/devanagari/P949AF17B.md) |
+| Mañjuvajramukhyākhyāna | DSBC | iast |  | [P1545B659.md](texts/romanized/P1545B659.md) |
+| Mañjuvajramukhyākhyāna | DSBC | iast |  | [P949AF17B.md](texts/romanized/P949AF17B.md) |
+| Mantroddhāra | DSBC | deva |  | [P8F410404.md](texts/devanagari/P8F410404.md) |
+| Mantroddhāra | DSBC | iast |  | [P6B4C62AD.md](texts/romanized/P6B4C62AD.md) |
+| Mantroddhāra | DSBC | iast |  | [P8F410404.md](texts/romanized/P8F410404.md) |
+| Manusmṛti | GRETIL | iast |  | [P05D44F31.md](texts/romanized/P05D44F31.md) |
+| Marmakalikā |  | iast |  | [P54856EDB.md](texts/romanized/P54856EDB.md) |
+| matipanchen |  | tibt | 1300 | [PAE2834EB.md](texts/tibetan-script/PAE2834EB.md) |
 | Mātṛceṭa: Śatapañcāśatka |  | iast |  | [P8BBAF02D.md](texts/romanized/P8BBAF02D.md) |
 | Mātṛceṭa: Śatapañcāśatka |  | iast |  | [PDD211C38.md](texts/romanized/PDD211C38.md) |
+| Mātṛceṭa: Varṇārhavarṇastotra |  | iast |  | [P7ADD2815.md](texts/romanized/P7ADD2815.md) |
+| Mātṛceṭa: Varṇārhavarṇastotra |  | iast |  | [PC6FBCCB8.md](texts/romanized/PC6FBCCB8.md) |
+| Mātṛkā |  | iast |  | [P1D643E51.md](texts/romanized/P1D643E51.md) |
+| Mātṛkā |  | tibt | 50 | [I566E95E1.md](texts/tibetan-script/I566E95E1.md) |
+| Megha sūtram | DSBC | iast |  | [PA081D191.md](texts/romanized/PA081D191.md) |
+| Mīmāṃsāślokavārttika | GRETIL | iast |  | [P0C8BC7F5.md](texts/romanized/P0C8BC7F5.md) |
 | Mīmāṃsaślokavārttika with Sucaritamiśra's Kāśikā | GRETIL | iast |  | [P4A83E880.md](texts/romanized/P4A83E880.md) |
 | Mīmāṃsāsūtra | GRETIL | iast |  | [P268639F2.md](texts/romanized/P268639F2.md) |
 | Mīmāṃsāsūtra 1-7 with Śabara's Bhāṣya | GRETIL | iast |  | [P8A006550.md](texts/romanized/P8A006550.md) |
-| Mīmāṃsāślokavārttika | GRETIL | iast |  | [P0C8BC7F5.md](texts/romanized/P0C8BC7F5.md) |
+| mipam |  | tibt | 663 | [P9B55E993.md](texts/tibetan-script/P9B55E993.md) |
+| Miscellaneous Notes on Gampopa |  | tibt | 41 | [I9B574C71.md](texts/tibetan-script/I9B574C71.md) |
+| Mitākṣarā, a commentary on the Yājñavalkya-dharmaśāstra | GRETIL | iast |  | [PF726C391.md](texts/romanized/PF726C391.md) |
+| Mokṣopāya | GRETIL | iast |  | [P4EAF822A.md](texts/romanized/P4EAF822A.md) |
+| Muktaka |  | iast |  | [PED4AE681.md](texts/romanized/PED4AE681.md) |
 | Mūlamadhyamakakārikā | GRETIL | iast |  | [P00AD3515.md](texts/romanized/P00AD3515.md) |
-| Nibandhāvalī | GRETIL | iast |  | [P938923DC.md](texts/romanized/P938923DC.md) |
-| Nirukta | GRETIL | iast |  | [P21DCC9C3.md](texts/romanized/P21DCC9C3.md) |
-| Nirvikalpapraveśadhāraṇī |  | iast |  | [P6DCC6AB4.md](texts/romanized/P6DCC6AB4.md) |
-| Nirvikalpapraveśadhāraṇī |  | iast |  | [P76B5FF67.md](texts/romanized/P76B5FF67.md) |
-| Nyāyabindu | GRETIL | iast |  | [PBC16A862.md](texts/romanized/PBC16A862.md) |
-| Nyāyabindu prakaraṇakārikā | DSBC | iast |  | [PE645854C.md](texts/romanized/PE645854C.md) |
-| Nyāyabindu Prakaraṇam-kārikā | DSBC | iast |  | [PB4FBD6C9.md](texts/romanized/PB4FBD6C9.md) |
-| Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and | GRETIL | iast |  | [PE6C8C44B.md](texts/romanized/PE6C8C44B.md) |
-| Nyāyabinduṭīkāṭippaṇī |  | iast |  | [P029F7DFF.md](texts/romanized/P029F7DFF.md) |
-| Nyāyakusumāñjali | GRETIL | iast |  | [PB8E4A6BB.md](texts/romanized/PB8E4A6BB.md) |
-| Nyāyapariśuddhi, Bhūmikā, 1, 3-5 | GRETIL | iast |  | [P1A143048.md](texts/romanized/P1A143048.md) |
-| Nyāyapraveśaka Sūtram | DSBC | iast |  | [PB68756AB.md](texts/romanized/PB68756AB.md) |
-| Nyāyapraveśapravṛtti | DSBC | iast |  | [P58116414.md](texts/romanized/P58116414.md) |
-| Nyāyapraveśapravṛtti | GRETIL | iast |  | [PA75E7DD5.md](texts/romanized/PA75E7DD5.md) |
-| Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's | GRETIL | iast |  | [PAFA211D9.md](texts/romanized/PAFA211D9.md) |
-| Nyāyasūtra | GRETIL | iast |  | [PE5E94F4E.md](texts/romanized/PE5E94F4E.md) |
-| Nyāyasūtra with Vacaspatimiśra's Nyāyavārttikatātparyaṭīkā | GRETIL | iast |  | [PD2044206.md](texts/romanized/PD2044206.md) |
-| Nyāyasūtra with Vātsyāyana's Nyāyabhāṣya | GRETIL | iast |  | [P27508203.md](texts/romanized/P27508203.md) |
-| Nyāyasūtra with Vātsyāyana's Nyāyabhāṣya | GRETIL | iast |  | [PAA4BC8B9.md](texts/romanized/PAA4BC8B9.md) |
-| Nyāyavārttikatātparyapariśuddhi 1 | GRETIL | iast |  | [P8B9BF7E5.md](texts/romanized/P8B9BF7E5.md) |
-| Nyāyāvatāra with the Nyāyāvatāravivṛti commentary by Siddharṣigaṇin | GRETIL | iast |  | [PC0F7CA8C.md](texts/romanized/PC0F7CA8C.md) |
+| Mūlasarvāstivāda-vinayavastu | DSBC | iast |  | [P466DD49E.md](texts/romanized/P466DD49E.md) |
+| Munimatālaṁkāra | DSBC | deva |  | [PE4382737.md](texts/devanagari/PE4382737.md) |
+| Munimatālaṁkāra | DSBC | iast |  | [P573A1719.md](texts/romanized/P573A1719.md) |
+| Munimatālaṁkāra | DSBC | iast |  | [PE4382737.md](texts/romanized/PE4382737.md) |
 | Nādabindūpaniṣad | GRETIL | iast |  | [PE44AA7DA.md](texts/romanized/PE44AA7DA.md) |
 | Nāgānanda Nāṭaka | DSBC | iast |  | [P6E3EEE43.md](texts/romanized/P6E3EEE43.md) |
-| Nāgārjuna: Mūlamadhyamakakārikā |  | iast |  | [P5D55E3DF.md](texts/romanized/P5D55E3DF.md) |
 | Nāgārjuna: Mūlamadhyamakakārikā |  | iast |  | [P743000B8.md](texts/romanized/P743000B8.md) |
 | Nāgārjuna: Ratnāvalī |  | iast |  | [P9ACDB0AF.md](texts/romanized/P9ACDB0AF.md) |
 | Nāgārjuna: Ratnāvalī |  | iast |  | [PB1AED6A1.md](texts/romanized/PB1AED6A1.md) |
 | Nāgārjuna: Ratnāvalī |  | iast |  | [PCF34B954.md](texts/romanized/PCF34B954.md) |
 | Nāgārjuna: Vigrahavyāvartanīvṛtti |  | iast |  | [P5BD5FA4B.md](texts/romanized/P5BD5FA4B.md) |
 | Nāgārjuna: Vigrahavyāvartanīvṛtti |  | iast |  | [PD9113139.md](texts/romanized/PD9113139.md) |
+| Nairātmyaparipṛcchā nāma mahāyānasūtram | DSBC | iast |  | [P9876C343.md](texts/romanized/P9876C343.md) |
 | Nāradasmṛti | GRETIL | iast |  | [P542155E2.md](texts/romanized/P542155E2.md) |
 | Nārāyaṇaparipṛcchā sutra | DSBC | iast |  | [P43C52BF5.md](texts/romanized/P43C52BF5.md) |
 | Nārāyaṇīya (Mahābhārata 12.321-339) | GRETIL | iast |  | [P3BEDB9D7.md](texts/romanized/P3BEDB9D7.md) |
+| Nibandhāvalī | GRETIL | iast |  | [P938923DC.md](texts/romanized/P938923DC.md) |
+| Nidāna |  | iast |  | [PAAE0ECE5.md](texts/romanized/PAAE0ECE5.md) |
+| Niraupamyastavaḥ | DSBC | iast |  | [PEF5454B3.md](texts/romanized/PEF5454B3.md) |
+| Nirukta | GRETIL | iast |  | [P21DCC9C3.md](texts/romanized/P21DCC9C3.md) |
+| Nirvikalpapraveśadhāraṇī |  | iast |  | [P6DCC6AB4.md](texts/romanized/P6DCC6AB4.md) |
+| Nirvikalpapraveśadhāraṇī |  | iast |  | [P76B5FF67.md](texts/romanized/P76B5FF67.md) |
+| Nityakarmapūjāvidhiḥ | DSBC | iast |  | [P0AD0B42F.md](texts/romanized/P0AD0B42F.md) |
+| Nyāyabindu | GRETIL | iast |  | [PBC16A862.md](texts/romanized/PBC16A862.md) |
+| Nyāyabindu prakaraṇakārikā | DSBC | iast |  | [PE645854C.md](texts/romanized/PE645854C.md) |
+| Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā | GRETIL | iast |  | [PE6C8C44B.md](texts/romanized/PE6C8C44B.md) |
+| Nyāyabinduṭīkāṭippaṇī |  | iast |  | [P029F7DFF.md](texts/romanized/P029F7DFF.md) |
+| Nyāyakusumāñjali | GRETIL | iast |  | [PB8E4A6BB.md](texts/romanized/PB8E4A6BB.md) |
+| Nyāyapariśuddhi, Bhūmikā, 1, 3-5 | GRETIL | iast |  | [P1A143048.md](texts/romanized/P1A143048.md) |
+| Nyāyapraveśaka Sūtram | DSBC | iast |  | [PB68756AB.md](texts/romanized/PB68756AB.md) |
+| Nyāyapraveśapravṛtti | DSBC | iast |  | [P58116414.md](texts/romanized/P58116414.md) |
+| Nyāyapraveśapravṛtti | GRETIL | iast |  | [PA75E7DD5.md](texts/romanized/PA75E7DD5.md) |
+| Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's Brahmasūtra, integrated version | GRETIL | iast |  | [PAFA211D9.md](texts/romanized/PAFA211D9.md) |
+| Nyāyasūtra | GRETIL | iast |  | [PE5E94F4E.md](texts/romanized/PE5E94F4E.md) |
+| Nyāyasūtra with Vacaspatimiśra's Nyāyavārttikatātparyaṭīkā | GRETIL | iast |  | [PD2044206.md](texts/romanized/PD2044206.md) |
+| Nyāyasūtra with Vātsyāyana's Nyāyabhāṣya | GRETIL | iast |  | [P27508203.md](texts/romanized/P27508203.md) |
+| Nyāyasūtra with Vātsyāyana's Nyāyabhāṣya | GRETIL | iast |  | [PAA4BC8B9.md](texts/romanized/PAA4BC8B9.md) |
+| Nyāyavārttikatātparyapariśuddhi 1 | GRETIL | iast |  | [P8B9BF7E5.md](texts/romanized/P8B9BF7E5.md) |
+| Nyāyāvatāra with the Nyāyāvatāravivṛti commentary by Siddharṣigaṇin | GRETIL | iast |  | [PC0F7CA8C.md](texts/romanized/PC0F7CA8C.md) |
+| Pādārthadharmasaṃgraha commentary on Kaṇāda's Vaiśeṣikasūtra | GRETIL | iast |  | [P47F999B1.md](texts/romanized/P47F999B1.md) |
 | Paippalāda-Saṃhitā | GRETIL | iast |  | [P543D5346.md](texts/romanized/P543D5346.md) |
-| Paramārthasāra | GRETIL | iast |  | [P2A8242B6.md](texts/romanized/P2A8242B6.md) |
-| Paramārthasāra | GRETIL | iast |  | [PCC00FCAC.md](texts/romanized/PCC00FCAC.md) |
-| Paramārthasāra with Yogarāja's Paramārthasārasaṃgrahavivṛti commentary | GRETIL | iast |  | [P5BB19136.md](texts/romanized/P5BB19136.md) |
-| Paribhāṣāvṛtteh | DSBC | deva |  | [P142F85BA.md](texts/devanagari/P142F85BA.md) |
-| Paribhāṣāvṛtteh | DSBC | iast |  | [P142F85BA.md](texts/romanized/P142F85BA.md) |
-| Paribhāṣāvṛtteh | DSBC | iast |  | [PECCCC4BA.md](texts/romanized/PECCCC4BA.md) |
-| Paryantapañcāśikā | GRETIL | iast |  | [PA5BA4C7E.md](texts/romanized/PA5BA4C7E.md) |
-| Parātriṃśikā | GRETIL | iast |  | [P6A5886C0.md](texts/romanized/P6A5886C0.md) |
-| Parātriṃśikā with Abhinavagupta's Parātriṃśikāvivaraṇa (lacks the Apabhramsa | GRETIL | iast |  | [P0FC541F0.md](texts/romanized/P0FC541F0.md) |
-| Parāśaradharmasaṃhitā (= Parāśarasmṛti) | GRETIL | iast |  | [P7EC44E70.md](texts/romanized/P7EC44E70.md) |
+| Pañcaka |  | iast |  | [PCF523200.md](texts/romanized/PCF523200.md) |
 | Pañcakrama | GRETIL | iast |  | [PB9EBF55B.md](texts/romanized/PB9EBF55B.md) |
-| Pañcaskandhaprakaraṇa | GRETIL | iast |  | [P94F67639.md](texts/romanized/P94F67639.md) |
-| Pañcaskandhaprakaraṇam | DSBC | iast |  | [P9A9BFA68.md](texts/romanized/P9A9BFA68.md) |
+| Pañcakramaḥ | DSBC | iast |  | [P471849F4.md](texts/romanized/P471849F4.md) |
+| Pañcarakṣādevīstotrāṇi | DSBC | iast |  | [P93533EDF.md](texts/romanized/P93533EDF.md) |
 | Pañcaśatikā prajñāpāramitā | DSBC | deva |  | [P9F0AAF24.md](texts/devanagari/P9F0AAF24.md) |
 | Pañcaśatikā prajñāpāramitā | DSBC | iast |  | [P9F0AAF24.md](texts/romanized/P9F0AAF24.md) |
 | Pañcaśatikā prajñāpāramitā | DSBC | iast |  | [PCEEAF7D5.md](texts/romanized/PCEEAF7D5.md) |
+| Pañcaskandhaprakaraṇa | GRETIL | iast |  | [P94F67639.md](texts/romanized/P94F67639.md) |
+| Pañcaskandhaprakaraṇam | DSBC | iast |  | [P9A9BFA68.md](texts/romanized/P9A9BFA68.md) |
+| Pāṇḍulohitakavastu |  | iast |  | [P16826675.md](texts/romanized/P16826675.md) |
+| Pāṇḍulohitakavastu |  | iast |  | [PA05B1ACA.md](texts/romanized/PA05B1ACA.md) |
+| Paramārthasāra | GRETIL | iast |  | [P2A8242B6.md](texts/romanized/P2A8242B6.md) |
+| Paramārthasāra | GRETIL | iast |  | [PCC00FCAC.md](texts/romanized/PCC00FCAC.md) |
+| Paramārthasāra with Yogarāja's Paramārthasārasaṃgrahavivṛti commentary | GRETIL | iast |  | [P5BB19136.md](texts/romanized/P5BB19136.md) |
+| Pāramitāsamāsa | GRETIL | iast |  | [P76772A64.md](texts/romanized/P76772A64.md) |
+| Pāramitāsamāsaḥ | DSBC | iast |  | [PBF7B78C7.md](texts/romanized/PBF7B78C7.md) |
+| Parāśaradharmasaṃhitā (= Parāśarasmṛti) | GRETIL | iast |  | [P7EC44E70.md](texts/romanized/P7EC44E70.md) |
+| Parātriṃśikā | GRETIL | iast |  | [P6A5886C0.md](texts/romanized/P6A5886C0.md) |
+| Parātriṃśikā with Abhinavagupta's Parātriṃśikāvivaraṇa (lacks the Apabhramsa passages) | GRETIL | iast |  | [P0FC541F0.md](texts/romanized/P0FC541F0.md) |
+| Paribhāṣāvṛttiḥ | DSBC | deva |  | [P142F85BA.md](texts/devanagari/P142F85BA.md) |
+| Paribhāṣāvṛttiḥ | DSBC | iast |  | [P142F85BA.md](texts/romanized/P142F85BA.md) |
+| Paribhāṣāvṛttiḥ | DSBC | iast |  | [PECCCC4BA.md](texts/romanized/PECCCC4BA.md) |
+| Paryantapañcāśikā | GRETIL | iast |  | [PA5BA4C7E.md](texts/romanized/PA5BA4C7E.md) |
+| Paścāttāpaḥ | DSBC | deva |  | [P6A52575C.md](texts/devanagari/P6A52575C.md) |
+| Paścāttāpaḥ | DSBC | iast |  | [P6A52575C.md](texts/romanized/P6A52575C.md) |
 | Piṇḍīkrama (transmitted as the first krama of Nāgārjuna's Pañcakrama) | GRETIL | iast |  | [PB094143D.md](texts/romanized/PB094143D.md) |
-| Piṇḍīkramaḥ Pañcakrama | DSBC | iast |  | [P471849F4.md](texts/romanized/P471849F4.md) |
-| Piṇḍīkramaḥ Pañcakrama | DSBC | iast |  | [P4A366CDD.md](texts/romanized/P4A366CDD.md) |
+| Piṇḍīkramaḥ | DSBC | iast |  | [P4A366CDD.md](texts/romanized/P4A366CDD.md) |
+| Pīṭhastavaḥ | DSBC | iast |  | [P978A26FD.md](texts/romanized/P978A26FD.md) |
+| Poṣadhasthāpanavastu |  | iast |  | [P5BE616F9.md](texts/romanized/P5BE616F9.md) |
+| Poṣadhasthāpanavastu |  | iast |  | [P5DDD01BB.md](texts/romanized/P5DDD01BB.md) |
+| Poṣadhasthāpanavastu |  | tibt | 54 | [I2433A392.md](texts/tibetan-script/I2433A392.md) |
+| Poṣadhavastu |  | iast |  | [P7AD3904D.md](texts/romanized/P7AD3904D.md) |
+| Poṣadhavastu |  | iast |  | [P9FF403FA.md](texts/romanized/P9FF403FA.md) |
+| Prajñāpāramitāhṛdayasūtram [vistaramātṛkā] | DSBC | iast |  | [P9495C957.md](texts/romanized/P9495C957.md) |
+| Prajñāpāramitāpiṇḍārtha | GRETIL | iast |  | [P81B01155.md](texts/romanized/P81B01155.md) |
 | Prajñopāyaviniścayasiddhiḥ | DSBC | deva |  | [P7877A255.md](texts/devanagari/P7877A255.md) |
 | Prajñopāyaviniścayasiddhiḥ | DSBC | iast |  | [P4799896E.md](texts/romanized/P4799896E.md) |
 | Prajñopāyaviniścayasiddhiḥ | DSBC | iast |  | [P7877A255.md](texts/romanized/P7877A255.md) |
-| Prajñāpāramitāpiṇḍārtha | GRETIL | iast |  | [P81B01155.md](texts/romanized/P81B01155.md) |
 | Prakaraṇapañcikā with Nārāyaṇabhaṭṭa's Nyāyasiddhi | GRETIL | iast |  | [P9B6ABD34.md](texts/romanized/P9B6ABD34.md) |
 | Pramāṇavārtikam | DSBC | iast |  | [P18524656.md](texts/romanized/P18524656.md) |
 | Pramāṇavārttika | GRETIL | iast |  | [PB59065EA.md](texts/romanized/PB59065EA.md) |
@@ -520,61 +541,110 @@
 | Pramāṇavārttikaṭīkā | GRETIL | iast |  | [P32137138.md](texts/romanized/P32137138.md) |
 | Pramāṇavārttisvavṛtti | GRETIL | iast |  | [PD3BC130B.md](texts/romanized/PD3BC130B.md) |
 | Prasannapada | GRETIL | iast |  | [PB0164B5E.md](texts/romanized/PB0164B5E.md) |
-| Pratimoksa sutra of Mahasanghikas | DSBC | iast |  | [PADCF4F6D.md](texts/romanized/PADCF4F6D.md) |
 | Pratimālakṣaṇavivaraṇam |  | iast |  | [PFFF99FE5.md](texts/romanized/PFFF99FE5.md) |
-| Pratityasamutpada hrdaya and Dharmadhatugarbhavivarana | DSBC | iast |  | [PA10ED161.md](texts/romanized/PA10ED161.md) |
-| Pratityasamutpadahrdaya and aryadharmadhatugarbhavivarana | DSBC | iast |  | [PC216F458.md](texts/romanized/PC216F458.md) |
+| Pratimoksa sutra of Mahasanghikas | DSBC | iast |  | [PADCF4F6D.md](texts/romanized/PADCF4F6D.md) |
+| Prātimokṣasūtra |  | iast |  | [P649939EE.md](texts/romanized/P649939EE.md) |
+| Prātimokṣasūtra |  | iast |  | [P7FE00277.md](texts/romanized/P7FE00277.md) |
+| Prātimokṣasūtra |  | iast |  | [P9A49B482.md](texts/romanized/P9A49B482.md) |
+| Pratisarāstotram | DSBC | iast |  | [PD5CC0CEE.md](texts/romanized/PD5CC0CEE.md) |
+| Pratītyasamutpādādivibhaṅganirdeśasūtram | DSBC | iast |  | [P6C666651.md](texts/romanized/P6C666651.md) |
+| Pratītyasamutpādahṛdayavyākhyāna | GRETIL | iast |  | [PF0542CFB.md](texts/romanized/PF0542CFB.md) |
+| Pratītyasamutpādahṛdayavyākhyānam | DSBC | iast |  | [PC216F458.md](texts/romanized/PC216F458.md) |
 | Pratyabhijñāhṛdaya | GRETIL | iast |  | [PBACA2F72.md](texts/romanized/PBACA2F72.md) |
 | Pratyakṣalakṣaṇa of the Tarkarahasya | GRETIL | iast |  | [PA99912AF.md](texts/romanized/PA99912AF.md) |
 | Pratyutpannabuddhasamādhisūtra |  | iast |  | [P1FCBCCCD.md](texts/romanized/P1FCBCCCD.md) |
 | Pratyutpannabuddhasamādhisūtra |  | iast |  | [P4735AA5C.md](texts/romanized/P4735AA5C.md) |
-| Pratītyasamutpādahṛdayavyākhyāna | GRETIL | iast |  | [PF0542CFB.md](texts/romanized/PF0542CFB.md) |
-| Pre-Dinnaga Budhist texts on Logic | DSBC | iast |  | [P00AD0826.md](texts/romanized/P00AD0826.md) |
-| Pre-Dinnaga Budhist texts on Logic | DSBC | iast |  | [P84D363D6.md](texts/romanized/P84D363D6.md) |
-| Proceedings and Transactions of the Fifth Indian Oriental Conference | DSBC | deva |  | [PD034A09E.md](texts/devanagari/PD034A09E.md) |
-| Proceedings and Transactions of the Fifth Indian Oriental Conference | DSBC | iast |  | [PD034A09E.md](texts/romanized/PD034A09E.md) |
-| Proceedings and Transactions of the Fifth Indian Oriental Conference | DSBC | iast |  | [PE363468A.md](texts/romanized/PE363468A.md) |
-| Pādārthadharmasaṃgraha commentary on Kaṇāda's Vaiśeṣikasūtra | GRETIL | iast |  | [P47F999B1.md](texts/romanized/P47F999B1.md) |
-| Pāramitāsamāsa | GRETIL | iast |  | [P76772A64.md](texts/romanized/P76772A64.md) |
-| Pāramitāsamāsaḥ | DSBC | iast |  | [PBF7B78C7.md](texts/romanized/PBF7B78C7.md) |
-| Pārājikā (Texts from Nepal) | DSBC | deva |  | [P04938C38.md](texts/devanagari/P04938C38.md) |
-| Pārājikā (Texts from Nepal) | DSBC | deva |  | [P15E29212.md](texts/devanagari/P15E29212.md) |
-| Pārājikā (Texts from Nepal) | DSBC | deva |  | [P20EBE0E3.md](texts/devanagari/P20EBE0E3.md) |
-| Pārājikā (Texts from Nepal) | DSBC | deva |  | [P8E0CC4AD.md](texts/devanagari/P8E0CC4AD.md) |
-| Pārājikā (Texts from Nepal) | DSBC | deva |  | [PD039A665.md](texts/devanagari/PD039A665.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P04938C38.md](texts/romanized/P04938C38.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P15E29212.md](texts/romanized/P15E29212.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P20EBE0E3.md](texts/romanized/P20EBE0E3.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P54E04B19.md](texts/romanized/P54E04B19.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P66117260.md](texts/romanized/P66117260.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P6C779CF6.md](texts/romanized/P6C779CF6.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P747F20FD.md](texts/romanized/P747F20FD.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P8E0CC4AD.md](texts/romanized/P8E0CC4AD.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [P94B6BE96.md](texts/romanized/P94B6BE96.md) |
-| Pārājikā (Texts from Nepal) | DSBC | iast |  | [PD039A665.md](texts/romanized/PD039A665.md) |
+| Pravāraṇāvastu |  | iast |  | [P557F46A8.md](texts/romanized/P557F46A8.md) |
+| Pravāraṇāvastu |  | iast |  | [PF314F7D4.md](texts/romanized/PF314F7D4.md) |
+| Pravrajyāvastu |  | iast |  | [P07DCCE3D.md](texts/romanized/P07DCCE3D.md) |
+| Pravrajyāvastu |  | iast |  | [PF1C00644.md](texts/romanized/PF1C00644.md) |
+| Proto-BA (Buddhanāmanirdeśa) |  | iast |  | [P57EC2ACB.md](texts/romanized/P57EC2ACB.md) |
+| Proto-BA (Buddhanāmanirdeśa) |  | iast |  | [PB8C2D4C4.md](texts/romanized/PB8C2D4C4.md) |
 | Ratnagotravibhāga | GRETIL | iast |  | [P4393139B.md](texts/romanized/P4393139B.md) |
 | Ratnagotravibhāgo mahāyānottaratantraśāstram | DSBC | iast |  | [P393C8F06.md](texts/romanized/P393C8F06.md) |
 | Ratnaguṇasaṃcayagāthā |  | iast |  | [P1D3B5277.md](texts/romanized/P1D3B5277.md) |
 | Ratnaguṇasaṃcayagāthā |  | iast |  | [PB2B2CB2B.md](texts/romanized/PB2B2CB2B.md) |
+| Ratnaguṇasaṃcayagāthā | DSBC | iast |  | [PD64F151D.md](texts/romanized/PD64F151D.md) |
 | Ratnakīrti Nibandhāvalī | DSBC | iast |  | [P99692CEC.md](texts/romanized/P99692CEC.md) |
+| Ratnamālāstotram | DSBC | iast |  | [PDB53E8BB.md](texts/romanized/PDB53E8BB.md) |
+| Ratnāvalī | DSBC | iast |  | [P06445FF2.md](texts/romanized/P06445FF2.md) |
 | Ratnāvalī | GRETIL | iast |  | [PCDB1A44C.md](texts/romanized/PCDB1A44C.md) |
+| Ṛgveda-Saṃhitā | GRETIL | iast |  | [P5E40B5CB.md](texts/romanized/P5E40B5CB.md) |
+| Ṛgvedakhilāni | GRETIL | iast |  | [PC574D9C4.md](texts/romanized/PC574D9C4.md) |
+| Ṛgvedasaṃhitā, Padapāṭha | GRETIL | iast |  | [P919205C3.md](texts/romanized/P919205C3.md) |
+| Ṛgvidhāna | GRETIL | iast |  | [P2B22B15E.md](texts/romanized/P2B22B15E.md) |
+| rig 'dzin padma gling pa'i zab gter chos mdzod rin po che/ |  | tibt | 82 | [IF584E98D.md](texts/tibetan-script/IF584E98D.md) |
+| Rūpastavaḥ | DSBC | iast |  | [P6CDA9446.md](texts/romanized/P6CDA9446.md) |
+| Śabdabhedaprakāśaḥ | DSBC | deva |  | [PD4DACE6C.md](texts/devanagari/PD4DACE6C.md) |
+| Śabdabhedaprakāśaḥ | DSBC | iast |  | [PD4DACE6C.md](texts/romanized/PD4DACE6C.md) |
+| Śabdabhedaprakāśaḥ | DSBC | iast |  | [PE542AF4D.md](texts/romanized/PE542AF4D.md) |
+| Saddharma-pārājikā | DSBC | deva |  | [P04938C38.md](texts/devanagari/P04938C38.md) |
+| Saddharma-pārājikā | DSBC | iast |  | [P04938C38.md](texts/romanized/P04938C38.md) |
+| Saddharma-pārājikā | DSBC | iast |  | [P747F20FD.md](texts/romanized/P747F20FD.md) |
 | Saddharmalaṅkāvatārasūtram | DSBC | iast |  | [P37D7E429.md](texts/romanized/P37D7E429.md) |
 | Saddharmapuṇḍarīka |  | iast |  | [P73CB3C25.md](texts/romanized/P73CB3C25.md) |
 | Saddharmapuṇḍarīka |  | iast |  | [P85CAE8AD.md](texts/romanized/P85CAE8AD.md) |
+| Saddharmapuṇḍarīkasūtram | DSBC | iast |  | [P6054AA51.md](texts/romanized/P6054AA51.md) |
 | Saddharmasmṛtyupasthānasūtra | DSBC | iast |  | [P35835FF2.md](texts/romanized/P35835FF2.md) |
 | Saddharmasmṛtyupasthānasūtram | DSBC | deva |  | [PB84B8BCF.md](texts/devanagari/PB84B8BCF.md) |
 | Saddharmasmṛtyupasthānasūtram | DSBC | iast |  | [PB84B8BCF.md](texts/romanized/PB84B8BCF.md) |
+| Ṣaḍgatikārikāḥ | DSBC | deva |  | [P2540A219.md](texts/devanagari/P2540A219.md) |
+| Ṣaḍgatikārikāḥ | DSBC | iast |  | [P2540A219.md](texts/romanized/P2540A219.md) |
+| Ṣaḍgatikārikāḥ | DSBC | iast |  | [P8CF98C65.md](texts/romanized/P8CF98C65.md) |
+| Śākyasiṃhastotram (surapatikṛtam) | DSBC | iast |  | [P83B64254.md](texts/romanized/P83B64254.md) |
+| Śālistambakakārikā | GRETIL | iast |  | [P194C5EFC.md](texts/romanized/P194C5EFC.md) |
+| Śālistambakamahāyānasūtraṭīkā | GRETIL | iast |  | [PA9697710.md](texts/romanized/PA9697710.md) |
+| Śālistambasūtram | DSBC | iast |  | [PC9BF44FB.md](texts/romanized/PC9BF44FB.md) |
+| Samādhirājasūtra | DSBC | iast |  | [P08310F15.md](texts/romanized/P08310F15.md) |
+| Samāhitā Bhūmiḥ | DSBC | deva |  | [P1C0CDC98.md](texts/devanagari/P1C0CDC98.md) |
+| Samāhitā Bhūmiḥ | DSBC | iast |  | [P1C0CDC98.md](texts/romanized/P1C0CDC98.md) |
+| Samāhitā Bhūmiḥ | DSBC | iast |  | [P8C759FF6.md](texts/romanized/P8C759FF6.md) |
+| Samājasādhanavyavastholi | DSBC | iast |  | [P5E50C090.md](texts/romanized/P5E50C090.md) |
+| Samājasādhanavyavastholi | DSBC | iast |  | [P8BC71691.md](texts/romanized/P8BC71691.md) |
 | Samantabhadra Guro Mukhāgamanāma |  | deva |  | [I4663C136.md](texts/devanagari/I4663C136.md) |
 | Samantabhadra Guro Mukhāgamanāma |  | iast |  | [I4663C136.md](texts/romanized/I4663C136.md) |
+| Samantabhadra nāma sādhana ṭīkā | DSBC | iast |  | [PD70799DF.md](texts/romanized/PD70799DF.md) |
+| Sāmānyadūṣaṇadikprasāritā | GRETIL | iast |  | [PA2A088A8.md](texts/romanized/PA2A088A8.md) |
+| Sāmānyadūṣaṇadikprasāritā | DSBC | iast |  | [PC029348E.md](texts/romanized/PC029348E.md) |
+| Sāmavedasaṃhitā | GRETIL | iast |  | [P7E04AFAF.md](texts/romanized/P7E04AFAF.md) |
 | Sambandhaparīkṣā of Dharmakirti | DSBC | iast |  | [P7170188A.md](texts/romanized/P7170188A.md) |
-| Samādhirājasūtra | DSBC | iast |  | [P08310F15.md](texts/romanized/P08310F15.md) |
-| Samājasādhanavyavastholi | DSBC | iast |  | [P5E50C090.md](texts/romanized/P5E50C090.md) |
-| Sanskrit Manuscripts in China | DSBC | deva |  | [PCA14CD9F.md](texts/devanagari/PCA14CD9F.md) |
-| Sanskrit Manuscripts in China | DSBC | iast |  | [P23336A07.md](texts/romanized/P23336A07.md) |
-| Sanskrit Manuscripts in China | DSBC | iast |  | [PCA14CD9F.md](texts/romanized/PCA14CD9F.md) |
+| Saṃghabhedavastu |  | iast |  | [P0111781C.md](texts/romanized/P0111781C.md) |
+| Sāṃkhyakārikā | GRETIL | iast |  | [P19D13FC9.md](texts/romanized/P19D13FC9.md) |
+| Sāṃkhyakārikā | GRETIL | iast |  | [P3233FC32.md](texts/romanized/P3233FC32.md) |
+| Sāṃkhyakārikā with Gauḍapāda's Bhāṣya | GRETIL | iast |  | [PFA2F5DE0.md](texts/romanized/PFA2F5DE0.md) |
+| Sāṃkhyakārikā with Māṭhara's commentary Māṭharavṛtti | GRETIL | iast |  | [P01118D5D.md](texts/romanized/P01118D5D.md) |
+| Sāṃkhyakārikā with Śaṃkara's Jayamaṅgalā commentary | GRETIL | iast |  | [PA3F7DD94.md](texts/romanized/PA3F7DD94.md) |
+| Sāṃkhyaparibhāṣā | GRETIL | iast |  | [PE0063110.md](texts/romanized/PE0063110.md) |
+| Sāṃkhyasāra | GRETIL | iast |  | [P48788223.md](texts/romanized/P48788223.md) |
+| Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy (appended at the end) | GRETIL | iast |  | [PD6ECDD50.md](texts/romanized/PD6ECDD50.md) |
+| Sāṃkhyasūtravivaraṇa a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras | GRETIL | iast |  | [P38CD901E.md](texts/romanized/P38CD901E.md) |
+| Sāṃkhyatattvapradīpa | GRETIL | iast |  | [PBF3BBED0.md](texts/romanized/PBF3BBED0.md) |
+| Sāṃkhyatattvapradīpikā a short exposition of Sāṃkhya philosophy following the system of Vijñānabhikṣu | GRETIL | iast |  | [P245C1991.md](texts/romanized/P245C1991.md) |
+| Sāṃkhyatattvavivecana a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras | GRETIL | iast |  | [P98A15D11.md](texts/romanized/P98A15D11.md) |
+| Saṃtānāntarasiddhi | GRETIL | iast |  | [P664E94CB.md](texts/romanized/P664E94CB.md) |
+| Saṃtānāntarasiddhiṭīkā | GRETIL | iast |  | [P4995A98E.md](texts/romanized/P4995A98E.md) |
+| Saṃvitsiddhi | GRETIL | iast |  | [P48BD8BE9.md](texts/romanized/P48BD8BE9.md) |
+| Saṃvitsiddhi | GRETIL | iast |  | [PBFB7DBB4.md](texts/romanized/PBFB7DBB4.md) |
+| Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam | DSBC | iast |  | [PEF2AD849.md](texts/romanized/PEF2AD849.md) |
+| Saṅghabhedavastu |  | iast |  | [P45A99B96.md](texts/romanized/P45A99B96.md) |
+| Saṅghabhedavastu |  | iast |  | [PFE6FBA35.md](texts/romanized/PFE6FBA35.md) |
+| Saṅgītamālikā | DSBC | deva |  | [P49B48889.md](texts/devanagari/P49B48889.md) |
+| Saṅgītamālikā | DSBC | iast |  | [P49B48889.md](texts/romanized/P49B48889.md) |
+| Saṅgītamālikā | DSBC | iast |  | [P63091D94.md](texts/romanized/P63091D94.md) |
+| Śāṅkhāyanagṛhyasūtra | GRETIL | iast |  | [P6D8B16BF.md](texts/romanized/P6D8B16BF.md) |
+| Śāṅkhāyanaśrautasūtra | GRETIL | iast |  | [PD83FF0BE.md](texts/romanized/PD83FF0BE.md) |
 | Santānāntarasiddhi kārikā ṭīkā | DSBC | iast |  | [P6B2D23FA.md](texts/romanized/P6B2D23FA.md) |
 | Santānāntarasiddhi kārikā ṭīkā | DSBC | iast |  | [PE57C5CC9.md](texts/romanized/PE57C5CC9.md) |
+| Śāntideva: Bodhicaryāvatāra |  | iast |  | [P244D5F57.md](texts/romanized/P244D5F57.md) |
+| Śāntideva: Bodhicaryāvatāra |  | iast |  | [P6FF0AB3B.md](texts/romanized/P6FF0AB3B.md) |
+| Śāntideva: Bodhicaryāvatāra |  | iast |  | [PF0880455.md](texts/romanized/PF0880455.md) |
+| Saptabuddhastotram | DSBC | iast |  | [P6352295A.md](texts/romanized/P6352295A.md) |
+| Saptaśatikā prajñāpāramitā | DSBC | iast |  | [P43822424.md](texts/romanized/P43822424.md) |
+| Saptavidhānuttarastotram | DSBC | iast |  | [P3C9BB41E.md](texts/romanized/P3C9BB41E.md) |
+| Sarahapādasya dohākoṣaḥ | DSBC | iast |  | [P4AE4A484.md](texts/romanized/P4AE4A484.md) |
 | Sarahapādasya dohākoṣaḥ | DSBC | iast |  | [P4DDA9859.md](texts/romanized/P4DDA9859.md) |
+| Śaraṇagamanadeśanā | DSBC | iast |  | [PC7061990.md](texts/romanized/PC7061990.md) |
+| Śaraṇagamanadeśanā | GRETIL | iast |  | [PEEE067C3.md](texts/romanized/PEEE067C3.md) |
 | Saratama: A Panjika on the Astasahasrika Prajnaparamita sutra | DSBC | iast |  | [P7725102B.md](texts/romanized/P7725102B.md) |
 | Sarva Tathāgata Tattva Saṅgraha | DSBC | iast |  | [P2E4EAF20.md](texts/romanized/P2E4EAF20.md) |
 | Sarvabuddhaviṣayāvatārajñānālokālaṁkāra nāma mahāyānasūtra | DSBC | deva |  | [PEBE400DE.md](texts/devanagari/PEBE400DE.md) |
@@ -583,366 +653,296 @@
 | Sarvadharmāpravṛttinirdeśa |  | iast |  | [P44480A8C.md](texts/romanized/P44480A8C.md) |
 | Sarvadharmāpravṛttinirdeśa |  | iast |  | [PF28C6820.md](texts/romanized/PF28C6820.md) |
 | Sarvamatasaṃgraha | GRETIL | iast |  | [P56BB02BD.md](texts/romanized/P56BB02BD.md) |
-| Sarvopakāriṇī a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy | GRETIL | iast |  | [P9BC3499B.md](texts/romanized/P9BC3499B.md) |
-| Satyadvayavataradigrantha catustayam | DSBC | iast |  | [P9010C003.md](texts/romanized/P9010C003.md) |
+| Sarvaśabdābhāvacarcā | DSBC | deva |  | [P4BD8ADCB.md](texts/devanagari/P4BD8ADCB.md) |
+| Sarvaśabdābhāvacarcā | DSBC | iast |  | [P4BD8ADCB.md](texts/romanized/P4BD8ADCB.md) |
+| Sarvaśabdābhāvacarcā | DSBC | iast |  | [PFF8C7BE6.md](texts/romanized/PFF8C7BE6.md) |
+| Sarvatathāgatādhiṣṭhānavyūham sūtram | DSBC | iast |  | [P1B2A721C.md](texts/romanized/P1B2A721C.md) |
+| Sarvopakāriṇī a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in 22 (-25) sūtras | GRETIL | iast |  | [P9BC3499B.md](texts/romanized/P9BC3499B.md) |
+| Śāstradīpikā (Jaimini's Mīmāṃsāsūtra 1,1.1-23) | GRETIL | iast |  | [P54060B52.md](texts/romanized/P54060B52.md) |
+| Śatagāthā | DSBC | iast |  | [P2A648498.md](texts/romanized/P2A648498.md) |
+| Śatagāthā | GRETIL | iast |  | [P592AAF78.md](texts/romanized/P592AAF78.md) |
+| Ṣaṭtriṃśatsaṃvarastutiḥ | DSBC | iast |  | [PD4D5BEED.md](texts/romanized/PD4D5BEED.md) |
 | Satyadvayāvatāranāma | GRETIL | iast |  | [P0DC44B01.md](texts/romanized/P0DC44B01.md) |
+| Satyadvayāvatāranāma | DSBC | iast |  | [P9010C003.md](texts/romanized/P9010C003.md) |
 | Satyasiddhi Śastra | DSBC | iast |  | [P78497257.md](texts/romanized/P78497257.md) |
 | Satyasiddhiśāstram | GRETIL | iast |  | [PFE84A2FF.md](texts/romanized/PFE84A2FF.md) |
 | Saundaranandam Mahākāvyam | DSBC | iast |  | [P9B24E4DE.md](texts/romanized/P9B24E4DE.md) |
-| Saṃtānāntarasiddhi | GRETIL | iast |  | [P664E94CB.md](texts/romanized/P664E94CB.md) |
-| Saṃtānāntarasiddhiṭīkā | GRETIL | iast |  | [P4995A98E.md](texts/romanized/P4995A98E.md) |
-| Saṃvitsiddhi | GRETIL | iast |  | [P48BD8BE9.md](texts/romanized/P48BD8BE9.md) |
-| Saṃvitsiddhi | GRETIL | iast |  | [PBFB7DBB4.md](texts/romanized/PBFB7DBB4.md) |
-| Saṅghabhedavastu |  | iast |  | [P45A99B96.md](texts/romanized/P45A99B96.md) |
-| Saṅghabhedavastu |  | iast |  | [PFE6FBA35.md](texts/romanized/PFE6FBA35.md) |
-| Saṅgītamālikā | DSBC | deva |  | [P49B48889.md](texts/devanagari/P49B48889.md) |
-| Saṅgītamālikā | DSBC | iast |  | [P49B48889.md](texts/romanized/P49B48889.md) |
-| Saṅgītamālikā | DSBC | iast |  | [P63091D94.md](texts/romanized/P63091D94.md) |
+| Śayanāsanavastu | DSBC | deva |  | [P29D8E3BB.md](texts/devanagari/P29D8E3BB.md) |
+| Śayanāsanavastu | DSBC | iast |  | [P29D8E3BB.md](texts/romanized/P29D8E3BB.md) |
+| Śayanāsanavastu | DSBC | iast |  | [P52D417C7.md](texts/romanized/P52D417C7.md) |
+| Śayanāsanavastu |  | iast |  | [P81B615D1.md](texts/romanized/P81B615D1.md) |
 | Sekoddeśa | GRETIL | iast |  | [PF883F7C9.md](texts/romanized/PF883F7C9.md) |
-| Seven Works of Vasubandhu | DSBC | iast |  | [PBD202F4D.md](texts/romanized/PBD202F4D.md) |
+| Sekoddeśaḥ | DSBC | iast |  | [P655F0010.md](texts/romanized/P655F0010.md) |
 | Siddhāntabindu | GRETIL | iast |  | [PAD3F7994.md](texts/romanized/PAD3F7994.md) |
-| Six Buddhist Nyaya tracts in Sanskrit | DSBC | iast |  | [P9D034ADB.md](texts/romanized/P9D034ADB.md) |
-| Six Buddhist Nyaya tracts in Sanskrit | DSBC | iast |  | [PA88CBBEA.md](texts/romanized/PA88CBBEA.md) |
-| Six Buddhist Nyaya tracts in Sanskrit | DSBC | iast |  | [PC029348E.md](texts/romanized/PC029348E.md) |
-| Smāhitā Bhūmiḥ | DSBC | deva |  | [P1C0CDC98.md](texts/devanagari/P1C0CDC98.md) |
-| Smāhitā Bhūmiḥ | DSBC | iast |  | [P1C0CDC98.md](texts/romanized/P1C0CDC98.md) |
-| Smāhitā Bhūmiḥ | DSBC | iast |  | [P8C759FF6.md](texts/romanized/P8C759FF6.md) |
-| South Asian classical studies No. 13 (Ṣaḍgatikārikāḥ) | DSBC | deva |  | [P2540A219.md](texts/devanagari/P2540A219.md) |
-| South Asian classical studies No. 13 (Ṣaḍgatikārikāḥ) | DSBC | iast |  | [P2540A219.md](texts/romanized/P2540A219.md) |
-| South Asian classical studies No. 13 (Ṣaḍgatikārikāḥ) | DSBC | iast |  | [P8CF98C65.md](texts/romanized/P8CF98C65.md) |
+| Śikṣāsamuccaya | GRETIL | iast |  | [PA0C4B2C3.md](texts/romanized/PA0C4B2C3.md) |
+| Śikṣāsamuccayaḥ | DSBC | iast |  | [P6C5E0731.md](texts/romanized/P6C5E0731.md) |
+| Śikṣāsamuccayaḥ | DSBC | iast |  | [P772BE886.md](texts/romanized/P772BE886.md) |
+| Śikṣāsamuccayakārikā | GRETIL | iast |  | [P0DE04D99.md](texts/romanized/P0DE04D99.md) |
+| Śira-upaniṣad (= Atharvaśira-upanisad) | GRETIL | iast |  | [PC9A51185.md](texts/romanized/PC9A51185.md) |
+| Śiṣyalekha | DSBC | iast |  | [PD0BD00DE.md](texts/romanized/PD0BD00DE.md) |
+| Sitātapatrā dhāraṇī | DSBC | iast |  | [PA8ABFAA0.md](texts/romanized/PA8ABFAA0.md) |
+| Ṣoḍaśaka |  | iast |  | [P64DDF66D.md](texts/romanized/P64DDF66D.md) |
 | Spandakārikā | GRETIL | iast |  | [P67F8EF5A.md](texts/romanized/P67F8EF5A.md) |
 | Spandakārikā with the commentary by Kṣemarāja | GRETIL | iast |  | [P94B0FEE8.md](texts/romanized/P94B0FEE8.md) |
 | Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 1) | DSBC | deva |  | [P4F1B5901.md](texts/devanagari/P4F1B5901.md) |
-| Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 1) | DSBC | iast |  | [P47223F7F.md](texts/romanized/P47223F7F.md) |
 | Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 1) | DSBC | iast |  | [P4F1B5901.md](texts/romanized/P4F1B5901.md) |
 | Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 2) | DSBC | deva |  | [P5B6DDC1F.md](texts/devanagari/P5B6DDC1F.md) |
+| Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 2) | DSBC | iast |  | [P47223F7F.md](texts/romanized/P47223F7F.md) |
 | Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 2) | DSBC | iast |  | [P5B6DDC1F.md](texts/romanized/P5B6DDC1F.md) |
 | Sphuṭārthā abhidharmakośavyākhyā | GRETIL | iast |  | [PD4672EBE.md](texts/romanized/PD4672EBE.md) |
+| Śrāvakabhūmiḥ of Acarya Asanga | DSBC | iast |  | [P5F7784F7.md](texts/romanized/P5F7784F7.md) |
+| Śrīcakrasaṃbarābhisamayavyākhyā | DSBC | deva |  | [P78597666.md](texts/devanagari/P78597666.md) |
+| Śrīcakrasaṃbarābhisamayavyākhyā | DSBC | iast |  | [P78597666.md](texts/romanized/P78597666.md) |
+| Śrīcakrasaṃbarābhisamayavyākhyā | DSBC | iast |  | [PA5BDA4CE.md](texts/romanized/PA5BDA4CE.md) |
+| Śrīguhyasamājatantram | DSBC | deva |  | [P356459F6.md](texts/devanagari/P356459F6.md) |
+| Śrīguhyasamājatantram | DSBC | iast |  | [P356459F6.md](texts/romanized/P356459F6.md) |
+| Śrīguhyasamājatantram | DSBC | iast |  | [P6367F370.md](texts/romanized/P6367F370.md) |
+| Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa | DSBC | iast |  | [P5B449444.md](texts/romanized/P5B449444.md) |
+| Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa | DSBC | iast |  | [PB51AF9A6.md](texts/romanized/PB51AF9A6.md) |
+| Śrīlokeśvarabhāṣitapārājikā | DSBC | deva |  | [P20EBE0E3.md](texts/devanagari/P20EBE0E3.md) |
+| Śrīlokeśvarabhāṣitapārājikā | DSBC | iast |  | [P20EBE0E3.md](texts/romanized/P20EBE0E3.md) |
+| Śrīlokeśvarabhāṣitapārājikā | DSBC | iast |  | [P66117260.md](texts/romanized/P66117260.md) |
+| Śrīmokṣākaraguptaviracitā tarkabhāṣāṭīkā | DSBC | iast |  | [PDC5A0726.md](texts/romanized/PDC5A0726.md) |
+| Śrīsahajasiddhi | DSBC | deva |  | [P44CD748F.md](texts/devanagari/P44CD748F.md) |
+| Śrīsahajasiddhi | DSBC | iast |  | [P44CD748F.md](texts/romanized/P44CD748F.md) |
+| Śrīsahajasiddhi | DSBC | iast |  | [PED1012D4.md](texts/romanized/PED1012D4.md) |
 | Suhṛllekha | GRETIL | iast |  | [PBC6A4CB6.md](texts/romanized/PBC6A4CB6.md) |
 | Suhṛllekhaḥ | DSBC | iast |  | [P24F3723F.md](texts/romanized/P24F3723F.md) |
+| Sukhāvatīvyūhaḥ (saṃkṣiptamātṛkā) | DSBC | iast |  | [PC13CD916.md](texts/romanized/PC13CD916.md) |
+| Sukhāvatīvyūhaḥ (vistaramātṛkā) | DSBC | iast |  | [PAF111408.md](texts/romanized/PAF111408.md) |
+| Śūnyatāsaptati | GRETIL | iast |  | [P25D88E28.md](texts/romanized/P25D88E28.md) |
+| Śūnyatāsaptatiḥ | DSBC | iast |  | [PB123F42A.md](texts/romanized/PB123F42A.md) |
+| Suprabhātastotram | DSBC | iast |  | [PB44D1DA1.md](texts/romanized/PB44D1DA1.md) |
+| Sūtrārthasamuccayopadeśa | GRETIL | iast |  | [PCA9F619F.md](texts/romanized/PCA9F619F.md) |
+| Sūtrārthasamuccayopadeśaḥ | DSBC | iast |  | [PDD469540.md](texts/romanized/PDD469540.md) |
 | Suvarṇaprabhāsasūtram | DSBC | iast |  | [P1E93F3ED.md](texts/romanized/P1E93F3ED.md) |
 | Suvarṇavarṇāvadāna |  | iast |  | [P06276882.md](texts/romanized/P06276882.md) |
 | Suvarṇavarṇāvadāna |  | iast |  | [P28C5C558.md](texts/romanized/P28C5C558.md) |
 | Suvarṇavarṇāvadāna |  | iast |  | [P2DB71EFD.md](texts/romanized/P2DB71EFD.md) |
+| Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā | DSBC | iast |  | [P4F9408FE.md](texts/romanized/P4F9408FE.md) |
 | Svabhāvavādaḥ | DSBC | iast |  | [P3E707F99.md](texts/romanized/P3E707F99.md) |
+| Svabhāvavādaḥ | DSBC | iast |  | [P54C20C5E.md](texts/romanized/P54C20C5E.md) |
 | Svabodhasiddhi | GRETIL | iast |  | [PA58DAD14.md](texts/romanized/PA58DAD14.md) |
 | Svabodhodayamañjarī | GRETIL | iast |  | [P5614F5AB.md](texts/romanized/P5614F5AB.md) |
+| Svalpākṣarā prajñāpāramitā | DSBC | iast |  | [P313A41B3.md](texts/romanized/P313A41B3.md) |
+| Śvānastavakāvya | DSBC | deva |  | [P9990394E.md](texts/devanagari/P9990394E.md) |
+| Śvānastavakāvya | DSBC | iast |  | [P646E08BB.md](texts/romanized/P646E08BB.md) |
+| Śvānastavakāvya | DSBC | iast |  | [P9990394E.md](texts/romanized/P9990394E.md) |
+| Svapnādhyāya | DSBC | deva |  | [PCA14CD9F.md](texts/devanagari/PCA14CD9F.md) |
+| Svapnādhyāya | DSBC | iast |  | [P23336A07.md](texts/romanized/P23336A07.md) |
+| Svapnādhyāya | DSBC | iast |  | [PCA14CD9F.md](texts/romanized/PCA14CD9F.md) |
+| Svastyayanagāthā | DSBC | iast |  | [P920D209A.md](texts/romanized/P920D209A.md) |
 | svastyayanagāthā | DSBC | iast |  | [PFADDF0DE.md](texts/romanized/PFADDF0DE.md) |
 | Svayambhu Purāṇa | DSBC | iast |  | [PA0429D32.md](texts/romanized/PA0429D32.md) |
-| Sāmavedasaṃhitā | GRETIL | iast |  | [P7E04AFAF.md](texts/romanized/P7E04AFAF.md) |
-| Sāmānyadūṣaṇadikprasāritā | GRETIL | iast |  | [PA2A088A8.md](texts/romanized/PA2A088A8.md) |
-| Sāṃkhyakārikā | GRETIL | iast |  | [P19D13FC9.md](texts/romanized/P19D13FC9.md) |
-| Sāṃkhyakārikā | GRETIL | iast |  | [P3233FC32.md](texts/romanized/P3233FC32.md) |
-| Sāṃkhyakārikā with Gauḍapāda's Bhāṣya | GRETIL | iast |  | [PFA2F5DE0.md](texts/romanized/PFA2F5DE0.md) |
-| Sāṃkhyakārikā with Māṭhara's commentary Māṭharavṛtti | GRETIL | iast |  | [P01118D5D.md](texts/romanized/P01118D5D.md) |
-| Sāṃkhyakārikā with Śaṃkara's Jayamaṅgalā commentary | GRETIL | iast |  | [PA3F7DD94.md](texts/romanized/PA3F7DD94.md) |
-| Sāṃkhyaparibhāṣā | GRETIL | iast |  | [PE0063110.md](texts/romanized/PE0063110.md) |
-| Sāṃkhyasāra | GRETIL | iast |  | [P48788223.md](texts/romanized/P48788223.md) |
-| Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy | GRETIL | iast |  | [PD6ECDD50.md](texts/romanized/PD6ECDD50.md) |
-| Sāṃkhyasūtravivaraṇa a commentary on the Tattvasamāsa, an abstract of Sāṃkhya | GRETIL | iast |  | [P38CD901E.md](texts/romanized/P38CD901E.md) |
-| Sāṃkhyatattvapradīpa | GRETIL | iast |  | [PBF3BBED0.md](texts/romanized/PBF3BBED0.md) |
-| Sāṃkhyatattvapradīpikā a short exposition of Sāṃkhya philosophy following | GRETIL | iast |  | [P245C1991.md](texts/romanized/P245C1991.md) |
-| Sāṃkhyatattvavivecana a commentary on the Tattvasamāsa, an abstract of Sāṃkhya | GRETIL | iast |  | [P98A15D11.md](texts/romanized/P98A15D11.md) |
-| Sūtrārthasamuccayopadeśa | GRETIL | iast |  | [PCA9F619F.md](texts/romanized/PCA9F619F.md) |
-| Tantrasāra | GRETIL | iast |  | [P177A2351.md](texts/romanized/P177A2351.md) |
 | Tantrāloka | GRETIL | iast |  | [P922AC347.md](texts/romanized/P922AC347.md) |
+| Tantrasāra | GRETIL | iast |  | [P177A2351.md](texts/romanized/P177A2351.md) |
+| Tārānamaskāraikaviṃśatistotra |  | iast |  | [P2D54C212.md](texts/romanized/P2D54C212.md) |
+| taranatha |  | tibt | 7079 | [P6631229C.md](texts/tibetan-script/P6631229C.md) |
 | Tarkabhāṣā | GRETIL | iast |  | [P8DF835E8.md](texts/romanized/P8DF835E8.md) |
 | Tarkabhāṣā. | DSBC | iast |  | [P1606DC3D.md](texts/romanized/P1606DC3D.md) |
+| Tarkabhāṣāṭīkā | DSBC | iast |  | [P9B5E37C4.md](texts/romanized/P9B5E37C4.md) |
 | Tarkarahasya | GRETIL | iast |  | [P0ECE60D7.md](texts/romanized/P0ECE60D7.md) |
 | Tarkasaṃgraha | GRETIL | iast |  | [PA97C19DD.md](texts/romanized/PA97C19DD.md) |
-| Tarkasaṃgraha with autoentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and | GRETIL | iast |  | [P8FFDF854.md](texts/romanized/P8FFDF854.md) |
+| Tarkasaṃgraha with autocommentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā | GRETIL | iast |  | [P8FFDF854.md](texts/romanized/P8FFDF854.md) |
+| Tarkaśāstra (reconstructed text) | GRETIL | iast |  | [PC6E46EBB.md](texts/romanized/PC6E46EBB.md) |
+| Tarkaśāstram | DSBC | iast |  | [P00AD0826.md](texts/romanized/P00AD0826.md) |
 | Tarkasopāna | GRETIL | iast |  | [P6F41A143.md](texts/romanized/P6F41A143.md) |
 | Tarkatāṇḍava with Rāghavendratīrtha's Nyāyadīpa | GRETIL | iast |  | [PB9AD9E4B.md](texts/romanized/PB9AD9E4B.md) |
-| Tarkaśāstra (reconstructed text) | GRETIL | iast |  | [PC6E46EBB.md](texts/romanized/PC6E46EBB.md) |
 | Tathāgatagarbhasūtra |  | iast |  | [P171894EE.md](texts/romanized/P171894EE.md) |
 | Tathāgatagarbhasūtra |  | iast |  | [P44070FEE.md](texts/romanized/P44070FEE.md) |
 | Tathāgatagarbhasūtra |  | iast |  | [P4CAADA61.md](texts/romanized/P4CAADA61.md) |
 | Tattvacintāmaṇi, Śabdakhāṇḍa from Śabdaprāmāṇyavāda to Jātiśaktivāda (incomplete) | GRETIL | iast |  | [P2404C8E6.md](texts/romanized/P2404C8E6.md) |
+| Tattvajñānasaṃsiddhi | GRETIL | iast |  | [P76FD704F.md](texts/romanized/P76FD704F.md) |
+| Tattvajñānasaṃsiddhi-mahāsukharakāśikā-ṭīkā | DSBC | iast |  | [P38AB5775.md](texts/romanized/P38AB5775.md) |
 | Tattvajñānasaṁsiddhi-mahāsukharakāśikā-ṭīkā | DSBC | iast |  | [PCF107B88.md](texts/romanized/PCF107B88.md) |
 | Tattvajñānasaṁsiddhiṭīkā | DSBC | iast |  | [PC0CA210A.md](texts/romanized/PC0CA210A.md) |
-| Tattvajñānasaṃsiddhi | GRETIL | iast |  | [P76FD704F.md](texts/romanized/P76FD704F.md) |
+| Tattvajñānasaṃsiddhiṭīkā | DSBC | iast |  | [PFD96B95C.md](texts/romanized/PFD96B95C.md) |
 | Tattvamīmāṃsā | GRETIL | iast |  | [P12BB41B0.md](texts/romanized/P12BB41B0.md) |
-| Tattvaratnāvaloka | GRETIL | iast |  | [PD56B5DA5.md](texts/romanized/PD56B5DA5.md) |
-| Tattvaratnāvalokaḥ | DSBC | iast |  | [PF9D94CA8.md](texts/romanized/PF9D94CA8.md) |
 | Tattvaratnāvalī | DSBC | deva |  | [PBE4494F3.md](texts/devanagari/PBE4494F3.md) |
 | Tattvaratnāvalī | DSBC | iast |  | [P7AA4A353.md](texts/romanized/P7AA4A353.md) |
 | Tattvaratnāvalī | DSBC | iast |  | [PBE4494F3.md](texts/romanized/PBE4494F3.md) |
-| Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras, | GRETIL | iast |  | [PEB3A60AB.md](texts/romanized/PEB3A60AB.md) |
-| Tattvasamāsasūtravṛtti or Kramadīpikā (cf. final verse), a commentary on | GRETIL | iast |  | [PF350C398.md](texts/romanized/PF350C398.md) |
+| Tattvaratnāvaloka | GRETIL | iast |  | [PD56B5DA5.md](texts/romanized/PD56B5DA5.md) |
+| Tattvaratnāvalokaḥ | DSBC | iast |  | [PF9D94CA8.md](texts/romanized/PF9D94CA8.md) |
+| Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras | GRETIL | iast |  | [PEB3A60AB.md](texts/romanized/PEB3A60AB.md) |
+| Tattvasamāsasūtravṛtti or Kramadīpikā (cf. final verse), a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras | GRETIL | iast |  | [PF350C398.md](texts/romanized/PF350C398.md) |
 | Tattvasaṃgraha | GRETIL | iast |  | [P1FA47438.md](texts/romanized/P1FA47438.md) |
 | Tattvasiddhiḥ |  | iast |  | [PB79A9191.md](texts/romanized/PB79A9191.md) |
-| Tattvayāthārthyadīpana a commentary on the Tattvasamāsa, an abstract of Sāṃkhya | GRETIL | iast |  | [P95E38782.md](texts/romanized/P95E38782.md) |
+| Tattvayāthārthyadīpana a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras | GRETIL | iast |  | [P95E38782.md](texts/romanized/P95E38782.md) |
 | Tattvopaplavasiṃha | GRETIL | iast |  | [PBF29AA99.md](texts/romanized/PBF29AA99.md) |
+| Tengyur in Tibetan letters (e-text P662822D8) |  | tibt | 6574 | [P662822D8.md](texts/tibetan-script/P662822D8.md) |
 | The Buddhakapālatantra Chapters 9 to 14 | DSBC | deva |  | [P4BD475FE.md](texts/devanagari/P4BD475FE.md) |
 | The Buddhakapālatantra Chapters 9 to 14 | DSBC | iast |  | [P4BD475FE.md](texts/romanized/P4BD475FE.md) |
 | The Buddhakapālatantra Chapters 9 to 14 | DSBC | iast |  | [PBEC98756.md](texts/romanized/PBEC98756.md) |
 | The Caṇḍamahāroṣaṇa tantra: Chapters I-VIII | DSBC | deva |  | [P2C6C60E2.md](texts/devanagari/P2C6C60E2.md) |
 | The Caṇḍamahāroṣaṇa tantra: Chapters I-VIII | DSBC | iast |  | [P2C6C60E2.md](texts/romanized/P2C6C60E2.md) |
 | The Caṇḍamahāroṣaṇa tantra: Chapters I-VIII | DSBC | iast |  | [P4214711B.md](texts/romanized/P4214711B.md) |
-| The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu | DSBC | deva |  | [P29D8E3BB.md](texts/devanagari/P29D8E3BB.md) |
-| The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu | DSBC | deva |  | [PA0DB1B77.md](texts/devanagari/PA0DB1B77.md) |
-| The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu | DSBC | iast |  | [P29D8E3BB.md](texts/romanized/P29D8E3BB.md) |
-| The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu | DSBC | iast |  | [P3D84FAAC.md](texts/romanized/P3D84FAAC.md) |
-| The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu | DSBC | iast |  | [P52D417C7.md](texts/romanized/P52D417C7.md) |
-| The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu | DSBC | iast |  | [PA0DB1B77.md](texts/romanized/PA0DB1B77.md) |
 | The Laghutantraṭīkā by Vajrapāṇi | DSBC | deva |  | [P2B1B4ABF.md](texts/devanagari/P2B1B4ABF.md) |
 | The Laghutantraṭīkā by Vajrapāṇi | DSBC | iast |  | [P2B1B4ABF.md](texts/romanized/P2B1B4ABF.md) |
 | The Laghutantraṭīkā by Vajrapāṇi | DSBC | iast |  | [PF033A063.md](texts/romanized/PF033A063.md) |
-| The Maṇicūḍa Study | DSBC | iast |  | [PF37F967F.md](texts/romanized/PF37F967F.md) |
+| The Record of Teachings received of Zhu chen Tshul khrims rin chen (1697–1774), |  | tibt | 31 | [I1161AA66.md](texts/tibetan-script/I1161AA66.md) |
 | The Sarvadurgatipariśodhana tantra : elimination of all evil destinies | DSBC | deva |  | [P2278AE7F.md](texts/devanagari/P2278AE7F.md) |
 | The Sarvadurgatipariśodhana tantra : elimination of all evil destinies | DSBC | iast |  | [P2278AE7F.md](texts/romanized/P2278AE7F.md) |
 | The Sarvadurgatipariśodhana tantra : elimination of all evil destinies | DSBC | iast |  | [PCC9BCCA4.md](texts/romanized/PCC9BCCA4.md) |
-| The Tibet Journal (Yuktiṣaṣṭika Kārikā) | DSBC | iast |  | [P0653D4E8.md](texts/romanized/P0653D4E8.md) |
-| Timirodghāṭana plus short Nirvāṇakārikā at the end | GRETIL | iast |  | [PAE9B1A93.md](texts/romanized/PAE9B1A93.md) |
-| Triratnasaundaryagāthā | DSBC | deva |  | [P60558678.md](texts/devanagari/P60558678.md) |
-| Triratnasaundaryagāthā | DSBC | iast |  | [P33C8019F.md](texts/romanized/P33C8019F.md) |
-| Triratnasaundaryagāthā | DSBC | iast |  | [P60558678.md](texts/romanized/P60558678.md) |
-| Trisvabhāvanirdeśa | GRETIL | iast |  | [P9B8C4112.md](texts/romanized/P9B8C4112.md) |
-| Trisvabhāvanirdeśaḥ | DSBC | iast |  | [P35A783A4.md](texts/romanized/P35A783A4.md) |
-| Triṃśikāvijñaptikārikā | GRETIL | iast |  | [P3AA43AE4.md](texts/romanized/P3AA43AE4.md) |
-| Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya | GRETIL | iast |  | [P90C4A964.md](texts/romanized/P90C4A964.md) |
-| Two Buddhist texts in Sanskrit | DSBC | iast |  | [P33932363.md](texts/romanized/P33932363.md) |
-| Two Vajrayāna Works | DSBC | iast |  | [P235363F4.md](texts/romanized/P235363F4.md) |
-| Tārānamaskāraikaviṃśatistotra |  | iast |  | [P2D54C212.md](texts/romanized/P2D54C212.md) |
-| Udayananirākaraṇam of Rantnakirti | DSBC | iast |  | [P0CE28C52.md](texts/romanized/P0CE28C52.md) |
-| Udānavarga |  | iast |  | [P43A2EADA.md](texts/romanized/P43A2EADA.md) |
-| Udānavarga |  | iast |  | [PA3983F39.md](texts/romanized/PA3983F39.md) |
-| Upadeśasāhasrī | GRETIL | iast |  | [PB7C7BA54.md](texts/romanized/PB7C7BA54.md) |
-| Upasampadā jñaptiḥ | DSBC | iast |  | [P824E4280.md](texts/romanized/P824E4280.md) |
-| Upāyahṛdaya (reconstructed text) | GRETIL | iast |  | [P56C4344A.md](texts/romanized/P56C4344A.md) |
-| Vaikhānasadharmasūtra | GRETIL | iast |  | [P7204FDC4.md](texts/romanized/P7204FDC4.md) |
-| Vaitānaśrautasūtra (= Vaitānasūtra) | GRETIL | iast |  | [P1FD19E88.md](texts/romanized/P1FD19E88.md) |
-| Vaiśeṣikasūtra | GRETIL | iast |  | [P00692AA4.md](texts/romanized/P00692AA4.md) |
-| Vaiśeṣikasūtra | GRETIL | iast |  | [PBDE7517D.md](texts/romanized/PBDE7517D.md) |
-| Vajracchedikā Prajñāpāramitā |  | iast |  | [P85C88B88.md](texts/romanized/P85C88B88.md) |
-| Vajracchedikā Prajñāpāramitā |  | iast |  | [PA907F740.md](texts/romanized/PA907F740.md) |
-| Vajrasattvaniṣpādana Sūtra | DSBC | deva |  | [PFCED252A.md](texts/devanagari/PFCED252A.md) |
-| Vajrasattvaniṣpādana Sūtra | DSBC | iast |  | [PD2856120.md](texts/romanized/PD2856120.md) |
-| Vajrasattvaniṣpādana Sūtra | DSBC | iast |  | [PFCED252A.md](texts/romanized/PFCED252A.md) |
-| Vajrasūcī | GRETIL | iast |  | [P4ED491D1.md](texts/romanized/P4ED491D1.md) |
-| Vajrasūcī | DSBC | iast |  | [P7B654E34.md](texts/romanized/P7B654E34.md) |
-| Vajrayāna darśana mīmāṁsā | DSBC | iast |  | [PEA552C83.md](texts/romanized/PEA552C83.md) |
-| Vasubandhu: Abhidharmakośabhāṣya |  | iast |  | [P59CC15AD.md](texts/romanized/P59CC15AD.md) |
-| Vasubandhu: Abhidharmakośabhāṣya |  | iast |  | [PDD3DDF3C.md](texts/romanized/PDD3DDF3C.md) |
-| Vasubandhu: Triṃśikāvijñapti |  | iast |  | [P5BE54056.md](texts/romanized/P5BE54056.md) |
-| Vedārthasaṃgraha | GRETIL | iast |  | [PF39A2BB6.md](texts/romanized/PF39A2BB6.md) |
-| Vibhramaviveka | GRETIL | iast |  | [PCD50C215.md](texts/romanized/PCD50C215.md) |
-| Vigrahavyāvartanī | GRETIL | iast |  | [P5CE8E219.md](texts/romanized/P5CE8E219.md) |
-| Vigrahavyāvartanī | GRETIL | iast |  | [PF99896BF.md](texts/romanized/PF99896BF.md) |
-| Vigrahavyāvartanīkārikā | GRETIL | iast |  | [P98A58F6F.md](texts/romanized/P98A58F6F.md) |
-| Vijnaptimatrasiddhi-prakaranam-dvayam | DSBC | iast |  | [P946E4CC8.md](texts/romanized/P946E4CC8.md) |
-| Vijñānabhairava | GRETIL | iast |  | [P50D75D84.md](texts/romanized/P50D75D84.md) |
-| Vimalakīrtinirdeśa |  | iast |  | [P4610414A.md](texts/romanized/P4610414A.md) |
-| Vimalakīrtinirdeśa |  | iast |  | [P4777EEE5.md](texts/romanized/P4777EEE5.md) |
-| Vimalakīrtinirdeśa |  | iast |  | [P5E19B19C.md](texts/romanized/P5E19B19C.md) |
-| Vimalakīrtinirdeśa: A Sanskrit Edition Based upon the Manuscript Newly Found | DSBC | iast |  | [P7D46A341.md](texts/romanized/P7D46A341.md) |
-| Vinaya Sutra | DSBC | iast |  | [P44AF562A.md](texts/romanized/P44AF562A.md) |
-| Vivekacuḍāmaṇi | GRETIL | iast |  | [P8597BC05.md](texts/romanized/P8597BC05.md) |
-| Viśvaprakāśaḥ | DSBC | deva |  | [P7F657FA1.md](texts/devanagari/P7F657FA1.md) |
-| Viśvaprakāśaḥ | DSBC | iast |  | [P648BFB4E.md](texts/romanized/P648BFB4E.md) |
-| Viśvaprakāśaḥ | DSBC | iast |  | [P7F657FA1.md](texts/romanized/P7F657FA1.md) |
-| Viśālāmalavatī Pramāṇasamuccayaṭīkā | DSBC | iast |  | [P6E8AAC98.md](texts/romanized/P6E8AAC98.md) |
-| Viṃśatikā vijñaptimātratāsiddhi | GRETIL | iast |  | [PA444E331.md](texts/romanized/PA444E331.md) |
-| Viṃśikāvṛtti | GRETIL | iast |  | [P4ACBC4FC.md](texts/romanized/P4ACBC4FC.md) |
-| Viṣṇusmṛti | GRETIL | iast |  | [P9A3F11A5.md](texts/romanized/P9A3F11A5.md) |
-| Vādanyāya | GRETIL | iast |  | [PE002FA9B.md](texts/romanized/PE002FA9B.md) |
-| Vādanyāya of Dharmakirti | DSBC | iast |  | [P946F5AA5.md](texts/romanized/P946F5AA5.md) |
-| Vādanyāyaṭīkā | DSBC | iast |  | [PDB7C21C7.md](texts/romanized/PDB7C21C7.md) |
-| Vādarahasya also known as Udayananirākaraṇa | GRETIL | iast |  | [P439CE0DC.md](texts/romanized/P439CE0DC.md) |
-| Vārāhagṛhyasūtra | GRETIL | iast |  | [PE820E243.md](texts/romanized/PE820E243.md) |
-| Vāsiṣṭhadharmasūtra | GRETIL | iast |  | [P866560BF.md](texts/romanized/P866560BF.md) |
-| Vātūlanāthasūtra with the Vṛtti of Anantaśaktipāda | GRETIL | iast |  | [P22F13DBA.md](texts/romanized/P22F13DBA.md) |
-| Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti | DSBC | deva |  | [PCEEE0E4E.md](texts/devanagari/PCEEE0E4E.md) |
-| Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti | DSBC | iast |  | [PC822182E.md](texts/romanized/PC822182E.md) |
-| Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti | DSBC | iast |  | [PCEEE0E4E.md](texts/romanized/PCEEE0E4E.md) |
-| Yamasmṛti (78-verse version) | GRETIL | iast |  | [PF25D6E88.md](texts/romanized/PF25D6E88.md) |
-| Yaśodharā Caritam | DSBC | iast |  | [PC1821405.md](texts/romanized/PC1821405.md) |
-| Yogasūtra | GRETIL | iast |  | [P4740C20C.md](texts/romanized/P4740C20C.md) |
-| Yogasūtra | GRETIL | iast |  | [PA5A057A4.md](texts/romanized/PA5A057A4.md) |
-| Yogasūtra with Bhāṣya | GRETIL | iast |  | [PA02DDFEC.md](texts/romanized/PA02DDFEC.md) |
-| Yogasūtra with Bhāṣya (= Pātañjalayogaśāstra) | GRETIL | iast |  | [PF3F14536.md](texts/romanized/PF3F14536.md) |
-| Yuktidīpikā a commentary on Īśvarakṛṣṇa's Sāṃkhyakārikā | GRETIL | iast |  | [PD96BD644.md](texts/romanized/PD96BD644.md) |
-| Yuktiṣaṣṭikakārikā Sanskrit reconstruction | GRETIL | iast |  | [PA12F91D6.md](texts/romanized/PA12F91D6.md) |
-| Yājñavalkyasmṛti | GRETIL | iast |  | [PE3142132.md](texts/romanized/PE3142132.md) |
-| Ādikarmapradīpa Bodhicaryāvatāraṭīkā | DSBC | deva |  | [PABFB6474.md](texts/devanagari/PABFB6474.md) |
-| Ādikarmapradīpa Bodhicaryāvatāraṭīkā | DSBC | iast |  | [PABFB6474.md](texts/romanized/PABFB6474.md) |
-| Ādikarmapradīpa Bodhicaryāvatāraṭīkā | DSBC | iast |  | [PBB70028E.md](texts/romanized/PBB70028E.md) |
-| Āgamaśāstra (= Gauḍapādakārikā, Gauḍapādīyakārikā, a verse commentary on | GRETIL | iast |  | [P11C3512C.md](texts/romanized/P11C3512C.md) |
-| Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti | GRETIL | iast |  | [PB7271BD1.md](texts/romanized/PB7271BD1.md) |
-| Ālambanaparīkṣāvṛttiḥ | DSBC | iast |  | [P6706F664.md](texts/romanized/P6706F664.md) |
-| Āpastambadharmasūtra | GRETIL | iast |  | [P4FC86137.md](texts/romanized/P4FC86137.md) |
-| Āpastambagṛhyasūtra with Haradatta's Anākulāvṛtti and Sudarśana's Gṛhyatātparyadarśanavyākhyā | GRETIL | iast |  | [P5A8B849B.md](texts/romanized/P5A8B849B.md) |
-| Āpastambaśulbasūtra with the commentaries of Kapardin, Karavinda and Sundararāja | GRETIL | iast |  | [P3F4A48A7.md](texts/romanized/P3F4A48A7.md) |
-| Āptamīmāṃsā | GRETIL | iast |  | [P6C869751.md](texts/romanized/P6C869751.md) |
-| Āryamañjuśrīmūlakalpam | DSBC | iast |  | [PB436C8C0.md](texts/romanized/PB436C8C0.md) |
-| Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī | DSBC | deva |  | [P303FF3DF.md](texts/devanagari/P303FF3DF.md) |
-| Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī | DSBC | iast |  | [P0C464944.md](texts/romanized/P0C464944.md) |
-| Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī | DSBC | iast |  | [P303FF3DF.md](texts/romanized/P303FF3DF.md) |
-| Āryaprajñāpāramitāvajracchedikāṭīkā | DSBC | iast |  | [P09F660F4.md](texts/romanized/P09F660F4.md) |
-| Āryaśrīgrahamātṛkā nāma dhāraṇī | DSBC | iast |  | [PCDEFEDFB.md](texts/romanized/PCDEFEDFB.md) |
-| Āryaśālistamba sutra kātikā | DSBC | iast |  | [PF3E6088F.md](texts/romanized/PF3E6088F.md) |
-| Āryaśālistambakakārikā | DSBC | iast |  | [PA1E6F05D.md](texts/romanized/PA1E6F05D.md) |
-| Ātmasiddhi | GRETIL | iast |  | [P3094A6BE.md](texts/romanized/P3094A6BE.md) |
-| Ātreyatilaka |  | iast |  | [P499E311E.md](texts/romanized/P499E311E.md) |
-| Āśvalāyanagṛhyasūtra | GRETIL | iast |  | [PFE458055.md](texts/romanized/PFE458055.md) |
-| Āśvalāyanaśrautasūtra | GRETIL | iast |  | [PFA11099F.md](texts/romanized/PFA11099F.md) |
-| Āṅgirasasmṛti | GRETIL | iast |  | [P723C293B.md](texts/romanized/P723C293B.md) |
-| Īśvarapratyabhijñākārikā with Vṛtti | GRETIL | iast |  | [P7F11CC9A.md](texts/romanized/P7F11CC9A.md) |
-| Īśvarapratyabhijñāvimarśinī | GRETIL | iast |  | [PDCFC45DD.md](texts/romanized/PDCFC45DD.md) |
-| Īśvarasiddhi | GRETIL | iast |  | [P29C3D39F.md](texts/romanized/P29C3D39F.md) |
-| Śabdabhedaprakāśaḥ | DSBC | deva |  | [PD4DACE6C.md](texts/devanagari/PD4DACE6C.md) |
-| Śabdabhedaprakāśaḥ | DSBC | iast |  | [PD4DACE6C.md](texts/romanized/PD4DACE6C.md) |
-| Śabdabhedaprakāśaḥ | DSBC | iast |  | [PE542AF4D.md](texts/romanized/PE542AF4D.md) |
-| Śaraṇagamanadeśanā | GRETIL | iast |  | [PEEE067C3.md](texts/romanized/PEEE067C3.md) |
-| Śatagāthā | DSBC | iast |  | [P2A648498.md](texts/romanized/P2A648498.md) |
-| Śatagāthā | GRETIL | iast |  | [P592AAF78.md](texts/romanized/P592AAF78.md) |
-| Śikhisamuccayaḥ | DSBC | deva |  | [P9990394E.md](texts/devanagari/P9990394E.md) |
-| Śikhisamuccayaḥ | DSBC | iast |  | [P646E08BB.md](texts/romanized/P646E08BB.md) |
-| Śikhisamuccayaḥ | DSBC | iast |  | [P9990394E.md](texts/romanized/P9990394E.md) |
-| Śikṣāsamuccaya | GRETIL | iast |  | [PA0C4B2C3.md](texts/romanized/PA0C4B2C3.md) |
-| Śikṣāsamuccayakārikā | GRETIL | iast |  | [P0DE04D99.md](texts/romanized/P0DE04D99.md) |
-| Śikṣāsamuccayaḥ | DSBC | iast |  | [P6C5E0731.md](texts/romanized/P6C5E0731.md) |
-| Śikṣāsamuccayaḥ | DSBC | iast |  | [P772BE886.md](texts/romanized/P772BE886.md) |
-| Śira-upaniṣad (= Atharvaśira-upanisad) | GRETIL | iast |  | [PC9A51185.md](texts/romanized/PC9A51185.md) |
-| Śiṣyalekha | DSBC | iast |  | [PD0BD00DE.md](texts/romanized/PD0BD00DE.md) |
-| Śrāvakabhūmiḥ of Acarya Asanga | DSBC | iast |  | [P5F7784F7.md](texts/romanized/P5F7784F7.md) |
-| Śrīguhyasamājatantram | DSBC | deva |  | [P356459F6.md](texts/devanagari/P356459F6.md) |
-| Śrīguhyasamājatantram | DSBC | iast |  | [P356459F6.md](texts/romanized/P356459F6.md) |
-| Śrīguhyasamājatantram | DSBC | iast |  | [P6367F370.md](texts/romanized/P6367F370.md) |
-| Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa | DSBC | iast |  | [P5B449444.md](texts/romanized/P5B449444.md) |
-| Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa | DSBC | iast |  | [PB51AF9A6.md](texts/romanized/PB51AF9A6.md) |
-| Śrīmokṣākaraguptaviracitā tarkabhāṣāṭīkā | DSBC | iast |  | [PDC5A0726.md](texts/romanized/PDC5A0726.md) |
-| Śrīsahajasiddhi | DSBC | deva |  | [P44CD748F.md](texts/devanagari/P44CD748F.md) |
-| Śrīsahajasiddhi | DSBC | iast |  | [P44CD748F.md](texts/romanized/P44CD748F.md) |
-| Śrīsahajasiddhi | DSBC | iast |  | [PED1012D4.md](texts/romanized/PED1012D4.md) |
-| Śālistambakakārikā | GRETIL | iast |  | [P194C5EFC.md](texts/romanized/P194C5EFC.md) |
-| Śālistambakamahāyānasūtraṭīkā | GRETIL | iast |  | [PA9697710.md](texts/romanized/PA9697710.md) |
-| Śāntideva: Bodhicaryāvatāra |  | iast |  | [P244D5F57.md](texts/romanized/P244D5F57.md) |
-| Śāntideva: Bodhicaryāvatāra |  | iast |  | [P6FF0AB3B.md](texts/romanized/P6FF0AB3B.md) |
-| Śāntideva: Bodhicaryāvatāra |  | iast |  | [PF0880455.md](texts/romanized/PF0880455.md) |
-| Śāstradīpikā (Jaimini's Mīmāṃsāsūtra 1,1.1-23) | GRETIL | iast |  | [P54060B52.md](texts/romanized/P54060B52.md) |
-| Śāṅkhāyanagṛhyasūtra | GRETIL | iast |  | [P6D8B16BF.md](texts/romanized/P6D8B16BF.md) |
-| Śāṅkhāyanaśrautasūtra | GRETIL | iast |  | [PD83FF0BE.md](texts/romanized/PD83FF0BE.md) |
-| Śūnyatāsaptati | GRETIL | iast |  | [P25D88E28.md](texts/romanized/P25D88E28.md) |
-| Śūnyatāsaptatiḥ | DSBC | iast |  | [PB123F42A.md](texts/romanized/PB123F42A.md) |
-| आर्यश्री ग्रहमातृका नाम धारणी | DSBC | deva |  | [PE5FCCD8C.md](texts/devanagari/PE5FCCD8C.md) |
-| आर्यश्री ग्रहमातृका नाम धारणी | DSBC | iast |  | [PE5FCCD8C.md](texts/romanized/PE5FCCD8C.md) |
-| कालचक्रावतारः | DSBC | deva |  | [PF7071344.md](texts/devanagari/PF7071344.md) |
-| कालचक्रावतारः | DSBC | iast |  | [PF7071344.md](texts/romanized/PF7071344.md) |
-| चक्रसंवरतन्त्रम् [Vol.1] | DSBC | deva |  | [PDF28083A.md](texts/devanagari/PDF28083A.md) |
-| चक्रसंवरतन्त्रम् [Vol.1] | DSBC | iast |  | [PDF28083A.md](texts/romanized/PDF28083A.md) |
-| चक्रसंवरतन्त्रम् [Vol.2] | DSBC | deva |  | [PE5149640.md](texts/devanagari/PE5149640.md) |
-| चक्रसंवरतन्त्रम् [Vol.2] | DSBC | iast |  | [PE5149640.md](texts/romanized/PE5149640.md) |
-| ज्ञानसिद्धिः | DSBC | deva |  | [P006821F7.md](texts/devanagari/P006821F7.md) |
-| ज्ञानसिद्धिः | DSBC | iast |  | [P006821F7.md](texts/romanized/P006821F7.md) |
-| तत्त्वज्ञानसंसिद्धि-महासुखरकाशिका-टीका | DSBC | deva |  | [P38AB5775.md](texts/devanagari/P38AB5775.md) |
-| तत्त्वज्ञानसंसिद्धि-महासुखरकाशिका-टीका | DSBC | iast |  | [P38AB5775.md](texts/romanized/P38AB5775.md) |
-| तत्त्वज्ञानसंसिद्धिटीका | DSBC | deva |  | [PFD96B95C.md](texts/devanagari/PFD96B95C.md) |
-| तत्त्वज्ञानसंसिद्धिटीका | DSBC | iast |  | [PFD96B95C.md](texts/romanized/PFD96B95C.md) |
-| तर्कभाषाटीका | DSBC | deva |  | [P9B5E37C4.md](texts/devanagari/P9B5E37C4.md) |
-| तर्कभाषाटीका | DSBC | iast |  | [P9B5E37C4.md](texts/romanized/P9B5E37C4.md) |
-| द्वादशकारनयस्तोत्रम् | DSBC | deva |  | [PB683998F.md](texts/devanagari/PB683998F.md) |
-| द्वादशकारनयस्तोत्रम् | DSBC | iast |  | [PB683998F.md](texts/romanized/PB683998F.md) |
-| बौद्ध तन्त्र कोश (1) | DSBC | deva |  | [P626AF4A6.md](texts/devanagari/P626AF4A6.md) |
-| बौद्ध तन्त्र कोश (1) | DSBC | iast |  | [P626AF4A6.md](texts/romanized/P626AF4A6.md) |
-| बौद्ध मनीषा- बौद्धेषु प्रमाणमीमांसा | DSBC | deva |  | [PDCEE288D.md](texts/devanagari/PDCEE288D.md) |
-| बौद्ध मनीषा- बौद्धेषु प्रमाणमीमांसा | DSBC | iast |  | [PDCEE288D.md](texts/romanized/PDCEE288D.md) |
-| मध्यमकावतार-कारिका | DSBC | deva |  | [P7DB27B29.md](texts/devanagari/P7DB27B29.md) |
-| मध्यमकावतार-कारिका | DSBC | iast |  | [P7DB27B29.md](texts/romanized/P7DB27B29.md) |
-| महामायातन्त्रम् [गुणवतिटिकासहितम्] | DSBC | deva |  | [PFBCCE3DE.md](texts/devanagari/PFBCCE3DE.md) |
-| महामायातन्त्रम् [गुणवतिटिकासहितम्] | DSBC | iast |  | [PFBCCE3DE.md](texts/romanized/PFBCCE3DE.md) |
-| महायानसंग्रह | DSBC | deva |  | [PC1884667.md](texts/devanagari/PC1884667.md) |
-| महायानसंग्रह | DSBC | iast |  | [PC1884667.md](texts/romanized/PC1884667.md) |
-| वज्रयान दर्शन मीमांसा | DSBC | deva |  | [P16B42BAC.md](texts/devanagari/P16B42BAC.md) |
-| वज्रयान दर्शन मीमांसा | DSBC | iast |  | [P16B42BAC.md](texts/romanized/P16B42BAC.md) |
-| वादन्यायटीका | DSBC | deva |  | [P01011D30.md](texts/devanagari/P01011D30.md) |
-| वादन्यायटीका | DSBC | iast |  | [P01011D30.md](texts/romanized/P01011D30.md) |
-| विशालामलवती प्रमाणसमुच्चयटीका | DSBC | deva |  | [P44E58B5B.md](texts/devanagari/P44E58B5B.md) |
-| विशालामलवती प्रमाणसमुच्चयटीका | DSBC | iast |  | [P44E58B5B.md](texts/romanized/P44E58B5B.md) |
-| समन्तभद्र नाम साधन टीका | DSBC | deva |  | [PD70799DF.md](texts/devanagari/PD70799DF.md) |
-| समन्तभद्र नाम साधन टीका | DSBC | iast |  | [PD70799DF.md](texts/romanized/PD70799DF.md) |
-| समाजसाधनव्यवस्थोलि | DSBC | deva |  | [P8BC71691.md](texts/devanagari/P8BC71691.md) |
-| समाजसाधनव्यवस्थोलि | DSBC | iast |  | [P8BC71691.md](texts/romanized/P8BC71691.md) |
-| सरहपादस्य दोहाकोषः | DSBC | deva |  | [P4AE4A484.md](texts/devanagari/P4AE4A484.md) |
-| सरहपादस्य दोहाकोषः | DSBC | iast |  | [P4AE4A484.md](texts/romanized/P4AE4A484.md) |
-| स्वभाववादः | DSBC | deva |  | [P54C20C5E.md](texts/devanagari/P54C20C5E.md) |
-| स्वभाववादः | DSBC | iast |  | [P54C20C5E.md](texts/romanized/P54C20C5E.md) |
-| स्वस्त्ययनगाथा | DSBC | deva |  | [P920D209A.md](texts/devanagari/P920D209A.md) |
-| स्वस्त्ययनगाथा | DSBC | iast |  | [P920D209A.md](texts/romanized/P920D209A.md) |
-| Ḍākinījālasaṃvararahasyam | DSBC | iast |  | [PF48C8681.md](texts/romanized/PF48C8681.md) |
-| Ḍākārṇavaḥ | DSBC | deva |  | [PD2162A31.md](texts/devanagari/PD2162A31.md) |
-| Ḍākārṇavaḥ | DSBC | iast |  | [PC91CA882.md](texts/romanized/PC91CA882.md) |
-| Ḍākārṇavaḥ | DSBC | iast |  | [PD2162A31.md](texts/romanized/PD2162A31.md) |
-| Ṛgveda-Saṃhitā | GRETIL | iast |  | [P5E40B5CB.md](texts/romanized/P5E40B5CB.md) |
-| Ṛgvedakhilāni | GRETIL | iast |  | [PC574D9C4.md](texts/romanized/PC574D9C4.md) |
-| Ṛgvedasaṃhitā, Padapāṭha | GRETIL | iast |  | [P919205C3.md](texts/romanized/P919205C3.md) |
-| Ṛgvidhāna | GRETIL | iast |  | [P2B22B15E.md](texts/romanized/P2B22B15E.md) |
-| 1c2cb9fcf0a940b3966d2f9ed17e045d |  | tibt | 101 | [1c2cb9fcf0a940b3966d2f9ed17e045d.md](texts/tibetan-script/1c2cb9fcf0a940b3966d2f9ed17e045d.md) |
-| 5dc2e24415eb41a3838297b6d9be572e |  | tibt | 31 | [5dc2e24415eb41a3838297b6d9be572e.md](texts/tibetan-script/5dc2e24415eb41a3838297b6d9be572e.md) |
-| bo: |  | tibt | 62 | [P01F21F5A.md](texts/tibetan-script/P01F21F5A.md) |
-| bo: |  | tibt | 29 | [P11D8E214.md](texts/tibetan-script/P11D8E214.md) |
-| bo: |  | tibt | 96 | [P254DAAC1.md](texts/tibetan-script/P254DAAC1.md) |
-| bo: |  | tibt | 35 | [P46CDF234.md](texts/tibetan-script/P46CDF234.md) |
-| bo: |  | tibt | 79 | [P53348338.md](texts/tibetan-script/P53348338.md) |
-| bo: |  | tibt | 43 | [P989E91F1.md](texts/tibetan-script/P989E91F1.md) |
-| bo: |  | tibt | 56 | [PBE4E3113.md](texts/tibetan-script/PBE4E3113.md) |
-| bo: |  | tibt | 23 | [PC81DFCF1.md](texts/tibetan-script/PC81DFCF1.md) |
-| bo: |  | tibt | 77 | [PD9CFA424.md](texts/tibetan-script/PD9CFA424.md) |
-| bo: |  | tibt | 21 | [PE8E41E91.md](texts/tibetan-script/PE8E41E91.md) |
-| c8791c816ca5482e95ccbebaae738d0a |  | tibt | 93 | [c8791c816ca5482e95ccbebaae738d0a.md](texts/tibetan-script/c8791c816ca5482e95ccbebaae738d0a.md) |
-| choglenamgyal |  | tibt | 806 | [P0DF4AC43.md](texts/tibetan-script/P0DF4AC43.md) |
-| Commentaries on philosophical treatises |  | tibt | 30 | [P288F2D83.md](texts/tibetan-script/P288F2D83.md) |
-| D4109B1A7 |  | tibt | 47 | [D4109B1A7.md](texts/tibetan-script/D4109B1A7.md) |
-| D61E10341 |  | tibt | 47 | [D61E10341.md](texts/tibetan-script/D61E10341.md) |
-| degekangyur |  | tibt | 2916 | [P9D08A46B.md](texts/tibetan-script/P9D08A46B.md) |
-| degetengyur |  | tibt | 9904 | [I5A3E81FD.md](texts/tibetan-script/I5A3E81FD.md) |
-| degetengyur |  | tibt | 9713 | [PB3CDCC7F.md](texts/tibetan-script/PB3CDCC7F.md) |
-| dolpopa |  | tibt | 972 | [P4D4DC90E.md](texts/tibetan-script/P4D4DC90E.md) |
-| dul ba ''au |  | tibt | 9380 | [P4FCF222F.md](texts/tibetan-script/P4FCF222F.md) |
-| gorampa |  | tibt | 114 | [P5838C333.md](texts/tibetan-script/P5838C333.md) |
-| Gorampa Sönam Senge |  | tibt | 116 | [P3B1B4FF1.md](texts/tibetan-script/P3B1B4FF1.md) |
-| I9B2646BE |  | tibt | 17422 | [I9B2646BE.md](texts/tibetan-script/I9B2646BE.md) |
-| Jamgön Amezhab Ngawang Kunga Sönam |  | tibt | 40 | [P2968E4A4.md](texts/tibetan-script/P2968E4A4.md) |
-| jiangkangyur |  | tibt | 7127 | [P1E4C99CE.md](texts/tibetan-script/P1E4C99CE.md) |
-| KANGYUR (Tibetan Letters |  | tibt | 3618 | [P9EDD7408.md](texts/tibetan-script/P9EDD7408.md) |
-| lhasakangyur |  | tibt | 3925 | [P44A597FA.md](texts/tibetan-script/P44A597FA.md) |
-| lodropal |  | tibt | 611 | [PC2E25449.md](texts/tibetan-script/PC2E25449.md) |
-| logrosgragspa |  | tibt | 256 | [P94129529.md](texts/tibetan-script/P94129529.md) |
-| lokesh chandra batch 1 |  | tibt | 139 | [I8E5FEE8D.md](texts/tibetan-script/I8E5FEE8D.md) |
-| matipanchen |  | tibt | 1300 | [PAE2834EB.md](texts/tibetan-script/PAE2834EB.md) |
-| mipam |  | tibt | 663 | [P9B55E993.md](texts/tibetan-script/P9B55E993.md) |
-| Miscellaneous Notes on Gampopa |  | tibt | 41 | [I9B574C71.md](texts/tibetan-script/I9B574C71.md) |
-| MSV 1,14: Poṣadhasthāpanavastu |  | tibt | 54 | [I2433A392.md](texts/tibetan-script/I2433A392.md) |
-| MSV 6,10: Mātṛkā |  | tibt | 50 | [I566E95E1.md](texts/tibetan-script/I566E95E1.md) |
-| P000002 |  | tibt | 12561 | [P000002.md](texts/tibetan-script/P000002.md) |
-| P000778 |  | tibt | 4665 | [P000778.md](texts/tibetan-script/P000778.md) |
-| P000788 |  | tibt | 61 | [P000788.md](texts/tibetan-script/P000788.md) |
-| P000792 |  | tibt | 46730 | [P000792.md](texts/tibetan-script/P000792.md) |
-| P000793 |  | tibt | 31052 | [P000793.md](texts/tibetan-script/P000793.md) |
-| P000796 |  | tibt | 24494 | [P000796.md](texts/tibetan-script/P000796.md) |
-| P000797 |  | tibt | 43965 | [P000797.md](texts/tibetan-script/P000797.md) |
-| P000824 |  | tibt | 36 | [P000824.md](texts/tibetan-script/P000824.md) |
-| P88ECB59C |  | tibt | 34741 | [P88ECB59C.md](texts/tibetan-script/P88ECB59C.md) |
-| P941F3339 |  | tibt | 9380 | [P941F3339.md](texts/tibetan-script/P941F3339.md) |
-| PC445E4EA |  | tibt | 65490 | [PC445E4EA.md](texts/tibetan-script/PC445E4EA.md) |
-| PF0979E5D |  | tibt | 3618 | [PF0979E5D.md](texts/tibetan-script/PF0979E5D.md) |
-| rig 'dzin padma gling pa'i zab gter chos mdzod rin po che/ |  | tibt | 82 | [IF584E98D.md](texts/tibetan-script/IF584E98D.md) |
-| taranatha |  | tibt | 7079 | [P6631229C.md](texts/tibetan-script/P6631229C.md) |
-| TENGYUR (Tibetan Letters) |  | tibt | 6574 | [P662822D8.md](texts/tibetan-script/P662822D8.md) |
-| The Record of Teachings received of Zhu chen Tshul khrims rin chen (1697–1774), |  | tibt | 31 | [I1161AA66.md](texts/tibetan-script/I1161AA66.md) |
 | thugsrjebrtsongrus |  | tibt | 176 | [PAE63A38C.md](texts/tibetan-script/PAE63A38C.md) |
 | thugsrjebrtsongrus |  | tibt | 176 | [PB9CB43AE.md](texts/tibetan-script/PB9CB43AE.md) |
+| Timirodghāṭana plus short Nirvāṇakārikā at the end | GRETIL | iast |  | [PAE9B1A93.md](texts/romanized/PAE9B1A93.md) |
 | Toh_431-The_Tantra_of_Candamaharosana-v1 |  | tibt | 113 | [I55A4584A.md](texts/tibetan-script/I55A4584A.md) |
 | Toh_431-The_Tantra_of_Candamaharosana-v1 |  | tibt | 113 | [fadf26615a5643f28391c002b17b8a04.md](texts/tibetan-script/fadf26615a5643f28391c002b17b8a04.md) |
 | Toh_543-The_Root_Manual_of_the_Rites_of_Manjusri-v2 |  | tibt | 139 | [3c223f95a72446f989519e881d25f3b9.md](texts/tibetan-script/3c223f95a72446f989519e881d25f3b9.md) |
 | Toh_543-The_Root_Manual_of_the_Rites_of_Manjusri-v2 |  | tibt | 139 | [IFD7E4A19.md](texts/tibetan-script/IFD7E4A19.md) |
 | Toh_544-Siddhaikavira-v1 |  | tibt | 63 | [3b8d935ad3db47de9c34975d8bc04926.md](texts/tibetan-script/3b8d935ad3db47de9c34975d8bc04926.md) |
 | Toh_544-Siddhaikavira-v1 |  | tibt | 63 | [IF8624E7C.md](texts/tibetan-script/IF8624E7C.md) |
+| Triṃśikāvijñaptikārikā | GRETIL | iast |  | [P3AA43AE4.md](texts/romanized/P3AA43AE4.md) |
+| Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya | GRETIL | iast |  | [P90C4A964.md](texts/romanized/P90C4A964.md) |
+| Triṃśikāvijñaptikārikāḥ | DSBC | iast |  | [PBD202F4D.md](texts/romanized/PBD202F4D.md) |
+| Triratnasaundaryagāthā | DSBC | deva |  | [P60558678.md](texts/devanagari/P60558678.md) |
+| Triratnasaundaryagāthā | DSBC | iast |  | [P33C8019F.md](texts/romanized/P33C8019F.md) |
+| Triratnasaundaryagāthā | DSBC | iast |  | [P60558678.md](texts/romanized/P60558678.md) |
 | Trisaṃvara |  | tibt | 48 | [P4A24EA2B.md](texts/tibetan-script/P4A24EA2B.md) |
+| Trisvabhāvanirdeśa | GRETIL | iast |  | [P9B8C4112.md](texts/romanized/P9B8C4112.md) |
+| Trisvabhāvanirdeśaḥ | DSBC | iast |  | [P35A783A4.md](texts/romanized/P35A783A4.md) |
 | tshalminpa |  | tibt | 662 | [PE8E54155.md](texts/tibetan-script/PE8E54155.md) |
 | tsongkhapa |  | tibt | 221 | [P60DBA47B.md](texts/tibetan-script/P60DBA47B.md) |
+| Udānavarga |  | iast |  | [P43A2EADA.md](texts/romanized/P43A2EADA.md) |
+| Udānavarga |  | iast |  | [PA3983F39.md](texts/romanized/PA3983F39.md) |
+| Udayananirākaraṇam of Rantnakirti | DSBC | iast |  | [P0CE28C52.md](texts/romanized/P0CE28C52.md) |
+| Untitled e-text 1c2cb9fcf0a940b3966d2f9ed17e045d |  | tibt | 101 | [1c2cb9fcf0a940b3966d2f9ed17e045d.md](texts/tibetan-script/1c2cb9fcf0a940b3966d2f9ed17e045d.md) |
+| Untitled e-text 5dc2e24415eb41a3838297b6d9be572e |  | tibt | 31 | [5dc2e24415eb41a3838297b6d9be572e.md](texts/tibetan-script/5dc2e24415eb41a3838297b6d9be572e.md) |
+| Untitled e-text c8791c816ca5482e95ccbebaae738d0a |  | tibt | 93 | [c8791c816ca5482e95ccbebaae738d0a.md](texts/tibetan-script/c8791c816ca5482e95ccbebaae738d0a.md) |
+| Untitled e-text D4109B1A7 |  | tibt | 47 | [D4109B1A7.md](texts/tibetan-script/D4109B1A7.md) |
+| Untitled e-text D61E10341 |  | tibt | 47 | [D61E10341.md](texts/tibetan-script/D61E10341.md) |
+| Untitled e-text I9B2646BE |  | tibt | 17422 | [I9B2646BE.md](texts/tibetan-script/I9B2646BE.md) |
+| Untitled e-text P000002 |  | tibt | 12561 | [P000002.md](texts/tibetan-script/P000002.md) |
+| Untitled e-text P000778 |  | tibt | 4665 | [P000778.md](texts/tibetan-script/P000778.md) |
+| Untitled e-text P000788 |  | tibt | 61 | [P000788.md](texts/tibetan-script/P000788.md) |
+| Untitled e-text P000792 |  | tibt | 46730 | [P000792.md](texts/tibetan-script/P000792.md) |
+| Untitled e-text P000793 |  | tibt | 31052 | [P000793.md](texts/tibetan-script/P000793.md) |
+| Untitled e-text P000796 |  | tibt | 24494 | [P000796.md](texts/tibetan-script/P000796.md) |
+| Untitled e-text P000797 |  | tibt | 43965 | [P000797.md](texts/tibetan-script/P000797.md) |
+| Untitled e-text P000824 |  | tibt | 36 | [P000824.md](texts/tibetan-script/P000824.md) |
+| Untitled e-text P01F21F5A |  | tibt | 62 | [P01F21F5A.md](texts/tibetan-script/P01F21F5A.md) |
+| Untitled e-text P11D8E214 |  | tibt | 29 | [P11D8E214.md](texts/tibetan-script/P11D8E214.md) |
+| Untitled e-text P254DAAC1 |  | tibt | 96 | [P254DAAC1.md](texts/tibetan-script/P254DAAC1.md) |
+| Untitled e-text P46CDF234 |  | tibt | 35 | [P46CDF234.md](texts/tibetan-script/P46CDF234.md) |
+| Untitled e-text P53348338 |  | tibt | 79 | [P53348338.md](texts/tibetan-script/P53348338.md) |
+| Untitled e-text P88ECB59C |  | tibt | 34741 | [P88ECB59C.md](texts/tibetan-script/P88ECB59C.md) |
+| Untitled e-text P941F3339 |  | tibt | 9380 | [P941F3339.md](texts/tibetan-script/P941F3339.md) |
+| Untitled e-text P989E91F1 |  | tibt | 43 | [P989E91F1.md](texts/tibetan-script/P989E91F1.md) |
+| Untitled e-text PBE4E3113 |  | tibt | 56 | [PBE4E3113.md](texts/tibetan-script/PBE4E3113.md) |
+| Untitled e-text PC445E4EA |  | tibt | 65490 | [PC445E4EA.md](texts/tibetan-script/PC445E4EA.md) |
+| Untitled e-text PC81DFCF1 |  | tibt | 23 | [PC81DFCF1.md](texts/tibetan-script/PC81DFCF1.md) |
+| Untitled e-text PD9CFA424 |  | tibt | 77 | [PD9CFA424.md](texts/tibetan-script/PD9CFA424.md) |
+| Untitled e-text PE8E41E91 |  | tibt | 21 | [PE8E41E91.md](texts/tibetan-script/PE8E41E91.md) |
+| Untitled e-text PF0979E5D |  | tibt | 3618 | [PF0979E5D.md](texts/tibetan-script/PF0979E5D.md) |
+| Upadeśasāhasrī | GRETIL | iast |  | [PB7C7BA54.md](texts/romanized/PB7C7BA54.md) |
+| Upāliparipṛcchā |  | iast |  | [PC8DEAD65.md](texts/romanized/PC8DEAD65.md) |
+| Upasampadā jñaptiḥ | DSBC | iast |  | [P824E4280.md](texts/romanized/P824E4280.md) |
+| Upāyahṛdaya (reconstructed text) | GRETIL | iast |  | [P56C4344A.md](texts/romanized/P56C4344A.md) |
+| Upāyahṛdayam | DSBC | iast |  | [P84D363D6.md](texts/romanized/P84D363D6.md) |
+| Uttaragrantha 1 |  | iast |  | [PA98FCA1A.md](texts/romanized/PA98FCA1A.md) |
+| Vādanyāya | GRETIL | iast |  | [PE002FA9B.md](texts/romanized/PE002FA9B.md) |
+| Vādanyāya of Dharmakirti | DSBC | iast |  | [P946F5AA5.md](texts/romanized/P946F5AA5.md) |
+| Vādanyāyaṭīkā | DSBC | iast |  | [P01011D30.md](texts/romanized/P01011D30.md) |
+| Vādanyāyaṭīkā | DSBC | iast |  | [PDB7C21C7.md](texts/romanized/PDB7C21C7.md) |
+| Vādarahasya also known as Udayananirākaraṇa | GRETIL | iast |  | [P439CE0DC.md](texts/romanized/P439CE0DC.md) |
+| Vaikhānasadharmasūtra | GRETIL | iast |  | [P7204FDC4.md](texts/romanized/P7204FDC4.md) |
+| Vaiśeṣikasūtra | GRETIL | iast |  | [P00692AA4.md](texts/romanized/P00692AA4.md) |
+| Vaiśeṣikasūtra | GRETIL | iast |  | [PBDE7517D.md](texts/romanized/PBDE7517D.md) |
+| Vaitānaśrautasūtra (= Vaitānasūtra) | GRETIL | iast |  | [P1FD19E88.md](texts/romanized/P1FD19E88.md) |
+| Vajracchedikā Prajñāpāramitā |  | iast |  | [P85C88B88.md](texts/romanized/P85C88B88.md) |
+| Vajracchedikā Prajñāpāramitā |  | iast |  | [PA907F740.md](texts/romanized/PA907F740.md) |
+| Vajradevīstotram | DSBC | iast |  | [P333EE6AA.md](texts/romanized/P333EE6AA.md) |
+| Vajramahākālastotram | DSBC | iast |  | [PAE4D8494.md](texts/romanized/PAE4D8494.md) |
+| Vajrasattva-pārājikā | DSBC | deva |  | [P8E0CC4AD.md](texts/devanagari/P8E0CC4AD.md) |
+| Vajrasattva-pārājikā | DSBC | iast |  | [P54E04B19.md](texts/romanized/P54E04B19.md) |
+| Vajrasattva-pārājikā | DSBC | iast |  | [P8E0CC4AD.md](texts/romanized/P8E0CC4AD.md) |
+| Vajrasattvaniṣpādana Sūtra | DSBC | deva |  | [PFCED252A.md](texts/devanagari/PFCED252A.md) |
+| Vajrasattvaniṣpādana Sūtra | DSBC | iast |  | [PD2856120.md](texts/romanized/PD2856120.md) |
+| Vajrasattvaniṣpādana Sūtra | DSBC | iast |  | [PFCED252A.md](texts/romanized/PFCED252A.md) |
+| Vajrasūcī | GRETIL | iast |  | [P4ED491D1.md](texts/romanized/P4ED491D1.md) |
+| Vajrasūcī | DSBC | iast |  | [P7B654E34.md](texts/romanized/P7B654E34.md) |
+| Vajravilāsinīstotram | DSBC | iast |  | [P59B63B7F.md](texts/romanized/P59B63B7F.md) |
+| Vajrayāna darśana mīmāṃsā | DSBC | iast |  | [P16B42BAC.md](texts/romanized/P16B42BAC.md) |
+| Vajrayāna darśana mīmāṁsā | DSBC | iast |  | [PEA552C83.md](texts/romanized/PEA552C83.md) |
+| Vajrayoginyāḥ piṇḍārthastutiḥ | DSBC | iast |  | [PE1CC7030.md](texts/romanized/PE1CC7030.md) |
+| Vajrayoginyāḥ stutipraṇidhānam | DSBC | iast |  | [P4F212C76.md](texts/romanized/P4F212C76.md) |
+| Vāṅmaṇḍalanamaskāraślokāḥ | DSBC | deva |  | [P828DE96D.md](texts/devanagari/P828DE96D.md) |
+| Vāṅmaṇḍalanamaskāraślokāḥ | DSBC | iast |  | [P828DE96D.md](texts/romanized/P828DE96D.md) |
+| Vāṅmaṇḍalanamaskāraślokāḥ | DSBC | iast |  | [P9840D8D8.md](texts/romanized/P9840D8D8.md) |
+| Vārāhagṛhyasūtra | GRETIL | iast |  | [PE820E243.md](texts/romanized/PE820E243.md) |
+| Varṣāvastu |  | iast |  | [PCAFBA14D.md](texts/romanized/PCAFBA14D.md) |
+| Varṣāvastu |  | iast |  | [PDF0D19BE.md](texts/romanized/PDF0D19BE.md) |
+| Vāsiṣṭhadharmasūtra | GRETIL | iast |  | [P866560BF.md](texts/romanized/P866560BF.md) |
+| Vasubandhu: Abhidharmakośabhāṣya |  | iast |  | [P59CC15AD.md](texts/romanized/P59CC15AD.md) |
+| Vasubandhu: Abhidharmakośabhāṣya |  | iast |  | [PDD3DDF3C.md](texts/romanized/PDD3DDF3C.md) |
+| Vasubandhu: Triṃśikāvijñapti |  | iast |  | [P5BE54056.md](texts/romanized/P5BE54056.md) |
+| Vasudhārānāmadhāraṇīstotram | DSBC | iast |  | [P7FB88E57.md](texts/romanized/P7FB88E57.md) |
+| Vātūlanāthasūtra with the Vṛtti of Anantaśaktipāda | GRETIL | iast |  | [P22F13DBA.md](texts/romanized/P22F13DBA.md) |
+| Vedārthasaṃgraha | GRETIL | iast |  | [PF39A2BB6.md](texts/romanized/PF39A2BB6.md) |
+| Vibhramaviveka | GRETIL | iast |  | [PCD50C215.md](texts/romanized/PCD50C215.md) |
+| Vigrahavyāvartanī | DSBC | iast |  | [P4464A6F8.md](texts/romanized/P4464A6F8.md) |
+| Vigrahavyāvartanī | GRETIL | iast |  | [P5CE8E219.md](texts/romanized/P5CE8E219.md) |
+| Vigrahavyāvartanī | GRETIL | iast |  | [PF99896BF.md](texts/romanized/PF99896BF.md) |
+| Vigrahavyāvartanīkārikā | GRETIL | iast |  | [P98A58F6F.md](texts/romanized/P98A58F6F.md) |
+| Vijñānabhairava | GRETIL | iast |  | [P50D75D84.md](texts/romanized/P50D75D84.md) |
+| Vimalakīrtinirdeśa |  | iast |  | [P4610414A.md](texts/romanized/P4610414A.md) |
+| Vimalakīrtinirdeśa |  | iast |  | [P4777EEE5.md](texts/romanized/P4777EEE5.md) |
+| Vimalakīrtinirdeśa |  | iast |  | [P5E19B19C.md](texts/romanized/P5E19B19C.md) |
+| Vimalakīrtinirdeśa: A Sanskrit Edition Based upon the Manuscript Newly Found | DSBC | iast |  | [P7D46A341.md](texts/romanized/P7D46A341.md) |
+| Vimalaratnalekhaḥ | DSBC | deva |  | [PD034A09E.md](texts/devanagari/PD034A09E.md) |
+| Vimalaratnalekhaḥ | DSBC | iast |  | [PD034A09E.md](texts/romanized/PD034A09E.md) |
+| Vimalaratnalekhaḥ | DSBC | iast |  | [PE363468A.md](texts/romanized/PE363468A.md) |
+| Viṃśatikā vijñaptimātratāsiddhi | GRETIL | iast |  | [PA444E331.md](texts/romanized/PA444E331.md) |
+| Viṃśatikā vijñaptimātratāsiddhiḥ | DSBC | iast |  | [P946E4CC8.md](texts/romanized/P946E4CC8.md) |
+| Viṃśikāvṛtti | GRETIL | iast |  | [P4ACBC4FC.md](texts/romanized/P4ACBC4FC.md) |
+| Vinaya Sutra | DSBC | iast |  | [P44AF562A.md](texts/romanized/P44AF562A.md) |
+| Vinayavibhaṅga |  | iast |  | [PCAE050CC.md](texts/romanized/PCAE050CC.md) |
+| Vinayaviniścaya-Upāliparipṛcchā | DSBC | iast |  | [P55C7DD5F.md](texts/romanized/P55C7DD5F.md) |
+| Vinītakā |  | iast |  | [P785EFEE8.md](texts/romanized/P785EFEE8.md) |
+| Viśālāmalavatī pramāṇasamuccayaṭīkā | DSBC | iast |  | [P44E58B5B.md](texts/romanized/P44E58B5B.md) |
+| Viśālāmalavatī Pramāṇasamuccayaṭīkā | DSBC | iast |  | [P6E8AAC98.md](texts/romanized/P6E8AAC98.md) |
+| Viṣṇusmṛti | GRETIL | iast |  | [P9A3F11A5.md](texts/romanized/P9A3F11A5.md) |
+| Viśvaprakāśaḥ | DSBC | deva |  | [P7F657FA1.md](texts/devanagari/P7F657FA1.md) |
+| Viśvaprakāśaḥ | DSBC | iast |  | [P648BFB4E.md](texts/romanized/P648BFB4E.md) |
+| Viśvaprakāśaḥ | DSBC | iast |  | [P7F657FA1.md](texts/romanized/P7F657FA1.md) |
+| Vivekacuḍāmaṇi | GRETIL | iast |  | [P8597BC05.md](texts/romanized/P8597BC05.md) |
+| Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti | DSBC | deva |  | [PCEEE0E4E.md](texts/devanagari/PCEEE0E4E.md) |
+| Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti | DSBC | iast |  | [PC822182E.md](texts/romanized/PC822182E.md) |
+| Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti | DSBC | iast |  | [PCEEE0E4E.md](texts/romanized/PCEEE0E4E.md) |
+| Yājñavalkyasmṛti | GRETIL | iast |  | [PE3142132.md](texts/romanized/PE3142132.md) |
+| Yamasmṛti (78-verse version) | GRETIL | iast |  | [PF25D6E88.md](texts/romanized/PF25D6E88.md) |
+| Yaśodharā Caritam | DSBC | iast |  | [PC1821405.md](texts/romanized/PC1821405.md) |
 | yeshegyatsho |  | tibt | 66 | [P9BD94E4E.md](texts/tibetan-script/P9BD94E4E.md) |
+| Yogasūtra | GRETIL | iast |  | [P4740C20C.md](texts/romanized/P4740C20C.md) |
+| Yogasūtra | GRETIL | iast |  | [PA5A057A4.md](texts/romanized/PA5A057A4.md) |
+| Yogasūtra with Bhāṣya | GRETIL | iast |  | [PA02DDFEC.md](texts/romanized/PA02DDFEC.md) |
+| Yogasūtra with Bhāṣya (= Pātañjalayogaśāstra) | GRETIL | iast |  | [PF3F14536.md](texts/romanized/PF3F14536.md) |
 | yontenbzangpo |  | tibt | 95 | [P15B616B3.md](texts/tibetan-script/P15B616B3.md) |
+| Yuktidīpikā a commentary on Īśvarakṛṣṇa's Sāṃkhyakārikā | GRETIL | iast |  | [PD96BD644.md](texts/romanized/PD96BD644.md) |
+| Yuktiṣaṣṭikakārikā Sanskrit reconstruction | GRETIL | iast |  | [PA12F91D6.md](texts/romanized/PA12F91D6.md) |
+| Yuktiṣaṣṭikārikā | DSBC | iast |  | [P0653D4E8.md](texts/romanized/P0653D4E8.md) |
+| आर्यश्री ग्रहमातृका नाम धारणी | DSBC | deva |  | [PE5FCCD8C.md](texts/devanagari/PE5FCCD8C.md) |
+| कालचक्रावतारः | DSBC | deva |  | [PF7071344.md](texts/devanagari/PF7071344.md) |
+| चक्रसंवरतन्त्रम् [Vol.1] | DSBC | deva |  | [PDF28083A.md](texts/devanagari/PDF28083A.md) |
+| चक्रसंवरतन्त्रम् [Vol.2] | DSBC | deva |  | [PE5149640.md](texts/devanagari/PE5149640.md) |
+| ज्ञानसिद्धिः | DSBC | deva |  | [P006821F7.md](texts/devanagari/P006821F7.md) |
+| तत्त्वज्ञानसंसिद्धि-महासुखरकाशिका-टीका | DSBC | deva |  | [P38AB5775.md](texts/devanagari/P38AB5775.md) |
+| तत्त्वज्ञानसंसिद्धिटीका | DSBC | deva |  | [PFD96B95C.md](texts/devanagari/PFD96B95C.md) |
+| तर्कभाषाटीका | DSBC | deva |  | [P9B5E37C4.md](texts/devanagari/P9B5E37C4.md) |
+| द्वादशकारनयस्तोत्रम् | DSBC | deva |  | [PB683998F.md](texts/devanagari/PB683998F.md) |
+| बौद्ध तन्त्र कोश (1) | DSBC | deva |  | [P626AF4A6.md](texts/devanagari/P626AF4A6.md) |
+| बौद्ध मनीषा- बौद्धेषु प्रमाणमीमांसा | DSBC | deva |  | [PDCEE288D.md](texts/devanagari/PDCEE288D.md) |
+| मध्यमकावतार-कारिका | DSBC | deva |  | [P7DB27B29.md](texts/devanagari/P7DB27B29.md) |
+| महामायातन्त्रम् [गुणवतिटिकासहितम्] | DSBC | deva |  | [PFBCCE3DE.md](texts/devanagari/PFBCCE3DE.md) |
+| महायानसंग्रह | DSBC | deva |  | [PC1884667.md](texts/devanagari/PC1884667.md) |
+| वज्रयान दर्शन मीमांसा | DSBC | deva |  | [P16B42BAC.md](texts/devanagari/P16B42BAC.md) |
+| वादन्यायटीका | DSBC | deva |  | [P01011D30.md](texts/devanagari/P01011D30.md) |
+| विशालामलवती प्रमाणसमुच्चयटीका | DSBC | deva |  | [P44E58B5B.md](texts/devanagari/P44E58B5B.md) |
+| समन्तभद्र नाम साधन टीका | DSBC | deva |  | [PD70799DF.md](texts/devanagari/PD70799DF.md) |
+| समाजसाधनव्यवस्थोलि | DSBC | deva |  | [P8BC71691.md](texts/devanagari/P8BC71691.md) |
+| सरहपादस्य दोहाकोषः | DSBC | deva |  | [P4AE4A484.md](texts/devanagari/P4AE4A484.md) |
+| स्वभाववादः | DSBC | deva |  | [P54C20C5E.md](texts/devanagari/P54C20C5E.md) |
+| स्वस्त्ययनगाथा | DSBC | deva |  | [P920D209A.md](texts/devanagari/P920D209A.md) |
 | ༡༦་བོ༹ལུམེ་ཏེརྨིནོལོགིཅལ་ནོཏེབོཨོཀ |  | tibt | 355 | [I8E3444D5.md](texts/tibetan-script/I8E3444D5.md) |
 | ཀརྨ་ཀཾ་ཚང་གི་རང་ལུགས་ཆོ་གའི་སྐོར། |  | tibt | 307 | [IB3D462F1.md](texts/tibetan-script/IB3D462F1.md) |
 | ཀརྨ་ཀཾ་ཚང་གི་རང་ལུགས་ཕག་མོ་བདེ་མཆོག་རྒྱལ་བ་རྒྱ་མཚོའི་ཆོ་ག་རྣམ་གསུམ། |  | tibt | 219 | [I472818BD.md](texts/tibetan-script/I472818BD.md) |

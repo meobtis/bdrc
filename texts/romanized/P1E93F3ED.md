@@ -8,6 +8,7 @@ editor: "Bagchi, S."
 publisher: "The Mithila Institute of Post-Graduate Studies and Research in Sanskrit"
 year: "1967"
 buddhist: true
+content_note: "In chapters 20 and 21 the e-text lacks the letter j (inatyakta for jinatyakta), as the GRETIL file it copies does."
 source_repository: "https://github.com/Openpecha-Data/P1E93F3ED"
 source_url: "https://github.com/Openpecha-Data/P1E93F3ED"
 source_edition: "ed. Bagchi, S. The Mithila Institute of Post-Graduate Studies and Research in Sanskrit, 1967."
@@ -160,7 +161,7 @@ na jinasyāyuḥparyantaṃ kācitsaṃkhyopalabhyate || 8 ||
 
 atha khalu tasminsamaye tatra parṣadyācāryavyākaraṇaprāptaḥ kauṇḍinyo nāma brāhmaṇo'nekairbrāhmaṇasahasraiḥ sārdhaṃ bhagavataḥ pūjākarma kṛtvā tathāgatasya mahāparinirvāṇaśabdaṃ śrutvā sahasotthāya bhagavataścaraṇayornipatya bhagavantamevamāha | sacetkila bhagavansarvasattvānukampako mahākāruṇiko hitaiṣī sarvasattvānāṃ mātāpitṛbhūto'samasamabhūtaścandrabhūta ālokakaro mahāprajñājñānasūryasamudgataḥ | yadi tvaṃ sarvasattvān rāhulaṃ svaṃ saṃpaśyasi mahyamekaṃ varaṃ dehi | bhagavāṃstūṣṇīmbhūto'bhūt |
 
-atha buddhānubhāvena tasyāṃ parṣadi sarvasattvapriyadarśano nāma litsavikumāraḥ | tasya pratibhānamutpannam | sa ācāryavyākaraṇaprāptaṃ kauṇḍinyaṃ brāhmaṇamevamāha | kiṃ nu tvaṃ mahābrāhmaṇa bhagavantamekaṃ varaṃ yācase | ahaṃ te varaṃ dadāmi | brāhmaṇa āha | ahamasmillitsavikumāra bhagavataḥ pūjopasthānāya bhagavataḥ sarṣapaphalamātraṃ dhātumicchāmi nikṣepituṃ cūrṇaṃ dhātumabhiprayojanāyainaṃ sarṣapaphalamātraṃ dhātumabhipūjayitvā tridaśādhipatyaṃ labhyata ityevaṃ śrūūyate | śṛṇu tvaṃ litsavikumāra suvarṇaprabhāsottamasūtraṃ durvijñeyaṃ sarvaśrāvakapratyekabuddhānāṃ tādṛśairlakṣaṇaguṇaiḥ samanvāgataṃ kila suvarṇaprabhāsottamasūtraṃ bhāvayiṣyati |
+atha buddhānubhāvena tasyāṃ parṣadi sarvasattvapriyadarśano nāma litsavikumāraḥ | tasya pratibhānamutpannam | sa ācāryavyākaraṇaprāptaṃ kauṇḍinyaṃ brāhmaṇamevamāha | kiṃ nu tvaṃ mahābrāhmaṇa bhagavantamekaṃ varaṃ yācase | ahaṃ te varaṃ dadāmi | brāhmaṇa āha | ahamasmim̐llitsavikumāra bhagavataḥ pūjopasthānāya bhagavataḥ sarṣapaphalamātraṃ dhātumicchāmi nikṣepituṃ cūrṇaṃ dhātumabhiprayojanāyainaṃ sarṣapaphalamātraṃ dhātumabhipūjayitvā tridaśādhipatyaṃ labhyata ityevaṃ śrūūyate | śṛṇu tvaṃ litsavikumāra suvarṇaprabhāsottamasūtraṃ durvijñeyaṃ sarvaśrāvakapratyekabuddhānāṃ tādṛśairlakṣaṇaguṇaiḥ samanvāgataṃ kila suvarṇaprabhāsottamasūtraṃ bhāvayiṣyati |
 
 evaṃ bho litsavikumāra durvijñeyaṃ duranubodhaṃ suvarṇaprabhāsottamasūtram | asmākameva pratyantadvīpikānāṃ brāhmaṇānāṃ sarṣapaphalamātraṃ dhātuṃ karaṇḍake nikṣipya dhāraṇamucitam | ahaṃ te varaṃ yāce yena sattvāḥ kṣiprameva tridaśādhipatyaṃ pratilambhino bhaviṣyanti | tvaṃ kila bho litsavikumāra sarṣapaphalamātraṃ dhātuṃ tathāgatasya yācitum | dhātuṃ ratnakaraṇḍake nikṣipya dhāraṇāt sarvasattvānāṃ tridaśādhipatyeśvaralābha itīcchase | evaṃ mayā ca litsavikumāra iṣṭaṃ varam |
 
@@ -570,7 +571,7 @@ andhāśca paśyantu vicitrarūpān
 vadhirāśca śṛṇvantu manojñaghoṣān || 80 ||
 
 nagnāśca vastrāṇi labhantu citrā  
-daridrasattvāśca dhanāllabhantu |  
+daridrasattvāśca dhanām̐llabhantu |  
 prabhūtadhanadhānyavicitraratnāḥ  
 sarve ca sattvāḥ sukhino bhavantu || 81 ||
 

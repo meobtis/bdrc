@@ -1,5 +1,5 @@
 ---
-title: "Piṇḍīkramaḥ Pañcakrama"
+title: "Piṇḍīkramaḥ"
 bdrc_id: P4A366CDD
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P4A366CDD"
 source_edition: "ed. Ram Shankar Tripthi. Central Institute of Higher Tibetan Studies, 2001."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogottaratantraṭīkā/Piṇḍīkramaḥ.md"
 ---
-# Piṇḍīkramaḥ Pañcakrama
+# Piṇḍīkramaḥ
 
 ācāryanāgārjunapraṇītaḥ
 

@@ -1,17 +1,33 @@
 ---
-title: "MSV 6,05: Ṣoḍaśaka"
+title: "Ṣoḍaśaka"
 bdrc_id: P64DDF66D
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 6,05"
 source_repository: "https://github.com/Openpecha-Data/P64DDF66D"
 source_url: "https://github.com/Openpecha-Data/P64DDF66D"
 ---
-# MSV 6,05: Ṣoḍaśaka
+# Ṣoḍaśaka
 
 [\*Ṣoḍaśaka] ’dul ba bcu drug ste |
 
-mdor na | smra bar bya daṅ rgol ba daṅ || < br/>lan ’debs gzu po ’dzin gñis daṅ || < br/>rjes su rigs daṅ yon tan daṅ || < br/>gnas daṅ bśad pa de bźin te || < br/>ltuṅ ba gñis daṅ chad pa’i las || < br/>rnam par źi gñis bsod nams maṅ || < br/>tha mar byas nas sṅer bsdus pa’o ||
+mdor na | smra bar bya daṅ rgol ba daṅ ||
+
+lan ’debs gzu po ’dzin gñis daṅ ||
+
+rjes  
+su rigs daṅ yon tan daṅ ||
+
+gnas daṅ bśad pa de bźin te ||
+
+ltuṅ ba gñis daṅ chad  
+pa’i las ||
+
+rnam par źi gñis bsod nams maṅ ||
+
+tha mar byas nas sṅer bsdus pa’o  
+\||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa rgol ba’i dge sloṅ gyis don gyis rgol bar ’tshal na gnas dur śin tu bsam pa bsams | śin tu dpyad pa dpyad | śin tu brtag pa brtags nas don gyis rgal bar bgyi | u pā li rgol ba’i dge sloṅ gis don gyis brgal bar ’dod na gnas bcu drug tu śin tu bsams pa bas mas | śin tu dpyad pa dpyad | śin tu brtag pa brtags la don gyis brgal bar bya’o || bcu drug po gaṅ źe na | bdag don gaṅ gis brgal bar ’dod pa’i don ’di ci bden pa yin nam ’on te brdzun | don gyis brgal ba de’i dus la bab bam ’on te dus la ma bab | don ’dis brgal ba’i skabs su bab ba ma ’on te skabs su pa bab |
 

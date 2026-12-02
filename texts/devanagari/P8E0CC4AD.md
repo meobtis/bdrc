@@ -1,5 +1,5 @@
 ---
-title: "Pārājikā (Texts from Nepal)"
+title: "Vajrasattva-pārājikā"
 bdrc_id: P8E0CC4AD
 language: sa
 script: deva
@@ -12,7 +12,7 @@ source_url: "https://github.com/Openpecha-Data/P8E0CC4AD"
 source_edition: "Savitri Prakashan, 2013."
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/वज्रसत्व-पाराजिका.md"
 ---
-# Pārājikā (Texts from Nepal)
+# Vajrasattva-pārājikā
 
 वज्रसत्व-पाराजिका
 

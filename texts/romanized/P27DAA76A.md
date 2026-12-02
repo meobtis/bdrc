@@ -1,13 +1,18 @@
 ---
-title: "BA: Gaṇḍavyūhasūtra"
+title: "Gaṇḍavyūhasūtra"
 bdrc_id: P27DAA76A
 language: sa
 script: iast
 buddhist: true
+series_code: "BA"
 source_repository: "https://github.com/Openpecha-Data/P27DAA76A"
 source_url: "https://github.com/Openpecha-Data/P27DAA76A"
 ---
-# BA: Gaṇḍavyūhasūtra
+# Gaṇḍavyūhasūtra
+
+## Title
+
+(1)|| Gaṇḍavyūhasūtram || ||
 
 ## Nidāna
 
@@ -350,7 +355,3 @@ pūrvakuśalacaryāsabhāgatayā caturbhiḥ saṃgrahavastubhiḥ saṃgṛhīt
 avataranti dharmadhātuvipulam ākāśadhātuparyavasānam | kecid dharmakāyam avataranti, kecid rūpakāyam, kecitpūrvaṃ bodhisattvasamudāgamam, kecit pāramitāparipūrim, kecic caryāmaṇḍalaviśuddhivyūham, kecid bodhisattvabhūmivikurvitam, kecid abhisaṃbodhivikurvitam, kicid buddhavihārasamādhyasaṃbhedavikurvitam, kecit tathāgatabalavaiśāradyajñānam, kecid buddhapratisaṃvitsāgaramavataranti | evaṃpramukhān daśabuddhakṣetrān abhilāpyaparamāṇurajaḥsamān buddhavikurvitasamudrān avataranti | nānādhimuktibhir nānāpathair nānādvārair nānāpraveśair
 
 nānāvatārainārnānayair nānānugamair nānādigbhir nānābhājanair nānādeśair nānālokair nānādhigamair nānāsaṃbhārair nānāvikurvitair nānopāyair nānāsamādhibhiḥ tān buddhavikurvitasamudrān avataranti nānāsamādhy avatāraiḥ |
-
-## Title
-
-(1)|| Gaṇḍavyūhasūtram || ||

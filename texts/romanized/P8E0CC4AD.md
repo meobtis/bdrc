@@ -1,5 +1,5 @@
 ---
-title: "Pārājikā (Texts from Nepal)"
+title: "Vajrasattva-pārājikā"
 bdrc_id: P8E0CC4AD
 language: sa
 script: iast
@@ -18,7 +18,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/वज्रसत्व-पाराजिका.md"
 ---
-# Pārājikā (Texts from Nepal)
+# Vajrasattva-pārājikā
 
 vajrasatva-pārājikā
 

@@ -9,18 +9,6 @@ source_url: "https://github.com/Openpecha-Data/P9D68CCE0"
 ---
 # Asaṅga: Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ
 
-## Colophon
-
-75\. The nirvāṇa which is realized in the Tathāgata is not a product of karmic forces, saṃskāra, nor something different: (though they abide in the nirvanic condition, still they can make their emanations appear in order to benefit the creatures; but, in reality they do not abide either in nirvāṇa or in the samsaric world. All this can be clearly understood by an exhaustive enquiry into the correct knowledge concerning the nature (of what is produced by karmic agency, is conditioned, saṃskṛta) and happens to be in nine ways (as enunciated in the concluding gāthā of the sūtra p. 46, l. 5-6, and explained in the following stanzas).
-
-## Preface
-
-Chapter Empty
-
-## Title
-
-Chapter Empty
-
 ## Verses 1-20
 
 1\. As the supreme favour should be considered the body (bestowed upon the bodhisattva, since the Buddha-characteristics come therein to maturation) as well as the other things connected with it; suprerne entrusting means that he does not loose either what he has obtained or what he has not yet obtained (because he does not forsake the mahāyāna nor his endeavour to be proficient in it).
@@ -170,3 +158,7 @@ These ideas (the practice of liberality etc. apratiṣṭhita and transcendence 
 73\. (Those words) indicates that that cover should be eliminated by the twofold knowledge (viz. the ordinary and the transcendental) and by concentration upon it,[End of chapter 31]\(Anyhow the merit derived from the gift of this gnosis leading to the realization of truth is immensely great. This is stated in the sūtra p. 45, l. 19 ff. with the purpose of making it sure that) such merit is not not indestructible, because it has been revealed by the emanations of the Buddha, (though the Tathāgata rests forever in his transcendent inactivity). Why then the sūtra asks kathaṃ saṃprakāsayet? p. 46, l. 3.4.
 
 74\. When the Tathāgatas preach (the Law) (for the benefit of the creatures), they do not preach the (existence) of a self saying “I am a miraculous emanation”; and therefore, because they do not preach the self, this preaching is excellent.But is it not stated that the Buddhas preach without end the Law through infinite emanations (nirmāṇa)? How then can they abide in a nirvanic condition?
+
+## Colophon
+
+75\. The nirvāṇa which is realized in the Tathāgata is not a product of karmic forces, saṃskāra, nor something different: (though they abide in the nirvanic condition, still they can make their emanations appear in order to benefit the creatures; but, in reality they do not abide either in nirvāṇa or in the samsaric world. All this can be clearly understood by an exhaustive enquiry into the correct knowledge concerning the nature (of what is produced by karmic agency, is conditioned, saṃskṛta) and happens to be in nine ways (as enunciated in the concluding gāthā of the sūtra p. 46, l. 5-6, and explained in the following stanzas).

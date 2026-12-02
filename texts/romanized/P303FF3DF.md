@@ -1,5 +1,5 @@
 ---
-title: "Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī"
+title: "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
 bdrc_id: P303FF3DF
 language: sa
 script: iast
@@ -15,7 +15,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/अद्वयतन्त्रटीका/आर्यमायाजालमहातन्त्रोद्धृतमण्दलगाथाटिप्पणी.md"
 ---
-# Āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī
+# Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī
 
 āryamāyājālamahātantroddhṛtamaṇdalagāthāṭippaṇī
 
@@ -52,16 +52,18 @@ cittādeva bhavantīti kalpaṃ bhāvahetunā||
 
 etatpratipāditaṃ bhavati|
 
-adhimātrottarasattvasya kiṃ dānam, [ athavā ] kiṃ gomayam, kenāmbunā, kena sahitam, kiṃ śīlam, kiṃ saṃmārjanam, kā kṣāntiḥ, kiṃ kṣudram, kā pipīlikā, kasmād apanayanam, kiṃ vīryam, kā kriyā, kiṃ upasthānam, kiṃ dhyānam, kasya tatkṣaṇam, kasyaikacittakaraṇā, kā prajñā, kasyāḥ surekhojjvalāḥ, etāḥ pāramitādayaḥ kiṃ iti| kiṃ falaṃ atha cet tatrāpi pāramitā trividhā smṛtā| sattvāvalaṃbinī| dharmāvalaṃbinī, śūnyatā ca| sattvāvalaṃbinī śrāvakāṇām| dharmāvalaṃbinī śrāvakapratyekayoḥ| nirālaṃbinī adhimātrāṇāṃ pāramitā trividhā smṛtā| tatrādhimātrasya kiṃ dānaṃ iti| uktaṃ ca hevajreśarīraṃ dānaṃ datvā tu paścāccaryāṃ samārabhet|
+adhimātrottarasattvasya kiṃ dānam, [ athavā ] kiṃ gomayam, kenāmbunā, kena sahitam, kiṃ śīlam, kiṃ saṃmārjanam, kā kṣāntiḥ, kiṃ kṣudram, kā pipīlikā, kasmād apanayanam, kiṃ vīryam, kā kriyā, kiṃ upasthānam, kiṃ dhyānam, kasya tatkṣaṇam, kasyaikacittakaraṇā, kā prajñā, kasyāḥ surekhojjvalāḥ, etāḥ pāramitādayaḥ kiṃ iti| kiṃ falaṃ atha cet tatrāpi pāramitā trividhā smṛtā| sattvāvalaṃbinī| dharmāvalaṃbinī, śūnyatā ca| sattvāvalaṃbinī śrāvakāṇām| dharmāvalaṃbinī śrāvakapratyekayoḥ| nirālaṃbinī adhimātrāṇāṃ pāramitā trividhā smṛtā| tatrādhimātrasya kiṃ dānaṃ iti| uktaṃ ca hevajre-
 
+śarīraṃ dānaṃ datvā tu paścāccaryāṃ samārabhet|  
 bhāgābhāgavicāreṇa tasmāddānaṃ na dīyate|
 
 iti nyāyāt|
 
 mahāmudrāyā eko bhāgaḥ| sattvārthasya dvitīyo bhāgaḥ| ata eva śarīradānena mudrāsiddhirna labhyate| iti bhagavatoktaviśeṣāt| nirālaṃbinyāḥ pāramitāpakṣaiḥ ṣaṇṇāṃ dānaṃ saṃjñādīnāṃ kiṃ dānaṃ iti| 'do avakhaṇḍane' ityetasya dānam| avakhaṇḍanaṃ rāgādīnāmiti dānam| atha mantrāntaram| atha dīyate vā cāṇḍālikāṃ pañcagatikāṃ poṣaṇaṃ bodhicittadānaṃ etaddānaṃ iti| gomayeti| pañcenriyādayaḥ| gomayetītimiti hṛtaṃ hiṃsāyāṃ indriyāṇāṃ dūṣaṇamityarthaḥ| hiṃsanaṃ parasparasamatājñānam|
 
-atha go avadhūtī nāḍīgāminīti tena dvāreṇa pariṇāmayatītyarthaḥ| ambunā ca śītāṃśudhāradravaṃ mahāsukhacakrasthaṃ tenāmbunā sahitaṃ yugmam| sahamarṣaṇe ekīkṛtaṃ cāṇḍālyā saha śaśirūpatvena saṃmiśrī bhūtam| uktaṃ ca śrīhevajrenābhau dahati caṇḍālī dahati pañcatathāgatān|
+atha go avadhūtī nāḍīgāminīti tena dvāreṇa pariṇāmayatītyarthaḥ| ambunā ca śītāṃśudhāradravaṃ mahāsukhacakrasthaṃ tenāmbunā sahitaṃ yugmam| sahamarṣaṇe ekīkṛtaṃ cāṇḍālyā saha śaśirūpatvena saṃmiśrī bhūtam| uktaṃ ca śrīhevajre-
 
+nābhau dahati caṇḍālī dahati pañcatathāgatān|  
 dahati ca locanādīḥ dagdhehaṃ sravate śaśī|
 
 ityambunā ca sahitam| karmabodhakam| kiṃ tat śīlaṃ śīlasamādhau samādhi samidhi ekacittakaraṇamityarthaḥ|

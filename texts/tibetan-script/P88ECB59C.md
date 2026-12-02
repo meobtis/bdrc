@@ -1,5 +1,5 @@
 ---
-title: "P88ECB59C"
+title: "Untitled e-text P88ECB59C"
 bdrc_id: P88ECB59C
 language: sa
 script: tibt
@@ -10,7 +10,7 @@ source_repository: "https://github.com/Openpecha-Data/P88ECB59C"
 source_url: "https://github.com/Openpecha-Data/P88ECB59C"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# P88ECB59C
+# Untitled e-text P88ECB59C
 
 @(@8@)@(@3@)@ཞི @གོ @སྦྱ @སྣུ@ཚ @སྣུ @8@8 @8 @མྺཱ@ཧྞ@ྰ @(@4@)@(@4@)@(@8@)@(@3@) @མྺཱ ཨུསྐྲ་ @ཐུ @(@4@)@ཨ(@3@)@ཨོ @སྒྱུ @ཋཱུ@སྒྱུ @ནྟ @མྺཱ་ @གྦྷ @ཏ@ྥ@ནྟམྺཱ@སྣུ @ཌྜྷ@ྱ@རྣ་ @(@4@)@8@༅  
 @ཚ @ཀྲྀཚ་ཨཻཾ @གྲྭ་ @ཌུ་@ཙུ @(@2@)@མྺཱ@ནྟསྦྱམྺཱ(@3@)@་ཾ་ནྟ@མྺཱ@གྦྷ@མྺཱ@ཌྜྷ@ྱ @(@8@)@(@4@)@(@4@)@ནྻ@ུ @༅། @(@3@)ཨོསྒྱུ@སྟོནྻ@ུ(@8@)སྐྲམྺཱསྣཐུསྐུ@༡ @ཁ @ནྷ་ @སྨྱ @༄ @8@ཨཽཨཽ  

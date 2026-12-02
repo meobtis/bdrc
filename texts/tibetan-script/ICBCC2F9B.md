@@ -4,6 +4,7 @@ bdrc_id: ICBCC2F9B
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I3FE700FE"
 access: AccessFairUse
 sanskrit_lines: 225
 total_lines: 19279

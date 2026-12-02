@@ -4,6 +4,7 @@ bdrc_id: IEC8A8BA7
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I493E4E96"
 access: AccessOpen
 sanskrit_lines: 52
 total_lines: 20839

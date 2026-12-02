@@ -1,5 +1,5 @@
 ---
-title: "Dhīh Journal"
+title: "Bhagavatstutiḥ"
 bdrc_id: PC2BD44F9
 language: sa
 script: deva
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PC2BD44F9"
 source_edition: "ed. Prof. Geshe Ngawang Samten. Central University of Tibetan Studies, 2013."
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/स्तोत्र/भगवत्स्तुतिः/भगवत्स्तुतिः.md"
 ---
-# Dhīh Journal
+# Bhagavatstutiḥ
 
 भगवत्स्तुतिः
 

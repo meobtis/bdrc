@@ -265,9 +265,7 @@ pulinadairaṇḍayo kvāvaṃ kuryāt ṣoḍaśa guṇena jalena bhāgaikaṃ 
 tataḥ gālayitvā śveta guñjācūrṇa dadadhyāt| tataḥ taila śarāvekaṃ randhayet|  
 anena keśābhyaṃṅāt keśarañjanam|
 
-bhūmividārītrikaṭugandhakasamaṃ cūrṇīkṛtya varttikāmadhye kṛtvā jvālayet| adhomukhavarttikā krameṇa kaṭutailaṃ saṃgṛhṛdhya tat vindu dvayasya nasyena
-
-valipalitaṃ naśyati| etena marditena kuṣṭha lepāt śāntirbhavati|
+bhūmividārītrikaṭugandhakasamaṃ cūrṇīkṛtya varttikāmadhye kṛtvā jvālayet| adhomukhavarttikā krameṇa kaṭutailaṃ saṃgṛhṛdhya tat vindu dvayasya nasyena valipalitaṃ naśyati| etena marditena kuṣṭha lepāt śāntirbhavati|
 
 sadhyonavanītamarditagandhakaṃmāsaikaṃsahitarasatolakaṃśāliñcilauṇa āpiṇḍena ghaṭa yantreṇa ghaṭābhentare mūṣikā pihitena vālukā sahitena vanhi dānāt rasavandhaḥ kṣaṇāt bhavati| kṣayādi nāśaḥ|
 

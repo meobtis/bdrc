@@ -4,6 +4,7 @@ bdrc_id: PB9CB43AE
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "PAE63A38C"
 sanskrit_lines: 176
 total_lines: 17809
 source_repository: "https://github.com/Openpecha-Data/PB9CB43AE"

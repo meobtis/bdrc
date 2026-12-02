@@ -9,77 +9,85 @@ source_url: "https://github.com/Openpecha-Data/P6FF0AB3B"
 ---
 # Śāntideva: Bodhicaryāvatāra
 
-## III. Verses 1-20
+## Title
 
-sems can kun gyi ṅan soṅ gi | | sdug bsṅal ṅal bso’i dge ba daṅ | | byaṅ cub rgyur ’gyur dge bsags pa | | de la rjes su yi raṅ ṅo | | (66)
+rgya kar skad du | | bô dhi sad(sic) tva ca rya ma(sic) ba tā ra | | bod skad du byaṇ cub sems dpa’i spyod pa la ’jug pa | |
 
-lus can ’khor ba’i sdug bsṅal las | | ṅes par thar la yi raṅ ṅo | | skyob pa rnams kyi byaṅ cub daṅ | | rgyal sras la yaṅ yi raṅ ṅo | | (67)
+## Preface
 
-sems thams chad bde mdzad pa’i | | thugs bskyed dge ba rgya mtsho daṅ | | sems can phan par mdzad pa la | | dga’ bas rje su yi raṅ ṅo | | (68)
+saṅs rgyas daṅ byaṅ chub sems dpa’ thams chad la phyag ’tshal lo || || gaṅ gis rten ciṅ ’brel par ’byuṅ | | ’gag pa myed pa skye myed pa | | rtag pa myed pa chad myed pa | | tha dad don myin don gcig myin | | (1)’oṅ ba myed pa ’gro myed pa | | spros pa ñer źi źi bstand pa | | rdzogs pa’i saṅs rgyas smra rnams kyi | | dam pa de la phyag ’tshal lo | | (2)saṅgs rgyas rnams daṅ byaṅ cub sems dpa’ dag | | sems can ma lus gnod pa sel mdzad ciṅ | | bde ba rnam maṅ sna tshogs sgrub mdzad pa | | de dag spyod daṅ bcas la gus phyag ’tshal | | (3)
 
-phyogs rnams kun gyi saṅs rgyas la | | thal mo sbyar te gsol ba ni | | sems can sdug bsṅal mun ’thom la | | chos kyi sgron ma spar du gsol | | (69)
+## I. Verses 1-20
 
-rgyal ba mya ṅan ’da’ bźed la | | thal mo sbyard ciṅ gsol ba ni | |’gro ’di mdoṅs par myi dgod ciṅ | | bskal pa graṅs myed bźugs par gsol | | (70)
+dal ’byor ’di ni rñhed (sic) par śin du dka’ | | skyes bu’i don sgrub thob ’gyur pa la | | gal te ’di la phan pa ma bsgrubs na | | phyis ’di yaṅ dag ’byor par ga la ’gyur | | (4)
 
-de ltar ’di dag kun byas ste | | dge ba bdag gis bsags pa gaṅ | | des ni sems can thams chad kyi | | sdug bsṅal thams chad bsal bar śog | | (71)
+ci ltar mtshan mo mun nag sprin rum nas | | glog ’gyu skad cig rab snaṅ ston pa ltar | | de bśin saṅs rgyas mthu yis brgya lam na | | ’jig rten bsod nams blo gros thang ’ga’ ’byuṅ | | (5)
 
-’gro ba nad pa ci srid du | | nad sos gyur gyi bar du ni | | sman daṅ sman pa ñid dag daṅ | | de’i nad g-yag byed par śog | | (72)
+de ltas dge ba ñam chuṅ ñid la rtag | | sdig pa stobs chen śin du myi bzad pa | | de ni rdzogs pa’i byaṅ cub sems myin par | | dge gźan gaṅ gis zild kyis non par ’gyur | | (6)
 
-zas daṅ skom gyi char phab ste | | bkres daṅ skom pa’i gnod pa bsal | | mu ge’i bskald pa bar ma’i tshe | | bdag ni zas daṅ skom du gyurd | | (73)
+bskald pa du mar rab dgoṅs bdzad pa yi | | thub dbaṅ rnams kyi ’di ñid phan par gzigs | |’dis ni tshad myed skye bo’i tshogs rnams kyis | | bde mchog bde blag ñid du thob par byed | | (7)
 
-sems can phoṅs śiṅ dbul ba la | | bdag ni myi zad gter gyurd te | | yo byad mkho dgu sna tshogs su | | mdun du ñe bar gnas gyur cig | | (74)
+’jigs daṅ sdug bsṅal brgya phrag gźom ’dod ciṅ | | sems chan myi bde bsal bar ’dod pa daṅ | | bde maṅ brgya phrag spyod par ’dod pas kyaṅ | | byaṅ cub sems ñid rtag du gtaṅ myi bya | | (8)
 
-lus daṅ de bźin loṅs spyod daṅ | | dus sum dge ba thams chad kyaṅ | | sems can kun gyi don ’grub phyir | | phaṅs pa myed par gtaṅ bar bya | | (75)
+byaṅ cub sems skyed gyur na skad gcig gis | | ’khor ba’i btson rar bstams pa ñam thag rnams | | bde gśegs rnams kyi sras śes brjod bya źiṅ | | jig rten lha myir bcas pas phyag byar ’gyur | | (9)
 
-thams chad btaṅ bas mya ṅan ’da’ | | bdag blo mya ṅan ’das pa sgrub | | thams chad gtaṅ du chabs gcig ma1 | | sems chan rnams la gtaṅ ba mchog | | (76)
+gser sgyur rtsi’i rnam pa mchog lta bur | | myi gtsang lus ’di blaṅs nas rgyal ba’i sku | | rin cen rin thang myed par sgyur bas na | | byaṅ cub sems śes bya ba rab brtan zuṅ | | (10)
 
-bdag gis lus can thams chad la | | lus ’di ci bder byin zin kyis | | rtag du gsod daṅ smod pa ’am | | brdeg stsogs ci dga’r byed la rag | | (77)
+’gro ba’i ded pon gcig pu tshad myed blos | | legs par yoṅs su brtags na rin can pas | |’gro ba’i gnas daṅ ’bral bar ’dod pa rnams | | rin cen byaṅ cub sems legs1 brtan par zuṅ | | (11)
 
-bdag gi lus kyis rtse byed dam | | co ’dri gźa’i[(sic??)] rgyu byed kyaṅ | | bdag gi lus ’di byin zin gyis | | ’di’i kha das ci źig bya | | (78)
+dge ba gźan kun chu śiṅ bźin du ni | | ’bras bu bskyed nas zad par ’gyur ba ñid | | byaṅ cub sems kyi ljon śiṅ rtag par yaṅ | | ’bras bu ’byin pas myi zad ’phel bar ’gyur | | (12)
 
-de la gnod par myi ’gyur ba’i | | las gaṅ yin pa ’aṅ byed du chug | | bdag la dmyigs nas nam du yaṅ | | ’ga’ yaṅ don myed ma gyur cig | | (79)
+sdig2 pa śin du myi3 bzad byas na yaṅ | | dpa’ la rten nas ’jigs pa chen pol tar | | gaṅ la brten nas yud kyis sgrol ’gyur ba | | de la bag can rnams kyis ci myi brten | | (13)
 
-bdag la dmyigs nas gaṅ dag gi | | khro ba ’am dad pa’i sems byuṅ ba | | de ñid rtag du de dag gi | | don kun ’grub pa’i rgyur gyur cig | | (80)
+des ni dus mtha’i mye bźin sdig cen rnams | | skad cig gcig gis nes par sred par byed | | de’i phan yon dpag du myed pa dag | | byams mgon blo daṅ ldan pas nor bzaṅs bśad | | (14)
 
-gaṅ dag bdag la kha zer ram | | gźan gaṅ gnod par byed pa ’am | | de bźin phyar ka gtoṅ ba yaṅ | | thams chad byaṅ cub skal ldan gyurd | | (81)
+byaṅ cub sems de mdor bsdu na | | rnams pa gñis su śes bya ste | | byaṅ cub smon pa’i sems daṅ ni | | byaṅ cub ’jug pa ñid yin no | | (15)
 
-bdag ni mgon myed rnams kyi mgon | | lam źugs rnams kyi ded pon daṅ | | rgal ’dod rnams kyi gru daṅ ni | | gziṅs daṅ zam pa ñid du ’gyur | | (82)
+’gro bar ’dod daṅ ’gro ba yi | | bye brag ci ltar śes pa ltar | | de źin mkhas pas ’di gñis kyi | | bye brag rim bźin śes par bya | | (16)
 
-gliṅ don gñer la gliṅ daṅ ni | | gnas mal ’dod la gnas mal daṅ | | bdag nil us can bran ’dod pa | | kun gyi bran du gyur par śog | | (83)
+byaṅ cub smon dpa’i sems las ni | | ’khor tshe ’bras bu che ’byuṅ yaṅ | | ci ltar ’jug pa’i sems bźin du | | bsod nams rgyun chags ’byuṅ ba myin | | (17)
 
-yid bźin nor daṅ bum pa bzaṅ | | rig sṅags grub daṅ sman chen daṅ | | dpag bsams kyi ni śiṅ dag daṅ | | lus can rnams kyi ’dod bźor gyurd | | (84)
+gaṅ nas bzuṅ ste sems can khams | | mtha’ yas rab du dgrol ba’i phyir | | myi ldog pa’i sems kyis su | | sems de yaṅ dag blaṅs ’gyur pa | | (18)
 
-sa stsogs ’byuṅ ba chen po daṅ | | nam mkha’ bźin du rtag par yaṅ | | sems can dpag tu myed pa yi | | rnam maṅ ñer ’tsho’i gźir yaṅ śog | | (85)
+de nas blaṅs ste gñid log ’am | | bag myed gyurd kyaṅ bsod nams śugs | | rgyun myi ’chad par du ma źig | | nam mkha’i mñam par rab du byuṅ | | (19)
 
-## III. Verses 21-33
+’di ni ’thad pa daṅ bcas par | | lag bzaṅs kyis ni źus pa las | | dman mos sems can don gyi phyir | | de bźin gśegs pa ñid kyi gsuṅs | | (20)
 
-de bźin nam mkha’i mthas gtugs pa’i | | sems can khams la rnam kun du | | thams chad mya ṅan ’das bar du | | bdag ni ñer ’tsho’i rgyur yaṅ śog | | (86)
+## I. Verses 21-36
 
-ci ltar sṅon gyi bde gśegs kyis | | byaṅ cub thugs ni bskyed pa daṅ | | byaṅ cub sems dpa’i bslab pa la | | de dag rims bźin gnas pa ltar | | (87)
+sems can rnams kyi glad nad tsam | | bsal lo sñam du bsams na yaṅ | | phan ’dogs bsam pa daṅ ldan te | | bsod nams dpag myed ldan ’gyur na | | (21)
 
-de bźin ’gro ba’i phan don du | | byaṅ cub sems ni bskyed bgyi źiṅ | | de bźin du ni bslab pa la ’aṅ | | rim pa bźin du bslad1 par bgyi | | (88)
+sems can re re’i myi bde ba | | dpag du myed pa bsal ’dod ciṅ | | re re’aṅ yon tan dpag myed du | | sgrub par ’dod pa smos ci dgos | | (22)
 
-de ltar blo daṅ ldan pa yis | | rab daṅ byaṅ cub sems bzuṅ nas | | mjug2 kyaṅ rgyas par bya ba’i phyir | | sems ni ’di ltar gzeṅs bstod do | | (89)
+pha’am yaṅ na ma yaṅ ruṅ | | su la ’di ’dra’i1 phan sems yod | | lha daṅ draṅ sroṅ rnams kyaṅ ruṅ | | tshaṅs pa la yaṅ ’di yod dam | | (23)
 
-deṅ du bdag tshe ’bras bu yod | | myi’i srid pa legs par ’thob | | de riṅ saṅs rgyas rigs su skyes | | saṅs rgyas sras su da gyurd to | | (90)
+sems can de dag ñid la’aṅ sṅon | | raṅ gi don du’aṅ ’di ’dra’i sems | | rmyi lam du yaṅ ma rmyis na | | gźan gyi don du ga la skye| (24)
 
-da ni bdag gis ci nas kyaṅ | | rigs daṅ mthun pa’i las brtsams ste | | skyon myed btsun pa’i rigs ’di la | | myhog (sic) par myi ’gyur de ltar bya | | (91)
+gźan dag raṅ don du yaṅ | | myi ’byuṅ sems can don sems gaṅ | | sems can rin cen khyad par ’di | | sṅa na myed pa rmad cig ’khruṅs | | (25)
 
-loṅ bas phyag dar phuṅ po nas | | ci ltar rin cen rñhed (sic) pa ltar | | de bźin ci źig ltar stes nas | | byaṅ cub sems ’di bdag las skyes | | (92)
+’gro ba kun gyi dga’ ba’i rgyu | | sems can sdug bsnal rtsir ’gyur pa | | rin cen sems kyi bsod nams gaṅ | | de la ci ltar gźal gyi laṅ | | (26)
 
-’gro ba’i ’chi bdag ’joms byed pa’i | | bdud rtsi’i mchog kyaṅ ’di yin no | |’gro ba’i dbul ba seld pa’i | | myi zad gter yaṅ ’di yin no | | (93)
+phan par bsams pa tsam gyis kyaṅ | | saṅs rgyas mchod pa khyad ’phags na | | sems can ma lus thams chad kyi | | bde don brtsom pa smos ci dgos | | (27)
 
-’gro ba’i nad rab źi byed pa’i | | sman gyi mchog kyaṅ ’di yin no | | srid lam ’khyam źiṅ dub pa yi | | ’gro ba’i ṅal bso ljon śiṅ yin | | (94)
+sdug bsṅal ’dor ’dod sems yod kyaṅ | | sdug bsṅal ñid la mṅon par rgyug | | bde ba ’dod kyaṅ gti mug pas | | raṅ gi bde ba dgra ltar ’joms | | (28)
 
-’gro ba thams chad ṅan ’gro las | | sgrol bar byed pa’i spyi stegs yin | |’gro ba ñon moṅs gduṅ seld pa’i | | sems kyi zla ba śard pa yin | | (95)
+gaṅ źig bde bas phoṅs pa daṅ | | sdug bsṅal maṅ ldan de dag la | | bde ba kun gyis tshim pa daṅ | | sdug bsṅal thams chad gcod byed ciṅ | | (29)
 
-’gro ba’i myi śes rab rib dag | | dpyis ’byin ñi ma chen po yin | | dam chos ’o ma bsruṅs pa las | | mar gyi sñiṅ khu byuṅ ba yin | | (96)
+gti mug kyaṅ ni sel byed pa | | de daṅ dge mtshuṅs ga la yod | | de ’dra’i sems kyaṅ ga la yod | | bsod nams de ’dra ’aṅ ga la yod | | (30)
 
-’gro ba’i ’dron3 pa srid pa’i lam rgyu źiṅ | | bde ba’i loṅ spyod sbyar bar ’dod pa la | |’di ni bde ba’i mchog du ñer gnas ste | | sems can mgron chen tshim par byed pa yin | | (97)
+phan btags lan glon gaṅ yin pa | | de yaṅ re śig bsṅags ’os na | | ma bcol legs pa byed pa yi | | byaṅ cub sems dpa’ smos ci dgos | | (31)
 
-bdag gis de riṅ skyob pa thams chad kyi | | spyan sṅar ’gro ba bde gśegs ñid daṅ ni | | bar du bde la mgron du bos zin gyis | | lha daṅ lha myin las stsogs dga’i bar gyis | | (98)
+’gro ba ñuṅ zad nar ma’i zas sbyor ba | | skad cig zas tsam sbyin par byed pa daṅ | | brñas bcas ñin phyed ’draṅs par byed pa yis | | dge ba byed pa yin źes skye bos bkur | | (32)
 
-byaṇ cub sems dpa’i spyod pa la ’jug pa las | | byaṅ cub gyi sems yoṅs su gzuṅ ba źes bya ba ste | | le’u gñis pa’o || ||
+sems can graṅs mtha’ yas la dus riṅ du | | bde bar gśegs kyi bde ba bla na myed | | yid la bsam pa mtha’ dag rdzogs byed pa | | rtag du sbyin pa lta źig smos ci dgos | | (33)
+
+gaṅ źig de ’dra’i rgyal sras sbyin bdag la | | gal te ṅan sems skyed par byed pa de | | ṅan sems bskyed pa’i graṅs bźin bskal par ni | | dmyal bar gnas par ’gyur źes thub pas gsuṅs | | (34)
+
+’on te gaṅ źig yid rab daṅ byed na | | de’i ’bras bu de bas lhag par ’phel | | rgyal sras rnams la do gal chen pos kyaṅ | | sdig pa myi ’byuṅ dge ba ṅaṅ gis ’phel | | (35)
+
+gaṅ la sems kyi dam pa rin cen ce | | skyes pa de’i sku la phyag ’tshal źiṅ | | gaṅ la gnod pa byas kyaṅ bder ’breld pa | | bde ba’i ’byuṇ gnas de la skyabs su mchi | | (36)
+
+byaṅ cub sems dpa’i spyod pa la ’jug pa las | | byaṅ cub kyi sems kyi phan yon bśad pa źes bya ba ste le’u daṇ po’o |||
 
 ## II. Verses 1-20
 
@@ -219,279 +227,161 @@ mgon po’i spya ṅar mṅon sum du | | thal sbyar sdug bsṅal ’jigs sems ky
 
 ’dren pa rnams kyis bdag gi sdig | | noṅs pa lags par gzuṅ du gsol | |’di ni bzaṅ po ma lags pas | | slan chad bdag ni yoṅ myi bgyid | | (65)
 
-## IV. Verses 1-20
+## III. Verses 1-20
 
-Chapter Empty
+sems can kun gyi ṅan soṅ gi | | sdug bsṅal ṅal bso’i dge ba daṅ | | byaṅ cub rgyur ’gyur dge bsags pa | | de la rjes su yi raṅ ṅo | | (66)
 
-## IV. Verses 21-40
+lus can ’khor ba’i sdug bsṅal las | | ṅes par thar la yi raṅ ṅo | | skyob pa rnams kyi byaṅ cub daṅ | | rgyal sras la yaṅ yi raṅ ṅo | | (67)
 
-Chapter Empty
+sems thams chad bde mdzad pa’i | | thugs bskyed dge ba rgya mtsho daṅ | | sems can phan par mdzad pa la | | dga’ bas rje su yi raṅ ṅo | | (68)
 
-## IV. Verses 41-48
+phyogs rnams kun gyi saṅs rgyas la | | thal mo sbyar te gsol ba ni | | sems can sdug bsṅal mun ’thom la | | chos kyi sgron ma spar du gsol | | (69)
 
-Chapter Empty
+rgyal ba mya ṅan ’da’ bźed la | | thal mo sbyard ciṅ gsol ba ni | |’gro ’di mdoṅs par myi dgod ciṅ | | bskal pa graṅs myed bźugs par gsol | | (70)
 
-## IX. Verses 1-20
+de ltar ’di dag kun byas ste | | dge ba bdag gis bsags pa gaṅ | | des ni sems can thams chad kyi | | sdug bsṅal thams chad bsal bar śog | | (71)
 
-bsdog pa ’di dag thams chad kyaṅ | | bdag daṅ bźan gyi śes rab don | | de bas mya ṅan ’das pa daṅ | | bde ba ’dod pas śes rab skyed | | (1)
+’gro ba nad pa ci srid du | | nad sos gyur gyi bar du ni | | sman daṅ sman pa ñid dag daṅ | | de’i nad g-yag byed par śog | | (72)
 
-don dam pa daṅ ni kun rdzob ste | | ’di ni bden pa gñis su bśad | | don dam blo’i spyod yul myin | | blo daṅ sgra ni kun rdzob yin | | (2)
+zas daṅ skom gyi char phab ste | | bkres daṅ skom pa’i gnod pa bsal | | mu ge’i bskald pa bar ma’i tshe | | bdag ni zas daṅ skom du gyurd | | (73)
 
-de la ’jig rten rnam gñis mthoṅ | | rnal ’byor pa daṅ de bźin phan1 | | de la rnal ’byor ’jig rten gyis | | ’jig rten phal pa sun yaṅ ’byin | | (3)
+sems can phoṅs śiṅ dbul ba la | | bdag ni myi zad gter gyurd te | | yo byad mkho dgu sna tshogs su | | mdun du ñe bar gnas gyur cig | | (74)
 
-goṅ ma goṅ ma’i khyad par gyis | | rnal ’byord pa yaṅ sun ’byind to | | de ltar rnam gñis mthoṅ bas na | | de phyir don rnams dpyad par bya | | (4)
+lus daṅ de bźin loṅs spyod daṅ | | dus sum dge ba thams chad kyaṅ | | sems can kun gyi don ’grub phyir | | phaṅs pa myed par gtaṅ bar bya | | (75)
 
-’jig rten pa yis dṅos mthoṅ la | | yaṅ dag ñid du ’aṅ rtog par byed | | sgyu ma bźin du myin bas ’dir | | rnal ’byord pa daṅ ’jig rtend rtsod | | (5)
+thams chad btaṅ bas mya ṅan ’da’ | | bdag blo mya ṅan ’das pa sgrub | | thams chad gtaṅ du chabs gcig ma1 | | sems chan rnams la gtaṅ ba mchog | | (76)
 
-gzugs stsogs mṅon sum blo yis ni | | rab du grags kyi tshad mas myin | | de ni myi gtsaṅ las stsogs la | | gtsa stsogs grags pa bźin ste brdzun | | (6)
+bdag gis lus can thams chad la | | lus ’di ci bder byin zin kyis | | rtag du gsod daṅ smod pa ’am | | brdeg stsogs ci dga’r byed la rag | | (77)
 
-’jig rten bzud par bya ba’i phyird | | mgon po yis ni dṅos bstand te | |
+bdag gi lus kyis rtse byed dam | | co ’dri gźa’i[(sic??)] rgyu byed kyaṅ | | bdag gi lus ’di byin zin gyis | | ’di’i kha das ci źig bya | | (78)
 
-sgyu ma lta bu’i rgyal ba las | | bsod nams ’byuṅ bar gsuṅs pa bźin | | (7)gal te sems can sgyu ’dra na | | śi nas ci ste skye źe na | |
+de la gnod par myi ’gyur ba’i | | las gaṅ yin pa ’aṅ byed du chug | | bdag la dmyigs nas nam du yaṅ | | ’ga’ yaṅ don myed ma gyur cig | | (79)
 
-ci srid rkyen rnams tshogs ’gyurd pa’ | | de srid sgyu ma ’aṅ ’byuṅ bar ’gyur | | (8)rgyun riṅ tsam gyis ci ltar na | | dṅos po bden par yod pa yin | |
+bdag la dmyigs nas gaṅ dag gi | | khro ba ’am dad pa’i sems byuṅ ba | | de ñid rtag du de dag gi | | don kun ’grub pa’i rgyur gyur cig | | (80)
 
-sgyu ma’i skyes bu bsad stsogs la | | sems myed phir na sdig pa myed | | (9)sgyu ’dra’i sems ldan de la ni | | phan daṅ gnod pa srid pa yin | |
+gaṅ dag bdag la kha zer ram | | gźan gaṅ gnod par byed pa ’am | | de bźin phyar ka gtoṅ ba yaṅ | | thams chad byaṅ cub skal ldan gyurd | | (81)
 
-sṅags las stsogs pa mthu myed phyir | | rgyu ma la ni sems myi ’byuṅ | | (10)sna tshogs rkyen las byuṅ ba yi | | sgyu2 ma de yaṅ sna tshogs pa | |
+bdag ni mgon myed rnams kyi mgon | | lam źugs rnams kyi ded pon daṅ | | rgal ’dod rnams kyi gru daṅ ni | | gziṅs daṅ zam pa ñid du ’gyur | | (82)
 
-rkyen gcig gis kun nus pa ni | | gaṅ na ’aṅ yod pa ma yin no | | (11)gal te don dam mya ṅan ’das | | kun rdzob ’khor ’gyur de lta na | |
+gliṅ don gñer la gliṅ daṅ ni | | gnas mal ’dod la gnas mal daṅ | | bdag nil us can bran ’dod pa | | kun gyi bran du gyur par śog | | (83)
 
-saṅs rgyas kyaṅ ni ’khor ’gyur bas | | byaṅ cub spyod pas ci źig bya | | (12)rkyen rnams rgyu3 ni ma chad na | | ’bras bu ldog par myi ’gyur gyi | |
+yid bźin nor daṅ bum pa bzaṅ | | rig sṅags grub daṅ sman chen daṅ | | dpag bsams kyi ni śiṅ dag daṅ | | lus can rnams kyi ’dod bźor gyurd | | (84)
 
-rkyen rnams rgyun ni chad ’gyurd na | | kun rdzob du yaṅ myi ’byuṅ ṅo | | (13)gaṅ tshe ’khruld pa yaṅ myed na | | sgyu ma gaṅ gis dmyigs par ’gyur | |
+sa stsogs ’byuṅ ba chen po daṅ | | nam mkha’ bźin du rtag par yaṅ | | sems can dpag tu myed pa yi | | rnam maṅ ñer ’tsho’i gźir yaṅ śog | | (85)
 
-gaṅ tshe khyod la sgyu ma yaṅ | | myed na de tshe ci źig dmyigs | | (14)
+## III. Verses 21-33
 
-gaṅ tshe sems ñid sgyu ma na | | des na gaṅ źig gaṅ gis dmyigs | |
+de bźin nam mkha’i mthas gtugs pa’i | | sems can khams la rnam kun du | | thams chad mya ṅan ’das bar du | | bdag ni ñer ’tsho’i rgyur yaṅ śog | | (86)
 
-ral gyi so ni raṅ la raṅ | | ci ltar myi gcod de bźin yid | | (15)gal te mar mye bźin du ni | | raṅ gźan gsal bar byed ce na | |
+ci ltar sṅon gyi bde gśegs kyis | | byaṅ cub thugs ni bskyed pa daṅ | | byaṅ cub sems dpa’i bslab pa la | | de dag rims bźin gnas pa ltar | | (87)
 
-mar mye gsal bar byed ma yin | | ’di ltar mun gyis bsgrubs4 pa myed | | (16)sṅon po dag ni śel lta bur | | sṅon po’i rgyu la myi ltos ste | |
+de bźin ’gro ba’i phan don du | | byaṅ cub sems ni bskyed bgyi źiṅ | | de bźin du ni bslab pa la ’aṅ | | rim pa bźin du bslad1 par bgyi | | (88)
 
-## IX. Verses 101-120
+de ltar blo daṅ ldan pa yis | | rab daṅ byaṅ cub sems bzuṅ nas | | mjug2 kyaṅ rgyas par bya ba’i phyir | | sems ni ’di ltar gzeṅs bstod do | | (89)
 
-phyi nas de ni skyes gyurd na | | dran bar zad kyi myoṅ ma yin | | (70)bdag gis bdag ñid myoṅ myin la | | gźan gyis kyaṅ ni myoṅ myi ’gyurd | |
+deṅ du bdag tshe ’bras bu yod | | myi’i srid pa legs par ’thob | | de riṅ saṅs rgyas rigs su skyes | | saṅs rgyas sras su da gyurd to | | (90)
 
-tshor ba po yaṅ ’ga’ myed de | | de bas tshor ba yaṅ dag myind | | (71)de ltar bdag myed tshogs ’di la | | su źig ’di yis gnod par ’gyurd | |
+da ni bdag gis ci nas kyaṅ | | rigs daṅ mthun pa’i las brtsams ste | | skyon myed btsun pa’i rigs ’di la | | myhog (sic) par myi ’gyur de ltar bya | | (91)
 
-de lta na ni su źig la | | ’phrad pa ’am ’bral ba ’dod [..]1 ’byuṅ | | (72)
+loṅ bas phyag dar phuṅ po nas | | ci ltar rin cen rñhed (sic) pa ltar | | de bźin ci źig ltar stes nas | | byaṅ cub sems ’di bdag las skyes | | (92)
 
-yid ni dbaṅ po la myi gnas | | gzugs stsogs la myin bar na ’aṅ myin | | naṅ na ’aṅ yod myin phyi na ’aṅ myed | | gźan na ’aṅ sems ni yod ma yin | | (73)
+’gro ba’i ’chi bdag ’joms byed pa’i | | bdud rtsi’i mchog kyaṅ ’di yin no | |’gro ba’i dbul ba seld pa’i | | myi zad gter yaṅ ’di yin no | | (93)
 
-lus la gaṅ myed gśan na ’aṅ myed | | ’dres myin tha dad ma yin gaṅ | | de ni chuṅ zad yod myin ’des | | sems can raṅ bźin mya ṅan ’das | | (74)
+’gro ba’i nad rab źi byed pa’i | | sman gyi mchog kyaṅ ’di yin no | | srid lam ’khyam źiṅ dub pa yi | | ’gro ba’i ṅal bso ljon śiṅ yin | | (94)
 
-śes bya las ni śes sṅa na | | de ni ci la dmyigs te skye | | śes daṅ śes bya lhan gcig na | | de ni ci la dmyigs sta2 skye | | (75)
+’gro ba thams chad ṅan ’gro las | | sgrol bar byed pa’i spyi stegs yin | |’gro ba ñon moṅs gduṅ seld pa’i | | sems kyi zla ba śard pa yin | | (95)
 
-śes bya dus na de yod na | | śes byas de la ci źig bya | | raṅ gis gnas pa ’ga’ myed de | | rgyu myed nam ka’i men tog bźin | | (76)
+’gro ba’i myi śes rab rib dag | | dpyis ’byin ñi ma chen po yin | | dam chos ’o ma bsruṅs pa las | | mar gyi sñiṅ khu byuṅ ba yin | | (96)
 
-## IX. Verses 121-140
+’gro ba’i ’dron3 pa srid pa’i lam rgyu źiṅ | | bde ba’i loṅ spyod sbyar bar ’dod pa la | |’di ni bde ba’i mchog du ñer gnas ste | | sems can mgron chen tshim par byed pa yin | | (97)
 
-Chapter Empty
+bdag gis de riṅ skyob pa thams chad kyi | | spyan sṅar ’gro ba bde gśegs ñid daṅ ni | | bar du bde la mgron du bos zin gyis | | lha daṅ lha myin las stsogs dga’i bar gyis | | (98)
 
-## IX. Verses 141-160
+byaṇ cub sems dpa’i spyod pa la ’jug pa las | | byaṅ cub gyi sems yoṅs su gzuṅ ba źes bya ba ste | | le’u gñis pa’o || ||
 
-rkyen rnams so so ’dus pa las | | rnam par gnas pa ma yin źiṅ | |
+## V. Verses 101-109
 
-gźan nas ’oṅ ba ma yin la | | gnas pa myed la ’gro ba ’aṅ myed | | (77)sgyu ma daṅ ni khyad myed la | | rmoṅs pa rnams kyis bden par brtags | …………………………………………………………… …………………………………………………………… (78)
+| mdo sde rnams la bslab pa snaṅ | | de bas mdo sde klag par bya | | nam mkha’i snyiṅ po’i mdo sde ni | | thog ma ñid du blta bar bya | | (90)1
 
-sgyu mas spruld pa gaṅ yin daṅ | | sgyu1 rnams kyis ni gaṅ spruld pa’ | | de ni gaṅ nas ’oṅ ’gyur źiṅ | | gaṅ du ’gro ba brtag par gyis | | (79)
+| ’phags pa na ga rdzu na yis | | mdo rnams kun las btus pa yaṅ | | rab du(sic) ’bad de blta dgos pas | | de’i ’og du(sic) blta bar bya | | (91)2
 
-dṅos po yod par gyurd pa la | | rgyu rnams kyis ni ci źig bya | …………………………………………………………… …………………………………………………………… (80)
+## VII. Verses 1-20
 
-myed pa’i tshe na ’aṅ dṅos myed na. | | nam źig dṅos po ’buṅ bar ’gyur | | dṅos po skye ba myed pa yis | | dṅos myed de ni ’brald myi ’gyurd | | (81)
+de ltar bzod pas brtson ’grus brtsam | | ’di ltar btson la byaṅ cub gnas | | rluṅ myed g-yo ba myed pa bźin | | bsod names brtson grus myed myi ’byuṅ | | (1)
 
-dṅos po myed daṅ ma bral nas | | dṅos po yod pa’i skabs myi ’byuṅ | | raṅ bźin gñis su thald gyurd phyir | | dṅos po dṅos myed ñid myi ’gyur | | (82)
+sgyid lug sñom pa’i stobs bcom ste | | bdag ñid dbaṅ du gyurd pa daṅ | | bdag daṅ bźan du mñam pa daṅ | | gźan daṅ bdag du brje bar gyis | | (2)
 
-de bźin ’gag pa yod myin źiṅ | | rtag pa yaṅ ni myi dmyigs so | | de bas skye bo ’di dag kun | | skye ba myed ciṅ ’gag pa myed | | (83)
+bdag gi byaṅ cub ga la źes | | sgyid lug bar ni myi bya ste | |’di ltar de bźin gśegs pa ni | | bden pa gsuṅ bas bden ’di gsuṅs | | (3)
 
-’gro ba rnams ni rmyi lam ’dra | | chu śiṅ bźin du sñiṅ po myed | | mya ṅan ’das daṅ ma ’das pa ’aṅ | | yaṅ dag ñid du khyad par myed | | (84)
+sbraṅ bu śa sbraṅ buṅ ba daṅ | | de bźin srin bur gaṅ gyurd pa’ | | des kyaṅ brtson ba’i stobs bskyed nas | | byaṅ cub ’thob dka’ bla myed ’thob | | (4)
 
-de ltar stoṅ pa’i dṅos rnams la | | ci rñhed ci źig phrogs par ’gyurd | | gaṅ gis gaṅ la rim mgro ’am | | yoṅs su rñas pa ’byuṅ bar ’gyurd | | (85)
+bdag lta rigs kyi myir skyes la | | phan daṅ gnod pa’i ṅo śes pas | | byaṅ cub spyod pa btaṅ na | | bdag gis byaṅ cub cis myi ’thob | | (5)
 
-bde daṅ sdug bsṅal ga la źig | | myi dga’r ci yod dga’r ci yod | | ṅo bo ñid du btsal byas na | | sred pa gaṅ źig gaṅ la sred | | (86)
+’on te rka lag las stsogs pa | | btaṅ dgos bdag ni ’jigs śe na | | gces daṅ myi gces ma dpyad par | | rmoṅs pas bdag ni ’jigs par zad | | (6)
 
-gsond gyi ’jig rten ’di brtags na | | ’di la su źig ’chi bar ’gyur | |’khor ba na ni gaṅ źig gi | | dgrar gyurd gaṅ yin gñen gaṅ yin | | (87)
+## VII. Verses 21-40
 
-bśes pa gaṅ źig thams chad kyaṅ | | mkha’ ’drar yaṅ dag yoṅs śes kyis2 | | bdag ñid bde bar ’dod rnams kyi3 | | ’thab daṅ spro ba’i rgyu dag gis | | (88)
+bskal pa bye ba graṅs myed du | | lan graṅs du mar gcad pa daṅ | | dbug daṅ bsreg daṅ gśeg ’gyur gyi | | byaṅ cub ’thob par myi ’gyur ro | | (7)
 
-’khrug pa daṅ ni ’ga’ bar ’gyurd | | mya ṅan ñon moṅs ’cher4 ba daṅ | | mgo gcad pa daṅ brdeg pa yis | | śan5 du myi bder ’tsho bar byed | | (89)
+bdag gi byaṅ cub sgrub pa yi | | sdug bsṅal ’di nit shad yod de | | zug rṅu khoṅ rlag gnod bsal1 phyir | | lus rma gnod pa’i sdug bsṅal bźin | | (8)
 
-## IX. Verses 161-168
+smand pa kun kyaṅ gso dpyad kyi | | myi bde bay is nad myed byed | | de bas sdug bsṅal maṅ po dag | | gźom phyir myi bde chuṅ bzod bya | | (9)
 
-dper na ’ga’ źig khrus byas nas | | yaṅ daṅ yaṅ du myer ’jug pa | | de bźin bde ’gror lhags na ni | | bde la ’jol ñags spyad spyad nas | | (90)śi nas yun riṅ sdug bskal1 ba’ | | myi bzad ṅan soṅ lhuṅ gyur yaṅ | | ṅan pa rnams ni bdag ñid la | | bde bar gnas sñam brlom par byed | | (91)
+gso dpyad phal2 pa ’di ’dra ba ’aṅ | | smand pa’i mchog gis ma mdzad de | | cho ga śin du ’jam po yis | | nad chen dpag myed gso bar mdzad | | (10)
 
-nam źig dmyigs pa myed tshul du | | gus par bsod nams tshogs bsags nas | | dmyigs pas phuṅ bar ’gyur rnams la | | stoṅ pa ñid cig ston par ’gyurd | | (92)
+tshod ma las stsogs sbyin pa la ’aṅ | | ’dren pa thog mar sbyor3 bar bdzad | | de la goms na phyi nas ni | | rim gyis raṅ gi śa yaṅ gtoṅ | | (11)
 
-byaṅ cub sems dpa’i spyod pa la ’jug pa las | | śes rab bstand pa źes bya ba ste | | le’u brgyad pa’o ||
+gaṅ tshe raṅ gi lus la ni | | tshod stsogs lta bu’i blo skyes pa | | de tshe ś alas stsogs gtoṅ ba | | de la dka’ ba ci źig yod | | (12)
 
-## IX. Verses 21-40
+sdig pa spaṅs phyir sdug bsṅal myed | | mkhas pa’i phyir na myi dga’ myed | |’di ltar log par rtog pa daṅ | | sdig pas sems daṅ lus la gnod | | (13)
 
-sṅon po ñid du ’dug pa gaṅ | | raṅ la raṅ go1 sṅon por byed | | (17)
+bsod nams kyis nil us bde la | | mkhas pa yis ni sems bde na | | gźan don ’khor bar gnas kyaṅ ni | | sñiṅ rje can dag ci ste skyo | | (14)
 
-mar mye gsal bar byed do źes | | śes par2 śes te brjod byed na | | blo ni gsal bar byed do źes | | gaṅ gis śes ste de skad brjod | | (19)
+’di ni byaṅ cub sems stobs kyis | | sṅon gyi sdig pa zad byed ciṅ | | bsod nams rgya mtsho sdud byed phyir | | ñan thos rnams4 pas mchog du bśad | | (15)
 
-gsal lam myi gsal yaṅ ruṅ ste | | sus kyaṅ ci bźin ma mthoṅ bas | | mo śam gyi ni bu bźin du | | brjod du zin kyaṅ don myed do | | (20)
+de bas skyo ṅal kun seld pa’i | | byaṅ cub sems kyi rta źon nas | | bde nas bde bar ’gro ba la | | sems śes su źig sgyid lug ’gyur | | (16)
 
-gal te raṅ rig yod myin na | | rnam śes ci ltar dran bar ’gyur | | don dran gyurd pa’i sgo ñid nas | | dpyad myi dgos par de dran no | | (21)
+sems can don ni ’grub bya na | | mos brtan dga’ daṅ rigs dpuṅ bskyed | | mos pa sdug bsṅal ’jigs pa daṅ | | de’i phan yon bsam pas bskyed | | (17)
 
-rkyen dag daṅ ni ldan ba yi3 | | śes pa gsal bar byed ce na | | bzugs daṅ myig sman las stsogs kyaṅ | | śes pa ñid du ’dus myin ’am4 | | (18)
+## VII. Verses 41-60
 
-de5 ltar mthoṅ daṅ thos pa kun | | ’di la dgag par bya myed kyi | |’dir ni sdug bsṅal rgyur ’gyur ba | | dben6 ba ñid du rtog pa zlog | | (22)
+ñon moṅs phyogs kyi khrod gnas na | | rnam pa stoṅ du sran gzugs te | | lwa las stsogs pas seṅ ge bźin | | ñon moṅs tshogs kyis myi tshugs bya | | (18)
 
-sgyu ma lta bur śes na yaṅ | | gaṅ tshe’i7 sgyu ma bud med la | | de byed ñid kyaṅ chags skye na | | ci ltar ñon moṅs ldog par ’gyur | | (23)
+## VII. Verses 61-75
 
-de byed pa’i ñon moṅs daṅ | | śes bya ba’i bag chags ma spaṅs kyi | |
+ñam ṅa che thaṅ byuṅ gyurd kyaṅ | | myi yis myig ni bsruṅ ba ltar | |
 
-stoṅ pa ñid la goms pas ni | | dṅos po’i bag chags spaṅs par ’gyurd | | (24)
+de bźin gnas skabs thams chad du | | rigs pa las ni gźan myi spyad | | (19)
 
-gaṅ tshe gaṅ źig myed do źes | | brtag bya’i dṅos po myi dmyigs pa | | de tshe chuṅ zad myed do źes | | rtog pa ñid kyaṅ spoṅ bar ’gyur | | (25)
+rtsed mo’i bde ’bras ’dod pa ltar | | ’di yis bya ba’i las gaṅ yin | | las de la ni źen bya ste | | las des myi ṅoms dga’ bar bya | | (20)
 
-gaṅ tshe dṅos daṅ dṅos myed gñis | | blo’i mdun na myi dmyigs8 pa | | de tshe rnam pa gźan myed pas | | dmyigs pa myed pas rab du źi | | (26)
+bde ba’i don du las byas kyaṅ | | bder ’gyur myi ’gyur gtol myed kyi | | gaṅ gi las ñid bder gyurd pa | | de las myi byed nam źig bde | | (21)
 
-yid bźin nor bu dpag bsams śiṅ | | ci ltar re ba yoṅs bskoṅ ba | | de bźin sems can bsod nams kyi | | dbaṅ gis rgyal ba’i sku snaṅ ṅo | | (27)
+spu gri sor chags spraṅ rtsi lta’i | | ’dod pa rnams kyi myi ṅoms na | | rnam smyind bde la źi ba yi | | bsod nams kyis lta ci ste ṅoms | | (22)
 
-mkha’ ldiṅ grub pas ci lta bur | | mchod stoṅ9 bsgrubs nas ’das gyurd na | | de ’das yun riṅ lon yaṅ de | | dug las stsogs pa źi bar byed | | (28)
+de ltas las tshard phyin bya phyir | | ñi ma phye dus gduṅs pa yi | | glaṅ chen mtsho phrad mtshor ’jug ltar | | las de la ni ’jug par bya | | (23)
 
-byaṅ cub spyod pas tshul bźin du | | rgyal ba’i mchod sdoṅ bsgrubs pa yaṅ | | byaṅ cub sems dpa’ ’das gyurd kyaṅ | | don rnams thams chad mdzad par ’gyurd | | (29)
+rjes su myi bder ’gyur ba’i las | | rig ’gyur de ma thag du gtaṅ | | de ni śin du rdzogs na yaṅ phyi phyir byed ’dod spaṅ bar bya | | (24)
 
-## IX. Verses 41-60
+’thab rñiṅ dgra daṅ lhan cig du | | g-yul ṅor ral khar lhags pa bźin | | ñyon moṅs mtshon las bzur bya źiṅ |1 | ñon moṅs dgra rnams ’jebs par gtag | | (25)
 
-lam ’di ñid kyis ’tshaṅ rgya źes | | brtsan ba’i luṅ las ’byuṅ ba yaṅ | | yaṅ dag man ṅag brgyud pas śes | | khyod kyi gźuṅ gis ci ltar ’grub | | (31)
+g-yul du ral gyi lhuṅ gyur na | | ’jigs pas myur du lend pa ltar | | de bźin dran pa’i mtshon śor na | | dmyal ba’i ’jigs dran myur du blaṅ | | (26)
 
-de la yid ches de ’grub na | | theg chen la yaṅ yid ches kyis1 | | gñi ga ’dod pa ben na ni | | rig byed rnams kyaṅ bden par ’gyurd | | (32)
+ci ltar khrag la brten bcas nas | | dug ni lus la khyab ’gyur ba | | de bźin glags ni rñhed (sic) gyurd na | | ñes pas sems la khyab par ’gyur | | (31)
 
-gal te phan tshund ’gal źe na | | ’du las stsogs pa ’aṅ dor dgos so | | sems can myi mthun dga’ bya’i phyir | | gsuṅs pa de ci myi ’dod dam | | (33)2
+yuṅs mar gkaṅ ba’i snod bskur la | | ral gyi thogs pas druṅ bsdad de | | bo na gsad bsdigs ’jigs pa ltar | | brtul źugs can gyis de bźin bsgrim | | (27)
 
-de ltar stoṅ pa yid3 phyogs la | | sun ’byin pa ni ’thad ma yin | | de bas the tsom myed par ni | | stoṅ pa ñid la bsgom par gyis | | (34)
+de bas paṅ du sbrul ’oṅs na | | ji ltar riṅs su ldaṅ ba ltar | | de bźin gñid daṅ sñom ’oṅs na | | myur du de dag bzlog par bya | | (32)
 
-ñon moṅs pa daṅ śes bya’i sgrib | | mun pa’i gñan po stoṅ pa ñid | | myur du thams chad mkhyen ’dod na | | de ni ci ste bsgom myi bya | | (30)
+ñes pa byuṅ ba re re źiṅ | | bdag la smad nas ci nas kyaṅ | | bdag la phyis ’di myi ’byuṅ ba | | de ltar bya źes yun riṅ bsam | | (28)
 
-sdug bsṅal skyed dṅos gaṅ yin pa | | de las ’jigs pa skye graṅ na | | stoṅ ñid ’jigs pa źi byed na | | de yis ’jigs skyer ci źig yod | | (35)
+dge bśes ’phrad daṅ dge ba’i las | | ’thob par ’dod pa’i rgyu ’di yis | | ci ltar gnas skabs thams chad du | | dran pa goms par bya sñam na | | (29)
 
-bdag ces bya ba ’ga’ yod na | | ci yaṅ ruṅ las ’jigs graṅ na | | bdag ñid cuṅ zad yod myin na | | su źig la ni ’jigs par ’gyur | | (36)
+bag yod gtam ni dran byas nas | | bdag ñid zo bdog bde bya źiṅ | | ci nas las byuṅ sṅon rol nas | | śes bźin la yaṅ ’jug par bya | | (30)
 
-so daṅ skra sen bdag ma yin | | bdag ni rus pa khrag ma yin | | snabs myin bad kan ma yin te | | chu ser daṅ ni rnag kyaṅ myin | | (37)
+ci ltar śiṅ bal ’gro ba daṅ | | ’oṅ ba rluṅ gi dbaṅ gyurd pa | | de bźin ’byord pa mos pa yi | | dbaṅ du gyurd pas myur du ’grub | | (33)
 
-bdag ni źag daṅ rtuld4 myin te | | bdag ni glo mchin dag kyaṅ myin | | naṅ grol gźan yaṅ bdag myin te | | bdag ni phyi sa gcin ma yin | | (38)
-
-śa daṅ pags pa bdag myin te | | drod daṅ rluṅ yaṅ bdag ma yin | | bu ga bdag myin rnam kun du | | rnam śes drug ni bdag ma yin | | (39)
-
-## IX. Verses 61-80
-
-gal te bdag myig raṅ bźin na | | bdag gis sgra ni thos myi ’gyurd | | de bźin sna las stsogs pa yi | | bco brgyad khams la ’aṅ skyon du ’gyurd | | (42)de bźin bde myin sdug bsṅal myind | | ’dod chags źe sdaṅ stsogs bdag myind | | de ltar bdag tu ruṅ ba gaṅ | | de ni ’ga’ yaṅ yod ma yin | | (43)
-
-sems ’di ñid ni ma gtogs pa’ | | sems pa yod myin bum pa bźin | | sems pa myed pa ’aṅ bdag myind te | | sems pa myed phyir bum pa bźin | | (44)
-
-lus las stsogs pa gyurd kyaṅ ni | | gaṅ źig ’gyur bar myi ’dod pa’ | | de la ’aṅ las ’bras yod na ni | | mkha’ la aṅ de dag cis myi ’dod | | (45)sa bon la ni yod pa’i cha | | ’bras bu’i dus na snaṅ ba bźin | | de bźin lus stsogs myi rtag la ’aṅ | | ce ste las daṅ ’bras myi ’dod | | (46)byis ba’i lus la gcoṅ daṅ ni | | byi ba’i dug ni źend gyurd pa’ | | rgan la sdaṅ ba de bźin du | | ci ste las daṅ ’bras myi ’dod | | (47)mṅal na ’dug pa ’das gyurd na | | khu źo’i byis pa gźan skyer ’gyur | | byis pa ’das na gźo nu ñid | | de ’das de’i ’og dar la ’bab | | (48)dar la bab yal rgan por ’gyur | | rga ba ’das na ro yaṅ ’byuṅ | |
-
-lus źig rtag na de sñed kyi | | gnas skabs myi srid nam ka bźin | | (49)dper na ñin re gźan ñid pas | | gźon nu dar la bab gyurd ba | | de bźin skad cig gźan yin bas | | byis pa gźon nu ñid du ’gyurd | | (50)gaṅ tshe yun riṅ gnas nas kyaṅ | | ci ltar skyes bźin ye ’dug na | | de tshe de la khyad myed pas | | nams kyaṅ ’jigs par ’gyur ba myed | | (51)de ltar sems can ’ga’ myed de | | dṅos po ’di dag skad cig ma | | g-yo ba myed pa’i chos rnams las | | g-yo ba myed pa’i1 ’byuṅ źiṅ ’jig | | (52)
-
-gal te yid ni bdag yin na | | ’gags yid da ltar yod par ’gyur | |’on te ma ’oṅ sems bdag yin | | da ltar bdag ni myed par ’gyurd | | (40)gal te bum sems bum yin na | | bum pa’i sems su de myi ’gyur | | gal te byuṅ sems bdag yin na | | źi gnas bdag ni myed par ’gyurd | | (41)
-
-ci ltar chu śiṅ stoṅ po dag | | cha śas phye na ’ga’ myed pa | | de bźin rnam par dpyas2 btsal na | | bdag kyaṅ yaṅ dag ñid ma yin | | (55)
-
-gal te sems can yod myin na | | su la sñiṅ rje bya źe na | | dgos pa’i don du khas blaṅs nas | | bdag ñid du ni rab brtags pa’i | | (53)
-
-chos kyi khyad par la dmyigs nas | | śes ldan rnams kyi brtse ’byuṅ ste | | ci ltar khyed la grags pa bźin | | sems can rnams la myi thad myed | | (54) bdag myed na ni su źig ’jigs | | su bciṅs su źig grol bar ’gyurd | |’on kyaṅ bdag du sems yod pas | | bdag ni ’di ltar dge la brtson | | (56)
-
-lus ni rkaṅ pa byind pa myin | | brla daṅ rked pa lus ma yin | | lus ni lto daṅ rgyab myin te | | de ni naṅ grol rnams ma yin | | (57)
-
-lus ni mgo daṅ mgrin myind te | | ’di la lus gźan gaṅ źig yin | ……………………………………………………………… ……………………………………………………………… (58)
-
-## IX. Verses 81-100
-
-gal te lus ’di thams chad la | | cha re źig gis gnas gyurd na | | de’i lhag ma myi gnas pa’ | | de ni bdag ñid gaṅ na gnas | | (59)
-
-lus ni lag stsogs thams chad la | | bdag ñid kun kyis gnas na ni | | lag stsogs de dag ci sñed pa | | de sñed kyi ni lus su ’gyurd | | (60)
-
-lus ni lag lastogs1 naṅ gnas na | | bkab pa ci ltar snaṅ bar ’gyur | |’on te lus ’di phyi na gnas | | lag stsogs snaṅ bar myi ’gyur ro | | (61)lag lastogs2 pa bkab snaṅ na | | lag stsogs lus can ñid myin3 ’gyurd | | cha śas myed rnams cha chan gyi | | naṅ du ’aṅ ’jug par ruṅ ma yin | | (62)
-
-gal te phyi naṅ lus myed na | | ci ltar lus ni lag stsogs gnas | | lag las stsogs las gźan myed na | | de ni ci ltar yod pa yin | | (63)
-
-de bas lus myed gti mug pas | | lag las stsogs pa4 lus blo ’byuṅ | | dbyibs su bkod pa’i khyad par gyis | | śiṅ la skyes bu’i blo ’byuṅ bźin | | (64)
-
-ci srid rkyen ni tshogs gyurd pa | | de srid myi’i lus blo ’byuṅ | | de bźin ci srid lag stsogs tshogs | | de srid ’di la lus su snaṅ | | (65)
-
-de bźin sor mo’i tshogs rnams las | | rkaṅ pa yaṅ ni gaṅ źig yod | | de yaṅ tshigs gi tshogs yin la | | tshigs kyaṅ raṅ gi cha śas dbye | | (66)
-
-cha śas kyaṅ ni rdul phye nas | | de yaṅ de ’drar rnam par gźig | | phyogs cha rnams kyaṅ cha myed pas | | nam mkha’ daṅ mtshuṅs des rduld myed | | (67)
-
-rdul rnams myed pas bstsags pa myed | | de phyir gzugs kyi phuṅ po myed | | de ltar brtags na rmi lam lta’i | | gzugs la su źig chags par byed | | (68)de ltar gaṅ tshe lus myed pa’ | | de tshe skyes gaṅ bud myed gaṅ | |
-
-mthoṅ ba ’am reg pa gaṅ yaṅ ruṅ | | rmyi lam sgyu ma’i raṅ bźin ’dra | | (69)sems daṅ lhan cig skyes pa’i phyir | | tshor bas myoṅ ba myed par ’gyurd | |
-
-## I. Verses 1-20
-
-dal ’byor ’di ni rñhed (sic) par śin du dka’ | | skyes bu’i don sgrub thob ’gyur pa la | | gal te ’di la phan pa ma bsgrubs na | | phyis ’di yaṅ dag ’byor par ga la ’gyur | | (4)
-
-ci ltar mtshan mo mun nag sprin rum nas | | glog ’gyu skad cig rab snaṅ ston pa ltar | | de bśin saṅs rgyas mthu yis brgya lam na | | ’jig rten bsod nams blo gros thang ’ga’ ’byuṅ | | (5)
-
-de ltas dge ba ñam chuṅ ñid la rtag | | sdig pa stobs chen śin du myi bzad pa | | de ni rdzogs pa’i byaṅ cub sems myin par | | dge gźan gaṅ gis zild kyis non par ’gyur | | (6)
-
-bskald pa du mar rab dgoṅs bdzad pa yi | | thub dbaṅ rnams kyi ’di ñid phan par gzigs | |’dis ni tshad myed skye bo’i tshogs rnams kyis | | bde mchog bde blag ñid du thob par byed | | (7)
-
-’jigs daṅ sdug bsṅal brgya phrag gźom ’dod ciṅ | | sems chan myi bde bsal bar ’dod pa daṅ | | bde maṅ brgya phrag spyod par ’dod pas kyaṅ | | byaṅ cub sems ñid rtag du gtaṅ myi bya | | (8)
-
-byaṅ cub sems skyed gyur na skad gcig gis | | ’khor ba’i btson rar bstams pa ñam thag rnams | | bde gśegs rnams kyi sras śes brjod bya źiṅ | | jig rten lha myir bcas pas phyag byar ’gyur | | (9)
-
-gser sgyur rtsi’i rnam pa mchog lta bur | | myi gtsang lus ’di blaṅs nas rgyal ba’i sku | | rin cen rin thang myed par sgyur bas na | | byaṅ cub sems śes bya ba rab brtan zuṅ | | (10)
-
-’gro ba’i ded pon gcig pu tshad myed blos | | legs par yoṅs su brtags na rin can pas | |’gro ba’i gnas daṅ ’bral bar ’dod pa rnams | | rin cen byaṅ cub sems legs1 brtan par zuṅ | | (11)
-
-dge ba gźan kun chu śiṅ bźin du ni | | ’bras bu bskyed nas zad par ’gyur ba ñid | | byaṅ cub sems kyi ljon śiṅ rtag par yaṅ | | ’bras bu ’byin pas myi zad ’phel bar ’gyur | | (12)
-
-sdig2 pa śin du myi3 bzad byas na yaṅ | | dpa’ la rten nas ’jigs pa chen pol tar | | gaṅ la brten nas yud kyis sgrol ’gyur ba | | de la bag can rnams kyis ci myi brten | | (13)
-
-des ni dus mtha’i mye bźin sdig cen rnams | | skad cig gcig gis nes par sred par byed | | de’i phan yon dpag du myed pa dag | | byams mgon blo daṅ ldan pas nor bzaṅs bśad | | (14)
-
-byaṅ cub sems de mdor bsdu na | | rnams pa gñis su śes bya ste | | byaṅ cub smon pa’i sems daṅ ni | | byaṅ cub ’jug pa ñid yin no | | (15)
-
-’gro bar ’dod daṅ ’gro ba yi | | bye brag ci ltar śes pa ltar | | de źin mkhas pas ’di gñis kyi | | bye brag rim bźin śes par bya | | (16)
-
-byaṅ cub smon dpa’i sems las ni | | ’khor tshe ’bras bu che ’byuṅ yaṅ | | ci ltar ’jug pa’i sems bźin du | | bsod nams rgyun chags ’byuṅ ba myin | | (17)
-
-gaṅ nas bzuṅ ste sems can khams | | mtha’ yas rab du dgrol ba’i phyir | | myi ldog pa’i sems kyis su | | sems de yaṅ dag blaṅs ’gyur pa | | (18)
-
-de nas blaṅs ste gñid log ’am | | bag myed gyurd kyaṅ bsod nams śugs | | rgyun myi ’chad par du ma źig | | nam mkha’i mñam par rab du byuṅ | | (19)
-
-’di ni ’thad pa daṅ bcas par | | lag bzaṅs kyis ni źus pa las | | dman mos sems can don gyi phyir | | de bźin gśegs pa ñid kyi gsuṅs | | (20)
-
-## I. Verses 21-36
-
-sems can rnams kyi glad nad tsam | | bsal lo sñam du bsams na yaṅ | | phan ’dogs bsam pa daṅ ldan te | | bsod nams dpag myed ldan ’gyur na | | (21)
-
-sems can re re’i myi bde ba | | dpag du myed pa bsal ’dod ciṅ | | re re’aṅ yon tan dpag myed du | | sgrub par ’dod pa smos ci dgos | | (22)
-
-pha’am yaṅ na ma yaṅ ruṅ | | su la ’di ’dra’i1 phan sems yod | | lha daṅ draṅ sroṅ rnams kyaṅ ruṅ | | tshaṅs pa la yaṅ ’di yod dam | | (23)
-
-sems can de dag ñid la’aṅ sṅon | | raṅ gi don du’aṅ ’di ’dra’i sems | | rmyi lam du yaṅ ma rmyis na | | gźan gyi don du ga la skye| (24)
-
-gźan dag raṅ don du yaṅ | | myi ’byuṅ sems can don sems gaṅ | | sems can rin cen khyad par ’di | | sṅa na myed pa rmad cig ’khruṅs | | (25)
-
-’gro ba kun gyi dga’ ba’i rgyu | | sems can sdug bsnal rtsir ’gyur pa | | rin cen sems kyi bsod nams gaṅ | | de la ci ltar gźal gyi laṅ | | (26)
-
-phan par bsams pa tsam gyis kyaṅ | | saṅs rgyas mchod pa khyad ’phags na | | sems can ma lus thams chad kyi | | bde don brtsom pa smos ci dgos | | (27)
-
-sdug bsṅal ’dor ’dod sems yod kyaṅ | | sdug bsṅal ñid la mṅon par rgyug | | bde ba ’dod kyaṅ gti mug pas | | raṅ gi bde ba dgra ltar ’joms | | (28)
-
-gaṅ źig bde bas phoṅs pa daṅ | | sdug bsṅal maṅ ldan de dag la | | bde ba kun gyis tshim pa daṅ | | sdug bsṅal thams chad gcod byed ciṅ | | (29)
-
-gti mug kyaṅ ni sel byed pa | | de daṅ dge mtshuṅs ga la yod | | de ’dra’i sems kyaṅ ga la yod | | bsod nams de ’dra ’aṅ ga la yod | | (30)
-
-phan btags lan glon gaṅ yin pa | | de yaṅ re śig bsṅags ’os na | | ma bcol legs pa byed pa yi | | byaṅ cub sems dpa’ smos ci dgos | | (31)
-
-’gro ba ñuṅ zad nar ma’i zas sbyor ba | | skad cig zas tsam sbyin par byed pa daṅ | | brñas bcas ñin phyed ’draṅs par byed pa yis | | dge ba byed pa yin źes skye bos bkur | | (32)
-
-sems can graṅs mtha’ yas la dus riṅ du | | bde bar gśegs kyi bde ba bla na myed | | yid la bsam pa mtha’ dag rdzogs byed pa | | rtag du sbyin pa lta źig smos ci dgos | | (33)
-
-gaṅ źig de ’dra’i rgyal sras sbyin bdag la | | gal te ṅan sems skyed par byed pa de | | ṅan sems bskyed pa’i graṅs bźin bskal par ni | | dmyal bar gnas par ’gyur źes thub pas gsuṅs | | (34)
-
-’on te gaṅ źig yid rab daṅ byed na | | de’i ’bras bu de bas lhag par ’phel | | rgyal sras rnams la do gal chen pos kyaṅ | | sdig pa myi ’byuṅ dge ba ṅaṅ gis ’phel | | (35)
-
-gaṅ la sems kyi dam pa rin cen ce | | skyes pa de’i sku la phyag ’tshal źiṅ | | gaṅ la gnod pa byas kyaṅ bder ’breld pa | | bde ba’i ’byuṇ gnas de la skyabs su mchi | | (36)
-
-byaṅ cub sems dpa’i spyod pa la ’jug pa las | | byaṅ cub kyi sems kyi phan yon bśad pa źes bya ba ste le’u daṇ po’o |||
+byaṅ cub sems dpa’i spyod pa la ’jug pa las | | brtson ’grus bstand pa źes bya ba ste | | le’u drug pa’o ||
 
 ## VIII. Verses 1-20
 
@@ -528,6 +418,108 @@ bde bas rnam par rmoṅs pa’i yid | | gaṅ daṅ gaṅ la chags gyurd pa | | 
 de bas mkhas pas chags myi bya | | chags pa las ni ’jig pa skye | |’di dag raṅ bźin ’doṅ gyur bar | | brtan bar gyis te rab du rtogs | | (16)
 
 rñhed pa dag ni maṅ byuṅ źiṅ | | grags daṅ sñand pa byuṅ gyurd kyaṅ | | rñhed daṅ grags pa’i tshogs bcas te | | gaṅ du ’doṅ ba’i gtol myed do | | (17)
+
+## VIII. Verses 21-40
+
+bdag la smod pa’ gźan yod na | | bstod pas bdaga’r1 ci źig yod | bdag la bstod pa gźan yod na | | smad pas myi dga’r ci źig yod | | (18)
+
+sems can mos pa sna tshogs pa2 | | rgyal bas kyaṅ ni myi mgu na | | bdag ’dra ṅan pas smos ci dgos | | de bas ’jig rten bsam pa gtaṅ | | (19)
+
+sems can rñhed pa myed la smod | | rñhed pa can la myi sñan brjod | | raṅ bźin ’grogs dka’ de dag gis | | dga’ ba ci ltar skye bar ’gyur | | (20)
+
+nags na ri dgas bya dag daṅ | | śiṅ rnams myi sñan rjod myi byed | |’grogs na bde ba de dag daṅ | | nam źig lhan gcig bdag gnas ’gyur | | (21)
+
+phug gam lha gaṅ stoṅ ba ’am | | ljon śiṅ duṅ du gnas bcas ste | | nam źig rgyab du myi lta źiṅ | | chags pa myed par ’gyur źig du | | (22)
+
+sa phyogs bdag gis bzuṅ myed pa’ | | raṅ bźin gyi ni yaṅs rnams su | | rab dbaṅ spyod ciṅ chags myed par | | nam źig bdag ni gnas par ’gyur | | (23)
+
+lhuṅ bzed las stsogs ñi tse daṅ | | kun la myi mkho’i gos ’chaṅ źiṅ | | lus ’di sba ba ma byas kyaṅ | | ’jigs myed gnas par nam źig ’gyur | | (24)
+
+dur khrod soṅ nas gźan dag gi | | dus goṅ dag daṅ gdag gi lus | |’jig pa’i chos can dag du ni | | nam źig mgo sñom byed par ’gyurd | | (25)
+
+bdag ni lus ni ’di ñid kyaṅ | | gaṅ gi dri yis lwa dag kyaṅ | | druṅ du ñer ’gro myi ’gyur ba | | de lta bur ni ’gyur bar ’oṅ | | (26)
+
+lus ’di gcig pu byuṅ ba yaṅ | | lhan cig skyes pa’i śa rus dag | | źig ste so sor gyes ’gyurd na | | mdza’ ba gźan lta ci źig smos | | (27)
+
+skye bo gcig pu skye ’gyur źiṅ | | ’chi na ’aṅ de ñid gcig ’chi ste | | sdug bsṅal skal gźan myi len na | | bgegs byed bdza’ bas ci źig bya | | (28)
+
+bśes myed ’khond pa ’aṅ myed byas nas | | lus ’di gcig pu dben gnas te | | sṅa na śi daṅ ’drar brtsis na | | śi na yaṅ mya ṅan byed pa myed | | (29)
+
+druṅ na ’khod pa su dag kyaṅ | | mya ṅan gnod pa byed myed pas | |’di yi saṅs rgyas rjes dran stsogs | | sus kyaṅ g-yeṅs par gyurd pa myed | | (30)
+
+de bas śin du mdaṅs dga’ ba’i | | nags tshal tshegs chuṅ bde skyid3 ciṅ | | g-yeṅ ba thams chad źi byed par | | gdag ñid gcig pu gnas par bya | | (31)
+
+bsam pa gźan ni kun btaṅ ste | | bdag la sems pa gcig pu yis | | sems ni mñam par gźag phyir daṅ | | dul bar bya phyir brton te bya | | (32)
+
+’jig rten ’di daṅ pha rol du | | ’dod pa rnams ni phuṅ khrol skyed | |’dir ni bsad daṅ bciṅ daṅ gcod | | pha rol du dmyal stsogs sgruba4 | | (33)
+
+## VIII. Verses 41-60
+
+’dod ldan ṅan pa rmoṅs pa rnams | | śiṅ bal reg na ’jam ba la yaṅ | | ñal po bya bar myi ruṅ źes | | de la khro ba dag du myed | | (45)
+
+gaṅ la g-yogs na ’aṅ chags ’gyurd ba | | de bśugs na ’aṅ cis myi sdug | | gal te de gos myed ce na | | g-yogs pa ci phyir ’dod par byed | | (46)
+
+sa stsogs myi gtsaṅ gis gos pa’ | | gal te reg par myi ’dod na | | gaṅ las de ni byuṅ ba yi | | lus la ci ste khyod reg ’dod | | (49)
+
+gal te myi gtsaṅ chags byed na | | myi gtsaṅ źin las byuṅ gyurd ciṅ | | de yi sa bon maṅ spaṅs pa’ | | gźan khyod ci phyir ph_aṅ du khyud | | (47)
+
+myi gtsaṅ las byuṅ myi gtsaṅ srin | | chuṅ ṅu ’aṅ khyod ’dod myi byed la | | myi gtsaṅ maṅ gi raṅ bźin lus | | myi gtsaṅ skyes pa ’aṅ ’dod par byed | | (48)
+
+## VIII. Verses 61-80
+
+khyod ni raṅ gi myi gtsaṅ la | | smod myi byed par ma zad kyi | | myi gtsaṅ rkyal pa myi gtsaṅ la | | brkam ba gźan yaṅ ’dod par byed | | (50)
+
+ga pur las stsogs yid ’oṅ pa | | ’bras chan dag gam tshod ma ’aṅ ruṅ | | khar bcug phyir phyuṅ bor ba yi | | sa yaṅ myi gtsaṅ brtsog par ’gyur | | (51)
+
+gal te myi gtsaṅ ’di ’dra ba | | mṅon sum gyurd yaṅ the tshom na | | dur khrod dag du bor ba’i lus | | myi sdug gźan yaṅ blta bar gyis | | (52)
+
+gaṅ źig pags pa’i kha phye na | | ’jigs pa chen po skye ’gyur bar | | śes kyaṅ ci ltar de ñid la | | phyir źiṅ dga’ ba skye bar gyurd | | (53)
+
+lus la bskus pa’i dri de yaṅ | | ga pur las stsogs yin gźan myin na | | gźan gyi dri des gźan dag la | | ci’i phyir na chags par byed | | (54)
+
+gal te raṅ bźin dri ṅa bas | | ’di la ma chags legs myin ’aṅ | | jig rten don myed sred pa dag | | ci ste de la dri źim skud | | (55)
+
+’dod ldan ṅan pa kha cig ni | | ñin raṅ las kyis yoṅ dub ste | | khyim du ’oṅ nas chad pa ’i lus | | ro daṅ ’dra bar ñal bar byed | | (34)
+
+kha cig byes bkrod ñon moṅs daṅ | | riṅ du soṅ ba’i sdug bsṅal can | | bu smad ’dod bźin bu smad rnams | | khyud khord los kyaṅ mthoṅ myi ’gyurd | | (35)
+
+la la raṅ gi lus btsoṅs śiṅ | | dbaṅ myed gźan gyis bkol gyurd te | | chuṅ ma dag kyaṅ bu ’byuṅ na | | śiṅ druṅ dgon par bab bab ’byuṅ | | (36)
+
+’dod pas bslus pa’i glen pa dag | | ’tsho ’dod ’tsho bar bya’o źes | | srog stor dogs bźin g-yul du ’jug | | khe phyir bran du ’gro bar byed | | (37)
+
+’dod ldan la la lus kyaṅ bcad | | kha cig gsal śiṅ rtse la btsugs | | kha cig ma duṅ thuṅ dag gis bsnund | | kha ig bsregs pa dag kyaṅ snaṅ | | (38)
+
+byis pa nor spel myi nus pas | | dar la bab na ’di cis bde | | nor stsogs pa yis tshe gtugs na | | rgas na ’dod pas ci źig bya | | (39)
+
+’dod ldan rnams la de lta bur | | ñes dmyigs maṅ la mnoṅ chuṅ ste | | śiṅ rta ’drend pa’i phyugs dag gis | | rtswa ni kham ’ga’ zos pa bźin | | (40)
+
+## VIII. Verses 81-100
+
+phyugs kyis bsgrubs na ’aṅ myi dkon dkon ba’i | | mnog chuṅ gaṅ yin de’i don du | | dal ’byor phun sum rñhed dka’ ’di | | las kyis mnard pa rnams kyis bcom | | (41)
+
+’dod pa ṅes par ’jig ’gyur źiṅ | | dmyal las stsogs par lhuṅ byed pa | | chen po myin phyir dus kun du | | dub pa’i tshegs ’byuṅ gaṅ yin ba | | (42)
+
+de’i bye ba’i cha tsam gyis | | tshegs kyis saṅs rgyas ñid ’grub na | |’dod ldan byaṅ cub spyod pa bas | | sdug bsṅal che la byaṅ cub myed | | (43)
+
+dmyal stsogs sdug bsṅal bsam byas na | | ’dod pa rnams la mtshon daṅ ni | | dug daṅ mye daṅ g-yaṅ sa daṅ | | dgra rnams kyis kyaṅ dper myi phod | | (44)
+
+lag pa las stsogs dbye ba rnam maṅ yaṅ | | yoṅs su bsruṅ bya’i lus su gcig pa ltar | | de bźin ’gro ba sdug bsṅal tha dad kyaṅ | | thams chad bdag bźin bde ba ’dod ñams gcig | | (34)
+
+bdag gi sdug bsṅal myi bzad pa | | gźan la ’gro bar myi ’gyur ba | | raṅ gi lus la chags pa yis | | sdug bsṅal de ñid myi bzod pa | | (35)
+
+de bźin gźan gyi sdug bsṅal dag | | bdag la ab par myi ’gyur yaṅ | | raṅ gi names las dpag byas nas | | de’i sdug bsṅal de myi bzod | | (36)
+
+bdag gis gźan gyi sdug bsṅal bsal | | sdug bsṅal yin phyir bdag sdug bźin | | bdag gis gźan la phan pa bya | | sems can yin phyir bdag lus bźin | | (37)
+
+gaṅ tshe bdag daṅ gźan gñi ga | | bde ba ’dod du mtshuṅs pa la | | bdag daṅ khyad par ci yod na | | gaṅ phyir bdag gcig bde bar brtson | | (38)1
+
+gaṅ tshe bdag daṅ gźan gñi ga’ | | sdug bsṅal myi ’dod mtshuṇs pa la | | bdag daṅ khyad par ci yod na’ |2 | gaṅ phyir gźan myin bdag sruṅ byed | | (39)
+
+gal te de la sdug bsṅal bas | | bdag la myi gnod phyir myi sruṅ | | ma ’oṅ pa’i sdug bsṅal yaṅ | | gnod myi byed na de cis bsruṅ | | (40)
+
+bdag gis de ni myoṅ sñam pa’i | | rnam par rtog de log pa ste | |’di ltar śe ba ’aṅ gźan ñid la | | skye ba yaṅ ni gźan ñid yin | | (41)
+
+gaṅ tshe gaṅ gi sdug bsṅal gaṅ | | de ni de ñid kyis bsruṅ na | | rkaṅ pa’i sdug bsṅal lag pa myin | | ce phyir de ni des bsruṅ bya | | (42)
 
 ## VIII. Verses 101-120
 
@@ -633,239 +625,191 @@ de bas bsgrib pa bsal bya’i phyird | | log pa’i lam las sems bland te | | ya
 
 byaṅ cub sems dpa’i spyod pa la ’jug pa las | | bsam gtan bstand pa źes bya ba ste | | le’u bdun pa’o ||
 
-## VIII. Verses 21-40
+## IX. Verses 1-20
 
-bdag la smod pa’ gźan yod na | | bstod pas bdaga’r1 ci źig yod | bdag la bstod pa gźan yod na | | smad pas myi dga’r ci źig yod | | (18)
+bsdog pa ’di dag thams chad kyaṅ | | bdag daṅ bźan gyi śes rab don | | de bas mya ṅan ’das pa daṅ | | bde ba ’dod pas śes rab skyed | | (1)
 
-sems can mos pa sna tshogs pa2 | | rgyal bas kyaṅ ni myi mgu na | | bdag ’dra ṅan pas smos ci dgos | | de bas ’jig rten bsam pa gtaṅ | | (19)
+don dam pa daṅ ni kun rdzob ste | | ’di ni bden pa gñis su bśad | | don dam blo’i spyod yul myin | | blo daṅ sgra ni kun rdzob yin | | (2)
 
-sems can rñhed pa myed la smod | | rñhed pa can la myi sñan brjod | | raṅ bźin ’grogs dka’ de dag gis | | dga’ ba ci ltar skye bar ’gyur | | (20)
+de la ’jig rten rnam gñis mthoṅ | | rnal ’byor pa daṅ de bźin phan1 | | de la rnal ’byor ’jig rten gyis | | ’jig rten phal pa sun yaṅ ’byin | | (3)
 
-nags na ri dgas bya dag daṅ | | śiṅ rnams myi sñan rjod myi byed | |’grogs na bde ba de dag daṅ | | nam źig lhan gcig bdag gnas ’gyur | | (21)
+goṅ ma goṅ ma’i khyad par gyis | | rnal ’byord pa yaṅ sun ’byind to | | de ltar rnam gñis mthoṅ bas na | | de phyir don rnams dpyad par bya | | (4)
 
-phug gam lha gaṅ stoṅ ba ’am | | ljon śiṅ duṅ du gnas bcas ste | | nam źig rgyab du myi lta źiṅ | | chags pa myed par ’gyur źig du | | (22)
+’jig rten pa yis dṅos mthoṅ la | | yaṅ dag ñid du ’aṅ rtog par byed | | sgyu ma bźin du myin bas ’dir | | rnal ’byord pa daṅ ’jig rtend rtsod | | (5)
 
-sa phyogs bdag gis bzuṅ myed pa’ | | raṅ bźin gyi ni yaṅs rnams su | | rab dbaṅ spyod ciṅ chags myed par | | nam źig bdag ni gnas par ’gyur | | (23)
+gzugs stsogs mṅon sum blo yis ni | | rab du grags kyi tshad mas myin | | de ni myi gtsaṅ las stsogs la | | gtsa stsogs grags pa bźin ste brdzun | | (6)
 
-lhuṅ bzed las stsogs ñi tse daṅ | | kun la myi mkho’i gos ’chaṅ źiṅ | | lus ’di sba ba ma byas kyaṅ | | ’jigs myed gnas par nam źig ’gyur | | (24)
+’jig rten bzud par bya ba’i phyird | | mgon po yis ni dṅos bstand te | |
 
-dur khrod soṅ nas gźan dag gi | | dus goṅ dag daṅ gdag gi lus | |’jig pa’i chos can dag du ni | | nam źig mgo sñom byed par ’gyurd | | (25)
+sgyu ma lta bu’i rgyal ba las | | bsod nams ’byuṅ bar gsuṅs pa bźin | | (7)gal te sems can sgyu ’dra na | | śi nas ci ste skye źe na | |
 
-bdag ni lus ni ’di ñid kyaṅ | | gaṅ gi dri yis lwa dag kyaṅ | | druṅ du ñer ’gro myi ’gyur ba | | de lta bur ni ’gyur bar ’oṅ | | (26)
+ci srid rkyen rnams tshogs ’gyurd pa’ | | de srid sgyu ma ’aṅ ’byuṅ bar ’gyur | | (8)rgyun riṅ tsam gyis ci ltar na | | dṅos po bden par yod pa yin | |
 
-lus ’di gcig pu byuṅ ba yaṅ | | lhan cig skyes pa’i śa rus dag | | źig ste so sor gyes ’gyurd na | | mdza’ ba gźan lta ci źig smos | | (27)
+sgyu ma’i skyes bu bsad stsogs la | | sems myed phir na sdig pa myed | | (9)sgyu ’dra’i sems ldan de la ni | | phan daṅ gnod pa srid pa yin | |
 
-skye bo gcig pu skye ’gyur źiṅ | | ’chi na ’aṅ de ñid gcig ’chi ste | | sdug bsṅal skal gźan myi len na | | bgegs byed bdza’ bas ci źig bya | | (28)
+sṅags las stsogs pa mthu myed phyir | | rgyu ma la ni sems myi ’byuṅ | | (10)sna tshogs rkyen las byuṅ ba yi | | sgyu2 ma de yaṅ sna tshogs pa | |
 
-bśes myed ’khond pa ’aṅ myed byas nas | | lus ’di gcig pu dben gnas te | | sṅa na śi daṅ ’drar brtsis na | | śi na yaṅ mya ṅan byed pa myed | | (29)
+rkyen gcig gis kun nus pa ni | | gaṅ na ’aṅ yod pa ma yin no | | (11)gal te don dam mya ṅan ’das | | kun rdzob ’khor ’gyur de lta na | |
 
-druṅ na ’khod pa su dag kyaṅ | | mya ṅan gnod pa byed myed pas | |’di yi saṅs rgyas rjes dran stsogs | | sus kyaṅ g-yeṅs par gyurd pa myed | | (30)
+saṅs rgyas kyaṅ ni ’khor ’gyur bas | | byaṅ cub spyod pas ci źig bya | | (12)rkyen rnams rgyu3 ni ma chad na | | ’bras bu ldog par myi ’gyur gyi | |
 
-de bas śin du mdaṅs dga’ ba’i | | nags tshal tshegs chuṅ bde skyid3 ciṅ | | g-yeṅ ba thams chad źi byed par | | gdag ñid gcig pu gnas par bya | | (31)
+rkyen rnams rgyun ni chad ’gyurd na | | kun rdzob du yaṅ myi ’byuṅ ṅo | | (13)gaṅ tshe ’khruld pa yaṅ myed na | | sgyu ma gaṅ gis dmyigs par ’gyur | |
 
-bsam pa gźan ni kun btaṅ ste | | bdag la sems pa gcig pu yis | | sems ni mñam par gźag phyir daṅ | | dul bar bya phyir brton te bya | | (32)
+gaṅ tshe khyod la sgyu ma yaṅ | | myed na de tshe ci źig dmyigs | | (14)
 
-’jig rten ’di daṅ pha rol du | | ’dod pa rnams ni phuṅ khrol skyed | |’dir ni bsad daṅ bciṅ daṅ gcod | | pha rol du dmyal stsogs sgruba4 | | (33)
+gaṅ tshe sems ñid sgyu ma na | | des na gaṅ źig gaṅ gis dmyigs | |
 
-## VIII. Verses 41-60
+ral gyi so ni raṅ la raṅ | | ci ltar myi gcod de bźin yid | | (15)gal te mar mye bźin du ni | | raṅ gźan gsal bar byed ce na | |
 
-’dod ldan ṅan pa rmoṅs pa rnams | | śiṅ bal reg na ’jam ba la yaṅ | | ñal po bya bar myi ruṅ źes | | de la khro ba dag du myed | | (45)
+mar mye gsal bar byed ma yin | | ’di ltar mun gyis bsgrubs4 pa myed | | (16)sṅon po dag ni śel lta bur | | sṅon po’i rgyu la myi ltos ste | |
 
-gaṅ la g-yogs na ’aṅ chags ’gyurd ba | | de bśugs na ’aṅ cis myi sdug | | gal te de gos myed ce na | | g-yogs pa ci phyir ’dod par byed | | (46)
+## IX. Verses 21-40
 
-sa stsogs myi gtsaṅ gis gos pa’ | | gal te reg par myi ’dod na | | gaṅ las de ni byuṅ ba yi | | lus la ci ste khyod reg ’dod | | (49)
+sṅon po ñid du ’dug pa gaṅ | | raṅ la raṅ go1 sṅon por byed | | (17)
 
-gal te myi gtsaṅ chags byed na | | myi gtsaṅ źin las byuṅ gyurd ciṅ | | de yi sa bon maṅ spaṅs pa’ | | gźan khyod ci phyir ph_aṅ du khyud | | (47)
+mar mye gsal bar byed do źes | | śes par2 śes te brjod byed na | | blo ni gsal bar byed do źes | | gaṅ gis śes ste de skad brjod | | (19)
 
-myi gtsaṅ las byuṅ myi gtsaṅ srin | | chuṅ ṅu ’aṅ khyod ’dod myi byed la | | myi gtsaṅ maṅ gi raṅ bźin lus | | myi gtsaṅ skyes pa ’aṅ ’dod par byed | | (48)
+gsal lam myi gsal yaṅ ruṅ ste | | sus kyaṅ ci bźin ma mthoṅ bas | | mo śam gyi ni bu bźin du | | brjod du zin kyaṅ don myed do | | (20)
 
-## VIII. Verses 61-80
+gal te raṅ rig yod myin na | | rnam śes ci ltar dran bar ’gyur | | don dran gyurd pa’i sgo ñid nas | | dpyad myi dgos par de dran no | | (21)
 
-khyod ni raṅ gi myi gtsaṅ la | | smod myi byed par ma zad kyi | | myi gtsaṅ rkyal pa myi gtsaṅ la | | brkam ba gźan yaṅ ’dod par byed | | (50)
+rkyen dag daṅ ni ldan ba yi3 | | śes pa gsal bar byed ce na | | bzugs daṅ myig sman las stsogs kyaṅ | | śes pa ñid du ’dus myin ’am4 | | (18)
 
-ga pur las stsogs yid ’oṅ pa | | ’bras chan dag gam tshod ma ’aṅ ruṅ | | khar bcug phyir phyuṅ bor ba yi | | sa yaṅ myi gtsaṅ brtsog par ’gyur | | (51)
+de5 ltar mthoṅ daṅ thos pa kun | | ’di la dgag par bya myed kyi | |’dir ni sdug bsṅal rgyur ’gyur ba | | dben6 ba ñid du rtog pa zlog | | (22)
 
-gal te myi gtsaṅ ’di ’dra ba | | mṅon sum gyurd yaṅ the tshom na | | dur khrod dag du bor ba’i lus | | myi sdug gźan yaṅ blta bar gyis | | (52)
+sgyu ma lta bur śes na yaṅ | | gaṅ tshe’i7 sgyu ma bud med la | | de byed ñid kyaṅ chags skye na | | ci ltar ñon moṅs ldog par ’gyur | | (23)
 
-gaṅ źig pags pa’i kha phye na | | ’jigs pa chen po skye ’gyur bar | | śes kyaṅ ci ltar de ñid la | | phyir źiṅ dga’ ba skye bar gyurd | | (53)
+de byed pa’i ñon moṅs daṅ | | śes bya ba’i bag chags ma spaṅs kyi | |
 
-lus la bskus pa’i dri de yaṅ | | ga pur las stsogs yin gźan myin na | | gźan gyi dri des gźan dag la | | ci’i phyir na chags par byed | | (54)
+stoṅ pa ñid la goms pas ni | | dṅos po’i bag chags spaṅs par ’gyurd | | (24)
 
-gal te raṅ bźin dri ṅa bas | | ’di la ma chags legs myin ’aṅ | | jig rten don myed sred pa dag | | ci ste de la dri źim skud | | (55)
+gaṅ tshe gaṅ źig myed do źes | | brtag bya’i dṅos po myi dmyigs pa | | de tshe chuṅ zad myed do źes | | rtog pa ñid kyaṅ spoṅ bar ’gyur | | (25)
 
-’dod ldan ṅan pa kha cig ni | | ñin raṅ las kyis yoṅ dub ste | | khyim du ’oṅ nas chad pa ’i lus | | ro daṅ ’dra bar ñal bar byed | | (34)
+gaṅ tshe dṅos daṅ dṅos myed gñis | | blo’i mdun na myi dmyigs8 pa | | de tshe rnam pa gźan myed pas | | dmyigs pa myed pas rab du źi | | (26)
 
-kha cig byes bkrod ñon moṅs daṅ | | riṅ du soṅ ba’i sdug bsṅal can | | bu smad ’dod bźin bu smad rnams | | khyud khord los kyaṅ mthoṅ myi ’gyurd | | (35)
+yid bźin nor bu dpag bsams śiṅ | | ci ltar re ba yoṅs bskoṅ ba | | de bźin sems can bsod nams kyi | | dbaṅ gis rgyal ba’i sku snaṅ ṅo | | (27)
 
-la la raṅ gi lus btsoṅs śiṅ | | dbaṅ myed gźan gyis bkol gyurd te | | chuṅ ma dag kyaṅ bu ’byuṅ na | | śiṅ druṅ dgon par bab bab ’byuṅ | | (36)
+mkha’ ldiṅ grub pas ci lta bur | | mchod stoṅ9 bsgrubs nas ’das gyurd na | | de ’das yun riṅ lon yaṅ de | | dug las stsogs pa źi bar byed | | (28)
 
-’dod pas bslus pa’i glen pa dag | | ’tsho ’dod ’tsho bar bya’o źes | | srog stor dogs bźin g-yul du ’jug | | khe phyir bran du ’gro bar byed | | (37)
+byaṅ cub spyod pas tshul bźin du | | rgyal ba’i mchod sdoṅ bsgrubs pa yaṅ | | byaṅ cub sems dpa’ ’das gyurd kyaṅ | | don rnams thams chad mdzad par ’gyurd | | (29)
 
-’dod ldan la la lus kyaṅ bcad | | kha cig gsal śiṅ rtse la btsugs | | kha cig ma duṅ thuṅ dag gis bsnund | | kha ig bsregs pa dag kyaṅ snaṅ | | (38)
+## IX. Verses 41-60
 
-byis pa nor spel myi nus pas | | dar la bab na ’di cis bde | | nor stsogs pa yis tshe gtugs na | | rgas na ’dod pas ci źig bya | | (39)
+lam ’di ñid kyis ’tshaṅ rgya źes | | brtsan ba’i luṅ las ’byuṅ ba yaṅ | | yaṅ dag man ṅag brgyud pas śes | | khyod kyi gźuṅ gis ci ltar ’grub | | (31)
 
-’dod ldan rnams la de lta bur | | ñes dmyigs maṅ la mnoṅ chuṅ ste | | śiṅ rta ’drend pa’i phyugs dag gis | | rtswa ni kham ’ga’ zos pa bźin | | (40)
+de la yid ches de ’grub na | | theg chen la yaṅ yid ches kyis1 | | gñi ga ’dod pa ben na ni | | rig byed rnams kyaṅ bden par ’gyurd | | (32)
 
-## VIII. Verses 81-100
+gal te phan tshund ’gal źe na | | ’du las stsogs pa ’aṅ dor dgos so | | sems can myi mthun dga’ bya’i phyir | | gsuṅs pa de ci myi ’dod dam | | (33)2
 
-phyugs kyis bsgrubs na ’aṅ myi dkon dkon ba’i | | mnog chuṅ gaṅ yin de’i don du | | dal ’byor phun sum rñhed dka’ ’di | | las kyis mnard pa rnams kyis bcom | | (41)
+de ltar stoṅ pa yid3 phyogs la | | sun ’byin pa ni ’thad ma yin | | de bas the tsom myed par ni | | stoṅ pa ñid la bsgom par gyis | | (34)
 
-’dod pa ṅes par ’jig ’gyur źiṅ | | dmyal las stsogs par lhuṅ byed pa | | chen po myin phyir dus kun du | | dub pa’i tshegs ’byuṅ gaṅ yin ba | | (42)
+ñon moṅs pa daṅ śes bya’i sgrib | | mun pa’i gñan po stoṅ pa ñid | | myur du thams chad mkhyen ’dod na | | de ni ci ste bsgom myi bya | | (30)
 
-de’i bye ba’i cha tsam gyis | | tshegs kyis saṅs rgyas ñid ’grub na | |’dod ldan byaṅ cub spyod pa bas | | sdug bsṅal che la byaṅ cub myed | | (43)
+sdug bsṅal skyed dṅos gaṅ yin pa | | de las ’jigs pa skye graṅ na | | stoṅ ñid ’jigs pa źi byed na | | de yis ’jigs skyer ci źig yod | | (35)
 
-dmyal stsogs sdug bsṅal bsam byas na | | ’dod pa rnams la mtshon daṅ ni | | dug daṅ mye daṅ g-yaṅ sa daṅ | | dgra rnams kyis kyaṅ dper myi phod | | (44)
+bdag ces bya ba ’ga’ yod na | | ci yaṅ ruṅ las ’jigs graṅ na | | bdag ñid cuṅ zad yod myin na | | su źig la ni ’jigs par ’gyur | | (36)
 
-lag pa las stsogs dbye ba rnam maṅ yaṅ | | yoṅs su bsruṅ bya’i lus su gcig pa ltar | | de bźin ’gro ba sdug bsṅal tha dad kyaṅ | | thams chad bdag bźin bde ba ’dod ñams gcig | | (34)
+so daṅ skra sen bdag ma yin | | bdag ni rus pa khrag ma yin | | snabs myin bad kan ma yin te | | chu ser daṅ ni rnag kyaṅ myin | | (37)
 
-bdag gi sdug bsṅal myi bzad pa | | gźan la ’gro bar myi ’gyur ba | | raṅ gi lus la chags pa yis | | sdug bsṅal de ñid myi bzod pa | | (35)
+bdag ni źag daṅ rtuld4 myin te | | bdag ni glo mchin dag kyaṅ myin | | naṅ grol gźan yaṅ bdag myin te | | bdag ni phyi sa gcin ma yin | | (38)
 
-de bźin gźan gyi sdug bsṅal dag | | bdag la ab par myi ’gyur yaṅ | | raṅ gi names las dpag byas nas | | de’i sdug bsṅal de myi bzod | | (36)
+śa daṅ pags pa bdag myin te | | drod daṅ rluṅ yaṅ bdag ma yin | | bu ga bdag myin rnam kun du | | rnam śes drug ni bdag ma yin | | (39)
 
-bdag gis gźan gyi sdug bsṅal bsal | | sdug bsṅal yin phyir bdag sdug bźin | | bdag gis gźan la phan pa bya | | sems can yin phyir bdag lus bźin | | (37)
+## IX. Verses 61-80
 
-gaṅ tshe bdag daṅ gźan gñi ga | | bde ba ’dod du mtshuṅs pa la | | bdag daṅ khyad par ci yod na | | gaṅ phyir bdag gcig bde bar brtson | | (38)1
+gal te bdag myig raṅ bźin na | | bdag gis sgra ni thos myi ’gyurd | | de bźin sna las stsogs pa yi | | bco brgyad khams la ’aṅ skyon du ’gyurd | | (42)de bźin bde myin sdug bsṅal myind | | ’dod chags źe sdaṅ stsogs bdag myind | | de ltar bdag tu ruṅ ba gaṅ | | de ni ’ga’ yaṅ yod ma yin | | (43)
 
-gaṅ tshe bdag daṅ gźan gñi ga’ | | sdug bsṅal myi ’dod mtshuṇs pa la | | bdag daṅ khyad par ci yod na’ |2 | gaṅ phyir gźan myin bdag sruṅ byed | | (39)
+sems ’di ñid ni ma gtogs pa’ | | sems pa yod myin bum pa bźin | | sems pa myed pa ’aṅ bdag myind te | | sems pa myed phyir bum pa bźin | | (44)
 
-gal te de la sdug bsṅal bas | | bdag la myi gnod phyir myi sruṅ | | ma ’oṅ pa’i sdug bsṅal yaṅ | | gnod myi byed na de cis bsruṅ | | (40)
+lus las stsogs pa gyurd kyaṅ ni | | gaṅ źig ’gyur bar myi ’dod pa’ | | de la ’aṅ las ’bras yod na ni | | mkha’ la aṅ de dag cis myi ’dod | | (45)sa bon la ni yod pa’i cha | | ’bras bu’i dus na snaṅ ba bźin | | de bźin lus stsogs myi rtag la ’aṅ | | ce ste las daṅ ’bras myi ’dod | | (46)byis ba’i lus la gcoṅ daṅ ni | | byi ba’i dug ni źend gyurd pa’ | | rgan la sdaṅ ba de bźin du | | ci ste las daṅ ’bras myi ’dod | | (47)mṅal na ’dug pa ’das gyurd na | | khu źo’i byis pa gźan skyer ’gyur | | byis pa ’das na gźo nu ñid | | de ’das de’i ’og dar la ’bab | | (48)dar la bab yal rgan por ’gyur | | rga ba ’das na ro yaṅ ’byuṅ | |
 
-bdag gis de ni myoṅ sñam pa’i | | rnam par rtog de log pa ste | |’di ltar śe ba ’aṅ gźan ñid la | | skye ba yaṅ ni gźan ñid yin | | (41)
+lus źig rtag na de sñed kyi | | gnas skabs myi srid nam ka bźin | | (49)dper na ñin re gźan ñid pas | | gźon nu dar la bab gyurd ba | | de bźin skad cig gźan yin bas | | byis pa gźon nu ñid du ’gyurd | | (50)gaṅ tshe yun riṅ gnas nas kyaṅ | | ci ltar skyes bźin ye ’dug na | | de tshe de la khyad myed pas | | nams kyaṅ ’jigs par ’gyur ba myed | | (51)de ltar sems can ’ga’ myed de | | dṅos po ’di dag skad cig ma | | g-yo ba myed pa’i chos rnams las | | g-yo ba myed pa’i1 ’byuṅ źiṅ ’jig | | (52)
 
-gaṅ tshe gaṅ gi sdug bsṅal gaṅ | | de ni de ñid kyis bsruṅ na | | rkaṅ pa’i sdug bsṅal lag pa myin | | ce phyir de ni des bsruṅ bya | | (42)
+gal te yid ni bdag yin na | | ’gags yid da ltar yod par ’gyur | |’on te ma ’oṅ sems bdag yin | | da ltar bdag ni myed par ’gyurd | | (40)gal te bum sems bum yin na | | bum pa’i sems su de myi ’gyur | | gal te byuṅ sems bdag yin na | | źi gnas bdag ni myed par ’gyurd | | (41)
 
-## VII. Verses 1-20
+ci ltar chu śiṅ stoṅ po dag | | cha śas phye na ’ga’ myed pa | | de bźin rnam par dpyas2 btsal na | | bdag kyaṅ yaṅ dag ñid ma yin | | (55)
 
-de ltar bzod pas brtson ’grus brtsam | | ’di ltar btson la byaṅ cub gnas | | rluṅ myed g-yo ba myed pa bźin | | bsod names brtson grus myed myi ’byuṅ | | (1)
+gal te sems can yod myin na | | su la sñiṅ rje bya źe na | | dgos pa’i don du khas blaṅs nas | | bdag ñid du ni rab brtags pa’i | | (53)
 
-sgyid lug sñom pa’i stobs bcom ste | | bdag ñid dbaṅ du gyurd pa daṅ | | bdag daṅ bźan du mñam pa daṅ | | gźan daṅ bdag du brje bar gyis | | (2)
+chos kyi khyad par la dmyigs nas | | śes ldan rnams kyi brtse ’byuṅ ste | | ci ltar khyed la grags pa bźin | | sems can rnams la myi thad myed | | (54) bdag myed na ni su źig ’jigs | | su bciṅs su źig grol bar ’gyurd | |’on kyaṅ bdag du sems yod pas | | bdag ni ’di ltar dge la brtson | | (56)
 
-bdag gi byaṅ cub ga la źes | | sgyid lug bar ni myi bya ste | |’di ltar de bźin gśegs pa ni | | bden pa gsuṅ bas bden ’di gsuṅs | | (3)
+lus ni rkaṅ pa byind pa myin | | brla daṅ rked pa lus ma yin | | lus ni lto daṅ rgyab myin te | | de ni naṅ grol rnams ma yin | | (57)
 
-sbraṅ bu śa sbraṅ buṅ ba daṅ | | de bźin srin bur gaṅ gyurd pa’ | | des kyaṅ brtson ba’i stobs bskyed nas | | byaṅ cub ’thob dka’ bla myed ’thob | | (4)
+lus ni mgo daṅ mgrin myind te | | ’di la lus gźan gaṅ źig yin | ……………………………………………………………… ……………………………………………………………… (58)
 
-bdag lta rigs kyi myir skyes la | | phan daṅ gnod pa’i ṅo śes pas | | byaṅ cub spyod pa btaṅ na | | bdag gis byaṅ cub cis myi ’thob | | (5)
+## IX. Verses 81-100
 
-’on te rka lag las stsogs pa | | btaṅ dgos bdag ni ’jigs śe na | | gces daṅ myi gces ma dpyad par | | rmoṅs pas bdag ni ’jigs par zad | | (6)
+gal te lus ’di thams chad la | | cha re źig gis gnas gyurd na | | de’i lhag ma myi gnas pa’ | | de ni bdag ñid gaṅ na gnas | | (59)
 
-## VII. Verses 21-40
+lus ni lag stsogs thams chad la | | bdag ñid kun kyis gnas na ni | | lag stsogs de dag ci sñed pa | | de sñed kyi ni lus su ’gyurd | | (60)
 
-bskal pa bye ba graṅs myed du | | lan graṅs du mar gcad pa daṅ | | dbug daṅ bsreg daṅ gśeg ’gyur gyi | | byaṅ cub ’thob par myi ’gyur ro | | (7)
+lus ni lag lastogs1 naṅ gnas na | | bkab pa ci ltar snaṅ bar ’gyur | |’on te lus ’di phyi na gnas | | lag stsogs snaṅ bar myi ’gyur ro | | (61)lag lastogs2 pa bkab snaṅ na | | lag stsogs lus can ñid myin3 ’gyurd | | cha śas myed rnams cha chan gyi | | naṅ du ’aṅ ’jug par ruṅ ma yin | | (62)
 
-bdag gi byaṅ cub sgrub pa yi | | sdug bsṅal ’di nit shad yod de | | zug rṅu khoṅ rlag gnod bsal1 phyir | | lus rma gnod pa’i sdug bsṅal bźin | | (8)
+gal te phyi naṅ lus myed na | | ci ltar lus ni lag stsogs gnas | | lag las stsogs las gźan myed na | | de ni ci ltar yod pa yin | | (63)
 
-smand pa kun kyaṅ gso dpyad kyi | | myi bde bay is nad myed byed | | de bas sdug bsṅal maṅ po dag | | gźom phyir myi bde chuṅ bzod bya | | (9)
+de bas lus myed gti mug pas | | lag las stsogs pa4 lus blo ’byuṅ | | dbyibs su bkod pa’i khyad par gyis | | śiṅ la skyes bu’i blo ’byuṅ bźin | | (64)
 
-gso dpyad phal2 pa ’di ’dra ba ’aṅ | | smand pa’i mchog gis ma mdzad de | | cho ga śin du ’jam po yis | | nad chen dpag myed gso bar mdzad | | (10)
+ci srid rkyen ni tshogs gyurd pa | | de srid myi’i lus blo ’byuṅ | | de bźin ci srid lag stsogs tshogs | | de srid ’di la lus su snaṅ | | (65)
 
-tshod ma las stsogs sbyin pa la ’aṅ | | ’dren pa thog mar sbyor3 bar bdzad | | de la goms na phyi nas ni | | rim gyis raṅ gi śa yaṅ gtoṅ | | (11)
+de bźin sor mo’i tshogs rnams las | | rkaṅ pa yaṅ ni gaṅ źig yod | | de yaṅ tshigs gi tshogs yin la | | tshigs kyaṅ raṅ gi cha śas dbye | | (66)
 
-gaṅ tshe raṅ gi lus la ni | | tshod stsogs lta bu’i blo skyes pa | | de tshe ś alas stsogs gtoṅ ba | | de la dka’ ba ci źig yod | | (12)
+cha śas kyaṅ ni rdul phye nas | | de yaṅ de ’drar rnam par gźig | | phyogs cha rnams kyaṅ cha myed pas | | nam mkha’ daṅ mtshuṅs des rduld myed | | (67)
 
-sdig pa spaṅs phyir sdug bsṅal myed | | mkhas pa’i phyir na myi dga’ myed | |’di ltar log par rtog pa daṅ | | sdig pas sems daṅ lus la gnod | | (13)
+rdul rnams myed pas bstsags pa myed | | de phyir gzugs kyi phuṅ po myed | | de ltar brtags na rmi lam lta’i | | gzugs la su źig chags par byed | | (68)de ltar gaṅ tshe lus myed pa’ | | de tshe skyes gaṅ bud myed gaṅ | |
 
-bsod nams kyis nil us bde la | | mkhas pa yis ni sems bde na | | gźan don ’khor bar gnas kyaṅ ni | | sñiṅ rje can dag ci ste skyo | | (14)
+mthoṅ ba ’am reg pa gaṅ yaṅ ruṅ | | rmyi lam sgyu ma’i raṅ bźin ’dra | | (69)sems daṅ lhan cig skyes pa’i phyir | | tshor bas myoṅ ba myed par ’gyurd | |
 
-’di ni byaṅ cub sems stobs kyis | | sṅon gyi sdig pa zad byed ciṅ | | bsod nams rgya mtsho sdud byed phyir | | ñan thos rnams4 pas mchog du bśad | | (15)
+## IX. Verses 101-120
 
-de bas skyo ṅal kun seld pa’i | | byaṅ cub sems kyi rta źon nas | | bde nas bde bar ’gro ba la | | sems śes su źig sgyid lug ’gyur | | (16)
+phyi nas de ni skyes gyurd na | | dran bar zad kyi myoṅ ma yin | | (70)bdag gis bdag ñid myoṅ myin la | | gźan gyis kyaṅ ni myoṅ myi ’gyurd | |
 
-sems can don ni ’grub bya na | | mos brtan dga’ daṅ rigs dpuṅ bskyed | | mos pa sdug bsṅal ’jigs pa daṅ | | de’i phan yon bsam pas bskyed | | (17)
+tshor ba po yaṅ ’ga’ myed de | | de bas tshor ba yaṅ dag myind | | (71)de ltar bdag myed tshogs ’di la | | su źig ’di yis gnod par ’gyurd | |
 
-## VII. Verses 41-60
+de lta na ni su źig la | | ’phrad pa ’am ’bral ba ’dod [..]1 ’byuṅ | | (72)
 
-ñon moṅs phyogs kyi khrod gnas na | | rnam pa stoṅ du sran gzugs te | | lwa las stsogs pas seṅ ge bźin | | ñon moṅs tshogs kyis myi tshugs bya | | (18)
+yid ni dbaṅ po la myi gnas | | gzugs stsogs la myin bar na ’aṅ myin | | naṅ na ’aṅ yod myin phyi na ’aṅ myed | | gźan na ’aṅ sems ni yod ma yin | | (73)
 
-## VII. Verses 61-75
+lus la gaṅ myed gśan na ’aṅ myed | | ’dres myin tha dad ma yin gaṅ | | de ni chuṅ zad yod myin ’des | | sems can raṅ bźin mya ṅan ’das | | (74)
 
-ñam ṅa che thaṅ byuṅ gyurd kyaṅ | | myi yis myig ni bsruṅ ba ltar | |
+śes bya las ni śes sṅa na | | de ni ci la dmyigs te skye | | śes daṅ śes bya lhan gcig na | | de ni ci la dmyigs sta2 skye | | (75)
 
-de bźin gnas skabs thams chad du | | rigs pa las ni gźan myi spyad | | (19)
+śes bya dus na de yod na | | śes byas de la ci źig bya | | raṅ gis gnas pa ’ga’ myed de | | rgyu myed nam ka’i men tog bźin | | (76)
 
-rtsed mo’i bde ’bras ’dod pa ltar | | ’di yis bya ba’i las gaṅ yin | | las de la ni źen bya ste | | las des myi ṅoms dga’ bar bya | | (20)
+## IX. Verses 141-160
 
-bde ba’i don du las byas kyaṅ | | bder ’gyur myi ’gyur gtol myed kyi | | gaṅ gi las ñid bder gyurd pa | | de las myi byed nam źig bde | | (21)
+rkyen rnams so so ’dus pa las | | rnam par gnas pa ma yin źiṅ | |
 
-spu gri sor chags spraṅ rtsi lta’i | | ’dod pa rnams kyi myi ṅoms na | | rnam smyind bde la źi ba yi | | bsod nams kyis lta ci ste ṅoms | | (22)
+gźan nas ’oṅ ba ma yin la | | gnas pa myed la ’gro ba ’aṅ myed | | (77)sgyu ma daṅ ni khyad myed la | | rmoṅs pa rnams kyis bden par brtags | …………………………………………………………… …………………………………………………………… (78)
 
-de ltas las tshard phyin bya phyir | | ñi ma phye dus gduṅs pa yi | | glaṅ chen mtsho phrad mtshor ’jug ltar | | las de la ni ’jug par bya | | (23)
+sgyu mas spruld pa gaṅ yin daṅ | | sgyu1 rnams kyis ni gaṅ spruld pa’ | | de ni gaṅ nas ’oṅ ’gyur źiṅ | | gaṅ du ’gro ba brtag par gyis | | (79)
 
-rjes su myi bder ’gyur ba’i las | | rig ’gyur de ma thag du gtaṅ | | de ni śin du rdzogs na yaṅ phyi phyir byed ’dod spaṅ bar bya | | (24)
+dṅos po yod par gyurd pa la | | rgyu rnams kyis ni ci źig bya | …………………………………………………………… …………………………………………………………… (80)
 
-’thab rñiṅ dgra daṅ lhan cig du | | g-yul ṅor ral khar lhags pa bźin | | ñyon moṅs mtshon las bzur bya źiṅ |1 | ñon moṅs dgra rnams ’jebs par gtag | | (25)
+myed pa’i tshe na ’aṅ dṅos myed na. | | nam źig dṅos po ’buṅ bar ’gyur | | dṅos po skye ba myed pa yis | | dṅos myed de ni ’brald myi ’gyurd | | (81)
 
-g-yul du ral gyi lhuṅ gyur na | | ’jigs pas myur du lend pa ltar | | de bźin dran pa’i mtshon śor na | | dmyal ba’i ’jigs dran myur du blaṅ | | (26)
+dṅos po myed daṅ ma bral nas | | dṅos po yod pa’i skabs myi ’byuṅ | | raṅ bźin gñis su thald gyurd phyir | | dṅos po dṅos myed ñid myi ’gyur | | (82)
 
-ci ltar khrag la brten bcas nas | | dug ni lus la khyab ’gyur ba | | de bźin glags ni rñhed (sic) gyurd na | | ñes pas sems la khyab par ’gyur | | (31)
+de bźin ’gag pa yod myin źiṅ | | rtag pa yaṅ ni myi dmyigs so | | de bas skye bo ’di dag kun | | skye ba myed ciṅ ’gag pa myed | | (83)
 
-yuṅs mar gkaṅ ba’i snod bskur la | | ral gyi thogs pas druṅ bsdad de | | bo na gsad bsdigs ’jigs pa ltar | | brtul źugs can gyis de bźin bsgrim | | (27)
+’gro ba rnams ni rmyi lam ’dra | | chu śiṅ bźin du sñiṅ po myed | | mya ṅan ’das daṅ ma ’das pa ’aṅ | | yaṅ dag ñid du khyad par myed | | (84)
 
-de bas paṅ du sbrul ’oṅs na | | ji ltar riṅs su ldaṅ ba ltar | | de bźin gñid daṅ sñom ’oṅs na | | myur du de dag bzlog par bya | | (32)
+de ltar stoṅ pa’i dṅos rnams la | | ci rñhed ci źig phrogs par ’gyurd | | gaṅ gis gaṅ la rim mgro ’am | | yoṅs su rñas pa ’byuṅ bar ’gyurd | | (85)
 
-ñes pa byuṅ ba re re źiṅ | | bdag la smad nas ci nas kyaṅ | | bdag la phyis ’di myi ’byuṅ ba | | de ltar bya źes yun riṅ bsam | | (28)
+bde daṅ sdug bsṅal ga la źig | | myi dga’r ci yod dga’r ci yod | | ṅo bo ñid du btsal byas na | | sred pa gaṅ źig gaṅ la sred | | (86)
 
-dge bśes ’phrad daṅ dge ba’i las | | ’thob par ’dod pa’i rgyu ’di yis | | ci ltar gnas skabs thams chad du | | dran pa goms par bya sñam na | | (29)
+gsond gyi ’jig rten ’di brtags na | | ’di la su źig ’chi bar ’gyur | |’khor ba na ni gaṅ źig gi | | dgrar gyurd gaṅ yin gñen gaṅ yin | | (87)
 
-bag yod gtam ni dran byas nas | | bdag ñid zo bdog bde bya źiṅ | | ci nas las byuṅ sṅon rol nas | | śes bźin la yaṅ ’jug par bya | | (30)
+bśes pa gaṅ źig thams chad kyaṅ | | mkha’ ’drar yaṅ dag yoṅs śes kyis2 | | bdag ñid bde bar ’dod rnams kyi3 | | ’thab daṅ spro ba’i rgyu dag gis | | (88)
 
-ci ltar śiṅ bal ’gro ba daṅ | | ’oṅ ba rluṅ gi dbaṅ gyurd pa | | de bźin ’byord pa mos pa yi | | dbaṅ du gyurd pas myur du ’grub | | (33)
+’khrug pa daṅ ni ’ga’ bar ’gyurd | | mya ṅan ñon moṅs ’cher4 ba daṅ | | mgo gcad pa daṅ brdeg pa yis | | śan5 du myi bder ’tsho bar byed | | (89)
 
-byaṅ cub sems dpa’i spyod pa la ’jug pa las | | brtson ’grus bstand pa źes bya ba ste | | le’u drug pa’o ||
+## IX. Verses 161-168
 
-## VI. Verses 1-20
+dper na ’ga’ źig khrus byas nas | | yaṅ daṅ yaṅ du myer ’jug pa | | de bźin bde ’gror lhags na ni | | bde la ’jol ñags spyad spyad nas | | (90)śi nas yun riṅ sdug bskal1 ba’ | | myi bzad ṅan soṅ lhuṅ gyur yaṅ | | ṅan pa rnams ni bdag ñid la | | bde bar gnas sñam brlom par byed | | (91)
 
-Chapter Empty
+nam źig dmyigs pa myed tshul du | | gus par bsod nams tshogs bsags nas | | dmyigs pas phuṅ bar ’gyur rnams la | | stoṅ pa ñid cig ston par ’gyurd | | (92)
 
-## VI. Verses 101-120
-
-Chapter Empty
-
-## VI. Verses 121-134
-
-Chapter Empty
-
-## VI. Verses 21-40
-
-Chapter Empty
-
-## VI. Verses 41-60
-
-Chapter Empty
-
-## VI. Verses 61-80
-
-Chapter Empty
-
-## VI. Verses 81-100
-
-Chapter Empty
-
-## V. Verses 1-20
-
-Chapter Empty
-
-## V. Verses 101-109
-
-| mdo sde rnams la bslab pa snaṅ | | de bas mdo sde klag par bya | | nam mkha’i snyiṅ po’i mdo sde ni | | thog ma ñid du blta bar bya | | (90)1
-
-| ’phags pa na ga rdzu na yis | | mdo rnams kun las btus pa yaṅ | | rab du(sic) ’bad de blta dgos pas | | de’i ’og du(sic) blta bar bya | | (91)2
-
-## V. Verses 21-40
-
-Chapter Empty
-
-## V. Verses 41-60
-
-Chapter Empty
-
-## V. Verses 61-80
-
-Chapter Empty
-
-## V. Verses 81-100
-
-Chapter Empty
+byaṅ cub sems dpa’i spyod pa la ’jug pa las | | śes rab bstand pa źes bya ba ste | | le’u brgyad pa’o ||
 
 ## X. Verses 1-20
 
@@ -995,16 +939,6 @@ gaṅ gi drin kyis dge blo byuṅ42 | | ’jam ba’i dbyaṅs la phyag ’tshal
 
 byaṅ cub sems dpa’i spyod pa la ’jug pa las | | bsṅo ba źes bya ba ste | | le’u dgu pa ’o ||45
 
-|| byaṅ chub sems dpa’i spyod pa la ’jug pa | | slobs dpon blo gros myi zad pas mdzad pa rdzogs sho || || rgya gar gyi mkhan po sa ra bad ña de ba daṅ | źu chen gyi lo tsa pa ban ’de dpal brtsegs kyis bsgyur ciṅ źus te gtan la phab pa’ || ||
-
 ## Colophon
 
 || byaṅ chub sems dpa’i spyod pa la ’jug pa | | slobs dpon blo gros myi zad pas mdzad pa rdzogs sho || || rgya gar gyi mkhan po sa ra bad ña de ba daṅ | źu chen gyi lo tsa pa ban ’de dpal brtsegs kyis bsgyur ciṅ źus te gtan la phab pa’ || ||
-
-## Preface
-
-saṅs rgyas daṅ byaṅ chub sems dpa’ thams chad la phyag ’tshal lo || || gaṅ gis rten ciṅ ’brel par ’byuṅ | | ’gag pa myed pa skye myed pa | | rtag pa myed pa chad myed pa | | tha dad don myin don gcig myin | | (1)’oṅ ba myed pa ’gro myed pa | | spros pa ñer źi źi bstand pa | | rdzogs pa’i saṅs rgyas smra rnams kyi | | dam pa de la phyag ’tshal lo | | (2)saṅgs rgyas rnams daṅ byaṅ cub sems dpa’ dag | | sems can ma lus gnod pa sel mdzad ciṅ | | bde ba rnam maṅ sna tshogs sgrub mdzad pa | | de dag spyod daṅ bcas la gus phyag ’tshal | | (3)
-
-## Title
-
-rgya kar skad du | | bô dhi sad(sic) tva ca rya ma(sic) ba tā ra | | bod skad du byaṇ cub sems dpa’i spyod pa la ’jug pa | |

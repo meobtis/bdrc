@@ -1,5 +1,5 @@
 ---
-title: "Dhih Journal"
+title: "Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam"
 bdrc_id: PEF2AD849
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PEF2AD849"
 source_edition: "ed. Samten, Ngawang & Pandey, Janardan. Central Institute of Higher Tibetan Studies, 2003."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/śilpaśāstra/Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam.md"
 ---
-# Dhih Journal
+# Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam
 
 samyaksambuddhabhāṣitaṃ pratimālakṣaṇam
 

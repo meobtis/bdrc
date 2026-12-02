@@ -1,5 +1,5 @@
 ---
-title: "Pārājikā (Texts from Nepal)"
+title: "Śrīlokeśvarabhāṣitapārājikā"
 bdrc_id: P20EBE0E3
 language: sa
 script: deva
@@ -12,7 +12,7 @@ source_url: "https://github.com/Openpecha-Data/P20EBE0E3"
 source_edition: "Savitri Prakashan, 2013."
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/श्रीलोकेश्वरभाषितपराजिका.md"
 ---
-# Pārājikā (Texts from Nepal)
+# Śrīlokeśvarabhāṣitapārājikā
 
 ॥ श्रीलोकेश्वरभाषितपराजिका॥
 
@@ -149,8 +149,7 @@ rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/श्रील�
 प्रभातादौ मण्डलानि यथाविधि॥
 
 त्रिमधु त्रिफला  
-लोहाः शिरीषसमिधेन तु
-
+लोहाः शिरीषसमिधेन तु  
 होमयेत्सप्तव्रीह्यादि  
 सप्तशाकस्य बीजं च
 

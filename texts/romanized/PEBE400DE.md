@@ -140,7 +140,7 @@ evam eva mañjuśrīḥ pūrvakuśalamūlasaṃbhāropacitānāṃ bodhisattvān
 
 anutpanno 'niruddho mañjuśrīs tathāgataḥ| ādiparinirvṛto mañjuśrīs tathāgato 'rhan samyaksaṃbuddhaḥ| yathā mañjuśrīr udakārambaṇenābhūtasya meghasyānutpannāniruddhasyāsato meghaprajñaptiḥ sthitā loke megha iti| evam eva mañjuśrīr dharmadeśanārambaṇenābhūtasya tathāgatasyānutpannānuruddhasyāsata ādita evājātasya nāmaprajñaptiḥ sthitā loke tathāgato 'rhan samyaksaṃbuddha iti||
 
-tadyathāpi mañjuśrīr mahābrahmānabhibhūr daśatrisāhasramahāsāhasravaśavartī divase divase sarvadevanikāyān vyavalokayati, yāvac cāturmahārājikadevanikāyaparyantān| tena khalu punar mañjuśrīḥ samayena tasya mahābrahmaṇo daśatrisāhasramahāsāhasravaśavartinaḥ sarvadevanikāyān vyavalokayataḥ, sarvadevanikāyeṣu sarvadevaputrāḥ svakasvakān kāmakrīḍāratiparibhogāṃs tyaktvā sarvatūryatāḍāvacarasaṃgītiṃ śamayitvā, kāmakrīḍāratimanasikārotsṛṣṭāḥ sagauravā añjaliṃ pragṛhya mahābrahmāṇam animiṣaṃ vyavalokayanti| sa ca mahābrahmā sarvadevanikāyeṣu muhurtaṃ darśanaṃ dadāti| te ca devaputrās tasmin samaye mahābrahmalokopapattim ākāṅkṣanti, mahābrahmalokopapattaye ca kuśalamūlāni pariṇāmayanti|
+tadyathāpi mañjuśrīr mahābrahmānabhibhūr daśatrisāha- sramahāsāhasravaśavartī divase divase sarvadevanikāyān vyavalokayati, yāvac cāturmahārājikadevanikāyaparyantān| tena khalu punar mañjuśrīḥ samayena tasya mahābrahmaṇo daśatrisāhasramahāsāhasravaśavartinaḥ sarvadevanikāyān vyavalokayataḥ, sarvadevanikāyeṣu sarvadevaputrāḥ svakasvakān kāmakrīḍāratiparibhogāṃs tyaktvā sarvatūryatāḍāvacarasaṃgītiṃ śamayitvā, kāmakrīḍāratimanasikārotsṛṣṭāḥ sagauravā añjaliṃ pragṛhya mahābrahmāṇam animiṣaṃ vyavalokayanti| sa ca mahābrahmā sarvadevanikāyeṣu muhurtaṃ darśanaṃ dadāti| te ca devaputrās tasmin samaye mahābrahmalokopapattim ākāṅkṣanti, mahābrahmalokopapattaye ca kuśalamūlāni pariṇāmayanti|
 
 sa ca mañjuśrīr mahābrahmācyavamānas tato brahmavimānād anyam adhitiṣṭhati mahābrahmāṇaṃ daśatrisāhasramahāsāhasravaśavartinaṃ pūrvapraṇidhānādhiṣṭhānena teṣāṃ ca devaputrāṇāṃ pūrvakuśalamūlopacayena|
 
@@ -569,7 +569,7 @@ parigṛhītaṃ bahubodhisattvaiḥ|
 tathāgatānām iha-m-ātmabhāva  
 ākāśadhātve hi sarveṣu darśitaḥ|| 9||
 
-idam avocad bhagavān āttamanā āryamañjuśrīr bodhisattvaḥ, te ca daśadiganantāparyantāśeṣalokadhātusaṃnipatitā bodhisattvā mahāsattvā it ca mahāśrāvakāḥ sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandann iti|| ||
+idam avocad bhagavān āttamanā āryamañjuśrīr bodhisattvaḥ, te ca daśadiganantāparyantāśeṣalokadhātusaṃnipatitā bodhisattvā mahāsattvā it ca mahāśrāvakāḥ sadevamānuṣāsuragandharvaś ca loko bhagavato bhāṣitam abhyanandann iti||||
 
 āryasarvabuddhaviṣayāvatārajñānālokālaṃkāra nāma  
 mahāyānasūtraṃ samāptam||||

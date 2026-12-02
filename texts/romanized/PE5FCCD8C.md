@@ -1,5 +1,5 @@
 ---
-title: "आर्यश्री ग्रहमातृका नाम धारणी"
+title: "Āryaśrī grahamātṛkā nāma dhāraṇī"
 bdrc_id: PE5FCCD8C
 language: sa
 script: iast
@@ -19,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/धारणी/आर्यश्री ग्रहमातृका नाम धारणी.md"
 ---
-# āryaśrī grahamātṛkā nāma dhāraṇī
+# Āryaśrī grahamātṛkā nāma dhāraṇī
 
 āryaśrī grahamātṛkā nāma dhāraṇī
 

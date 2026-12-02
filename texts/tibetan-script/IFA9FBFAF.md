@@ -4,6 +4,7 @@ bdrc_id: IFA9FBFAF
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I32A93121"
 bdrc_work: MW3PD887
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

@@ -4,6 +4,7 @@ bdrc_id: IE1DBCEE3
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I641A30CC"
 bdrc_work: MW00EGS1016299
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

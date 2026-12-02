@@ -1,5 +1,5 @@
 ---
-title: "Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and"
+title: "Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā"
 bdrc_id: PE6C8C44B
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PE6C8C44B"
 source_url: "https://github.com/Openpecha-Data/PE6C8C44B"
 ---
-# Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and
+# Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā
 
 {...} = akṣara unclear  
 prathamaḥ pratyakṣaparicchedaḥ  

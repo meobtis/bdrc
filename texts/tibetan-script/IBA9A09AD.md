@@ -4,6 +4,7 @@ bdrc_id: IBA9A09AD
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I0022B425"
 bdrc_work: MW1NLM2695
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

@@ -4,11 +4,10 @@ bdrc_id: PE542AF4D
 language: sa
 script: iast
 original_collection: DSBC
-editor: "Śabdabhedaprakāśaḥ"
 buddhist: true
+author: Maheśvara
 source_repository: "https://github.com/Openpecha-Data/PE542AF4D"
 source_url: "https://github.com/Openpecha-Data/PE542AF4D"
-source_edition: "ed. Śabdabhedaprakāśaḥ."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Śabdabhedaprakāśaḥ.md"
 ---
 # Śabdabhedaprakāśaḥ
@@ -608,7 +607,7 @@ vātsyāyanotsāraṇamatsyaditsugutsotsavotsāhavivitsukutsāḥ | | 59 | |
 kṛtsnaṁ ca lipsurūtsṛjyamutsanirbhatsanotsmayāḥ |  
 vībhatsā'bhīpsitotpitsusamutsekotsukā api | | 60 | |
 
-saṁsārasārasasarīsopasasyasāsnāsārasvatāni sarasī ca samañjasaṁ ca |  
+saṁsārasārasasarīsropasasyasāsnāsārasvatāni sarasī ca samañjasaṁ ca |  
 svasrā ca sāhasasahasrasahaḥ samāsāḥ sāmastyasaṁsaraṇasīsakammatāni | | 61 | |  
 sasyakaḥ sādhvasaṁ saṅkasukaḥ sārasanaṁ tathā |  
 amī dantyadvayopetā ūṣmabhede'tra darśitāḥ | | 62 | |

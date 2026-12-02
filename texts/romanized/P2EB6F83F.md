@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Mahogratārāṣṭakastotram"
 bdrc_id: P2EB6F83F
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P2EB6F83F"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/ugratārā/Mahogratārāṣṭakastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Mahogratārāṣṭakastotram
 
 mahogratārāṣṭakastotram
 

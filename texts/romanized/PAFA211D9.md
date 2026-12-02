@@ -1,5 +1,5 @@
 ---
-title: "Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's"
+title: "Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's Brahmasūtra, integrated version"
 bdrc_id: PAFA211D9
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/PAFA211D9"
 source_url: "https://github.com/Openpecha-Data/PAFA211D9"
 ---
-# Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's
+# Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's Brahmasūtra, integrated version
 
 [======= JNys_1,1.I: janmādhikaraṇam =======]  
 // atha śrīmannyāyasudhāyāṃ jijñāsādhikaraṇam //

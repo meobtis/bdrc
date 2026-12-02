@@ -1,5 +1,5 @@
 ---
-title: "degetengyur"
+title: "Derge Tengyur (e-text I5A3E81FD)"
 bdrc_id: I5A3E81FD
 language: sa
 script: tibt
@@ -10,7 +10,7 @@ source_repository: "https://github.com/Openpecha-Data/I5A3E81FD"
 source_url: "https://github.com/Openpecha-Data/I5A3E81FD"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# degetengyur
+# Derge Tengyur (e-text I5A3E81FD)
 
 ༄༅། །སཾ གྷ ཿ ཤུ བྷཱ མི ཏ ཧ ཏུ ནོ ཏྤཱ དཱ ཤ ཡ ས རྦ པཱུ རྞཾ ཀ ལྤ དྲུ མོ། །ཛྷཱ ན ཤྩ ཀཱ རུ ཎ པ ལླ བོ {ཏྤུ} ལླཾ ཧི ཏ སོོ ཁྱ བཻ པཱ ཀྱ མྨ ཉྫ རཱི།
 

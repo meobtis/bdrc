@@ -1,5 +1,5 @@
 ---
-title: "Six Buddhist Nyaya tracts in Sanskrit"
+title: "Kṣaṇabhaṅgasiddhiḥ"
 bdrc_id: PA88CBBEA
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PA88CBBEA"
 source_edition: "ed. Shastri, Haraprasad. The Asiatic Society, 1989."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Kṣaṇabhaṅgasiddhiḥ.md"
 ---
-# Six Buddhist Nyaya tracts in Sanskrit
+# Kṣaṇabhaṅgasiddhiḥ
 
 kṣaṇabhaṅgasiddhiḥ|
 

@@ -99,6 +99,231 @@ prakṛtīasanta parijānayamāna dharmāṃ eṣā sa prajñavarapāramitāya c
 
 bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ sarvākārajñatācaryāparivarto nāma prathamaḥ ||
 
+## 2\. Śakra
+
+[2. Śakraparivarta]
+
+rupasmi yo na sthihate na ca vedanāyāṃ saṃjñāya yo na sthihate na ca cetanāyām |  
+vijñāni yo na sthihate sthitu dharmatāyāṃ eṣā sa prajñavarapāramitāya caryā || 2,1 ||
+
+nityam anityasukhaduḥkhaśubhāśubhaṃ ti ātmany anātmi tathatā tatha śūnyatāyām |  
+phalaprāptitāya athito arahantabhūmau pratyekabhūmisthito tatha buddhabhūmau || 2,2 ||
+
+yatha nāyako ’sthitaku dhātuasaṃskṛtāyā tatha saṃskṛtāya athito aniketacārī |  
+evaṃ ca sthānu athito sthita bodhisattvo asthānu sthānu ayu sthānu jinena ukto || 2,3 ||
+
+yo icchatī sugataśrāvaka haṃ bhaveyaṃ pratyekabuddha bhaviyāṃ tatha dharmarājo |  
+imu kṣāntyanāgami na śakyati prāpuṇetuṃ yatha ārapāragamanāya atītadarśī || 2,4 ||
+
+yo dharma bhāṣyati ya bhāṣyati bhāṣyamāṇāṃ phalaprāpta pratyayajino tatha lokanātho |  
+nirvāṇato adhigato vidupaṇḍitehi sarve ta ātmaja nidṛṣṭa tathāgatena || 2,5 ||
+
+catvāri pudgala ime na trasanti ye ’smin jinaputra satyakuśalo avivartiyaśca |  
+arhaṃ vidhūtamalakleśa prahīṇakāṅkṣo kalyāṇamitraparipācita yaścaturthaḥ || 2,6 ||
+
+evaṃ carantu vidu paṇḍitu bodhisattvo nārhaṃmi śikṣati na pratyayabuddhabhūmau |  
+sarvajñatāya anuśikṣati buddhadharme śikṣāaśikṣa na ya śikṣati eṣa śikṣā || 2,7 ||
+
+na ca rupavṛddhiparihāṇiparigrahāye na ca śikṣati vividhadharmaparigrahāye |  
+sarvajñatāṃ ca parigṛhṇati śikṣamāṇo niryāyatī ya iya śikṣa guṇe ratānām || 2,8 ||
+
+rupe na prajña iti rupi na asti prajñā vijñāna saṃjña api vedana cetanā ca |  
+na ca eti prajña iti teṣa na asti prajñā ākāśadhātusama tasya na cāsti bhedaḥ || 2,9 ||
+
+ārambaṇāna prakṛtī sa a(na)ntapārā sattvāna yā ca prakṛtī sa anantapārā |  
+ākāśadhātuprakṛtī sa anantapārā prajñā pi lokavidunāṃ sa anantapārā || 2,10 ||
+
+saṃjñeti nāma parikīrtitu nāyakena saṃjñāṃ vibhāviya prahāṇa vrajanti pāram |  
+ye atra saṃjñavigamaṃ anuprāpnuvanti te pāraprāpta sthita pāramite hu bhonti || 2,11 ||
+
+saci gaṅgavālukasamāni sthihitva kalpāṃ sattveti śabda parikīrtayi nāyako ’yam |  
+sattvasy’ upādu kutu bheṣyati ādiśuddho eṣā sa prajñavarapāramitāya caryā || 2,12 ||
+
+evaṃ jino bhaṇati apratikūlabhāṇī yad ahaṃ imāya varapāramitāya āsī |  
+tada vyākṛto ’hu parāpuruṣottamena buddho bhaviṣyasi anāgata-adhvanasmin || 2,13 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ śakraparivarto nāma dvitīyaḥ ||
+
+## 3\. Aprameyaguṇadhāraṇapāramitāstūpasatkāra
+
+[3. aprameyaguṇadhāraṇapāramitāstūpasatkāraparivarta]
+
+ya imāṃ grahīṣyati paryāpuṇatī sa nityaṃ prajñāya pāramita yatra caranti nāthāḥ |  
+viṣa vahni śastra udakaṃ na kramāti tasyo otāru māru na ca vindati mārapakṣo || 3,1 ||
+
+parinirvṛtasya sugatasya kareyya stūpāṃ pūjeya saptaratanāmayu kaścid eva |  
+tehi prapūrṇa siya kṣetrasahasrakoṭyo yatha gaṅgavālikasamaiḥ sugatasya stūpaiḥ || 3,2 ||
+
+yāvanta sattva puna tāntaka kṣetrakoṭyo te sarvi pūjana kareyur anantakalpān |  
+divyehi puṣpavaragandhavilepanehi kalpāṃs triyadhvaparikalpa tato ’pi bhūyaḥ || 3,3 ||
+
+yaś co imāṃ sugatamāta likhitva puste yata utpatī daśabalāna vināyakānām |  
+dhāreyi satkarayi puṣpavilepanehi kala puṇya bhonti na sa stūpi karitva pūjām || 3,4 ||
+
+mahavidya prajña ayu pāramitā janānāṃ dukhadharmaśokaśamanī pṛthusattvadhātoḥ |  
+ye ’tīta ye ’pi ca daśaddiśa lokanāthā ima vidya śikṣita anuttaravaidyarājāḥ || 3,5 ||
+
+ye vā caranti cariyāṃ hitasānukampām iha vidyaśikṣita vidu spṛśiṣyanti bodhim |  
+ye saukhya saṃskṛta asaṃskṛta ye ca saukhyā sarve ca saukhya prasutā itu veditavyāḥ || 3,6 ||
+
+bījāḥ prakīrṇa pṛthivīsthita saṃbhavanti sāmagri labdhva viruhanti anekarupāḥ |  
+yāvanti bodhiguṇa pāramitāś ca pañca prajñāya pāramita te viruhanti sarve || 3,7 ||
+
+yenaiva rāja vrajate sa ha cakravartī tenaiva sapta ratanā balakāya sarve |  
+yenaiva prajña iya pāramitā jinānāṃ tenaiva sarvaguṇadharma samāgamanti || 3,8 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyām aprameyaguṇadhāraṇapāramitāstūpasatkāraparivarto nāma tṛtīyaḥ ||
+
+## 4\. Guṇaparikīrtana
+
+[4. Guṇaparikīrtanaparivarta]
+
+śakro jinena paripṛcchitu praśnamāhu saci gaṅgavālikasamā siya buddhakṣetrāḥ |  
+jinadhātu sarvi paripūrita cūḍibaddhā imam eva prajñavarapāramitāhu gṛhṇe || 4,1 ||
+
+kiṃ kāraṇaṃ na mi śarīri agauravatvaṃ api tū khu prajñaparibhāvita pūjayanti |  
+yatha rājaniśrita naro labhi sarvi pūjāṃ tatha prajñapāramitaniśrita buddhadhātuḥ || 4,2 ||
+
+maṇiratna sarvi guṇayukta anarghaprāpto yasmiṃ karaṇḍaki bhave sa namasyanīyaḥ |  
+tasyāpi uddhṛta spṛhanti karaṇḍakasmiṃ tasyaiva te guṇa mahāratanasya bhonti || 4,3 ||
+
+emeva prajñavarapāramitāguṇāni yannirvṛte ’pi jinadhātu labhanti pūjām |  
+tasmā hu tān jinaguṇā(n) parighettukāmo so prajñapāramita gṛhṇatu eṣa mokṣo || 4,4 ||
+
+pūrvaṃgamā bhavatu dānu dadantu prajñā śīle ca kṣānti tatha vīrya tathaiva dhyāne |  
+parigrāhikā kuśaladharma-avipraṇāśe ekā ca sā api nidarśayi sarvadharmān || 4. 5 ||
+
+yatha jambudvīpi bahuvṛkṣasahasrakoṭī nānāprakāra vividhāśca anekarūpāḥ |  
+na vi chāyanānatu bhaveta viśeṣatāpi anyatra chāyagatasaṃkhya prabhāṣamāṇā || 4,6 ||
+
+emeva pañca imi pāramitā jinānāṃ prajñāya pāramita nāmatayā bhavanti |  
+sarvajñatāya pariṇāmayamāṇa sarve ṣaḍapīha ekanayam archati bodhināmā || 4,7 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ guṇaparikīrtanaparivarto nāma caturthaḥ ||
+
+## 5\. Puṇyaparyāya
+
+[5. Puṇyaparyāyaparivarta]
+
+saci rūpa saṃjña api vedana cetanāyāṃ cittaṃ anitya pariṇāmayi bodhisattvo |  
+pra(ti)varṇikāya carate aprajānamāno na hi dharma paṇḍita vināśa karoti jātu || 5,1 ||
+
+yasmin na rūpa api vedana cāpi saṃjñā vijñāna naiva na pi cetanayopalabdhiḥ |  
+anupādu śūnya na ya jānati sarvadharmān eṣā sa prajñavarapāramitāya caryā || 5,2 ||
+
+yāvanti gaṅganadivālikatulyakṣetre tāvanti sattva arahanti vineya kaścit |  
+yaś caiva prajña ima pāramitā likhitvā parasattvi pustaku dadeya viśiṣṭapuṇyaḥ || 5,3 ||
+
+kiṃ kāraṇaṃ ta iha śikṣita vādiśreṣṭhā gamayanti dharma nikhilāniha śūnyatāyām |  
+yāṃ śrutva śrāvaka spṛśanti vimukti śīghraṃ pratyekabodhi spṛśayanti ca buddhabodhim || 5,4 ||
+
+asato ’ṅkurasya drumasaṃbhavu nāsti loke kuta śākhapatraphalapuṣpaupādu tatra |  
+vina bodhicitta jinasaṃbhavu nāsti loke kuta śakrabrahmaphala śrāvakaprādubhāvaḥ || 5,5 ||
+
+ādityamaṇḍalu yadā prabhajāla muñcī karmakriyāsu tada sattva parākramanti |  
+tatha bodhicitta sada lokavidusya jñāto jñānena sarvaguṇadharma samāgamanti || 5,6 ||
+
+yatha nopatapta asato bhujagādhipasya kuta nadyaprasravu bhavediha jambudvīpe |  
+asatā nadīya phalapuṣpa na saṃbhaveyuḥ na ca sāgarāṇa ratanā bhavi naikarūpāḥ || 5,7 ||
+
+tatha bodhicitta asatīha tathāgatasya kuta jñānaprasravu bhavediha sarvaloke |  
+jñānasya co asati nāsti guṇāna vṛddhiḥ na ca bodhi sāgarasamā na ca buddhadharmāḥ || 5,8 ||
+
+yāvanti loki kvaci jotikaprāṇabhūtā obhāsanārtha prabha osarayanti sarve |  
+varasūryamaṇḍalaviniḥsṛta ekaraśmī na kalā pi jyotikagaṇe siya sarva-ābhāḥ || 5,9 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ puṇyaparyāyaparivarto nāma pañcamaḥ ||
+
+## 6\. Anumodanā
+
+[6. Anumodanāparivarta]
+
+yāvanti śrāvakagaṇāḥ prasavanti puṇyaṃ dānaṃ ca śīlamapi bhāvanasaṃprayuktam |  
+sa hi bodhisattva anumodana ekacitte na ca sarvaśrāvakagaṇe siya puṇyaskandho || 6,1 ||
+
+ye buddhakoṭiniyutā purimā vyatītā ye vā anantabahukṣetrasahasrakoṭayaḥ |  
+tiṣṭhanti ye ’pi parinirvṛta lokanāthā deśanti dharmaratanaṃ dukhasaṃkṣayāya || 6,2 ||
+
+prathamaṃ upādu varabodhayi cittupādo yāvat su dharmakṣayakālu vināyakānām |  
+ekasmi tatra ciya teṣa jināna puṇyaṃ saha yukta pāramita ye ’pi ca buddhadharmāḥ || 6,3 ||
+
+yaś caiva buddhatanayāna(ca) śrāvakāṇāṃ śaikṣa aśaikṣa kuśalāsrava nāsravāśca |  
+paripiṇḍayitva anumodayi bodhisattvo sarvaṃ ca nāmayi jagārthanidāna bodhi || 6,4 ||
+
+pariṇāmayantu yadi vartati cittasaṃjñā tatha bodhisattvapariṇāmana sattvasaṃjñā |  
+saṃjñāya dṛṣṭisthitu citta trisaṅgayukto pariṇāmitaṃ na bhavatī upalabhyamānam || 6,5 ||
+
+saci eva jānati nirudhyati kṣīṇadharmā taccaita kṣīṇa pariṇāmayiṣyanti yatra |  
+na ca dharma dharmi pariṇāmayate kadācit pariṇāmitaṃ bhavati eva prajānamāne || 6,6 ||
+
+saci so nimitta kurute na ca mānayāti atha ānimitta pariṇāmita bhonti bodhau |  
+viṣasṛṣṭa bhojanu yathaiva kriyāpraṇīto tatha śukladharmaupalambha jinena ukto || 6,7 ||
+
+tasmā hu nāmapariṇāmana śikṣitavyā yatha te jinā kuśala eva prajānayanti |  
+yajjātiyo ’yaṃ prabhavo yadalakṣaṇaṃ ca anumodamī tatha tathā pariṇāmayāmi || 6,8 ||
+
+evaṃ ca puṇya pariṇāmayamāna bodhau na ca so hi buddha kṣipate jina uktavādī |  
+yāvanti loki upalambhikabodhisattvā abhibhonti sarvi pariṇāmayamāna śūro || 6,9 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyām anumodanāparivarto nāma ṣaṣṭhamaḥ ||
+
+## 7\. Niraya
+
+[7. Nirayaparivarta]
+
+jātyandhakoṭiniyutānyavināyakānāṃ mārge akovidu kuto nagarapraveśe |  
+vina prajña pañca imi pāramitā acakṣuḥ avināyakā na prabhavanti spṛśetu bodhim || 7,1 ||
+
+yatrāntarasmi bhavate pragṛhīta prajñā tatu labdhacakṣu bhavatī imu nāmadheyam |  
+yatha citrakarmapariniṣṭhita cakṣuhīno na ca tāva puṇyu labhate akaritva cakṣuḥ || 7,2 ||
+
+yada dharma saṃskṛta asaṃskṛta kṛṣṇaśuklo aṇumātru no labhati prajña vibhāvamānaḥ |  
+yada prajñapāramita gacchati saṃkhya loke ākāśa yatra na pratiṣṭhitu kiṃci tatra || 7,3 ||
+
+saci manyate ahu carāmi jināna prajñāṃ mociṣya sattvaniyutāṃ bahurogaspṛṣṭān |  
+ayu sattvasaṃjñaparikalpaku bodhisattvo na ca eṣa prajñavarapāramitāya caryā || 7,4 ||
+
+yo bodhisattva varapāramiteti cīrṇo paricārikā ya na ca kāṅkṣati paṇḍitehi |  
+saha śrutva tasya puna bheṣyati śāstṛsaṃjñā so vā laghū anubudhiṣyati bodhi śāntām || 7,5 ||
+
+satkṛtya buddhaniyutāṃ paricārikāyāṃ na ca prajñapāramita śraddadhitā jinānām |  
+śrutvā ca so imu kṣipiṣyati so ’lpabuddhiḥ sa kṣipitva yāsyati avīcim atrāṇabhūto || 7,6 ||
+
+tasmā hu śraddadhata eva jināna mātāṃ yadi icchathā spṛśitu uttamabuddhajñānam |  
+so vāṇijo yatha vrajitvana ratnadvīpaṃ mūlātu chedana karitva puna āgameyā || 7,7 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ nirayaparivarto nāma saptamaḥ ||
+
+## 8\. Viśuddhi
+
+[8. Viśuddhiparivarta]
+
+rūpasya śuddhi phalaśuddhita veditavyā phalarūpaśuddhita sarvajñataśuddhim āhuḥ |  
+sarvajñatāya phalaśuddhita rūpaśuddhī ākāśadhātusamatāya abhinnachinnāḥ || 8,1 ||
+
+traidhātukaṃ samatikrānta na bodhisattvā kleśāpanīta upapatti nidarśayanti |  
+jaravyādhimṛtyuvigatāś cyuti darśayanti prajñāya pāramita yatra caranti dhīrāḥ || 8,2 ||
+
+nāmeva rūpi jagatī ayu paṅkasaktā saṃsāracakri bhramate ’nilacakratulye |  
+jānitva bhrāntu jagatī mṛgavāgureva ākāśa pakṣisadṛśā vicaranti prajñāḥ || 8,3 ||
+
+rūpasmi yo na carate pariśuddhacārī vijñāna saṃjña api vedana cetanāyām |  
+evaṃ carantu parivarjayi sarvasaṅgāṃ saṅgād vimucya carate sugatāna prajñām || 8,4 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ viśuddhiparivarto nāmāṣṭamaḥ ||
+
+## 9\. Stuti
+
+[9. Stutiparivarta]
+
+evaṃ carantu vidu paṇḍitu bodhisattvo saṅgā uchinnu vrajate jagatī asakto |  
+sūryo va rāhugrahamukta virocamāno agnīva yukta tṛṇakāṣṭhavanaṃ dahāti || 9,1 ||
+
+prakṛtīya śuddha pariśuddhimi sarvadharmāṃ prajñāya pāramita paśyati bodhisattvo |  
+na ca paśyakaṃ labhati nāpi ca sarvadharmān eṣā sa prajñavarapāramitāya caryā || 9,2 ||
+
+bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ stutiparivarto nāma navamaḥ ||
+
 ## 10\. Dhāraṇīguṇa
 
 [10. Dhāraṇīguṇaparivarta]
@@ -392,51 +617,6 @@ kāntāramārgi durabhikṣi savyādhi lokāṃ paśyitva nāsti bhaya uttari sa
 aparāntakoṭi sada yukta prajānamāno aṇumātra kheda manaso na upādiyāti || 19,8 ||
 
 bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ gaṅgadevābhaginīparivarto nāmaikānnaviṃśatimaḥ ||
-
-## 2\. Śakra
-
-[2. Śakraparivarta]
-
-rupasmi yo na sthihate na ca vedanāyāṃ saṃjñāya yo na sthihate na ca cetanāyām |  
-vijñāni yo na sthihate sthitu dharmatāyāṃ eṣā sa prajñavarapāramitāya caryā || 2,1 ||
-
-nityam anityasukhaduḥkhaśubhāśubhaṃ ti ātmany anātmi tathatā tatha śūnyatāyām |  
-phalaprāptitāya athito arahantabhūmau pratyekabhūmisthito tatha buddhabhūmau || 2,2 ||
-
-yatha nāyako ’sthitaku dhātuasaṃskṛtāyā tatha saṃskṛtāya athito aniketacārī |  
-evaṃ ca sthānu athito sthita bodhisattvo asthānu sthānu ayu sthānu jinena ukto || 2,3 ||
-
-yo icchatī sugataśrāvaka haṃ bhaveyaṃ pratyekabuddha bhaviyāṃ tatha dharmarājo |  
-imu kṣāntyanāgami na śakyati prāpuṇetuṃ yatha ārapāragamanāya atītadarśī || 2,4 ||
-
-yo dharma bhāṣyati ya bhāṣyati bhāṣyamāṇāṃ phalaprāpta pratyayajino tatha lokanātho |  
-nirvāṇato adhigato vidupaṇḍitehi sarve ta ātmaja nidṛṣṭa tathāgatena || 2,5 ||
-
-catvāri pudgala ime na trasanti ye ’smin jinaputra satyakuśalo avivartiyaśca |  
-arhaṃ vidhūtamalakleśa prahīṇakāṅkṣo kalyāṇamitraparipācita yaścaturthaḥ || 2,6 ||
-
-evaṃ carantu vidu paṇḍitu bodhisattvo nārhaṃmi śikṣati na pratyayabuddhabhūmau |  
-sarvajñatāya anuśikṣati buddhadharme śikṣāaśikṣa na ya śikṣati eṣa śikṣā || 2,7 ||
-
-na ca rupavṛddhiparihāṇiparigrahāye na ca śikṣati vividhadharmaparigrahāye |  
-sarvajñatāṃ ca parigṛhṇati śikṣamāṇo niryāyatī ya iya śikṣa guṇe ratānām || 2,8 ||
-
-rupe na prajña iti rupi na asti prajñā vijñāna saṃjña api vedana cetanā ca |  
-na ca eti prajña iti teṣa na asti prajñā ākāśadhātusama tasya na cāsti bhedaḥ || 2,9 ||
-
-ārambaṇāna prakṛtī sa a(na)ntapārā sattvāna yā ca prakṛtī sa anantapārā |  
-ākāśadhātuprakṛtī sa anantapārā prajñā pi lokavidunāṃ sa anantapārā || 2,10 ||
-
-saṃjñeti nāma parikīrtitu nāyakena saṃjñāṃ vibhāviya prahāṇa vrajanti pāram |  
-ye atra saṃjñavigamaṃ anuprāpnuvanti te pāraprāpta sthita pāramite hu bhonti || 2,11 ||
-
-saci gaṅgavālukasamāni sthihitva kalpāṃ sattveti śabda parikīrtayi nāyako ’yam |  
-sattvasy’ upādu kutu bheṣyati ādiśuddho eṣā sa prajñavarapāramitāya caryā || 2,12 ||
-
-evaṃ jino bhaṇati apratikūlabhāṇī yad ahaṃ imāya varapāramitāya āsī |  
-tada vyākṛto ’hu parāpuruṣottamena buddho bhaviṣyasi anāgata-adhvanasmin || 2,13 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ śakraparivarto nāma dvitīyaḥ ||
 
 ## 20\. Upāyakauśalyamīmāṃsā
 
@@ -795,36 +975,6 @@ māteva ekasutake paricāryamāṇo adhyāśaye na parikhinna upasthiheti || 29,
 
 bhagavatyāṃ ratnaguṇasaṃcayagāthāyām anugamaparivarto nāmaikūnatriṃśatimaḥ ||
 
-## 3\. Aprameyaguṇadhāraṇapāramitāstūpasatkāra
-
-[3. aprameyaguṇadhāraṇapāramitāstūpasatkāraparivarta]
-
-ya imāṃ grahīṣyati paryāpuṇatī sa nityaṃ prajñāya pāramita yatra caranti nāthāḥ |  
-viṣa vahni śastra udakaṃ na kramāti tasyo otāru māru na ca vindati mārapakṣo || 3,1 ||
-
-parinirvṛtasya sugatasya kareyya stūpāṃ pūjeya saptaratanāmayu kaścid eva |  
-tehi prapūrṇa siya kṣetrasahasrakoṭyo yatha gaṅgavālikasamaiḥ sugatasya stūpaiḥ || 3,2 ||
-
-yāvanta sattva puna tāntaka kṣetrakoṭyo te sarvi pūjana kareyur anantakalpān |  
-divyehi puṣpavaragandhavilepanehi kalpāṃs triyadhvaparikalpa tato ’pi bhūyaḥ || 3,3 ||
-
-yaś co imāṃ sugatamāta likhitva puste yata utpatī daśabalāna vināyakānām |  
-dhāreyi satkarayi puṣpavilepanehi kala puṇya bhonti na sa stūpi karitva pūjām || 3,4 ||
-
-mahavidya prajña ayu pāramitā janānāṃ dukhadharmaśokaśamanī pṛthusattvadhātoḥ |  
-ye ’tīta ye ’pi ca daśaddiśa lokanāthā ima vidya śikṣita anuttaravaidyarājāḥ || 3,5 ||
-
-ye vā caranti cariyāṃ hitasānukampām iha vidyaśikṣita vidu spṛśiṣyanti bodhim |  
-ye saukhya saṃskṛta asaṃskṛta ye ca saukhyā sarve ca saukhya prasutā itu veditavyāḥ || 3,6 ||
-
-bījāḥ prakīrṇa pṛthivīsthita saṃbhavanti sāmagri labdhva viruhanti anekarupāḥ |  
-yāvanti bodhiguṇa pāramitāś ca pañca prajñāya pāramita te viruhanti sarve || 3,7 ||
-
-yenaiva rāja vrajate sa ha cakravartī tenaiva sapta ratanā balakāya sarve |  
-yenaiva prajña iya pāramitā jinānāṃ tenaiva sarvaguṇadharma samāgamanti || 3,8 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyām aprameyaguṇadhāraṇapāramitāstūpasatkāraparivarto nāma tṛtīyaḥ ||
-
 ## 30\. Sadāprarudita
 
 [30. Sadāpraruditaparivarta]
@@ -964,153 +1114,3 @@ kāle ’smin bahudṛṣṭisaṃkulakalau pāṭhe ’pi dūraṃ gate gāthā
 āryāṣṭasāhasrikāyā bhagavatyāḥ prajñāpāramitāyāḥ parivartānusāreṇa bhagavatī ratnaguṇasaṃcayagāthā samāptā ||
 
 ye dharmā hetuprabhavā hetuṃ teṣāṃ tathāgato hyavadat | teṣāṃ ca yo nirodha evaṃ vādī mahāśramaṇaḥ || [lekhakapraśastiḥ] | yo ’sau dharmaṃ sugatagaditaṃ paṭhate bhaktibhāvān mātrāhīnaṃ katham api padaṃ pādagāthākṣaraṃ vā | jihvādoṣaiḥ pavanacaritaiḥ śleṣmadoṣapracārair yūyaṃ buddhāḥ subhavanagatā bodhisattvāḥ kṣamadhvam || LPr 1 || samāptam | śubham ||
-
-## 4\. Guṇaparikīrtana
-
-[4. Guṇaparikīrtanaparivarta]
-
-śakro jinena paripṛcchitu praśnamāhu saci gaṅgavālikasamā siya buddhakṣetrāḥ |  
-jinadhātu sarvi paripūrita cūḍibaddhā imam eva prajñavarapāramitāhu gṛhṇe || 4,1 ||
-
-kiṃ kāraṇaṃ na mi śarīri agauravatvaṃ api tū khu prajñaparibhāvita pūjayanti |  
-yatha rājaniśrita naro labhi sarvi pūjāṃ tatha prajñapāramitaniśrita buddhadhātuḥ || 4,2 ||
-
-maṇiratna sarvi guṇayukta anarghaprāpto yasmiṃ karaṇḍaki bhave sa namasyanīyaḥ |  
-tasyāpi uddhṛta spṛhanti karaṇḍakasmiṃ tasyaiva te guṇa mahāratanasya bhonti || 4,3 ||
-
-emeva prajñavarapāramitāguṇāni yannirvṛte ’pi jinadhātu labhanti pūjām |  
-tasmā hu tān jinaguṇā(n) parighettukāmo so prajñapāramita gṛhṇatu eṣa mokṣo || 4,4 ||
-
-pūrvaṃgamā bhavatu dānu dadantu prajñā śīle ca kṣānti tatha vīrya tathaiva dhyāne |  
-parigrāhikā kuśaladharma-avipraṇāśe ekā ca sā api nidarśayi sarvadharmān || 4. 5 ||
-
-yatha jambudvīpi bahuvṛkṣasahasrakoṭī nānāprakāra vividhāśca anekarūpāḥ |  
-na vi chāyanānatu bhaveta viśeṣatāpi anyatra chāyagatasaṃkhya prabhāṣamāṇā || 4,6 ||
-
-emeva pañca imi pāramitā jinānāṃ prajñāya pāramita nāmatayā bhavanti |  
-sarvajñatāya pariṇāmayamāṇa sarve ṣaḍapīha ekanayam archati bodhināmā || 4,7 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ guṇaparikīrtanaparivarto nāma caturthaḥ ||
-
-## 5\. Puṇyaparyāya
-
-[5. Puṇyaparyāyaparivarta]
-
-saci rūpa saṃjña api vedana cetanāyāṃ cittaṃ anitya pariṇāmayi bodhisattvo |  
-pra(ti)varṇikāya carate aprajānamāno na hi dharma paṇḍita vināśa karoti jātu || 5,1 ||
-
-yasmin na rūpa api vedana cāpi saṃjñā vijñāna naiva na pi cetanayopalabdhiḥ |  
-anupādu śūnya na ya jānati sarvadharmān eṣā sa prajñavarapāramitāya caryā || 5,2 ||
-
-yāvanti gaṅganadivālikatulyakṣetre tāvanti sattva arahanti vineya kaścit |  
-yaś caiva prajña ima pāramitā likhitvā parasattvi pustaku dadeya viśiṣṭapuṇyaḥ || 5,3 ||
-
-kiṃ kāraṇaṃ ta iha śikṣita vādiśreṣṭhā gamayanti dharma nikhilāniha śūnyatāyām |  
-yāṃ śrutva śrāvaka spṛśanti vimukti śīghraṃ pratyekabodhi spṛśayanti ca buddhabodhim || 5,4 ||
-
-asato ’ṅkurasya drumasaṃbhavu nāsti loke kuta śākhapatraphalapuṣpaupādu tatra |  
-vina bodhicitta jinasaṃbhavu nāsti loke kuta śakrabrahmaphala śrāvakaprādubhāvaḥ || 5,5 ||
-
-ādityamaṇḍalu yadā prabhajāla muñcī karmakriyāsu tada sattva parākramanti |  
-tatha bodhicitta sada lokavidusya jñāto jñānena sarvaguṇadharma samāgamanti || 5,6 ||
-
-yatha nopatapta asato bhujagādhipasya kuta nadyaprasravu bhavediha jambudvīpe |  
-asatā nadīya phalapuṣpa na saṃbhaveyuḥ na ca sāgarāṇa ratanā bhavi naikarūpāḥ || 5,7 ||
-
-tatha bodhicitta asatīha tathāgatasya kuta jñānaprasravu bhavediha sarvaloke |  
-jñānasya co asati nāsti guṇāna vṛddhiḥ na ca bodhi sāgarasamā na ca buddhadharmāḥ || 5,8 ||
-
-yāvanti loki kvaci jotikaprāṇabhūtā obhāsanārtha prabha osarayanti sarve |  
-varasūryamaṇḍalaviniḥsṛta ekaraśmī na kalā pi jyotikagaṇe siya sarva-ābhāḥ || 5,9 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ puṇyaparyāyaparivarto nāma pañcamaḥ ||
-
-## 6\. Anumodanā
-
-[6. Anumodanāparivarta]
-
-yāvanti śrāvakagaṇāḥ prasavanti puṇyaṃ dānaṃ ca śīlamapi bhāvanasaṃprayuktam |  
-sa hi bodhisattva anumodana ekacitte na ca sarvaśrāvakagaṇe siya puṇyaskandho || 6,1 ||
-
-ye buddhakoṭiniyutā purimā vyatītā ye vā anantabahukṣetrasahasrakoṭayaḥ |  
-tiṣṭhanti ye ’pi parinirvṛta lokanāthā deśanti dharmaratanaṃ dukhasaṃkṣayāya || 6,2 ||
-
-prathamaṃ upādu varabodhayi cittupādo yāvat su dharmakṣayakālu vināyakānām |  
-ekasmi tatra ciya teṣa jināna puṇyaṃ saha yukta pāramita ye ’pi ca buddhadharmāḥ || 6,3 ||
-
-yaś caiva buddhatanayāna(ca) śrāvakāṇāṃ śaikṣa aśaikṣa kuśalāsrava nāsravāśca |  
-paripiṇḍayitva anumodayi bodhisattvo sarvaṃ ca nāmayi jagārthanidāna bodhi || 6,4 ||
-
-pariṇāmayantu yadi vartati cittasaṃjñā tatha bodhisattvapariṇāmana sattvasaṃjñā |  
-saṃjñāya dṛṣṭisthitu citta trisaṅgayukto pariṇāmitaṃ na bhavatī upalabhyamānam || 6,5 ||
-
-saci eva jānati nirudhyati kṣīṇadharmā taccaita kṣīṇa pariṇāmayiṣyanti yatra |  
-na ca dharma dharmi pariṇāmayate kadācit pariṇāmitaṃ bhavati eva prajānamāne || 6,6 ||
-
-saci so nimitta kurute na ca mānayāti atha ānimitta pariṇāmita bhonti bodhau |  
-viṣasṛṣṭa bhojanu yathaiva kriyāpraṇīto tatha śukladharmaupalambha jinena ukto || 6,7 ||
-
-tasmā hu nāmapariṇāmana śikṣitavyā yatha te jinā kuśala eva prajānayanti |  
-yajjātiyo ’yaṃ prabhavo yadalakṣaṇaṃ ca anumodamī tatha tathā pariṇāmayāmi || 6,8 ||
-
-evaṃ ca puṇya pariṇāmayamāna bodhau na ca so hi buddha kṣipate jina uktavādī |  
-yāvanti loki upalambhikabodhisattvā abhibhonti sarvi pariṇāmayamāna śūro || 6,9 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyām anumodanāparivarto nāma ṣaṣṭhamaḥ ||
-
-## 7\. Niraya
-
-[7. Nirayaparivarta]
-
-jātyandhakoṭiniyutānyavināyakānāṃ mārge akovidu kuto nagarapraveśe |  
-vina prajña pañca imi pāramitā acakṣuḥ avināyakā na prabhavanti spṛśetu bodhim || 7,1 ||
-
-yatrāntarasmi bhavate pragṛhīta prajñā tatu labdhacakṣu bhavatī imu nāmadheyam |  
-yatha citrakarmapariniṣṭhita cakṣuhīno na ca tāva puṇyu labhate akaritva cakṣuḥ || 7,2 ||
-
-yada dharma saṃskṛta asaṃskṛta kṛṣṇaśuklo aṇumātru no labhati prajña vibhāvamānaḥ |  
-yada prajñapāramita gacchati saṃkhya loke ākāśa yatra na pratiṣṭhitu kiṃci tatra || 7,3 ||
-
-saci manyate ahu carāmi jināna prajñāṃ mociṣya sattvaniyutāṃ bahurogaspṛṣṭān |  
-ayu sattvasaṃjñaparikalpaku bodhisattvo na ca eṣa prajñavarapāramitāya caryā || 7,4 ||
-
-yo bodhisattva varapāramiteti cīrṇo paricārikā ya na ca kāṅkṣati paṇḍitehi |  
-saha śrutva tasya puna bheṣyati śāstṛsaṃjñā so vā laghū anubudhiṣyati bodhi śāntām || 7,5 ||
-
-satkṛtya buddhaniyutāṃ paricārikāyāṃ na ca prajñapāramita śraddadhitā jinānām |  
-śrutvā ca so imu kṣipiṣyati so ’lpabuddhiḥ sa kṣipitva yāsyati avīcim atrāṇabhūto || 7,6 ||
-
-tasmā hu śraddadhata eva jināna mātāṃ yadi icchathā spṛśitu uttamabuddhajñānam |  
-so vāṇijo yatha vrajitvana ratnadvīpaṃ mūlātu chedana karitva puna āgameyā || 7,7 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ nirayaparivarto nāma saptamaḥ ||
-
-## 8\. Viśuddhi
-
-[8. Viśuddhiparivarta]
-
-rūpasya śuddhi phalaśuddhita veditavyā phalarūpaśuddhita sarvajñataśuddhim āhuḥ |  
-sarvajñatāya phalaśuddhita rūpaśuddhī ākāśadhātusamatāya abhinnachinnāḥ || 8,1 ||
-
-traidhātukaṃ samatikrānta na bodhisattvā kleśāpanīta upapatti nidarśayanti |  
-jaravyādhimṛtyuvigatāś cyuti darśayanti prajñāya pāramita yatra caranti dhīrāḥ || 8,2 ||
-
-nāmeva rūpi jagatī ayu paṅkasaktā saṃsāracakri bhramate ’nilacakratulye |  
-jānitva bhrāntu jagatī mṛgavāgureva ākāśa pakṣisadṛśā vicaranti prajñāḥ || 8,3 ||
-
-rūpasmi yo na carate pariśuddhacārī vijñāna saṃjña api vedana cetanāyām |  
-evaṃ carantu parivarjayi sarvasaṅgāṃ saṅgād vimucya carate sugatāna prajñām || 8,4 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ viśuddhiparivarto nāmāṣṭamaḥ ||
-
-## 9\. Stuti
-
-[9. Stutiparivarta]
-
-evaṃ carantu vidu paṇḍitu bodhisattvo saṅgā uchinnu vrajate jagatī asakto |  
-sūryo va rāhugrahamukta virocamāno agnīva yukta tṛṇakāṣṭhavanaṃ dahāti || 9,1 ||
-
-prakṛtīya śuddha pariśuddhimi sarvadharmāṃ prajñāya pāramita paśyati bodhisattvo |  
-na ca paśyakaṃ labhati nāpi ca sarvadharmān eṣā sa prajñavarapāramitāya caryā || 9,2 ||
-
-bhagavatyāṃ ratnaguṇasaṃcayagāthāyāṃ stutiparivarto nāma navamaḥ ||

@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Suprabhātastotram"
 bdrc_id: PB44D1DA1
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PB44D1DA1"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/śākyamuni/Suprabhātastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Suprabhātastotram
 
 suprabhātastotram
 

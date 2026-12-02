@@ -4,6 +4,7 @@ bdrc_id: ID9AAF99D
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I185B2129"
 bdrc_work: MW23439
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

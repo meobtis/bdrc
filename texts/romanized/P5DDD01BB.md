@@ -1,13 +1,14 @@
 ---
-title: "MSV 1,14: Poṣadhasthāpanavastu"
+title: "Poṣadhasthāpanavastu"
 bdrc_id: P5DDD01BB
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 1,14"
 source_repository: "https://github.com/Openpecha-Data/P5DDD01BB"
 source_url: "https://github.com/Openpecha-Data/P5DDD01BB"
 ---
-# MSV 1,14: Poṣadhasthāpanavastu
+# Poṣadhasthāpanavastu
 
 (Poṣadhasthāpanavastu)gso sbyoṅ gźag pa’i gźi’i sdom ni | ma dag gso sbyoṅ dge sloṅ daṅ | mod gal1 gyis ni ñams pa daṅ | de nas ston pas smad pa daṅ | dge ’dun gyis bor gso sbyoṅ ṅo |
 

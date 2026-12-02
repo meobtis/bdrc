@@ -1,5 +1,5 @@
 ---
-title: "lokesh chandra batch 1"
+title: "Lokesh Chandra, batch 1 (e-text I8E5FEE8D)"
 bdrc_id: I8E5FEE8D
 language: sa
 script: tibt
@@ -13,7 +13,7 @@ source_repository: "https://github.com/Openpecha-Data/I8E5FEE8D"
 source_url: "https://github.com/Openpecha-Data/I8E5FEE8D"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# lokesh chandra batch 1
+# Lokesh Chandra, batch 1 (e-text I8E5FEE8D)
 
 ༄༅། །ཨཱརུ ཏཱ རཱནམསྶཱུརིཀབིཾཤཀཾསྟུཏྲེནཱམབིཧརཏསྶ།
 

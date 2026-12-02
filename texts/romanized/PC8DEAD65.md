@@ -1,968 +1,16 @@
 ---
-title: "MSV 6,01: Upāliparipṛcchā"
+title: "Upāliparipṛcchā"
 bdrc_id: PC8DEAD65
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 6,01"
 source_repository: "https://github.com/Openpecha-Data/PC8DEAD65"
 source_url: "https://github.com/Openpecha-Data/PC8DEAD65"
 ---
-# MSV 6,01: Upāliparipṛcchā
+# Upāliparipṛcchā
 
-## I. Vastu
-
-Vastuåmdor na | dbyibs daṅ kha dog bar chad daṅ || mkhan po gñis daṅ sun phyuṅ daṅ || gnas daṅ gaṅ zag gliṅ rnams daṅ || sa daṅ mtshams daṅ bsñen par rdzogs || lṅa pa daṅ ni las gsum daṅ || khyim pa mtha’ ’khob tha ma’o ||
-
-saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis skyes pa bud med ’dra ba rab tu dbyuṅ źiṅ bsñen par rdzogs par ma byed cig ces gsuṅs na | btsun pa skyes pa mdog bud med ’dra ba | mtshan ma bud med ’dra ba | skad bud med ’dra ba | dbyibs bud med ’dra ba źig dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa dad bcas pa’o || btsun pa bud med gcig mdor skyes pa daṅ ’dra pa | mtshan ma skyes pa daṅ ’dra ba | skad skyes pa daṅ ’dra ba | dbyibs skyes pa daṅ ’dra ba źig bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bar chad kyi chos daṅ ldan pa źig bdag bar chad kyi chos daṅ ldan no źes smra ba’i gaṅ zag de dge sloṅ rnams kyis dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || bar chad kyi chos rnams daṅ ldan pa źig bdag ni bar chad kyi chos daṅ mi ldan no źes smra ba’i gaṅ źag de dge sloṅ rnams kyis dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bar chad kyi chos rnams daṅ mi ldan pa la bdag ni ldan no źes smra ba’i gaṅ zag de dge sloṅ dag gis dge sloṅ gi dbos por bsñen par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñan par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || bar chad kyi chos rnams daṅ mi ldan pa bdag mi ldan no źes smra ba’i gaṅ zag de dge sloṅ rnams kyis dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes ni bya ste |
-
-bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas par mi ’gyur ro || btsun pa bsñen par rdzogs par bgyid pas bar chad kyi chos rnams ma dris par bsñen par rdzogs par bgyid na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas par ’gyur ro || btsun pa lo ñi śur ma lags pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li śes par nus pa ma gtogs par lhag ma rnams ni bsñen par rdzogs pa źes bya’o || btsun pa lhuṅ bzed ma mchis | chos gos ma mchis par bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o | btsun pa pha daṅ mas ma gnaṅ bar bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa pa daṅ mas ma na gnaṅ bar bsñen par rdzogs par bgyis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā lis yod de || de’i pha daṅ ma dus las ’das par gyur tam | byol soṅ du gyur tam | jo bos gnaṅ bar gyur pa’o || btsun pa bu skal źig na de gaṅ la gsol | gaṅ gi bu yin par khas blaṅs pa’o || btsun pa bran bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa brkus pa daṅ | rñed brtson daṅ | rgyal po la gces pa daṅ | rgyal po daṅ ’khon pa daṅ | rgyal po la gnod pa’i las byed pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa za ma bsñen par rdzogs par bgyis na bsñen bar rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun pa ma niṅ bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa dge sloṅ ma sun phyuṅ ba bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am || u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ gis dge sloṅ ma la mi tshaṅs par spyad pas sun phyuṅ bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na yaṅ mi snaṅ bar byos śig | gaṅ gis dge sloṅ ma lus la reg pa tsam gyis sun phyuṅ bar gyur pa ni bsñen par rdzogs pa źes bya ste | ma bskrad cig | btsun pa ma bsad pa’i gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ gis gźan du ’du śes nas ma ’tsho ba daṅ phral bar gyur tam | gźan du sbyor ba yaṅ ruṅ ste | ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma byed cig | gaṅ gis śes bźin du ma’i ’tsho ba daṅ phral bar gyur pa ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na mig lam na mig lam na snaṅ bar ma byed cig | ji ltar ma bsad pa de bźin pha bsad pa daṅ | dgra bcom pa bsad pa la yaṅ brjod par bya’o || btsun pa dge ’dun gyi dbyen bgyis pa’i gaṅ zag gis bslab pa phul te ñams par bgyis pa daṅ |
-
-des slar yaṅ legs par gsuṅs pa’i chos ’dul ba la dad de rab tu byuṅ nas bsñen par rdzogs te dge sloṅ gi dṅos por ’tshab ba de dge sloṅ gis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ gis chos ma yin par ’du śes pas dge ’dun phye bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar byos śig | gaṅ gis chos su ’du śes te dge ’dun phye bar gyur pa ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma byed cig |
-
-btsun pa de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa źes bya’o || gaṅ gis de bźin gśegs pa la śes bźin du ṅan sems kyis khrag phyuṅ bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na yaṅ mi snaṅ bar byos śig | gaṅ gis de bźin gśegs pa la śes bźin ma yin par ṅan sems med pas khrag phyuṅ bar gyur na ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma byed cig | btsun pa mu stegs can bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ des lta ba ma spaṅs pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas pa na mig lam na mi snaṅ bar phyos śig | de ste des lta ba spaṅs na bsñen par rdzogs pa źes bya ste | ñe bar gnas na mig lam na mi snaṅ bar ma bya źig | btsun pa mu stegs can du soṅ ba’i gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par rdzogs pa źes bya ste | gaṅ gis bslab pa ma phul bar mu stegs can gyi rgyal mtshan bzuṅ bar gyur la | de’i lṅa pa la yaṅ dga’ ba ’di ni bsñen par ma rdzogs pa źes bya ste |
-
-ñe bar gnas na yaṅ mig lam na yaṅ mi snaṅ bar byos śig | gaṅ gis bslab pa phul la mu stegs kyi rgyal mtshan bzuṅ bar gyur nas kyaṅ de’i lta ba la yaṅ mi dga’ bar gyur pa de ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma bya źig | btsun pa sku thabs su gnas pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | kha cig ni bsñen par ma rdzogs pa’o || kha cig ni bsñen par rdzogs pa źes bya ste | gaṅ gis brku sems kyis raṅ gi mtshan ma blaṅs te | lan gñis lan gsum du gso sbyoṅ gi las ñams su myoṅ bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste |
-
-ñe bar gnas na’aṅ mig lam na mi snaṅ bar byos śig | gaṅ gis brku sems kyis rab tu ma byuṅ la gso sbyoṅ gi las lan gcig myoṅ ṅam ma myoṅ bar gyur pa ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma bya śig | btsun pa so sor gnas pa’i gaṅ zag bslab pa phul nas khyim pa’i dṅos por mchis ba las de slar legs par gsuṅs pa’i chos ’dul ba la bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes ni bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa sṅar noṅs pa byuṅ ba bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun pa ji tsam gyis na sṅar noṅs pa byuṅ ba źes bgyi || u pā li gaṅ gis sṅar rab tu byuṅ la bslab pa ma phul bar phas pham pa bźi las gaṅ yaṅ ruṅ ba’i phas pham pa byuṅ bar gyur pa daṅ | des bslab pa ma phul nas khyim pa’i dṅos por soṅ ba las des slar yaṅ legs par gsuṅs pa’i chos ’dal pa la rab tu byuṅ bsñen par rdzogs nas dge sloṅ gi dṅos por ’dod pa ’di ni sṅon ñes pa byuṅ ba’i gaṅ zag ces bya’o || btsun pa bcom ldan ’das kyis sṅon noṅs pa byuṅ ba’i gaṅ zag bsñen par rdzogs par ma bya źig ces gsuṅs na |
-
-btsun pa sṅon noṅs pa byuṅ ba’i gaṅ zag bsñen par bgyis na bsñen par rdzogs par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ des dge sloṅ ma thun moṅ ma yin pa’i phas pham par gyur pa daṅ | des bslab pa phul te khyim pa’i dṅos por soṅ na der mtshan ’phos te skyes par gyur nas legs par gsuṅs pa’i chos ’dul ba la rab tu byuṅ źiṅ bsñen par rdzogs te dge sloṅ gi dṅos por ’dod pa daṅ | dge sloṅ gis bsñen par rdzogs par byas na ’di ni bsñen par rdzogs pa źes bya’o || btsun pa bcom ldan ’das kyis dge sloṅ ma lan gcig slar babs pa rab tu dbyuṅ źiṅ bsñen par rdzogs par ma bya źig ces gsuṅs na | de ste btsun pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-bsñen par ma rdzogs pa źes bgyi | bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun ba sṅar ’khrugs pa’i gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | bsñen par ma rdzogs pa źes bgyi | bsñen par ma rdzogs pa źes bya | kha cig ni bsñen par ma rdzogs pa źes bya ste | gaṅ gis lo śur ma lon par śes pa daṅ | des chos par ’dul ba ’di yin źes khas blaṅs pa’i gaṅ zag de dge sloṅ gis bsñen par rdzogs par byas na ’di ni bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa de ni ’das pa daṅ bcas par mi ’gyur ro || btsun pa ñe bar phyogs pas bslab pa phul te khyim pa’i dṅos por mchis nas legs par gsuṅs pa’i chos ’dul ba la bsñen par rdzogs par bgyis na |
-
-bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bslab pa stsal bas bslab pa phul te khyim pa’i dṅos por mchis pa las | de slar legs par gsuṅs pa’i chos ’dul ba la rab tu byuṅ źiṅ bsñen par rdzogs te dge sloṅ gi dṅos por ’tshal ba daṅ de dge sloṅ gis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bu lon chags pa bsñen par rdzogs par bgyis na bsñan par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste |
-
-bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa nad pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa mkhan po ma mchis par bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs kar mkhan po spoṅ na bsñen par rdzogs pa źes bgyi’am | u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa źes bya ste |
-
-gaṅ gis dge sloṅ ñid la mi rigs pa’o|| ṅo tsha med pa’o ||’dzem pa med pa’o źes smod ciṅ mkhan po spoṅ ba ’di ni bsñen par ma rdzogs pa źes bya’o || gaṅ gis mkhan po la mi rigs pa’o || ṅo tsha med pa’o źes smod kyis dge sbyoṅ ñid la ma yin pa mkhan po spaṅs pa ’di ni bsñen par rdzogs pa źes bya’o || btsun pa bcom ldan ’das kyis ’khor sun ’byin pa’i gaṅ zag rab tu dbyuṅ źiṅ bsñen par rdzogs par ma bya źig ces gsuṅs na | btsun pa des bsñen par rdzogs par bgyis na bsñen par bgyis na bsñen par rdzogs par rdzogs pa źes bgyi’am | u pā li ’khor sun ’byin pa bźi ste | sṅar ’khrugs pa ma gtogs pa’i lhag ma rnams ni bsñen par rdzogs pa źes bya ste |
-
-bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pa phyogs gcig tu mchis la gnas bźir gaṅ zag bźi bsñen par rdzogs par bgyid du gnaṅ ṅam | gnaṅ ste | de yaṅ ’di ltar las byed pa’i dge sloṅ gnas bźi char gyi mtshams su śiṅ ṅam | khar ba’am | re lde rnams kyis mnan te re re nas sam | gñis gñis nas sam | gsum gsum nas bsñen par rdzogs par bya ste | bźir ma tshaṅ na’o || btsun pa las gcig gis gñis sam gsum bsñen par rdzogs par gnaṅ ṅam | u pā li gnaṅ ṅo || btsun pa las bgyid pa’i dge sloṅ phyogs gcig tu mchis na gsol ba gcig daṅ las gcig gis gaṅ zag bźi bsñen par rdzogs par bgyis na las kyaṅ bgyis la dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam |
-
-u pā li yod de | ’di ltar yaṅ las byed pa’i dge sloṅ gis mtshams mnan te | mtshams su gnas sam | mtshams su ’greṅ ṅam | mtshams su ’dug nas | gñis ni mtshams kyi naṅ du bźag gñis ni mtshams kyi phyi rol du bźag ste las byed pa’o || btsun pa nub kyi ba laṅ spyod pa’am | śar gyi lus ’phags kyi gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa byaṅ gi sgra mi sñan gyi gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste |
-
-bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun pa dogs la mchis pas graṅs su bskaṅs te nam mkha’ la mchis pa bsñen par rdzogs par gnaṅ ṅam | u pā li mi gnaṅ ṅo || btsun pa nam mkha’ la mchis pas graṅs su bskaṅs te dog sa la mchis pa bsñen par rdzogs par gnaṅ ṅam | u pā li mi gnaṅ ṅo || btsun pa dog sal mchis pa’i las bgyid pas nam mkha’ la mchis pa’i las bgyid par gnaṅ ṅam | u pā li mi gnaṅ ṅo || btsun pa nam mkha’ la mchis pa’i las bgyid pas dog sa la mchis pa’i las bgyid du gnaṅ ṅam | u pā li mi gnaṅ ṅo || de bźin du mtshams kyi naṅ na ’dug pa daṅ | mtshams kyi phyi rol na ’dug pa yaṅ bźir bya’o || ||’dul ba gźuṅ dam pa |
-
-bam po bcu drug ba | btsun pa bcom ldan ’das kyis ljoṅs mtha’ ’khob tu ’dul ba ’dzin pa daṅ lṅas bsñen par rdzogs par byos śig ces gsuṅs na | btsun pa bcur yaṅ mchis la | mchis bźin du ’dul ba ’dzin pa daṅ bźis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bcom ldan ’das kyis ljoṅs kyi dbus su ’dul ba ’dzin pa daṅ graṅs bcus lhag pa yaṅ ruṅ bas bsñen par rdzogs par ’gyur ro źes gsuṅs na | btsun pa graṅs ñi śu ’am lhag par kyaṅ ruṅ ste | mchis bźin pa las graṅs ñi śu las ñuṅ bas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-bsñen par ma rdzogs pa źes bgyi | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bcom ldan ’das kyis rnam pa lṅas ni bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par ’dod pa’i miṅ nas brjod nas las mi ñams par byed pa’i bar du’o źes gsuṅs na | btsun pa las bgyid pas bsñen par rdzogs par bgyid pa na bsñen par rdzogs par ’tshal pa’i miṅ nas ma brjod la | mkhan po’i miṅ nas brjod | dge ’dun gyi miṅ nas brjod | gsol ba yaṅ bgyis | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste |
-
-bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bsñen par rdzogs par ’tshal ba’i miṅ nas brjod | dge ’dun gyi miṅ nas brjod la | mkhan po’i miṅ nas ma brjod | gsol pa yaṅ bgyis | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bsñen par rdzogs par ’tshal ba’i miṅ nas brjod mkhan po’i miṅ nas brjod de | dge ’dun gyi miṅ nas ma brjod la | gsol ba ni bgyis | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o||
-
-bsñen par rdzogs par ’tshal ba’i miṅ nas brjod | mkhan po’i miṅ nas brjod | dge ’dun gyi miṅ nas kyaṅ brjod | gsol ba ni ma bgyis la | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bsñen par rdzogs par ’tshal ba’i miṅ nas brjod | mkhan po’i miṅ nas brjod | dge ’dun gyi miṅ nas brjod | gsol ba yaṅ bgyis la | las ni ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || btsun pa dge tshul pha dge sloṅ ma’i las kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa dge slob ma dge sloṅ gi las kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pa bsñen par rdzogs par bgyid pa’i tshe dus las ’das na bsñen par rdzogs pa źes bgyi’am | u pā li de ste las maṅ du byas par gyur na ni bsñen par rdzogs pa źes bya’o || btsun pa bsñen par rdzogs kar ṅag gcog ciṅ bdag bsñen par ma bgyi śig ces slar smra na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs kar khyim ba lags par ’tshal na bsñen par rdzogs pa źes bgyi’am | bsñen par ma rdzogs pa źes bgyi | ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pa ’phags pa’i skad du bsñen par rdzogs par bgyis pa daṅ | mtha’ ’khob pa des kyaṅ ’phags pa’i skad ma ’tshal na bsñen par rdzogs pa źes bgyi’am | de ste gsuṅ rab ’di daṅ ldan źiṅ rab tu ldan la khas len pa’i sems yod na bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni mi bya ba mṅon par spyad de bsñen par rdzogs par byas pas ’das pa daṅ bcas par ’gyur ro || ||
-
-mdor na |  
-smyon pa sems ’khrugs na ba daṅ ||’on pa glen pa gñid log daṅ ||
-
-ra ro ba daṅ myos pa daṅ ||
-
-sñoms par źugs daṅ ’gro ba mtshan ||
-
-btsun pa smyon pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li de ste bsñen par rdzogs pa’i ’du śes yod la lus sam tshig gis dmigs pas khas blaṅs na bsñen par rdzogs pa źes bya’o || ji ltar smon pa bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyaṅ rgyas par brjod par bya’o || btsun pa gñid log pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li de ste lus daṅ tshig gis dmigs la gsol pa daṅ las byed pa’i tshe gñid kyis log kyaṅ bsñen par rdzogs pa źes bya’o || ji ltar gñid kyis log pa de bźin dur ro ba daṅ |
-
-sñoms par źugs pa rnams la yaṅ brjod par bya’o || btsun pa ’gro ba gźan du gnas pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs kar mtshan ’phos na bsñen par rdzogs pa źes bgyi’am | bsñen par rdzogs pa źes bya ste | dge sloṅ ma’i naṅ du sbos śig ||
-
-mdor na |  
-smyon par gyur daṅ sems ’khrugs daṅ ||
-
-na ba ’on pa glen pa daṅ ||
-
-khyim pa dag la sogs pa rnams ||
-
-bslab pa byin daṅ de ltar mtshan ||
-
-btsun pa las bgyid pa’i smon pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li gal te las byed pa’i dge sloṅ gis dge ’adunagyi ’du śes daṅ ldan źiṅ gsol bya byas la las kyaṅ mñams na bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || de bźin ṅu sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | lkugs pa daṅ | ’on pa daṅ | de bźin dur ro ba rnams la yaṅ brjod par bya’o || btsun pa las bgyid pa khyim pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste || bsñen par rdzogs par byad pa rnams ni ’das pa daṅ bcas pa’o ||
-
-de bźin du ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ ma daṅ dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | sṅar ñes pa byuṅ ba daṅ | sṅar ’khrugs pas las bgyid na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || btsun pa las bgyid pa za mas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o ||
-
-btsun pa las bgyid pa dge ’dun gyi dbyer na bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o | btsun pa las bgyid pa ’gro ba gźan du gnas pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs par bgyid pa na las bgyid pa’i mtshan ’phos na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || ||
-
-mdor na | smyon pa sems ’khrugs na ba daṅ ||’on pa glen pa gñid log daṅ ||
-
-ra ro ba daṅ myos pa daṅ ||
-
-sñoms par źugs daṅ ’gro ba mtshan ||
-
-khyim pa dag la sogs pa rnams ||
-
-bslab pa byin pa tha ma’o ||
-
-btsun pa mkhan po smyon pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || de bźin du mkhan po sems ’khrugs pa daṅ | nad kyis gzir ba nas | sñoms par źugs pa’i bar rnams so || btsun pa mkhan pa’o ’gro ba gźan du gnas pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa dge tshul pha bsñen par rdzogs par bgyid pa na mkhan po’i mtshan ’phos na bsñen par rdzogs pa źes bgyi’am |
-
-u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa mkhan po khyim pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || de bźin du mkhan po za ma daṅ | ma niṅ nas rgyas par bslab pa stsal ba’i bar du de rnams kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o ||
-
-’dul ba gźuṅ dam pa las bsñen par rdzogs pa’i dṅos po rdzogs s+ho || ||
-
-mdor na |  
-phyed daṅ gsum daṅ bskor ba daṅ ||
-
-< br/>bźi pa daṅ ni mtshams daṅ mtshan ||
-
-< br/>źig daṅ sṅa ma mtshams daṅ śiṅ ||
-
-< br/>dbyuṅ daṅ mi ruṅ khyim pa daṅ ||
-
-< br/>dbyuṅ ba tha ma smras pa’o ||
-
-saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis mtshams chen po chod cig ces gsuṅs na | btsun pa mtshams chen po tshad ji tsam | u pā li dpag tshad phyed daṅ gsum mo || de tshun chad ni thams cad kyaṅ chuṅ du ste | dkyil ’khor gaṅ du graṅs bźi bcu bskor bar śoṅ ba’o || btsun pa dpag tshad phyed daṅ gsum las ’das par mtshams bkum na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams so || de las ’das pa ni mtshams ma yin no || de ste mtshams bcad na yaṅ ma bcad pa źes bya’o|| dge sloṅ rnams kyaṅ ’das pa daṅ bcas pa ste |
-
-de bźin du thams cad śes par bya’o || btsun pa ’og gi mtshams gaṅ lags | u pā li chu yod pa’i bar du’o || btsun pa dpag tshad phyed daṅ gsum las ’das pa na chab mchis na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams so || de man chad ni mtshams ma yin no || btsun pa steṅ gi nam mkha’ mtshams gaṅ lags | u pā li ji tsam rtsig rgal lam śiṅ gi rtse mo yod pa’o || btsun pa dpag tshad phyed daṅ gsum las ’das pa na rtsig rgal lam śiṅ gi rtse mo mchis na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams źes bya’o | de yan chad ni mtshams ma yin no ||
-
-btsun pa ri’i rtse mo’i mtshams gaṅ lags | u pā li chu mig yod pa’o || btsun pa dpag tshad phyed daṅ gsum las ’das pa na chab mig mchis na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams so || de yan chad ni mtshams ma yin no || btsun pa mtshams la yaṅ mtshams kyis bskor bar gnaṅ ṅam | u pā li mi gnaṅ ste | rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams daṅ | chus bskor pa’i dkyil ’khor ni ma gtogs so || btsun pa las bgyid pa ’phags pas ’phags pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na mtshams bkum pa źes bgyi’am | u pā li mtshams bcad pa źes bya ste |
-
-las byed pa ni ’das pa daṅ bcas pa’o || btsun pa ’phags pas mtha’ ’khob pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na mtshams bskum pa źes bgyi’am | u pā li bcad pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pas mtha’ ’khob pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na mtshams bkum pa źes bgyi’am | u pā li mtshams bcad pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pas ’phags pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na mtshams bkum pa źes bgyi’am |
-
-u pā li mtshams bcad pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa steṅ gi nam mkha’ la mtshams dgum par ruṅ dam | u pā li mi ruṅ ste | u pā li de ci’i phyir źe na | mtshams bstan du med pa’i phyir ro || btsun pa ñi ma daṅ zla ba daṅ skar mas mtshams dgum du ruṅ ṅam || u pā li ma ruṅ ṅo || u pā li de ci’i phyir źe na | de ni ’di ltar ñi ma daṅ | zla ba daṅ | skar ma ni mi brtan źiṅ g-yo ba’i phyir ro || btsun pa chu rlabs daṅ | chu rlabs kyi rgyud dam | kluṅ gi ’gram du mtshams dgum du ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na | de ni ’di ltar chu rlabs daṅ |
-
-chu rlabs kyi rgyud daṅ | kluṅ gi ’gram ni g-yo źiṅ mi brtan pa’i phyir ro || btsun pa de ste kluṅ gi ’gram brtan par gyur na mtshams dgum du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa rdzu ’phrul lam sgyu mas mtshams dgum du ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na | de ni ’di ltar ’phrul daṅ sgyu ma ni tha sñad du mi ’dogs pa’i phyir ro || btsun pa kluṅ ṅam | yur ba las mtshams bzlar ruṅ ṅam | u pā li mi ruṅ ste | de kluṅ ṅam yur chu rtag tu mi ’bab par gyur pa’o || btsun pa rtag tu ’bab pa’i chu gtiṅ zab pa las mtshams bzla bar ruṅ ṅam | u pā li ruṅ ste | ’di ltar yaṅ kluṅ daṅ yur chu de las śiṅ ṅam rtsig pa ’am re lde rnams kyis bkab par gyur pa’o||
-
-btsun pa de ste śiṅ dam re lde ’jig pa’i chos su gyur na źig pa źes bgyi’am | de ste sbyor ba btaṅ na źig pa źes bya’o ||’on te slar dgab par sbyor ba ma btaṅ na ma źig pa źes bya’o || btsun pa las bgyid pa mtshams gcod pa na mtshan gyur na mtshams bcad pa źes bgyi’am | u pā li mtshams bcad pa źes bya’o || btsun pa mtshams kyis mtshams dgrol du ruṅ ṅam | u pā li rgyaṅ grags kyi mtshams daṅ || rtsig pa’i mtshams ma gtogs pa gźan mi ruṅ ṅo || btsun pa mtshams ’jig pa rnam pa du mchis | u pā li lṅa ste | mtshams med pa daṅ | dge sloṅ med pa daṅ | re ba med pa daṅ | gsol ba daṅ | las daṅ lṅa yin no ||
-
-btsun pa sṅon gyi mtshams ma bkrol bar mtshams gźan dgum du ruṅ ṅam | u pā li rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams daṅ | dkyil ’khor gyi mtshams ma gtogs par mi ruṅ ṅo || u pā li de ci’i phyir źe na | gsol ba daṅ las kyis mtshams bcad do || gsol ba daṅ las kyis mtshams dgrol lo || btsun pa mtshams bkum pas mtshams dgrol ba’am | mtshams bkrol bas mtshams bkum par ’gyur ba mchis sam | u pā li yod de | las kyis mtshams bcad na rgyaṅ grags daṅ | rtsig pa’i mtshams dgrol ba źes bya’o || las kyis mtshams bkrol na rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams bcad pa źes bya’o || btsun pa mchi ba’i rjes su mchi ba gaṅ u pā li mtshams so ||
-
-btsun pa mchis pa’i rjes su mchis pa gaṅ | u pā li mtshams so || btsun pa gnas bźi ’am | lṅa ’am | de las maṅ yaṅ ruṅ śiṅ gcig gis mtshams dgum par ruṅ ṅam | u pā li ruṅ ste | ji tsam du mtshams bsgrags śiṅ gźag par nus pa’i bar du’o || btsun pa mtshams nas mtshams spo bar ruṅ ṅam | u pā li mi ruṅ ste | rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams ni ma gtogs so || btsun pa spo mi ’tshal ba’i mtshams du | u pā li gcig ste | las kyi mtshams sam chu mig gam khron pa’o || btsun pa ruṅ ba’i sa daṅ | mi ruṅ ba’i sa’o źes bgyi na | btsun pa ruṅ pa’i sa gaṅ lags u pā li gnas gaṅ na mtshams kyi naṅ na ruṅ ba’i gnas su byin gyis brlabs par gyur pa ’di ni ruṅ ba’i sa źes bya’o ||
-
-btsun pa mi ruṅ ba’i sa gaṅ lags | u pā li mtshams kyi naṅ du ruṅ ba’i gnas byin gyis ma rlabs par gyur pa ’di ni mi ruṅ ba’i sa źes bya’o || u pā li dam pa’i chos yod pa’i bar du mi ruṅ ba’i sa yaṅ yod do || u pā li dam pa’i chos med par gyur na thamasacada kyaṅ ruṅ ba’i sa’o|| btsun pa ji tsam gyis na dam pa’i chos mchis pa źes bgyi | u pā li gaṅ gi tshe nan tan byed pa rnams nan tan byed ciṅ las kyaṅ byed de nan tan du bya bas nan tan byed la las kyaṅ byed pa’i bar du ni dam pa’i chos yod pa źes bya’o || btsun pa ji tsam gyis na dam pa’i chos mchis par gyur pa źes bgyi | u pā li gaṅ gi tshe nan tan mi byed ciṅ las kyaṅ mi byed de nan tan byed pas nan tan mi byed la las mi byed pa’i tshe |
-
-dam pa’i chos med par gyur pa źes bya’o || btsun pa las bgyid pa khyim pas mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || de bźin du las byed pa za ma daṅ ma niṅ daṅ | dge sloṅ ma sun phyuṅ daṅ | pha daṅ | ma daṅ dgra bcom pa bsad pa daṅ || de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ || mu stegs can daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | sṅar ’khrugs pa rnams kyis mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || btsun pa las bgyid pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis mtshams bkum na mtshams bkum pa źes bgyi’am |
-
-u pā li mtshams bcad pa źes ni bya la | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pa smyon pas mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li de ste dge sloṅ gi ’du śes daṅ ldan la mtshan ma rnams kyaṅ ston nus śiṅ gsol ba yaṅ byas te las mñams na mtshams bcad pa źes bya’o || de bźin du las byed pa sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | ’on pa rnams kyaṅ brjod par bya’o || btsun pa las byed pa ’gro ba gźan du gnas pas mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || btsun pa mtshams bkum pa na las bgyid pa’i dge sloṅ dus las ’das na mtshams bkum pa źes bgyi’am |
-
-u pā li de ste mtshams bsgrags par yaṅ rtogs la | las kyaṅ maṅ du byas par gyur na mtshams bcad pa źes bya’o || u pā li de ste mtshams bsgrags par yaṅ ma rtogs la las kyaṅ maṅ du ma byas par gyur na mtshams ma bcad pa źes bya’o || de bźin du khyim pa yin par śes pa daṅ | ma niṅ yin pa daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba yin pa daṅ | mu stegs can daṅ | mu stegs can du soṅ ba yin pa daṅ | rkun gnas daṅ | mi gnas pa yin pa daṅ | so sor gnas pa yin pa daṅ | sṅar ñes pa byuṅ ba yin pa daṅ | sṅar ’khrugs pa yin par śes pa nas |
-
-de bźin du ’gro ba gźan du gnas pa bdag ñid yin par śes pa’aṅ rgyas par brjod par bya’o|| btsun pa mtshams ’gums pa na dge ’dun gyi dbyen bgyis par ’tshal ba daṅ ñe bar phyogs pa daṅ | bslab pa stsal ba lags par ’tshal na mtshams bkum pa źes bgyi’am | u pā li mtshams bcad pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa khyim pas graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || de bźin du ma niṅ nas sṅar ’khrugs pa rnams kyi bar du de dag gis graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ za mas graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am |
-
-u pā li bcad pa źes mi bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am | u pa li mtshams bcad pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ||
-
-mdor na |  
-mtshams daṅ ruṅ ba’i gnas dag daṅ ||
-
-las gcig kluṅ yaṅ de bźin te ||
-
-źig pa daṅ ni gliṅ gsum daṅ ||
-
-groṅ daṅ gsum pa de bźin no ||
-
-btsun pa mtshams kyi mtshan ma mchis par gyur na mtshams źig pa źes bgyi’am | u pā li źig pa źes bya’o || btsun pa mtshams źig na ruṅ ba’i gnas kyaṅ źig pa źes bgyi’am | u pā li źig pa źes bya’o || btsun pa las gcig daṅ gsol ba gcig gis las bgyid pa phyogs gcig tu mchis te gnas bźir mtshams dgum par ruṅ ṅam | u pā li ruṅ ste | ji ltar yaṅ las byed pa’i dge sloṅ des gnas bźi’i mtshams su śiṅ ṅam | dbyig pa ’am | re lde la mnan te mtshams bcad pa’o || btsun pa mtshams dgum pa’i gnas su kluṅ ṅam yur chus mtshams non na mtshams źig pa źes bgyi’am | u pā li de ste mtshams kyi mtshan ma brtan pa yod na ma źig pa źes bya’o||
-
-de ste mtshams kyi mtshan ma med par gyur na źes bya’o || btsun pa mtshams źig na chos gos daṅ mi ’bral ba’i sdom pa yaṅ ma mchis pa źes bgyi’am | mchis pa źes bgyi | u pā li yod pa źes bya’o || btsun pas ni las kyi mtshams su chos gos daṅ mi ’bral ba’i sdom pa skos śig ces gsuṅs na | btsun pa rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams la yaṅ chos gos daṅ mi ’bral ba’i sdom pa bsko bar bgyi’am | de ste dgos par gyur na skos śig | btsun pa groṅ daṅ gtsug lag khaṅ lhan cig tu mchis te mtshams ’brel bar gyur na de la chos gos daṅ mi ’bras bar gaṅ tshun chad bsko bar bgyi | groṅ gi ñen kor ma gtogs pa’o ||
-
-btsun pa bcom ldan ’das kyis ni groṅ ṅam groṅ gi ñen kor ma gtogs par gos daṅ mi ’bral ba’i sdom pa’o źes gsuṅs na | chos gos daṅ mi ’bral ba’i sdom pa bskos pa las groṅ źig der btsugs na de phyogs su chos gos daṅ mi ’bral ba’i sdom pa źig par ’gyur ram | u pā li źig pa źes bya’o || btsun pa chos gos daṅ mi ’bral ba’i sdom pa bskos pa las groṅ gud du ’phos na btsun pa ci’i phyir phyogs der yaṅ chos gos daṅ mi ’bral bar sdom par bsko bar bgyi’am | u pā li mi dgos te | sṅon gyi sdom pa gsos pas chog go || ||
-
-mdor na | dran pa bźi pa gsum pa daṅ || lṅa pa daṅ ni gñis mtshan daṅ || ñes pa gñis daṅ skabs ’byed daṅ || sems pa ’dug pa laṅs pa daṅ || khyim pa dag la sogs pa daṅ || smyon pa ’chad daṅ maṅ po’o ||
-
-btsun pa dge ’dun gyis skya reṅs śar ba’i tshe deṅ ni bdag cag gi gsol sbyoṅ ṅo źes dran par gyur na | dge sloṅ de dag gis gso sbyoṅ ji ltar bgyi | deṅ bdag cag gi gso sbyoṅ ṅo źes sems las tshig du brjod ciṅ | ’on te de na so sor thar pa klog na bklags pa źes bya ste | dge sloṅ de dag gis gso sbyoṅ yaṅ byas mod kyi ’das pa daṅ bcas par ’gyur ro || btsun pa bcom ldan ’das kyis gso sbyoṅ gi las la rnam pa bźi ste | chos bźin ma yin par byed ciṅ ma ’dus pa daṅ | chos bźin ma yin pa la ’dus pa daṅ | chos bźin la ma ’dus pa daṅ | chos bźin la ’dus pa rnams so źes gsuṅs na | chos bźin ma yin par byed ciṅ ma ’dus pa gaṅ źe na |
-
-gaṅ gi tshe so sor thar pa bklag par bya ba de’i tshe mi klog | gaṅ gis bklag par bya ba des mi klog | ji ltar bklag par bya ba de ltar mi klog | ji srid du bklag par bya ba de srid du mi klog pa daṅ ma ’dus par gyur pa’o || chos bźin ma yin pa la ’dus pa gaṅ źe na | gaṅ gi tshe na so sor thar pa bklag par bya ba de’i tshe mi klog pa nas rgyas par ji srid du bklag par bya ba de srid du mi klog ciṅ ’dus par gyur pa’o || chos bźin la ma ’dus pa gaṅ źe na | gaṅ gi tshe so sor thar pa bklag par bya ba de’i tshe klog | gaṅ gis bklag par bya ba des klog | ji ltar bklag par bya ba de ltar klog | ji tsam du bklag par bya ba de tsam du bklags pa daṅ ma ’dus par gyur pa’o ||
-
-chos bźin las ’dus pa gaṅ źe na | gaṅ gi so sor thar pa bklag par bya ba de’i tshe klog pa nas rgyas par ji srid du bklag pa de srid du klog ciṅ ’dus par gyur pa’i bar du’o || btsun pa ’phags pas ’phags pa’i skad du so sor thar bklags pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | so sor thar pa’i mdo klog pa yaṅ ’das pa daṅ bcas pa’o || mtha’ ’khob pas ’phags pa’i skad du so sor thar pa bklags pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste |
-
-so sor thar klog pa yaṅ ’das pa daṅ bcas pa’o ||’phags pas mtha’ ’khob pa’i skad du so sor thar pa bklags pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na gsol sbyoṅ bgyis pa źes bgyi’am | u pā li byas pa źes mi bya ste | so sor thar pa’i mdo klog pa yaṅ ’das pa daṅ bcas pa’o || mtha’ ’khob pas mtha’ ’khob pa’i skad du so sor thar pa’i mdo bklags pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na gso sbyoṅ bgyis pa źes bgyi’am | u pā li byas pa źes mi bya ste || so sor thar pa’i mdo klog pa yaṅ ’das pa daṅ bcas pa’o || btsun pas la gnas pa’i graṅs nam mkha’ la gnas pas bskaṅs te so sor thar pa’i mdo klog pa bklags na gso sbyoṅ bgyis pa źes bgyi’am |
-
-u pā li ma byas po źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa nam mkha’ la gnas pa’i graṅs sa la gnas pas bskaṅs te so sor thar pa’i mdo klog pa bklags na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa sa la gnas pa rnams la nam mkhar gnas pas so sor thar pa’i mdo klog ciṅ gso sbyoṅ bgyis na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge ’dun de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa nam mkha’ la gnas pa rnams las la gnas pas so sor thar pa’i mdo klog ciṅ gso sbyoṅ bgyis na gso sbyoṅ bgyis pa źes bgyi’am |
-
-u pā li ma byas pa źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || de bźin du mtshams kyi naṅ na ’dug pa daṅ | mtshams kyi phyi rol na ’dug par lhan cig rgyas par bźir bya’o || btsun pa so sor thar pa bklag pa la rnam pa du mchis | u pā li rnam pa lṅa ste | gsol ba byas nas gleṅ gźi bklags te lhag ma rnams thos par zad do źes bsgrags pa ’di ni so sor thar pa’i mdo bklag pa daṅ po’o || gsol pa byas nas gleṅ gźi bklags te phas pham pa bźi bklags nas lhag ma rnams thos pa’o źes bsgrags pa ’di ni so sor thar pa’i mdo klog pa gñis pa’o || gsol ba byas te gleṅ gźi bklags te phas pham pa bźi bklags |
-
-dge ’dun gyi lhag ma bcu gsum bklags la lhag ma rnams thos pa’o źes bsgrags pa ’di ni so sor thar pa’i mdo bklag pa gsum pa’o || gsol ba byas te gleṅ gźi bklags | phas pham pa bźi daṅ | dge ’dun gyi lhag ma bcu gsum daṅ | mi mṅon pa gñis bklags nas lhag ma rnams thos pa’o źes bsgrags pa ’di ni so sor thar pa’i mdo bklag pa bźi pa ste | rgyas par klog pa daṅ ’di lṅa’o || btsun pa gso sbyoṅ gi las la rnam pa du | u pā li lṅa ste | bklags pa daṅ | mi bklag par sems bskyed pa daṅ | byin gyis brlabs pa daṅ | yoṅs su dag pa daṅ | skabs ’byed pa daṅ rnam lṅa’o|| btsun pa so sor thar pa’i mdo klog pas klog pa’i mtshan gyur na gso sbyoṅ bgyis pa źes bgyi’am |
-
-u pā li byas pa źas bya’o || btsun pa dge sloṅ phyogs gcig tu mchis pas gnas bźir so sor thar pa’i mdo bklags la gso sbyoṅ yaṅ bgyis na dge sloṅ de dag ’das pa daṅ bcas par mi ’gyur ba mchis sam | u pā li yod de | ’di ltar so sor thar pa’i mdo klog pa’i dge sloṅ de gnas pa’i mtshams su śiṅ ṅam | dbyig pa’am | re ldes mnan te so sor thar mdo bklags pa’o || btsun pa gnas gcig pa’i mtshams kyi naṅ du gnas gcig pa’i dge sloṅ rnams kyis phyogs bźir so sor gso sbyoṅ bgyis na gso sbyoṅ kyaṅ bgyis la | dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam | u pā li yod de | gcig gi gcig dad pa byin pa’o ||
-
-btsun pa so sor thar pa’i mdo klog pa’i dge sloṅ phyogs gcig tu mchis pa mtshams kyi naṅ daṅ mtshams kyi naṅ daṅ mtshams kyi slad rol na gnas pa rnams la so sor thar pa bklags na gso sbyoṅ kyaṅ bgyis la | dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam || u pā li yod de | ’di ltar yaṅ so sor thar pa’i mdo klog pa’i dge sloṅ gis mtshams non te mnan nas mtshams su ’greṅ ṅam ’dug la mtshams kyi naṅ daṅ mtshams kyi phyi rol na nags pa rnams la so sor thar pa bklags pa’o || btsun pa dge sloṅ gis so sor thar pa’i mdo klog pa lṅa las gaṅ yaṅ ruṅ ste | so sor thar pa’i mdo klog pa ma bklags kyaṅ gso sbyoṅ bgyis par ’gyur ba mchis sam |
-
-u pā li yod de skabs ’byed pa’i tshe skabs ’byed pas skabs phye ba’o || btsun pa dge sloṅ gis tshig tu ma smras kyaṅ gso sbyoṅ bgyis par ’gyur ba mchis sam | u pā li yod de | sems bskyed pas so || btsun pas ’khor rnams ma laṅs dge sloṅ rnams ni ma doṅ ba’o źes gsuṅs na | btsun pa ji tsam gyis na ’khor ma laṅs pa źes bgyi | u pā li gaṅ du dge sloṅ bźi ’am | de las maṅ du ’dug par gyur na ma laṅs pa źes bya’o || bźir ma tshaṅ na ni laṅs pa źes bya’o || btsun pa dge sloṅ gis so sor thar pa’i mdo klog pa bklags pa daṅ stan las laṅs te mchis nas dge sloṅ mchis bźin du ’tshal bar ma bgyis kyaṅ kun du ltuṅ bar mi ’gyur ba mchis sam |
-
-u pā li yod de | bśaṅ pa daṅ gci ba’i sor soṅ ste de na yaṅ thos pa’i ñe ’khor las ma ’das pa’o || khyim pas so sor thar pa’i mdo klog pa bgyis te gso sbyoṅ bgyis na gso sbyoṅ bgyis pa źes bgyi’am | u pā li gso sbyoṅ ma byas pa źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du za ma daṅ | ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ’gro ba gźan du gnas pa nas | sṅar ’khrugs pa’i bar du de dag ni | u pā li gso sbyoṅ ma byas pa źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis so sor thar pa’i mdo klog pa bgyis te gso sbyoṅ bgyis na bgyis pa źes bgyi’am |
-
-u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa smyon pas so sor thar pa’i mdo klog pa bgyis na gso sbyoṅ bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | ’on pas so sor thar pa’i mdo klog pa bgyis te gso sbyoṅ bgyis pa źes bgyi’am | gso sbyoṅ byas pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ji ltar so sor thar pa’i mdo klog pa de bźin du maṅ por bskaṅ pa yaṅ rgyas par sbyar ro || ||
-
-mdor na | ma phul blaṅs pa dge ’dun daṅ ||
-
-bźi pa daṅ ni gñis pa mtshan ||
-
-khor ba daṅ ni gcig nas gcig ||
-
-byin daṅ lam daṅ de bźin maṅ ||
-
-saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs te steṅ gi nam mkha’ las re ba med par mchis sam | mtshams kyi slad rol du mchis na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa de ste re ba daṅ bcas pas mchi na dad pa daṅ yoṅs su dag pa ma phul bźes bgyi’am | u pā li ma yin no || btsun pas la gnas pas nam mkha’ la gnas pa rnams la dad pa daṅ yoṅs su dag pa stsal du ruṅ ṅam | u pā li mi ruṅ ṅo || blaṅ du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa nam mkha’ la gnas pas sa la gnas pa rnams la dad pa daṅ yoṅs su dag pa stsal bar ruṅ ṅam |
-
-u pā li mi ruṅ ṅo || blaṅ bar ruṅ ṅam | u pā li mi ruṅ ṅo || de bźin du mtshams kyi nad du ’dug pa daṅ mtshams kyi phyi rol na ’dug pa rnams la yaṅ bźir bya’o || btsun pa dge sloṅ gis dge ’dun thams cad ’dus śiṅ tshogs pa la dad pa daṅ yoṅs su dag pa phul na des dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya’o || sus rma bar bgyi | sus kyaṅ ma yin no || btsun pa dge sloṅ ’phags pas ’phags pa’i skad du dad pa daṅ yoṅs su dag pa phul ba daṅ | dge sloṅ des kyaṅ ’phags pa’i skad ma ’tshal na dad pa daṅ daṅ yoṅs su dag pa phul ba źes bgyi’am || u pā li ma yin no ||’phags pas mtha’ ’akoba pa’i skad du dad pa daṅ yoṅs su dag pha phul ba daṅ |
-
-dge sloṅ des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || mtha’ ’khob pas mtha’ ’khob pa’i skad du dad pa daṅ yoṅs su dag pa phul ba daṅ | dge sloṅ des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || mtha’ ’khob pas ’phags pa’i skad du dad pa daṅ yoṅs su dag pa phul ba daṅ | dge sloṅ des kyaṅ ’phags pa’i skad du ma ’tshal na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis lus kyi dmigs pas skad ma brjod na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am |
-
-u pā li phul ba źes bya’o || tshig gis smras pa lus kyis ma lags na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya’o || lus daṅ tshig gis smras na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya’o || lus kyis kyaṅ ma lags tshig gis kyaṅ ma lags na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ yoṅs su dag pa stsal ba las dad pa daṅ yoṅs su dag pa len pa’i dge sloṅ mtshan ’phos na ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa gcig nas gcig tu brgyud de dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am |
-
-u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa chad pa khor bas dad pa daṅ yoṅs su dag pa phul na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa phul nas khyim par khas blaṅs na dad pa phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || de bźin du ma niṅ lags par khas blaṅs pa nas | sṅar ’khrugs pa lags par khas blaṅs pa’i bar du rgyas par dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa phul nas za ma lags par khas blaṅs na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am |
-
-u pā li ma phul ba źes bya’o || de ste dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams lags par khas blaṅs na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs nas khyim ba lags par khas blaṅs na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || de bźin du ma niṅ lags par khas blaṅs pa nas | sṅar ’khrugs pa lags par khas blaṅs pa’i bar du rgyas par dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs pa daṅ |
-
-za ma daṅ | mi gnas pa daṅ | so sor gnas pa rnams lags par kas blaṅs na dad pa daṅ yoṅs sudaga pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dge sloṅ gis dge ’dun gyi dbyen bgyis pa lags par khas blaṅs pa’am | ñe bar phyogs pa daṅ | bslab pa stsal ba lags par khas blaṅs na dad pa daṅ yoṅs sudaga pa ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs te dge ’dun gyi naṅ du mchis nas khyim pa lags par khas blaṅs na dad pa daṅ yoṅs sudaga pa ma phul ba źes bgyi’am | u pā li phul ba źes bya’o | de bźin du mi niṅ nas sṅar ’khrugs pa lags par khas blaṅs pa’i bar du rgyas par dad par dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am |
-
-u pā li phul ba źes bya’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs te dge ’dun gyi naṅ du mchis nas za ma lags par khas blaṅs na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yinano || de bźin du dge ’dun gyi dbyen bgyis pa daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams lags par khas blaṅs na | btsun pa dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma yin no ||
-
-gso sbyoṅ gi dṅos po rdzogs so || ||
-
-’dul ba gźud dam pa | bam po bcu bdun pa |
-
-mdor na |  
-bźi pa rnam bźi pa daṅ ||
-
-< br/>dṅos po gnas gñis de bźin te ||
-
-< br/>dran pa ’gro ba spaṅs pa daṅ ||
-
-< br/>’dug pa dag daṅ laṅs pa mtshan ||
-
-< br/>khyim pa dag la sogs pa daṅ ||
-
-smyon pa daṅ ni chad pa’i graṅs | saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa skabs ’byed pa’i las la rnam pa du mchis | u pā li bźi ste | chos bźin ma yin pas bskabs ’byed ciṅ ma ’dul ba daṅ | chos bźin ma yin par ’dus pa daṅ | chos bźin du ma ’dus pa daṅ chos bźin du ’dus pa’o || chos bźin ma yin pas skabs ’byed pa gaṅ źe na | gaṅ gi tshe skabs ’byed par bya ba de’i tshe na skabs ’byed pa’i mi byed pa daṅ | ji ltar skabs dbye ba de ltar skabs ’byed pa de mi byed pa daṅ | ji tsam du skabs dbye bar bya ba de tsam du skabs ’byed par mi byed pa daṅ | gaṅ gis skyabs dbye bar bya ba des skabs dbye bar mi byed pa daṅ |
-
-ma ’dus par kyaṅ gyur pa’o || chos ma yin pas ’dus pa gaṅ źe na | gaṅ gi tshe skabs dbye bar bya ba de’i tshe na skabs ’byed par mi byed pa nas | gaṅ gis skabs dbye bar bya ba des skabs ’byed par mi byed pa’i bar du rgyas par brjod de ’dus par yaṅ gyur pa’o || chos bźin du ma ’dus pa gaṅ źe na | gaṅ gi tshe skabs dbye bar bya ba de’i tshe na skabs ’byed par byed pa daṅ | ji ltar skabs dbye ba de ltar skabs ’byed par byed pa daṅ | ji tsam du skabs dbye bar bya ba de tsam du skabs ’byed par byed pa daṅ | gaṅ gis skabs dbye bar bya ba des skabs ’byed par byed ciṅ ma ’dus par kyaṅ gyur pa’o || chos bźin du ’dus pa gaṅ źe na |
-
-gaṅ gi tshe skabs dbye bar bya ba de’i tshe na skabs byed pa nas gaṅ gis skabs dbye bar bya ba des skabs ’byed pa’i bar du rgyas par brjod de ’dus par kyaṅ gyur pa’o || btsun pa ’phags pas ’phags pa’i skad du skabs phye ba daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na skabs phye pa źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o ||’phags pas mtha’ ’khob pa’i skad du skabs phye ba daṅ | dge sloṅ de dag kyaṅ mtha’ ’khob pa’i skad ma ’tshal na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o ||
-
-mtha’ ’khob pas mtha’ ’khob pa’i skad du skabs phye ba daṅ | dge sloṅ de dag kyaṅ mtha’ ’khob pa’i skad ma ’tshal na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || mtha’ ’khob pas ’phags pa’i skad du skabs phye ba daṅ | dge sloṅ de dag kyaṅ ’phags pa’i skad ma ’tshal na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas so || btsun pa sa la gnas pa’i graṅs nam mkha’ la gnas pas bskaṅs te skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o ||
-
-btsun pa nam mkha’ la gnas pa’i graṅs sa la gnas pas bskaṅs te skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa sa la gnas pas nam mkha’ la gnas pa rnams la skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa nam mkha’ la gnas pas sa la gnas pa rnams la skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || de bźin du mtshams kyi naṅ na ’khod pa daṅ | mtshams kyi phyi rol na ’khod pa rnams lhan cig tu rnam pa bźir bya’o ||
-
-btsun pa bcom ldan ’das kyis gaṅ skabs ’byed pa de ñid kyi tshe dṅos po ni yod | gaṅ zag ni med do źes gsuṅs na | btsun pa dṅos po ni gaṅ lags | gaṅ zag ni gaṅ lags | ñes pa ni dṅos po’o || ñes pa byed pa ni gaṅ zag ces bya’o || btsun pa tshig tu ma brjod ciṅ skabs phye bar ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ des spriṅ yig gam lag brdas skabs phye ba źes bya’o || btsun pa dge sloṅ źig phyogs gcig tu ’greṅ nas gnas bźir skabs ’byed na skabs phye bar ’gyur ba mchis sam || u pā li yod de | ’di ltar yaṅ skabs ’byed pa’i dge sloṅ des gnas bźi’i mtshams su śiṅ dam re ldes mnan te skabs ’byed pa’o ||
-
-btsun pa gnas kyaṅ gcig mtshams kyaṅ gcig par lhan cig gnas pa’i dge sloṅ de dag gis phyogs bźir skabs phye na skabs phye bar yaṅ ’gyur la dge ’dun de dag kyaṅ ma ’dus par ’gyur ba mchis sam | u pā li yod de | gcig la gcig dad pa byin pa’o || btsun pa dge ’dun thams cad kyis skya reṅs śar ba na dran par gyur na dge sloṅ dag gis skabs ji ltar dbye bar bgyi | deṅ ni bdag cag gis skabs dbye ba’o źes tshig tu brjod par bya’o || yaṅ na de ni tshig gsum pas skabs phye na phye ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || bcom ldan ’das kyis gaṅ gñen gyi don gyi slad du dbyar gyi naṅ du skabs phye śig ces gsuṅs na |
-
-btsun pa thabs ji ltar stsal bar bgyi | u pā li gaṅ riṅ du gnas la skabs ’byed pa’i tshe ’oṅ mi nus pa’o || btsun pa dge sloṅ gis gñen gyi don gyi slad du dbyar gyi naṅ du skabs phye ste źag bdun nam | bźi bcur yaṅ ruṅ byin gyis brlabs nas mchis pa las btsun pa de ste skabs ’byed pa bcwa lṅa pa’i skabs dbye ba de ñid kyi tshe slar mchis na ci des kyaṅ skabs dbye bar bgyi’am | u pā li ma yin te | de la ni skabs phye ba des chog go || btsun pa dge sloṅ źig skabs ’byed pa tshes bcwa lṅa pa ñid kyi tshe spaṅs na de daṅ lhan cig skabs dbye bar bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis gaṅ dge sloṅ gi ’khor rnams ma laṅs ma doṅ pa’o źes gsuṅs na |
-
-btsun pa ji tsam gyis na ’khor ma laṅs pa bgyi u pā li gaṅ du dge sloṅ bźi ’am | lṅa ’am de las maṅ yaṅ ruṅ ste ’khod par gyur na ma laṅs pa źes bya’o || bźi las ñuṅ na ma laṅs pa źes bya’o || btsun pa skabs dbye ba bcwa lṅa pa de ñid kyi tshe stan las laṅs te soṅ nas dge sloṅ mchis bźin du ’tshal bar ma bgyis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar dge sloṅ bśaṅ pa daṅ gci ba’i sar soṅ la de yaṅ thos pa’i ñe ’khor las ma ’das pa’o || btsun pa skabs ’byed par bgyid pa skabs ’byed pa’i tshe mtshan ’phos te dge sloṅ mar gyur nas skabs phye na skabs phye ba źes bgyi’am | u pā li skabs phye ba źes bya’o ||
-
-btsun pa skabs ’byed pa khyim pas phye na phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du za ma daṅ | ma niṅ daṅ | mi gnas pa daṅ | ’gro ba gźan du gnas pa nas | rgyas par sṅar ’khrugs pa rnams kyi bar du yaṅ skabs ma phye ba źes bya ste | dge ’dun de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa dge ’dun gyi dbyen bgyi ba daṅ | ñe bar phyogs pa daṅ | bslab pa stsal bas skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa skabs ’byed pa smyon pas skabs phye na skabs phye ba źes bgyi ’am |
-
-u pā li skabs phye ba źes bya ste || dge ’dun ni ’das pa daṅ bcas pa’o || de bźin du skabs ’byed pa sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyis skabs phye na skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa phrin gyis skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du spriṅ yig daṅ | lag brda daṅ | gcig nas gcig tu brgyud de skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa gźan zer ro źes skabs phye na skabs phye ba źes bgyi ’am |
-
-u pā li ma yin no || btsun pa khyim pas graṅs su bskaṅs te skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du za ma daṅ | ma niṅ daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ’gro ba gźan du gnas pa nas sṅar ’khrugs pa rnams kyi bar du sbyar bar bya’o || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis graṅs su bskaṅs te skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa de bźin du sems ’khrugs pa daṅ |
-
-nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa daṅ | gñid log pa daṅ | myos pa daṅ | ra ro ba daṅ | sñoms par źugs pa daṅ | ’gro ba gźan du gnas pa rnams kyis graṅs su bskaṅs te skabs phye na bskabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes ste | dge ’dun ni ’das pa daṅ bcas pa’o || ||
-
-mdor na |  
-phul daṅ blaṅs daṅ dge ’dun daṅ ||
-
-bźi pa daṅ ni gñis daṅ mtshan ||
-
-chad pa bra ba gcig nas gcig ||
-
-lam daṅ maṅ po de bźin no ||
-
-btsun pa dge sloṅ gis dad pa daṅ skabs phye ba blaṅs te steṅ gi nam mkha’ las mtshams gyi slad rol du re ba ma mchis par mchis na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa de ste re ba daṅ bcas nas mchis na ma phul ba źes bgyi’am | u pā li ma yin mod kyi ’das pa daṅ bcas par ’gyur ro | btsun pa sa la gnas pa rnams kyis nam mkha’ la gnas pa rnams la dad pa daṅ skabs dbye ba dbul du ruṅ ṅam | u pā li ma yin no || btsun pa blaṅ du ruṅ ṅam | u pā li ma yin no || btsun pa nam mkha’ la gnas pa rnams kyis sa la gnas pa rnams la dad pa daṅ skabs dbye ba dbul du ruṅ ṅam |
-
-u pā li ma yin no || de bźin du mtshams kyi naṅ na ’khod pa rnams daṅ | mtshams kyi phyi rol na ’khod pa rnams kyaṅ rnam pa bźir brjod par bya’o || btsun pa dge sloṅ dge ’dun thams cad tshogs śiṅ ’khod pa la dad pa daṅ skabs dbye ba phul na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li phul ba źes bya’o || sus bsgrag par bgyi | sus kyaṅ ma yin no || btsun pa dge sloṅ ’phags pas ’phags pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ | dge sloṅ de dag gis kyaṅ ’phags pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no ||’phags pas mtha’ ’khob pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ |
-
-dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa mtha’ ’khob pas mtha’ ’khob pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa mtha’ ’khob pas ’phags pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ skabs ’byed pa ’bul ba’i dge sloṅ gis lus kyis dmigs kyi tshig gis ma lags na dad pa daṅ skabs dbye ba phul ba źes bgyi’am |
-
-u pā li phul ba źes bya’o || de bźin du tshig gis smras kyi lus kyis ma lags pa daṅ | tshig daṅ lus kyis dmigs pas kyaṅ dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li phul ba źes bya’o || btsun pa de ste lus kyis kyaṅ ma dmigs tshig gis ma smras na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ skabs dbye ba ’bul ba’i dge sloṅ mtshan gyur na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa chad pa daṅ bra bas dad pa daṅ skabs dbye ba phul na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o ||
-
-btsun pa dad pa daṅ skabs dbye ba gcig nas gcig tu brgyud de smras na dad pa daṅ skabs phye ba phul ba źes bgyi’am | u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || dad pa daṅ skabs dbye ba phul nas khyim pa lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || de bźin du ma niṅ lags par khas blaṅs ba nas rgyas par sṅar ’khrugs pa lags pa’i bar du khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dad pa daṅ skabs ’byed pa ’bul ba’i dge sloṅ dad pa daṅ skabs dbye ba ’dul ba’i tshe za ma lags par khas blaṅs na dad pa daṅ skabs dbye ba ma phul ba źes bgyi’am |
-
-u pā li ma phul ba źes bya’o || btsun pa de ste dge ’dun gyi dbyen bgyis pa lags par khas blaṅs pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ skabs dbye ba len pa’i dge sloṅ gis dad pa daṅ skabs phye ba blaṅs nas dge ’dun gyi naṅ du mchis te khyim pa lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes mi bya’o || de bźin du ma niṅ lags par khas blaṅs pa nas rgyas par sṅar ’khrugs pa lags pa’i bar du khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am |
-
-u pā li ma phul ba źes mi bya’o || btsun pa de ste za ma lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul bźes bgyi’am | u pā li ma yin no || de bźin du dge ’dun gyi dbyen bgyis pa nas bslab pa stsal ba lags pa’i bar du khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma yin no ||
-
-skabs ’byed pa’i dṅos po rdzogs s+ho || ||
-
-mdor na |  
-gru daṅ nam mkha’ gsum pa daṅ ||
-
-spyod yul the tshom soṅ ba daṅ ||
-
-mtshan daṅ gsum pa gnas rnams daṅ ||
-
-dbyar gsum pa ’am de bźin no ||
-
-btsun pa dge sloṅ gis phur pa la btags pa’i grur dbyar tshul du źugs na tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || btsun pa de ste dbyar gyi naṅ logs su gru btaṅ na dbyar źig pa źes bgyi’am | u pā li ma yin no || btsun pa dbyar tshul du źugs pa’i dge sloṅ źig źag bdun du byin gyis brlabs te steṅ gi nam mkha’ las mtshams kyi slad rol du mchis na mchis na dbyar źig pa źes bgyi’am | dbyar ma źig pa źes bgyi | u pā li dbyar ma źig pa źes bya’o || btsun pa dge sloṅ gis steṅ gi nam mkha’ la dbyar tshul du źugs na tshul du źugs pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis steṅ gi nam mkha’ la gźal med khaṅ du dbyar tshul du źugs na tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || btsun pa de ste gźal med khaṅ
-
-de nas gnas gźan du mchis na dbyar źig pa źes bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis gaṅ spyod yul la rten te tshul du źugs śig ces gsuṅs na | btsun pa dge sloṅ gi spyod yul ma mchis par dbyar tshul du źugs na tshul daya źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || btsun pa dge sloṅ gis spyod yul la brten te dbyar tshul du źugs par gyur na ci der źag bdun du byin gyis gyis rlabs te mchi bar bgyi’am | u pā li ma yin te | des de ñid la brten nas dbyar tshul du źugs pa’i phyir ro || btsun pa dge sloṅ gis dbyar tshur du źugs te bdag tshul du źugs sam ma źugs źes the tshom za źiṅ dogs par gyur na |
-
-tshul du źugs pa źes bgyi ’am | u pā li tshul du źugs pa źes bya’o || btsun pa de ste the tshom daṅ dogs pa las the tshom daṅ dogs pa bsal ma nus na des slar yaṅ dbyar tshur du ’jug par bgyi’am | u pā li tshul du ’ajugapara bya’o|| btsun pa de’i dbyar gyi tshul gaṅ lags | u pā li sṅa ma’o || btsun pa dge sloṅ gis gnas ’dir dbyar dbyar gnas par bya’o sñam du soṅ ste des der phyin pa daṅ skya reṅs śar nas dbyar phyi mar gyur na dbyar na dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya ste | des der tshul du ’jug par bsams pa’i phyir ro || btsun pa dge sloṅ gis gtsug lag khaṅ źig tu soṅ ste gnas ’dir bdag tshul du ’ajugago źes bsams nas des rkaṅ pa ya gcig ni mtshams kyi naṅ du bźag |
-
-rkaṅ pa gcig ni mtshams kyi phyi rol du bźag pa daṅ skya reṅs śar nas dbyar phyi mar gyur na dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes pa ste | des der tshul du ’jug par bsams pa’i phyir ro || btsun pa dge sloṅ gis dbyar tshul du źugs pa na mtshan gyur na tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || des gnas der gnas par bgyi’am | u pā li ma yin te | dge sloṅ ma’i dbyar mo khaṅ du soṅ la gnas par gyis śig | btsun pa dge sloṅ gis gnas bźir dbyar tshul du źugs kyaṅ dbyar tshul du źugs par ’gyur ba mchis sam | u pā li yod de | ’di ltar dge sloṅ des gnas bźi’i mtshams su śiṅ ṅam |
-
-’od ma ’am | re ldes mnan te dbyar tshul du źugs pa’o || de gaṅ du gnas par bgyi | gaṅ dga’ bar ro || btsun pa de ste śiṅ ṅam | ’od ma’am | re ldes ni ’jig pa’i chos can du ’gyur na dbyar źig pa źes bgyi’am | u pā li ma yinano || des dbyar gaṅ du gnas par bgyi | gar dga’ ba’i gnas gcig tu’o || de’i dbyar gaṅ du gtogs sems kyis gaṅ du bsams pa’o || lhag ma rnams ni btaṅ ba źes bya’o || btsun pa de ste phan chad źag bdun du byin gyis ma brlabs par gnas
-
-de nas gñis por mchis na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o || btsun pa dge sloṅ gis gnas bźi ’am de las maṅ pa’i gnas rnams mtshams gcig tu bgyis te dbyar tshul du źugs na gnas de dag thams cad du dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || des gaṅ du gnas par bgyi | gaṅ dga’ bar ro || btsun pa dge sloṅ gis gnas gcig tu dbyar tshul du źugs te de slan chad gnas gñis pa daṅ | gsum pa daṅ | bźi par dbyar tshul du źugs na źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || gnas gaṅ du | phyi mar ro || btsun pa gaṅ la dbyar gyi tshul sṅa ma yaṅ ma mchis |
-
-phyi ma yaṅ ma mchis na de’i miṅ ji skad ces bgyi | u pā li dbyar źig pa źes bya’o || btsun pa gaṅ las sṅa ma daṅ phyi ma’i dbyar gyi tshul mchis la des kyaṅ źag bdun du byin gyis ma brlabs par mtshams kyi slad rol du don cig gi slad du mchis te slar mchi bar bsams na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o || ci des kyaṅ slar dbyar tshul du ’jug par bgyi’am | u pā li ma yin te | de’i yi dam las ’gal bas na ñes pa ’chags su chug śig | btsun pa ji srid du dbyar tshul du ’jug | u pā li zla ba gsum mo || btsun pa gaṅ dbyar slad mar tshul du źugs par gyur pa des ji ltar tshul nas ’byuṅ bar bgyi |
-
-nam źugs pa na zla ba gsum du gnas pa’i graṅs pa’i graṅs tshaṅ ba’am | yaṅ na rkyen cig byuṅ na yaṅ ruṅ ṅo || || mdo na | skya reṅs bsam pa spaṅs ba daṅ || gnas daṅ rta ba laṅ khyim || śiṅ daṅ grog po phug de bźin || źig pa ’gro yaṅ de bźin te || sde lṅa daṅ ni bsam pa daṅ || btsun po daṅ ni mi gnas pa’o || btsun pa dbyar gyi naṅ logs su dge ’dun ’khrugs nas der yaṅ dge soṅ gis bsams bźin du chos kyi phyogs daṅ | chos ma lags pa’i phyogs la gnas na dbyar źig pa źes bgyi’am | u pā li de ste lta ba sgrogs bźin pa las skya reṅs śar na ni dbyar źig pa źes bya’o || btsun pa bcom ldan ’das kyis yaṅ dge sloṅ gi mdun du dbyar tshul du źugs śig ces gsuṅs na |
-
-btsun pa dge sloṅ gis dge sloṅ ma mchis nas sems bskyed de dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya ste | dge sloṅ yod bźin na ni ’das pa daṅ bcas pa’o || btsun pa dge sloṅ dbyar gyi naṅ logs su spaṅs pa de daṅ lhan cig dbyar gyi gnas su gnas par bgyi’am | u pā li gnas par bya ste | skabs phye nas ma gnas śig | btsun pa bcom ldan ’das kyis ni gaṅ dge sloṅ gis gnas ’di na bdag la dge sloṅ mdo sde ’dzin pa daṅ | ma lta bu ’dzin pa’i dge sloṅ de lta bu dag gis the tshom ma skyes pa dag ni mi skyed | skyes pa ni sel bar byed pa yod dam med pa’i gnas rtogs la dbyar tshul du źugs śig ces gsuṅs na |
-
-btsun pa mdo sde ’dzin pa daṅ | ma lta bu ’dzin pa ma mchis par dbyar tshul du ’jug tu ruṅ ṅam | u pā li ruṅ ṅo || btsun pa ’dul ba ’dzin pa ma mchis par dbyar tshul du ’jug tu ruṅ ṅam | u pā li mi ruṅ ṅo || de ste btsun pa ’dul ba ’dzin pa ma mchis na so sor thar pa’i mdo ’don pa’i dge sloṅ btsal ’tshal lam | so sor thar pa ’don pa med na dbyar tshul du ’jug tu mi gnaṅ ṅo || btsun pa śig rta spyod pa’i khyim mam | ba laṅ rdzi’i khyim du gnas te dbyar tshul tu ’jug tu ruṅ ṅam | u pā li de ste des ’di sñam du dbyar gnas ’di nas gdu du mi ’doṅ bar des bsams na ruṅ ṅo || btsun pa de ste tshul du źugs pa las doṅ na dbyar źig pa źes bgyi’am |
-
-u pā li ma yin no | btsun pa śiṅ druṅ ṅam | ri phrag gam | phug gam | spyil bur dbyar tshul du ’jug tu ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa dge sloṅ gis don źig gi slad du źag bdun nam | bźi bcur byin gyis brlabs te mchis pa las de yaṅ dus ’das par gyur na źag bdun nam | źag bźi bcu byin gyis brlabs pa de źig ces bgyi’am | u pā li ma yin te | don gźan gyis zad par gyis śig | btsun pa dge sloṅ gis źag bdun na skabs ’byed par ’gyur ro sñam nas byin gyis brlabs par mchis na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o || btsun pa de ste źag drug gam | lṅa ’am | bźi ’am | gcig nas tshul nas ’byuṅ bar ’gyur ro sñam nas byin gyis brlabs par mchis na dbyar źig pa źes bgyi’am |
-
-u pā li dbyar źig pa źes bya’o || btsun pa bcom ldan ’das kyis źag bdun du byin gyis rlobs la soṅ śig ces gsuṅs na | btsun pa gaṅ gis byin gyis brlab par bgyi | u pā li sde lṅas so || gaṅ du byin gyis brlab par bgyi | mtshams kyi naṅ du’o || ji ltar byin gyis brlab par bgyi | sems bskyed la tshig tu brjod par bya ste bdag miṅ ’di źes bgyi ba mtshams kyi naṅ gi gnas ’dir dbyar sṅa ma tshul du źugs te | bdag miṅ ’di źes bgyi ba don ’di lta bu’i phyir mtshams kyi slad rol du mchi bar byin gyis brlabs te | bdag gi dbyar ni ’di ñid de dbyar ni ’di ñid du gnas so || btsun pa gaṅ gi don du byin gyis brlab par bgyi |
-
-u pā li sde bdun gyi phyir ro || btsun pa bcom ldan ’das kyis ni źag bźi bcu’i sdom pa stsol cig ces gsuṅs na | gaṅ la stsal bar bgyi | u pā li sde lṅa la’o || btsun pa bcom ldan ’das kyis ni dge ’dun gyi don gyi slad du ni źag bźi bcu’i sdom pa byin cig ces gsuṅs na | btsun pa dge sloṅ daṅ | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha daṅ | dge bsñen pa daṅ | gñen gnas daṅ | ’di las slad rol gyi mu stegs can dge sbyoṅ gźan bram ze daṅ | spyod pa pa daṅ | kun du rgyu ba rnams kyi don gyi slad du źag bźi bcu’i sṅom pa stsal bar bgyi’am | u pā li mi ruṅ ṅo || btsun pa bcom ldan ’das kyis ni źag bcur bsgo bar bya’o źes gsuṅs na |
-
-btsun pa źag sum bcu rtsa dgu la | źag sum bcu’am | źag ñi śur bsgo bar ruṅ ṅam | u pā li ruṅ ṅo || btsun pa źag bźi bcu’i steṅ du yaṅ źag sum bcu rtsa dgu ’am | źag sum bcu ’am | źag ñi śu’am | źag bcu ’am | źag bdun du bsgo bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa źag sum bcu rtsa dgu’i steṅ du źag sum bcu ’am | źag ñi śu ’am | źag bcu ’am | źag bdun du bsgo bar ruṅ ṅam | btsun pa źag bźi bcu’i steṅ du źag bdun du byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na mtshams kyi naṅ du ni źag maṅ du gnas par bya’o || mtshams kyi phyi rol du ni źag ñuṅ ṅu gnas par bya’o ||
-
-btsun pa źag sum bcu rtsa dgu’i steṅ du źag bdun byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa źag sum bcu’am | źag ñi śu ’am | źag bdun gyi steṅ du źag bdun du byin gyis brlab tu ruṅ ṅam | u pā li ruṅ ṅo || btsun pa źag bdun gyi steṅ du źag bźi bcur bsgo bar ruṅ ṅam | u pa li mi ruṅ ṅo || u pā li de ci’i phyir źe na | mtshams kyi naṅ du ni źag maṅ du gnas par bya’o || mtshams kyi phyi rol du ni źag ñuṅ ṅu gnas par bya’o || btsun pa źag bdun gyi steṅ du źag sum bcu rtsa dgur bsgo bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa źag bdun gyi steṅ du źag sum bcu ’am | źag ñi śu ’am | źag bcu ’am |
-
-źag bdun du bsgor ruṅ ṅam | u pā li ruṅ ṅo || btsun pa źag bdun gyi steṅ du yaṅ źag bdun du bsgor ruṅ ṅam | u pā li ruṅ ṅo || btsun pa dge sloṅ dbyar tshul du źugs pa las slob dpon daṅ mkhan po dus bgyis nas des gnas bca’ ba ma rñed de mchis na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o ||
-
-dbyar gyi dṅos po rdzogs so || ||
-
-mdor na |  
-lham gñis pags pa rnam gñis daṅ ||
-
-dom lpags yaṅ na mjug ma daṅ ||
-
-mal stan mtho daṅ mal stan che ||
-
-lham yu can daṅ śiṅ lha ma mo ||
-
-btsun pa bcom ldan ’das kyis lham mi ruṅ ba rnam pa lṅa ma ’chaṅ śig ces gsuṅs na | btsun pa gźan yaṅ gcan gzan mi srun pa daṅ | bal glaṅ ṅan pa daṅ | rta ṅan pa gźan dag mchis na de dag gi pags pa’i lham yaṅ bcaṅ bar mi bgyi’am | u pā li lham de dag kyaṅ ma bcaṅ śig | btsun pa bcom ldan ’das kyis khyim pas bsgos pa’i lham sman ma bor ba choṅs śig ces gsuṅs na | btsun pa dge sloṅ khyim pas bor ba’i lham sman ma bcaṅs kyaṅ noṅs pa daṅ bcas par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ des thams cad ri mo can nam | gser gyis brgyan pa’am | dṅul gyis brgyan pa bcaṅs pa’o || btsun pa dge sloṅ gis mi ruṅ ba rnam pa lṅa bcaṅs kyaṅ noṅs bar mi ’gyur ba mchis sam |
-
-u pā li yod de | ’di ltar yaṅ des ri dgas phra mo ’am | klus ’jigs par gyur na’o || btsun pa bcom ldan ’das kyis dge sloṅ gis pags pa ma ’chaṅ śig pags pa’i steṅ du ma ’dug śig ces gsuṅs na | btsun pa ji tsam gyis pags pa’i steṅ du ’dug pa źes bgyi | u pā li ji tsam rkub tsos bźag par gyur pa’o || btsun pa ji tsam gyis na ñal bźes bgyi | u pā li lus kyis ’phros pa’o || btsun pa bcom ldan ’das kyis dge sloṅ gis pags pam ’chaṅ śig ces gsuṅs na | btsun pa dge sloṅ gis pags pa bcaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | na bas ni pags pa choṅs śig | mi na bas ni ma yin no || btsun pa bcom ldan ’das kyis dom gyi pags pa choṅs śig ces gsuṅs na |
-
-btsun pa nad pas bcaṅ bar bgyi’am | ’on te mi na bas kyaṅ bcaṅ bar bgyi | u pā li na ba daṅ | mi na pa gñis kas choṅs śig | bcom ldan ’das kyis mjug ma lṅa las ’jus te kluṅ rgol cig ces gsuṅs na | btsun pa rkaṅ pa bźi pa gźan dag kyaṅ mchis na de dag gis las rgal bar yaṅ ruṅ ṅam | u pā li rgol cig | btsun pa de ste pho ma mchis na mo’i las rgal bar bgyi’am | u pā li de ni bar chad cig byuṅ na rgal bar bya’o || btsun pa bcom ldan ’das kyis dge sloṅ mal stan mthon por ma ’dug śig ces gsuṅs na | btsun pa mal stan mthon po’i tshad ji tsam | bde bar gśegs pa’i sor brgyad las lhag pa ni mal stan mthon po’o||
-
-btsun pa bcom ldan ’das kyis dge sloṅ rnams la mal stan mtho źiṅ che ba la ma ’dug ces gsuṅs na | btsun pa dge sloṅ mal stan mtho źiṅ che bar mchis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | lha’i khyim daṅ | klu’i khyim daṅ | gnod sbyin gyi khyim daṅ | rgyal po’i khyim daṅ | blon po’i khyim de dag tu stan gźan med na’o || btsun pa dge sloṅ gis bźon pa la ’tshal na noṅs pa gsum du ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ bźon pa de mo yin pa daṅ | gser gyis brgyan bar gyur pa’o || btsun pa bcom ldan ’das kyis ljoṅs kha ba can du lham yu ba can choṅs śig ces gsuṅs na | btsun pa dge sloṅ gis de las gźan pa’i ljoṅs su lham yu ba can bcaṅs kyaṅ noṅs par mi ’gyur ba mchis sam |
-
-u pā li yod de | gaṅ du lham yu ba can med na ’tsho bar mi nus pa’o || btsun pa bcom ldan ’das kyis dge sloṅ gis śiṅ lham ma ’chaṅ śig ces gsuṅs na | btsun pa dge sloṅ gis śiṅ lham bcaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | chu yod pa’i yul chus gaṅ bas śiṅ lham med par ’gro mi nus pa der ro ||
-
-bags pa’i dṅos po rdzogs so || ||
-
-mdor na |  
-sman gñis lan tshwa rnam pa gñis ||
-
-mar la rnam gñis de bźin te ||
-
-sa daṅ btsos daṅ bu ram daṅ ||’bru mar phan pa tha ma’o ||
-
-saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa sman de ñid sṅa dro’i lags la de ñid slad dro’i yaṅ lags de ñid źag bdun pa’i yaṅ lags | de ñid nam ’tsho’i bar du bcad ba lags pa ’gyur ba mchis sam | u pā li yod de | bu ram śiṅ ni sṅa dro’i’o || khu ba ni phyi dro’i’o || bu ram ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho ba’i bar du’o || u pā li źo ni sṅa dro’i’o || chu ni phyir dro’i’o || mar ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho’i bar du’o || u pā li śa ni sṅa dro’i’o || źag ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho’i bar du’o ||
-
-u pā li ’bru ni sṅa dro’i’o ||’bru mar ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho’i bar du’o || btsun pa sṅa dro ba daṅ phyi dro ba daṅ | źag bdun pa’i daṅ | nam ’tsho’i bar gyi sman ’di dag rnams phan tshun ’dres na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa blaṅs pa daṅ | byin len ma bgyis pa daṅ | blaṅs pa la byin len bgyis pa daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa’i rnams ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa dge sloṅ gis sṅa dro’i daṅ | slad dro’i daṅ | źag bdun pa’i daṅ | nam ’tsho’i bar gyi sman gaṅ lags pa de dag blaṅs pa daṅ | byin len ma bgyis pa daṅ |
-
-blaṅs pa la byin len bgyis pa daṅ | nad du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa daṅ | dge sloṅ gis btsos pa’i rnams ’tshal na cir ’gyur | ñes byas so || btsun pa dge sloṅ mas sṅa dro ba’i daṅ | slad dro ba’i daṅ | źag bdun pa’i daṅ | nam ’tsho’i bar gyi sman gaṅ lags pa de dag blaṅs pa daṅ | byin len ma bgyis pa daṅ | blaṅs pa la byin len bgyis pa daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa daṅ | dge sloṅ mas btsos pa rnams ’tshal na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis blaṅs pa la byin len bgyis pa daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ |
-
-raṅ gis btsos pa daṅ | dge sloṅ gis btsos pa ’tshal ba na mtshan ’phos te dge sloṅ mar gyur na cir ’gyur | ñes byas so || btsun pa dge sloṅ mas blaṅs pa la byin len bgyi ba daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa daṅ | dge sloṅ mas btsos pa ’tshal ba na ’phos te dge sloṅ phar gyur na cir ’gyur | ñes byas so || btsun pa sṅa dro ba gaṅ lags pa daṅ | slad dro ba gaṅ lags pa daṅ | źag bdun pa gaṅ lags pa daṅ | nam ’tsho’i bar gyi sman rnams gaṅ lags pa phan tshun ’dres te ma phyed na nam ’tsho’i bar du byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ste | sṅa dro ba daṅ | phyi dro ba daṅ |
-
-źag bdun pa de rnams kyis nam ’tsho’i bar du bya ba byar mi ruṅ ste | byin gyis brlab tu mi ruṅ ṅo || de ste sṅa dro ba’i daṅ | phyi dro ba’i daṅ | źag bdun pa rnams dbye bar nus na byin gyis brlab tu ruṅ ṅo || btsun pa mi ruṅ ba’i źag gis lan tshwa btsos nas ’tshal bar bgyi’am | u pā li min bas bza’ bar mi bya’o || śa las btsos pa’am | mar las btsos pa’am | ’bru mar las btsos pa yaṅade bźin no|| btsun pa mi ruṅ ba’i lan tshas ’bru mar ram mar btsos pa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa mar ram ’bru mar chaṅ daṅ lhan cig btsos pa ’tshal du ruṅ ṅam | u pā li bzar ruṅ ṅo || btsun pa mar ram ’bru mar chaṅ daṅ lhan cig tu ’dres par gyur pa ’tshal du ruṅ ṅam |
-
-u pā li mi ruṅ ṅo || btsun pa chaṅ gis spaṅs pa’i sman ’tshal du ruṅ ṅam | u pā li na ba la ni ruṅ gi min ba la ni ma yin no || btsun pa mi ruṅ ba’i sa la śiṅ źig skyes la mi ruṅ ba’i sar ’bras bu źig lhuṅ na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || mi ruṅ ba’i sa las śiṅ źig skyes la ruṅ ba’i sar ’bras bu lhuṅ na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ruṅ ba’i sa la śiṅ źig skyes la mi ruṅ ba’i sar ’bras bu lhuṅ na ’tshal du ruṅ ṅam | de ste źag gcig ma lon par gyur na ni bza’ bar bya’o || ruṅ ba’i sa las śiṅ skyes la ruṅ pa’i sar ’bras bu lhuṅ na ’tshal du ruṅ ṅam | u pā li bzar ruṅ ṅo || ruṅ ba’i sa na źugs mchis la mi ruṅ ba’i sa na mchis pas źugs sam źugs lce’am |
-
-źugs lce chad pas ruṅ bar bgyid na ruṅ bar bgyis pa źes bgyi’am | bgyis pa źes brjod dam | ’tshal bar bgyi’am | u pā li mi ruṅ ṅo || ruṅ ba’i sa na źugs mchis la mi ruṅ ba’i sa na mchis pas źugs su bcug na ruṅ źes bgyi’am | bgyis pa źes bgyi’am | ’tshal du ruṅ ṅam | u pā li ma yin no || mi ruṅ pa’isa na źugs mchis la ruṅ ba’i sa na mchis pa źugs sam | źugs lce ’am | źugs lce chad pas ruṅ bar bgyid na ruṅ bar bgyis pa źes bgyi’am | u pā li ruṅ bar byas pa źes bya ste | bza’ bar bya’o || mi ruṅ ba’i sa na źugs mchis la ruṅ ba’i sa na mchis pas źugs su stsal na ruṅ bar bgyis pa źes bgyi’am | ruṅ par byas pa źes bya’o ||’tshal du ruṅ ṅam |
-
-u pā li bza’ bar bya’o || mi ruṅ ba’i sa na sgyed po gsum mchis la ruṅ ba’i sa na źugs mchis pa’i źugs lce des bsgral na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || mi ruṅ ba’i sa na źugs mchis la ruṅ ba’i sa na sgyed po gñis mchis pa daṅ | mi ruṅ ba’i sa na sgyed po gcig mchis pa’i źugs lce des bsgral na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || mi ruṅ ba’i sa na sgyed po gcig mchis la ruṅ ba’i sa na źugs mchis pa de’i źugs lces bsgral na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ruṅ ba’i sa na źugs mchis la ruṅ ba’i sa na sgyed po gñis mchis pa daṅ | mi ruṅ ba’i sa na sgyed po gcig mchis la źugs lce des bsgral na ’tshal du ruṅ ṅam |
-
-u pā li bza’ bar bya’o || ruṅ ba’i sa na sgyed po gsum mchis la ruṅ ba’i sa na źugs mchis na źugs lce des bsgral na ’tshal du ruṅ ṅam | u pā li ruṅ ṅo || btsun pa dge sloṅ gis sa bon gyi rigs lṅa las źugs sam mtshon tam sen mos ruṅ bar bgyid na ruṅ bar bgyis pa źes bgyi’am | ruṅ bar byas pa źes bya ste | ruṅ bar byas pa na bza’ bar bya’o || med ruṅ bas byas pa ma gtogs te lhag ma rnams ni bza’ bar bya’o || btsun pa bcom ldan ’das kyis btuṅ ba rnam pa brgyad ’thuṅ śig ces gsuṅs na | rtsa ba daṅ | sdoṅ bu daṅ | lo ma daṅ | ’bras bu daṅ | bsṅal bar bsres pa ’di dag ’tshal du ruṅ ṅam | u pā li ruṅ ṅo ||
-
-btsun pa bu ram chab dguṅ bdun du byin gyis brlab tu ruṅ ṅam | u pā li ruṅ ṅo || ji srid du btuṅ bar bgyi | dṅos po ma gyur pa’i bar du’o || btsun pa mi ruṅ ba’i sman bu ram du bsgral ba ’tshal bar bgyi’am | u pā li ma yin no || btsun pa nad pa’i g-yog ji ltar bgyi | ston pa’i ’du śes pas sman phan pa daṅ mthun pas g-yog bya’o || btsun pa nad pa la ci stsal bar bgyi | u pā li raṅ bźin gyis kha na ma tho bam gtogs par gaṅ gis nad pa sol bar ’gyur ba de dag byin cig ||
-
-mdor na |’ug pa ’ol ba bya rgod daṅ ||
-
-bya rog kaṅ ka chu sbyar mo ||
-
-mi ro za ba’i bya rnams daṅ ||
-
-sen mo mchu stobs gaṅ ldan pa’o ||
-
-btsun pa ’ug pa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo ||’ol ba’i śa daṅ | bya rgod kyi śa daṅ | bya rog gi śa daṅ | bya kaṅ ka’i śa daṅ | chu sbyar mo’i śa daṅ | gźan yaṅ bya mi ro ’tshal ba rnams daṅ | sen mo daṅ mchu stobs daṅ ldan pa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ||
-
-mdor na |  
-srog chags kan du śa daṅ pad pa daṅ ||
-
-srin bu sbal pa’aṅ de bźin te ||
-
-sre mo sbrul daṅ go d+ha daṅ ||
-
-sbal pa dkar po boṅ bu mo sram ||
-
-btsun pa srog chags kan du śa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa pad pa’i śa daṅ | sbal pa’i śa daṅ | sre mo’i śa daṅ | sbrul gyi śa daṅ | go d+ha’i śa daṅ | sbal pa dkar po’i śa daṅ | sram gyi śa daṅ | bya rog gi śa daṅ | gźan yaṅ chu na gnas pa daṅ | sen mo daṅ | mche ba stobs daṅ ldan pa daṅ | gźan yaṅ mi ro ba de dag gi śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ||
-
-mdor na |  
-bal glaṅ daṅ wa daṅ rta ||
-
-spre’u daṅ mi yaṅ de bźin te ||
-
-seṅ ge stag daṅ dom dag daṅ ||
-
-sen mo mche ba gaṅ mthu ldan ||
-
-btsun pa bal klaṅ gi śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa rta daṅ wa’i śa daṅ | spre’u’i śa daṅ | mi’i śa daṅ | seṅ ge’i śa daṅ | stag gi śa daṅ | ṅom gyi śa daṅ gźan yaṅ rkaṅ bźi pa sen mo daṅ mche ba stobs daṅ ldan pa de dag gi śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa gaṅ gis śa ’tshal du mi ruṅ ba de’i źag daṅ | ’o ma ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na | u pā li gaṅ gi śa mi ruṅ ba de’i thams cad kyaṅ mi ruṅ ba’o || btsun pa śa rjen ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || bdag gi phyir bsad pa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo ||
-
-sman gyi dṅos po rdzogs so || ||
-
-’dul ba gźuṅ dam pa | bam po bcwa brgyad pa | mdor na |  
-dbyar gñis phye bar gyur pa’i gnas ||
-
-rñed daṅ dge ’dun dag gi gñis ||
-
-smyon pa chad pa gsum pa daṅ ||
-
-sbyor ba ’gron pa maṅ po dbyar ||
-
-btsun pa khyim bdag cig gis dbyar tshul du źugs pa la chos gos ’di ’bul lo źes mchis ste | dbyar gnas pa rnams la chos gos śig phul na de la dbyar gyi zla ba tha mar yaṅ ma gyur la | gtan pa yaṅ ma btiṅ na gaṅ gis ’thob | u pā li dbyar gnas pa rnams kyis so || btsun pa khyim bdag cig gis chos gos ’di ni dbyar tshul du źugs pa rnams la ’bul lo źes mchi ste | dbyar tshul du źugs pa’i dge ’dun rnams la phul na der dbyar gyi zla ba yaṅ tha mar gyur la gnas der gtan pa btiṅ na gaṅ gis ’thob | dbyar gnas pa rnams kyis so|| btsun pa khyim bdag cig gis dge ’dun la gnas ’dir dge sloṅ gaṅ gnas pa de dag la chos gos ’di ’bul lo źes mchi ste |
-
-gos śig phul na gaṅ gis ’thob | gaṅ la byin pas so || de bźin du gñis pa daṅ | gsum pa nas | bcu pa’i bar du rgyas par de dag la phul na gaṅ gis ’thob | gaṅ la byin pas so || btsun pa khyim bdag cig gis dge ’dun la gos śig phul te | gos ’di ni gnas ’dir saṅ phod gnas pi dge sloṅ de dag la ’abulalo źes mchi na gaṅ gis ’thob | gaṅ la byin pas so || de bźin du gñis pa daṅ | gsum pa nas lo bcu’i bar du gnas pa de dag la ’bul lo źes mchi na gaṅ gis ’thob | gaṅ la byin pas so ||’on te gnas de na da ltar mi gnas par gyur na dge sloṅ de dag gis gos de dag bgo bar bgyi’am | u pā li bgo bar gyis śig | btsun pa dbyar gyi naṅ logs su dge ’dun dag byen dbyar gyi rñed pa de dag stsal bar bgyi’am |
-
-u pā li ma yin no || btsun pa dbyar gyi gnas su riṅ du gnas par gyur pa las dge ’dun byen dbyar gyi rñed pa de dag stsal bar bgyi’am | byin cig | sul phyogs gñis ga la’o|| btsun pa dbyar gyi naṅ logs su dge sloṅ gis lhuṅ bzed daṅ chos btsal te mchis na de’i dbyar gyi rñed pa stsal bar bgyi’am | u pā li ma yin no || btsun pa de ste dbyar gyi gnas su yun riṅ du gnas par gyur na | de la dbyar gyi rñed pa stsal tam | u pā li byin cig | sul | gaṅ la stsol ba’am bsṅos par gyur pa la’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig dus bgyis na de la dbyar gyi rñed pa stsal bar bgyi’am | ma sbyin cig |
-
-de ste dbyar gyi gnas su yun riṅ du gnas par gyur te dus la ’das na dbyar gyi rñed pa stsal tam | u pā li byin cig | su la | gaṅ la bsṅos par gyur pa la’o ||’on te su la ’aṅ bsṅos par gyur pa ma mchis na su la stsal | dge ’dun la’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig dge tshul pha lags par khas blaṅs na | de la dbyar gyi rñed pa stsal bar bgyi ’am | sbyin par bya’o || de la ji tsam źig stsal | dge tshul pha’i skal ba’o || de ste dbyar gyi gnas su yun riṅ du gnas par gyur nas dge tshul pa lags par khas blaṅs na ji tsam stsal bar bgyi | dge sloṅ gi skal pa’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig khyim pa lags par khas blaṅs na |
-
-de la dbyar gyi rñed pa stsal bar bgyi’am | mi sbyin no || de ste dbyar gyi gnas su yun riṅ du gnas par gyur nas khyim pa lags par khas blaṅs na | de la dbyar gyi rñed pa stsal bar bgyi’am | byin cig | su la | gaṅ la bsṅos par gyur pa la’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig ma niṅs lags par khas blaṅs pa daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | dge ’dun gyi dbyen bgyis pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | sṅar ñes pa byuṅ ba daṅ | sṅar ’khrugs pa rnams lags par khas blaṅs na de dag la dbyar gyi rñed pa stsal bar bgyi’am |
-
-u pā li mi sbyin no || btsun pa de ste dbyar gyi gnas su yun riṅ du gnas par gyur nas rab tu śes na | de la dbyar gyi rñed pa stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa dbyar gyi naṅ logs su dge sloṅ ma lags par khas blaṅs pa daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams lags par khas blaṅs na | de dag la dbyar gyi rñed pa stsal bar bgyi’am | u pā li mi sbyin no || btsun pa de ste dbyar gyi gnas su riṅ du gnas sam dbyar raṅs par gnas pa de dag la khas blaṅs na de dag la dbyar gyi rñed pa stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa dge sloṅ gis gnas bźi nas chos gos kyi skal ba bdag gir bgyis kyaṅ noṅs par mi ’gyur ba mchis sam |
-
-u pā li yod de | ’di ltar yaṅ dge sloṅ des gnas bźi char mtshams gcig tu byas nas dbyar tshul du źugs pa’o || btsun pa ji tsam gyis na chos gos rñed pa źes bgyi | u pā li ’di lta ste | ’di ni bdag gi chos gos so sñam nas mig gis mthoṅ bar gyur pa’am | lag pa’am | phrag pa’am | baṅ par bźag par gyur pa’o || btsun pa dge sloṅ gcig pus dge ’dun gyi rñed pa bdag gir bgyis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ gcig pu gnas par gyur la | der yaṅ mi dag gis dge ’dun gyi phyir gos phul na’o || btsun pa dge sloṅ gis dge ’dun gyi rñed pa btags pa bdag gir bgyis kyaṅ noṅs pa daṅ bcas par ’gyur ba mchis sam |
-
-u pā li yod de | dge ’dun la bsṅos par gyur pa’o || btsun pa dge sloṅ smyon pa | chos gos bged par bsko bar bgyi’am | u pā li ma yin no || sems ’khrugs pa daṅ | nad kyis gzir pa daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa ’aṅ de bźin no || btsun pa dge sloṅ dmus loṅ chos gos bged par bsko bar bgyi’am | u pā li ma yin no || btsun pa smyon pa’i chos gos gaṅ nas bzuṅ ste bsṅo bar bgyi | nam raṅ gi sems sor chud pa tshun chad do || btsun pa smyon pa las chos gos blaṅ bar bgyi’am | mi blaṅ bar bgyi | kha cig las ni blaṅ bar bya | kha cig las ni mi blaṅ bar bya’o || gaṅ las daṅ ba ra bya | gaṅ la ’a mkhas ’am |
-
-spun nam | sriṅ mo gson pa’am | raṅ gi khyim nas byin yaṅ ruṅ ste | yoṅs su gtoṅ ba’i ’du śes kyaṅ yod pa’o || btsun pa dbyar źig pa las dbyar gyi rñed pa stsal bar bgyi’am | kha cig la ni sbyin | kha cig la ni mi sbyin no || gaṅ la mi sbyin źe na | gaṅ dbyar sṅa ma’i tshul yaṅ med la | phyi ma’i tshul yaṅ med par śes pa’o || gaṅ la sbyin par bya źe na | gaṅ la dbyar sṅa ma’i tshul yaṅ yod la | phyi ma’i yaṅ yod par śes pa’o || btsun pand g-yog gis sbyor ba btaṅ bar gyur te gźan la yaṅ spro bar bgyis la nad pa dus bgyis na nad g-yog gaṅ la gos stsal bar bgyi | phyi ma la’o || btsun pa nad g-yog mtshams kyi slad rol du mchis pa las nad pa dus bgyis na nad g-yog de la gos stsal bar bgyi’am |
-
-de ste naṅ pa’i don cig la soṅ bar gyur na de la nad g-yog la gos sbyin par bya’o ||’on te gźan gyi don cig la soṅ na ni mi sbyin no || btsun pa nad g-yog gnas gźan du dbyar tshul du źugs par gyur na | de la nad g-yog la gos stsal bar bgyi’am | mi stsal bar bgyi | sbyin par bya’o || btsun pa dge tshul phas nad g-yog bgyis na | de la nad g-yog la gos stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa dge sloṅ mas nad g-yog bgyis pa las nad pa dus bgyis na da la nad g-yog la gos stsal bar bgyi’am | mi sbyin no || dge slob ma daṅ | dge tshul ma rnams kyaṅ de bźin no || btsun pa ’gron pa maṅ po bcom pa’i gos rñed na blaṅ bar bgyi’am |
-
-mi blaṅ bar bgyi | u pā li de ste tshoṅ pas byin na blaṅ bar bya’o ||’on te rkun pos byin na de’i tshe mi blaṅ ṅo || btsun pa bcom ldan ’das kyis dge sloṅ gis dbyar gyi naṅ logs su dbyar gyi rñed pa ma ’god cig ces gsuṅs na | btsun pa khyim bdag cig gis gnas maṅ źig nas dge sloṅ dag mgron du bos te gnas gcig tu ’tshal ma ’tshal nas dge ’dun de dag la ma ṅon sum du gos phul na dge sloṅ de dag gis gos bgo bar bgyi’am | u pā li gos de dag ni rkyen ’byuṅ ba’i gos pas bgo bar bya’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig dus bgyis na dge sloṅ de dag gis gos de dag bgo bar bgyi’am | śi ba’i gos pas na bgo bar bya’o || ||
-
-mdor na |  
-groṅ gñis spu can phyi rol mtshams || de bźin du yaṅ mchod rten no ||
-
-mtshams las bsṅos par byas pa daṅ ||
-
-chad pa tha mar gyur pa’o ||
-
-btsun pa groṅ gi naṅ na gtsug lag khaṅ źig mchis la der dbyar tshul du źugs pa’i dge ’dun nams don cig gi slad du mtshams kyi slad rol du mchis par gyur pa daṅ | de’i mtha’ na ’khod pa’i dge sloṅ dag groṅ khyer gyi mtshams kyi naṅ na mchis pa las der mi dag gis dge ’dun la dbyar gyi rñed pa źig phul na gaṅ gis ’thob | groṅ khyer gyi dge ’dun gyis so || btsun pa groṅ khyer du dge ’dun tshul du źugs nas dbyar gyi naṅ logs su bye na dbyar gyi rñed pa gaṅ gis ’thob | u pā li chos la phyogs pas so || btsun pa dge sloṅ gis spu can las chos gos gsu ma du byin gyis brlabs na byin gyis brlabs pa źes bgyi’am |
-
-gos gźan yod na ni byin gyis ma brlab śig | byin gyis brlabs na ni ’das pa daṅ bcas par ’gyur ro || btsun pa dge sloṅ gis mtshams kyi slad rol du mchis nas dge ’dun gyi rñed pa bdag ñid kyis bdag gir bgyis na cir ’gyur | ñes byas so || btsun pa dbyar tshul du źugs pa’i dge ’dun dbyar gyi naṅ logs su mchod rten gyi rñed pa bgo sa kyaṅ noṅs par mi ’gyur źiṅ ruṅ bar ’gyur ba mchis sam | u pā li yod de | ñan thos kyi mchod rten la bsṅos par gyur pa ni śi ba’i yo byad pas na bgo bar bya’o || btsun pa bcom ldan ’das kyis gum pa ’i yo byad mtshams kyi naṅ na ’kho da pas bgo bar bgyis śig ces gsuṅs na |
-
-btsun pa dge sloṅ gis bum pa’i yo byad byin gyis brlabs te mtshams kyi slad rol du mchis na gum pa’i yo byad kyi skal ba stsal tam | u pā li sbyin no || de ste byin gyis ma brlabs par mchis na stsal tam | u pā li ma yin no || btsun pa gum pa’i yo byad daṅ gos byin gyis ma brlabs par dge sloṅ gźan dag cig mchis na de dag la gum pa’i yo byad kyi skal ba stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa de ste byin gyis brlabs nas mchis na stsal bar bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis gum pa’i yo byad rnams gsol pa daṅ las kyis byin gyis rlobs śig ces gsuṅs na | btsun pa gnas gaṅ na dge sloṅ gcig pu mchis na des ji ltar byin gyis brlab par bgyi |
-
-u pā li dge sloṅ des sems bskyed nas tshig tu smra bar bya ste | bgo pa las rdzas ’di ni bdag gis ’thob pas na bdag gis chos gos ’di bsdu bar bgyi’o || bdag gir bya’o ||’di ni byin gyis brlab par bya’o źes byin gyis brlab par bya’o || gnas gaṅ na dge sloṅ gñis sam gsum yaṅ ruṅ gnas na de dag kyaṅ gcig la gcig smra bar bya’o || btsun pa gos ma dras pa la byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa de daṅ ’dra ba’i rkyen cig byuṅ na ruṅ ṅam | u pā li ruṅ ṅo ||
-
-gos kyi dṅos po rdzogs so || ||
-
-mdor na | rñiṅ pa gñis daṅ bźag pa daṅ || sar pa gtan pa źigs pa daṅ || zin pa daṅ ni ma zin pa || dus su rñed daṅ ma bgos gñis || mi ruṅ mtshams kyi phyi rol daṅ || ma bskos gaṅ zag de bźin bcu ||
-
-btsun pa gos rñiṅ pa gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || gos rñiṅ pa gaṅ źe na | gaṅ gis sṅar dge ’dun gyis gtan pa btiṅ par gyur pa’o || gos rñiṅ pa bcaṅs pa gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun mi ’das pa daṅ bcas pa’o || gos rñiṅ pa bcas pa gaṅ źe na | gaṅ dge sloṅ gis spyad pa’o || btsun pa ñe bar bźag pa’i gos gtan par btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ñe bar bźag pa’i gos gaṅ źe na | spaṅs pa’o || btsun pa gos sar pa gtan par btiṅ na btiṅ ba źes bgyi’am |
-
-u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas par mi ’gyur ro || gos sar pa gaṅ źe na | dge ’dun gyis thog mar gtan par btiṅ ba’o || btsun pa gtan ba’i gos gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || gtan pa’i gos gaṅ źe na | gos gaṅ dbyar tha ma’i zla ba la rñed pa’o || btsun pa gos źigs pa źig gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || gos źigs pa gaṅ źe na | gos rul pa’o || btsun pa gos ma lags pa źig gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste |
-
-dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa gos lags pa gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas par mi ’gyur ro || btsun pa bcom ldan ’das gaṅ dus su rñed pa’i gos gtan par thig śig ces gsuṅs na | dus su rñed pa’i gos gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya’o || dus kyi gos gaṅ źe na | gos gaṅ zla ba gsum ’das nas de ñid kyi ña bri źag gcig la rñed pa’o || btsun pa bcom ldan ’das kyis ma gyon pa’i gos gtan par btiṅ na btiṅ ba źes bya’o źes gsuṅs na | ma gyon pa’i gos gaṅ lags | sar pa btags ma thag pa’o || btsun pa bcom ldan ’das kyis ma gyon pa’i gos ruṅ ba gtan par thiṅ śig ces gsuṅs na |
-
-btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya’o || gos ma gyon pa ruṅ ba gaṅ źe na | kha dog can no || btsun pa mi ruṅ ba’i gos śig gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || mi ruṅ ba’i gos gaṅ źe na | raṅ gi rgyud kyis mi ruṅ ba’o || btsun pa gos sam gtan par btiṅ bar ma bgos pas gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa mtshams kyi slad rol du bskos pa’i chos gos gtan par ’diṅ na btiṅ ba źes bgyi’am | u pā li btiṅ pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o ||
-
-btsun pa gtan pa ’diṅ ba chad pas bcad pas gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa de bźin du gtan pa ’diṅ ba chad pa khor pa daṅ | yid mgu bar spyod pa daṅ | yid mgu bar spyad pa lags pa daṅ | bslab pa stsal pa daṅ | dbyar ma mchis pa daṅ | źig pa daṅ | dbyar phyi mar du źugs pa daṅ | smyon po rnams kyis gtan pa btiṅ na btiṅ pa źes bgyi’am | u pā li btiṅ pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ||
-
-mdor na |  
-lṅa pa gñis daṅ sems gñis daṅ ||
-
-śol bor gñis daṅ de bźin te ||
-
-bud med mtshan daṅ gtan pa daṅ ||
-
-gnas la rnam pa drug tu bya ||
-
-btsun pa bcom ldan ’das kyis gaṅ zag lṅa gtan pa ’diṅ bar mi bsko ste | de ni chad pa bgyid pa daṅ | chad pa khor ba daṅ | yid mgu bar spyod pa daṅ | yid mgu bar spyad pa lags pa daṅ | bslab pa stsal ba rnams so źes gsuṅs na | btsun pa chad pa bgyid pa’i gaṅ zag gis gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa de bźin du chad pa khor pa daṅ | yid mgu bar spyod pa daṅ | yid mgu bar spyad pa lags pa daṅ | bslab pa stsal ba rnams kyis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o ||
-
-gźan yaṅ gaṅ zag lṅa gtan pa gdiṅ bar mi bsko ste | dbyar med pa daṅ | dbyar źig pa daṅ | dbyar phyi mar tshul du źugs pa daṅ | dbyar gźan du gnas pa daṅ | spaṅs pa rnams so || btsun pa bcom ldan ’das kyis gźan yaṅ gaṅ zag lṅa ste | dbyar med pa daṅ | dbyar źig pa daṅ | dbyar phyi mar tshul du źugs pa daṅ | dbyar gźan du gnas pa daṅ | spaṅs pa rnams kyis gtan pa btiṅ na btiṅ bar bya’o źes gsuṅs na | btsun pa de ste dbyar ma mchis pas gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li kha cig ni btiṅ ba źes bya’o || kha cig ni ma btiṅ ba źes bya’o || btsun pa gaṅ gis btiṅ ba lags | gaṅ gis ma btiṅ ba lags |
-
-u pā li ’di ltar dge tshul pa dbyar tshul du źugs pa la dbyar phyi ma’i gnas su bsñen par rdzogs te zla ba gsum ’das pas gtan pa btiṅ na de la gtan pa btiṅ ba źes bya’o || de ci’i phyir źe na | u pā li zla ba gsum ’das nas gtan pa źes bya ste de yaṅ zla ba gsum du mṅon no || u pā li gaṅ phyi mar źugs pa las rab tu byuṅ ste bsñen par rdzogs la de yaṅ zla ba gsum du gnas pa’i dge sloṅ daṅ lhan cig gtan pa btiṅ na de ni gtan ba źes bya’o || u pā li zla ba gsum lon nas gtan pa btiṅ ba źes bya ste | de zla ba gsum ma lon par mṅon no || btsun pa dbyar źig gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am |
-
-u pā li kha cig ni btiṅ ba źes bya’o || kha cig ni ma btiṅ ba źes bya’o | btsun pa gaṅ gis btiṅ ba źes bgyi | gaṅ gis ma btiṅ ba źes bgyi | u pā li gaṅ gi dbyar sṅa mar yaṅ śes pa med la dbyar phyi ma’i tshul kyaṅ med pa ste | de zla ba gsum du dge sloṅ daṅ lhan cig gnas pa daṅ cig char gtan pa btiṅ na de’i gtan pa ma btiṅ ba źes bya’o || u pā li zla ba gsum gnas nas gtan pa źes bya ste | de la ni zla ba gsum du źes pa’aṅ med do || u pā li gaṅ dbyar sṅa mar gnas pa ’am | phyi ma’aṅ śes la des źag bdun nam | bźi bcur byin gyis brlab par mtshams kyi phyi rol du soṅ nas skya reṅs śar ba de yaṅ zla ba gsum du gnas pas gtan pa btiṅ na de’i gtan pa btiṅ ba źes bya’o ||
-
-u pā li zla ba gsum du gnas nas gtan pa źes bya ste | de la yaṅ zla ba gsum du mṅon no || yi dam las ’gal bas ñes byas su ’gyur ro || btsun pa dbyar phyi mar tshul du źugs pa źig gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li kha cig ni gtan pa btiṅ ba źes bya’o || btsun pa gaṅagi gtan pa btiṅ ba źes bgyi | u pā li gaṅ dbyar sṅa mar tshul du źugs pi dge sloṅ gi dge ’dun gtan pa ’diṅ ba’i dge sloṅ gi dge ’dun gtan pa ’diṅ ba’i dge sloṅ daṅ | dbyar phyi mar tshul du źugs pa de dag lhan cig tu gtan pa ’diṅ na de’i gtan pa btiṅ ba źes bya’o || u pā li zla ba gsum du gnas nas gtan pa źes bya ste | de ni zla ba gsum du śes pa’aṅ med do ||
-
-u pā li dge ’dun thams cad dbyar phyi mar tshul du źugs la zla ba gsum du gnas nas gtan pa ’diṅ na de dag gi gtan pa btiṅ ba źes bya’o || u pā li zla ba gsum du gnas nas gtan pa źes bya ste | de dag ni zla ba gsum du mṅon no || btsun pa dbyar gźan du gnas pa źig gis gtan pa btiṅ na gtad pa btiṅ ba źes bgyi’am | u pā li kha cig ni gtan pa btiṅ ba źes bya’o | kha cig ni ma btiṅ ba źes bya’o || btsun pa gaṅ gi gtan pa btiṅ ba źes bgyi | gaṅ gi gtan pa ma btiṅ ba źes bgyi | u pā li dge sloṅ dag mtshams so sor bcad pa’i gnas na dbyar gźan du gnas la gźan du soṅ ste gtan pa btiṅ na de’i gtan pa ma btiṅ ba źes bya’o ||
-
-u pā li gtan pa gaṅ źe na | zla ba gsum gnas nas gtan pa btiṅ ba de la ni zla ba gsum du śes pa yaṅ med do || u pā li gaṅ zla ba gsum du gnas pa’i dge sloṅ gi dge ’dun rnams dbyar zla ba gsum ’das pa daṅ | de ñid kyi ña bri źag gcig la mtshams chen po bkrol te gnas bźi ’am lṅa’i mtshams gcig tu byas nas gtan pa btiṅ na gnas de dag thams cad du gtan pa btiṅ ba źes bya’o || de bźin du gnas la gnas gźan du gtan btiṅ ba źes bya’o || btsun pa spaṅs pas gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li kha cig ni btiṅ ba źes bya’o || kha cig ni ma btiṅ ba źes bya’o || btsun pa gaṅ gis gtan pa ma btiṅ ba źes bgyi |
-
-u pā li dbyar tshul du źugs pa’i dge sloṅ gaṅ la dge ’dun ’dus pa rnams kyis spaṅ ba’i las byas pa de dag kyaṅ bzod pa ma gsol bar dbyar gnas pa dag kyaṅ lan cig gtan pa btiṅ na de’i gtan pa ni btiṅ ba źes bya’o || gaṅ gi btiṅ ba źes bgyi | u pā li dge sloṅ gaṅ dbyar tshul du źugs pa la dge ’dun ’dus pa rnams kyis mñam du mi spyod pa’i sdom pa bcas par gyur tam | bkar ba’i las byas par gyur la | des kyaṅ bzod pa gsol na dbyar gnas pa’i dge ’dun rnams daṅ lhan cig tu gtan pa btiṅ na de’i gtan pa btiṅ ba źes bya’o || btsun pa bcom ldan ’das kyis dge sloṅ gtan pa ’diṅ bas gtan pa blaṅs nas bkru ba daṅ |
-
-brkyaṅ ba daṅ | dra ba daṅ | bcom pa thams cad daṅ khab so tha ma’i bar du thog mar ’gro bar byos la bdag gis chos gos ’dis dge ’dun gyi gtan pa gdiṅ bar bya ba gdiṅ ṅo || bdag gis btiṅ ṅo źes sems rnam pa gsum skyed cig | sems rnam pa gsum bskyed kyaṅ chos gos ’dis dge ’dun gyi gtan pa gdiṅ bar bya | bdag gis btiṅ ṅo źes sems rnam pa gñis basku.eda na gtan pa btiṅ ba źes bya’o || btsun pa sems bskyed pa gcig gis gtan pa gdiṅ du ruṅ ṅam | u pā li ruṅ ste | ’di ltar yaṅ gtan pa gdiṅ ba’i dge sloṅ gis gtan pa gdiṅ bar bdag miṅ ’di źes bgyi bas gos ’dis dge ’dun gyi gtan pa gdiṅ ṅo źes sems bskyed na gtan pa gdiṅ ba źes bya’o ||
-
-btsun pa tshul nas ’byuṅ ba’i tshe rgyal pos śol bor na dge sloṅ de dag gis gtan pa ji ltar gdiṅ bar bgyi | ji ltar tshul nas byuṅ ba bźin no || btsun pa gtan pa de ñid ruṅ la de ñid mi ruṅ bar ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ de dag kha cig ni śol bor | kha cig ni śol ma bor bar tshul du źugs te de ñid du khyim bdag gis śol ma bor ba’i gnas su tshul nas ’byuṅ ba de ñid kyi ña bri źag gcig la dge ’dun gñi ga za na byin te gtan pa’i gos phul na gos de śol ma bor ba la ni ruṅ ṅo || śol bor ba la ni mi ruṅ ṅo || btsun pa gaṅ ma lta bu’i tshig brgyad po ’di dag gis ni gtan pa las ’byuṅ bar ’gyur ro ||
-
-de la thun moṅ pa ni du | thun moṅ ma lags pa ni du | u pā li thog ma daṅ tha ma ma gtogs par lhag ma rnams ni thun moṅ ba’o || btsun pa gtan pa ’diṅ ba’i dge sloṅ gis gtan pa ’diṅ ba’i tshe mtshan gyur na gtan pa ’diṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | gtan pa sbed pa’i dge sloṅ dad par byos śig | btsun pa gtan pa źes kyaṅ bgyi | gtan pa ’diṅ ba źes kyaṅ bgyi | gtan pa ’byin pa źes kyaṅ bgyi na | btsun pa gtan pa ni gaṅ | gtan pa ’diṅ ba ni gaṅ | gtan pa ’byin pa ni gaṅ lags | u pā li gos ni gtan pa’o || sems bskyed pa ni gtan pa ’diṅ ba’o || ma lta bu’i tshig brgyad po ni gtan pa ’byin pa’o ||
-
-btsun pa dge sloṅ rnams kyis gnas bźi ’am lṅa mtshams kyi naṅ du bgyis nas dbyar tshul du źugs te de dag tshul nas byuṅ ste | gtan pa btiṅ na gnas de dag thams cad du gtan pa btiṅ ba źes bgyi’am | u pā li thams cad du gtan pa btiṅ ba źes bya’o || btsun pa de ste gtan pa btiṅ nas mtshams chen po bkrol te so sor mtshams bkum na gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin no || gnas de dag thams cad du gtan pa btiṅ ba źes bgyi’am | u pā li gtan pa btig ba źes bya’o || de ste so sor mtshams bcad nas gtan pa phyuṅ na gnas de dag thams cad du gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin te | gaṅ dag ’byin pa de dag ni gtan pa phyuṅ ba źes bya’o ||
-
-gaṅ dag mi ’byin pa de dag ni gtan pa ma phyuṅ ba źes bya’o || btsun pa tshul nas byuṅ ba daṅ dge sloṅ rnams kyis gnas bźi ’am | lṅa mtshams gcig tu byas nas gtan pa btiṅ na gnas de dag thams cad du gtan pa btiṅ ba źes bgyi’am | u pā li thams cad du tan pa btiṅ ba źes bya’o || btsun pa de ste gtan pa btiṅ nas mtshams chen po bkrol te so sor mtshams bkum na gtan pa ma btiṅ ba źes bgyi’am | u pā li ma yin te | de dag thams cad du gtan pa btiṅ ba źes bya’o || btsun pa de ste so sor mtshams bkum nas gtan pa phyuṅ na gnas de dag thams cad du gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin te | gaṅ ’byin pa de dag ni gtan pa phyuṅ ba źes bya’o || gaṅ mi ’byin pa de dag ni gtan pa ma phyuṅ ba źes bya’o || ||
-
-mdor na |  
-zla ba gsum daṅ lṅa pa daṅ ||
-
-< br/>gso sbyoṅ gi ni mtha’ lṅa gsum ||
-
-< br/>sbyar ma daṅ ni ras chen rkyen ||
-
-< br/>’byin pa gñis daṅ ’byed pa gñis ||
-
-< br/>tshad gñis pa yaṅ de bźin te ||
-
-khyim pa dag la sogs pa dag | bslab ba byin pa tha ma’o || btsun pa ji srid cig tu gtan pa gdiṅ bar bgyi | u pā li zla ba gsum ste | ji ltar zla ba gsum du gnas par tshul du źugs pa’o || btsun pa ji srid cig tu gtan pa bcaṅ bar bgyi | zla ba lṅa’o || btsun pa gaṅ dbyar phyi ma’i mthar gtan pa btiṅ ba na de dag kyaṅ zla ba lṅar gtan pa btiṅ bar ’gyur ram | u pā li gaṅ gis gtan pa ji ltar btiṅ bar ’gyur ba de dag gi graṅs bźin zla ba slaṅ bcaṅ bar bya’o || btsun pa gsol sbyoṅ gi mtha’ gtan pa gdiṅ bar bgyi’am | u pā li gso sbyoṅ gi mthar bya’o || btsun pa gtan pa gso sbyoṅ gi gyur pa daṅ | ’jigs pa daṅ bcas dogs pa daṅ bcas pa’i yul daṅ char ’bab pa’am |
-
-char ’bab par dogs par gyur pa daṅ | dus ma yin par groṅ gźan du ’gro ’dod par gyur pa daṅ | gnas na gtan pa btiṅ bar gyur pa daṅ | gsol ba daṅ las ni tha mthar dbyuṅ bar bgyi’am | u pā li gso sbyoṅ gi mthar bya’o || btsun pa dbyar ma ruṅ bar gźag pa la rgyu du | rkyen du | bcom ldan ’das kyis bka’ stsal pa rgyu lṅa daṅ rkyen lṅa ste | lṅa po de gaṅ źe na | dge sloṅ daṅ bcas sgo glegs daṅ bcas pa’i gnas su ma’o|| btsun pa dbyar gyi gos ras chen ruṅ bar gźag pa la rgyu du rkyen du | u pā li gsum ste | char pa mi ’bab ciṅ char pa ’bab par mi dogs par gyur pa daṅ | dus ma yin par groṅ gźan nam groṅ khyer gźan nam |
-
-kluṅ rgal ’dod par gyur pa daṅ | kluṅ gi druṅ ṅam khron pa’i druṅ na mi gnas pa’o || btsun pa dbyar gyi gos ras chen ji srid du bcaṅ bar bgyi | zla ba phyed lṅa’o || btsun pa gtan pa ’diṅ ba’i gnas su rkyen med par ’gyur ba du | u pā li bcu ste | źag gcig gis ’bral ba med pa daṅ | źag bcu las ’da’ ba med pa daṅ | zla ba gcig las ’da’ ba med pa daṅ | gos ma bsṅos pa rnams bcad pa daṅ | chos gos stod g-yogs daṅ mthaṅ gos gñis dus ljoṅs spyod du ’gro ba daṅ | maṅ po za ba med pa daṅ | yaṅ yaṅ za ba med pa daṅ | spyan ma draṅs par ’gro ba daṅ | gos rnams ci bder tshol ba daṅ | ston zla tha chuṅs nas |
-
-dpyid zla ra ba’i bar du ste | gaṅ gis rñed pa thob pa de dag ni dbyar gnas pa’i dge ’dun gyis bgo bar bya’o || btsun pa ci bslab pa’i bslab pa’i gnas sam | chos gos byin gyis brlabs pa de dag ma mchis par ’gyur ram | u pā li ma yin te | ’di dag ni yon tan no || btsun pa gsol ba daṅ las ma byas pas sṅar gtan pa dbyuṅ bar ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ gźi ba de dag gis de ñid kyi ña bri źag gcig la gtan pa btiṅ bar gyur pa daṅ | dge sloṅ glo bur ba maṅ źig lhags nas de dag ni de’i ñin mo bcwa lṅar gyur te | gso sbyoṅ byed | so sor thar pa klog pa daṅ | de ste dge sloṅ gźi ba rnams kyaṅ de dag gi rjes su źu gas nas gso sbyoṅ byas na gsol ba daṅ las ma byas par gtan pa phyuṅ pa źes bya’o ||
-
-btsan pa dge sloṅ gźi pa rnams kyis gtan pa btiṅ ste mtshams kyi slad rol du mchis pa daṅ | glo bur du dge sloṅ rnams lhags te gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin no | de ci’i phyir źe na | u pā li gaṅ gis gtan pa btiṅ ba de ñid gyis gtan pa phyuṅ ba źes bya’o || btsun pa dbyar tshul du źugs pa las dge ’dun bye na gaṅ gis gdiṅ | chos bźin du smra ba rnams kyis so || btsun pa gtan pa btiṅ ba’i gnas su dge ’dun bye na dbyar gyi rñed pa sus ’thob | phyogs gñis kas so || btsun pa de ste mṅon sum du gyur pa las rñed na sus ’thob | chos kyi phyogs kyis so || btsun pa tshad las chuṅ ba’i chos gos du ma bur byas te gos su btsems śiṅ ||
-
-gtan par btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya’o || btsun pa tshad las chuṅ bźig gtan par btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ gźes bya’o || btsun pa gos ji lta bus gtan pa gdiṅ bar bgyi | u pā li mchur lṅa źeṅ du gsum pas so || btsun pa gtan pa ’diṅ ba khyim pa źig gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya’o || dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin tu gtan pa ’diṅ ba ma niṅ daṅ | mi gnas pa daṅ | so sor gnas pa nas | sṅar ’khrugs pa’i bar du de dag gis gtan pa btiṅ na gtan pa na gtan pa btiṅ ba źes bgyi’am |
-
-u pā li ma btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba za ma źig gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba dge ’dun gyis dbyen bgyis pa daṅ | ne bar phyogs pa daṅ | bslab pa stsal ba rnams kyis gtan ba btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba smyon pa daźiga gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya’o || de ste dge sloṅ gi ’du śes yod la bdag miṅ ’di śes bgyi bas dge ’dun gyi gtan pa ’diṅ ṅo ||
-
-bdag gis btiṅ ṅo źes sems bskyed na gtan pa btiṅ ba źes bya’o || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba rnams su śes par bya’o || btsun pa gtan pa gdiṅ ba glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba gźan du gnas pas gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o ||
-
-gtan pa’i dṅos po rdzogs so || ||
-
-mdor na |  
-gaṅ du gaṅ gis mtshams bźi daṅ ||
-
-< br/>bsgo ba gos daṅ gso sbyoṅ bźi ||
-
-< br/>gtan bźi bye ba gaṅ zag go ||
-
-btsun pa yul kau śām+bīra dge ’dun gaṅ gi tshe bye bar gyur | nam mtshams kyi naṅ na gcig pu gnas pa las gso sbyoṅ byed pa daṅ | dge ’dun gyi bya ba daṅ | dge ’dun gyi don rnams tha dad pa byas pa na’o || btsun pa yul kau śām+bīra daṅ por dge da’una gaṅ gis phye | chos ma yi na par smra bas de dag gis thog mar mtshams kyi naṅ du gso sbyoṅ daṅ | dge ’dun gyi bya ba daṅ | dge ’dun gyi don rnams tha dad par byas pas so || btsun pa yul kau śām+bīra bas mtshams bśig na mtshams źig pa źes bgyi’am | u pā li ma yin no || btsun pa de ste yul yaṅs pa can na gnas pas mtshams bźig na mtshams źig pa źes bgyi’am |
-
-u pā li ma yin no || btsun pa dge sloṅ ma’i dge ’dun bye nas phyogs gźan gyi phyogs su gnas pa la zla ba phyed phyed ciṅ luṅ dbog pa daṅ bstan par bgyi’am | ’di skad du sriṅamo rnams je mthun par gyis źes sgo śig | btsun pa dge sloṅ ma’i dge ’dun bye nas phyogs su gnas pa’i dge sloṅ ma dag gis zla ba phyed phyed ciṅ luṅ dbog ciṅ bstan pa btsal bar bgyi’am | btsal bar bya’o || su las btsal | chos la phyogs pa las so || btsun pa dge slog gi dge ’dun bye nas phyogs gñis su gnas pa dag gis dge sloṅ ma dag la luṅ dbog ciṅ bstan pa stsal bar bgyi’am | dge sloṅ ma’i dge ’dun mi bye ba’i phyir byin cig |
-
-btsun pa yul kau śām+bīra phyogs gñis ka ’dus śiṅ ’khod par byed na gzu bos gaṅ du dge sloṅ ma la luṅ dbog par bgyi | mtshams kyi phyi rol du soṅ ba’o || btsun pa yul kau śām+bīra phyogs gñis kar ’dus śiṅ ’khod par gyur la | dge sloṅ gzu bo dag kyaṅ matsamasa kyi slad rol du mchis par gyur pa daṅ | khyim bdag cig mchis nas dge ’dun la gos śig phul na gaṅ gis ’thob | phyogs gñis kas so || yul kau śām+bīra na gnas pas yul yaṅs pa can na gnas pa dag daṅ lhan cig gso sbyoṅ bgyid na gso sbyoṅ bgyi sa pa źes bgyi’am | u pā li ma yin no || yul yaṅs pa can na gnas sa yul ko.au śām+bīra gnas pa dag daṅ lhan cig tu gso sbyoṅ bgyid na |
-
-gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma yin no || gzu bo rnams yul ko śām+bī na gnas pa dag daṅ lhan cig tu gso sbyoṅ bgyid na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma yin no || gzu bo dag yul yaṅs pa can na gnas pa daṅ lhan cig gso sbyoṅ bgyid na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma yin no || de ste byed na gzu bo’i dṅos po med do || btsun pa gtan pa btiṅ ba’i gnas su dge ’dun bye na gtan pa gaṅ gis gdiṅ bar bgyi | chos su smra ba dag gis so || btsun pa gtan pa ’diṅ ba’i gnas su dge ’dun bye na gtan pa gaṅ gis dbyuṅ bar bgyi | chos su smra ba rnams kyis so || btsun pa gaṅ ñe bar phyogs pa de thams cad so sor gnas pa lags sam |
-
-ñe bar phyogs pa so sor gnas pa ma yin pa yaṅ yod | so sor gnas la ñe bar ma phyogs pa yaṅ yod || ñe bar phyogs la sa sor gnas pa’aṅ yod | ne bar yaṅ ma phyogs la so sor gnas pa ma yin pa yaṅ yod do || ñe bar phyogs la so sor gnas pa ma yin pa ni gaṅ dṅos po lṅa la ñe bar phyogs par gyur pa ste | ma mthoṅ ba’i phyir dge ’dun gyis spaṅs par gyur pa daṅ | slar las ma byas pa’i phyir daṅ | sdig pa la lta ba ma btaṅ ba’i phyir spaṅs par gyur pa daṅ | so sor gnas la ñe bar ma phyogs pa ni ’di ltar dge sloṅ de ma mthoṅ ba’i phyir dge ’dun gyis spaṅs par gyur pa daṅ | slar las ma byas pa’i phyir daṅ |
-
-sdigs pa la lta ba ma btaṅ ba’i phyir spaṅs par gyur pa daṅ | dṅos po lga la yaṅ ñe bar phyogs par ma gyur pa’o || ñe bar yaṅ phyogs la so sor yaṅ gnas pa ni de ’di ltar dge sloṅ de dṅos po lga la ñe bar phyogs par yaṅ gyur la | ma mthoṅ ba’i phyir dge ’dun gyis kyaṅ spaṅs par gyur pa daṅ | slar las ma byas pa’i phyir daṅ | sdig pa la lta ba ma btaṅ pa’i phyir spaṅs par gyur pa’o || ñe bar phyogs pa’aṅ ma yin la so sor gnas pa’aṅ ma yin po ni rnam pa de lta bu dag ma gtogs pa’o || gaṅ ñe bar phyogs pa de thams cad mi gnas pa lags sam | ñe bar phyogs la mi gnas pa ma yin pa yaṅ yod mi gnas la ñe bar ma phyogs pa yaṅ yod |
-
-ñe bar yaṅ phyogs la mi gnas pa yaṅ yod | ñe bar yaṅ ma pyogs la mi gnas pa ma yin pa yaṅ yod de || ñe bar phyogs la mi gnas pa ma yin pa ni ’di ltar dge sloṅ de dṅos po lṅa la ñe byar phyogs bar gyur la | phas pham pa bźi’i ñes pa gaṅ yaṅ ruṅ ba byuṅ bar ma gyur ba’o || mi gnas la ñe bar yaṅ ma phyogs pa ni de ’di ltar dge sloṅ de phas pham pa bźi las gaṅ yaṅ ruṅ ba’i ñes pa byuṅ bar gyur la | dṅos po lṅa la ni ñe bar ma phyogs pa yin no || ñe bar yaṅ phyogs la mi gnas pa yaṅ yin pa ni ’di ltar dge sloṅ de dṅos po lṅa la ñe ba | phyogs par gyur ciṅ phas pham pa bźi las gaṅ yaṅ ruṅ ba’i ñes pa byuṅ ba yin no ||
-
-ñe bar phyogs pa yaṅ ma yin la mi gnas pa ’aṅ ma yin pa ni rnam pa de lta bu ma gtogs pa’o || gaṅ so sor gnas pa de thams cad mi gnas pa las sam | so sor gnas la mi gnas pa ma yin pa yaṅ yod | mi gnas la so sor gnas pa ma yin pa yaṅ yod | so sor yaṅ gnas la mi gnas pa yaṅ yod | mi gnas pa’aṅ ma yin so sor gnas pa yaṅ ma yin pa yod do || so sor gnas la mi gnas pa ma yin pa ni ’di ltar dge sloṅ de ma mthoṅ ba’i phyir spaṅs par gyur ciṅ slar las ma byas pa daṅ sdig pa la lta ba ma btaṅ ba’i phyir spaṅs par gyur la phas pham pa bźi las ñes pa gaṅ yaṅ ruṅ ba ma byuṅ ba yin no || mi gnas la so sor gnas pa ma yin pa ni gaṅ ’di ltar dge sloṅ de phas pham pa bźi’i ñes pa gaṅ yaṅ ruṅ ba byuṅ bar gyur gyi ma mthoṅ ba’i phyir dge ’dun gyis spaṅ ba ma byas par gyur ciṅ slar las ma byas pa daṅ |
-
-sdig pa la lta ba ma btaṅ ba’i phyir spaṅs par ma gyur pa’o || mi gnas la so sor yaṅ gnas pa niṅ ’di ltar dge sloṅ de ma mthoṅ ba’i phyis spaṅs pa yaṅ yin la | phas pham pa bźi’i ñes pa gaṅ yaṅ ba byuṅ bar gyur ba’o || mi gnas pa’aṅ ma yin so sor gnas pa yaṅ ma yin pa ni rnam pa de lta bu ma gtogs pa’o || btsun pa dge sloṅ ñid kyis dge sloṅ gi dge ’dun ’byed kyi | dge sloṅ mas ma lags | dge slob mas ma lags | dge tshul mas ma lags | dge tshul phas ma lags sam | u pā li dge sloṅ ñid kyis dge sloṅ gi dge ’dun ’byed kyi | dge sloṅ mas ma yin | dge slob mas ma yin | dge tshul mas ma yin | dge tshul phas ma yin mod kyis |
-
-’on kyaṅ dge sloṅ ma rnams ni dge ’dun dbye ba’i phyir rtsol lo || btsun pa dge sloṅ ma ñid kyis dge sloṅ ma’i dge ’dun ’byed kyi | dge sloṅ gis ma lags | dge slob mas ma lags | dge tshul mas ma lags | dge tshul phas ma lags sam | u pā li dge sloṅ ma ñid kyis dge sloṅ ma’i dge ’dun ’byed kyi | dge sloṅ phas ma yin dge slob mas ma yi | dge tshul mas ma yin | dge tshul phas ma yin mod kyi | ’on kyaṅ dge sloṅ rnams ni dge ’dun dbye ba’i phyir rtsol lo || btsun pa dbye ba ni gaṅ | kha na ma tho pa daṅ ldan pa ni gaṅ lags | dbye ba ni dge ’dun no || kha na ma tho ba daṅ ldan pa ni ’byed pa’o || btsun pa dge ’dun phye na cir ’gyur |
-
-sbom po ste | gsol ba daṅ las ma mñan na dge ’dun gyi lhan ma’o || btsun pa ji tsam gyis na dge ’dun phye ba źes bgyi | u pā li gaṅ gi tshe ji sñed pa’i dge sloṅ rnams mtshams su byin | bya ba la bab par gyur | de dag thams cad ’dus śiṅ mṅon sum du gyur | dad pa blaṅ ba’i rig pa las dad pa blaṅs par gyur | dge sloṅ rnams kyis mtshams kyi naṅ la mtshams kyi naṅ yin par ’du śes te gso sbyoṅ daṅ las tha dad du byed pa de lta na dge ’dun bye ba źes bya’o || dge bdun phye bas noṅs pa gaṅ bśags par bgyi | ñes pa sbom po’o || btsun pa bcom ldan ’das kyis de lta bu’i gaṅ zag la gleṅ bar ma byed cig | dran par ma byed cig ces gsuṅs na |
-
-de lta bu’i gaṅ zag lags | gaṅ zag gaṅ mdo sde ’dzin pa ma lta bu ’dzin pa daṅ | bsod nams chen po | ’khor g-yog maṅ po | graṅs pa de’i || de lta bu’i gaṅ zag cig spaṅs na cir ’gyur | ñes pa sbom por ’gyur ro ||
-
-yul ko.au śām+bī ka’i dṅos po rdzogs so || ||
-
-’dul ba gźuṅ dam pa | bam po bcu dgu pa |
-
-mdor na |  
-skad daṅ nam mkha’ mtshams daṅ sa ||
-
-chos gñis daṅ ni ma ’dus pa ||
-
-chad pa ’khor daṅ gcig nas gcig ||
-
-ma ’dus gaṅ zag gnas de bźin ||
-
-btsun pa ’phags pa źig gis ’phags pa’i skad du las bgyis pa daṅ | dge sloṅ de dag gis kyaṅ ’phags pa’i skad ma ’tshal na las bgyis pa źes bgyi’am | u pā li las byas pa źes bya ste | las byed pa’i dge sloṅ ni ’das pa daṅ bcas pa’o || btsun pa ’phags pa źig gis mtha’ ’khob pa’i skad du las bgyis pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na las bgyis pa źes bgyi’am | u pā li las byas pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pa źig gis mtha’ ’khob pa’i skad du las bgyi sa pa daṅ | dge sloṅ de dag gis kyaṅ mtha’ ’khob pa’i skad ma ’tshal na las bgyis pa źes bgyi’am |
-
-u pā li las byas pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pa źig gis mtha’ ’khob pa’i skad du las bgyi sa pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na las bgyis pa źes bgyi’am | u pā li las byas pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pas la gnas bas nam mkha’ la gnas pa’i graṅs su bskaṅs na las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa nam mkha’ la gnas pas sa la gnas pa’i graṅs su bskaṅs na las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa las bgyis pas la gnas pas nam mkha’ la gnas pa rnams kyi las bgyir duṅ ṅam |
-
-u pā li mi ruṅ ṅo || btsun pa las bgyid pa nam mkha’ la gnas pas sa la gnas pa rnams kyi las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || de bźin du mtshams kyi naṅ na gnas pa daṅ | mtshams kyi phyi rol du gnas pa rnams daṅ lhan cig bźir bya’o || btsun pa sa la gnas pas sa la gnas pa rnams daṅ lhan cig las bgyir ruṅ ṅam | u pā li ruṅ ṅo ||’dir ltar yaṅ des sa la gnas pas graṅs bskaṅ źiṅ sa la gnas pa rnams las dad pa blaṅs par gyur pa’o || ji ltar sa la gnas pas sa la gnas pa daṅ lhan cig pa de bźin du sa la gnas pa daṅ | rtsig pa la gnas par ro || sa la gnas pa daṅ śiṅ la gnas par ro || rtsig pa la gnas pa daṅ |
-
-rtsig pa la gnas par ro || rtsig pa la gnas pa daṅ la gnas par ro|| rtsig pa la gnas pa daṅ śiṅ la gnas par ro || śiṅ la gnas pa daṅ śiṅ la gnas par ro || śiṅ la gnas pa daṅ sa la gnas par ro || śiṅ la gnas pa daṅ rtsig pa la gnas pa lhan cig tu las bgyir ruṅ ṅam | u pā li ruṅ ste | ji ltar yaṅ śiṅ la gnas pa rnams kyis graṅs su bskaṅs te sa la gnas pa rnams las dad pa blaṅs par gyur pa’o || las rnam pa bźi sa te | chos bźin ma yi na par byed ciṅ ma ’dus pa daṅ | chos bźin ma yin par ’dus pa daṅ | chos bźin du ma ’dus pa daṅ | chos bźin du ’dus pa’o || chos bźin ma yin par byed ciṅ ma ’dus pa gaṅ źe na |
-
-gsol ba byas nas las ma bsgrags te ma ’dus par yaṅ gyur pa’o || chos bźin ma yin par ’dus pa gaṅ źe na | gsol ba byas nas las ma bsgrags par ’dus par yaṅ byur pa’o|| chos bźin du ma ’dus pa gaṅ źe na | gsol ba byas la las bsgrags pa dad ma ’dus par yaṅ gyur pa’o || chos bźin du ’dus pa gaṅ źe na | gsol byas śiṅ las bsgrags la ’dus par gyur pa’o ||
-
-gźan yaṅ las rnam pa bźi ste | chos bźin ma yin par mthun la ma ’dus pa daṅ | chos bźin ma yin par mthun la ’dus pa daṅ | chos bźin du mthun la ma ’dus pa daṅ | chos bźin du mthun la ’dus pa’o || chos bźin ma yin par mthun la ma ’dus pa gaṅ źe na | sṅar las bsgrags la phyis gsol ba byed ciṅ ma ’dus par gyur pa’o || chos bźin ma yin par mthun źiṅ ’dus pa gaṅ źe na | sṅar las bsgrags la phyis gsol ba byed ciṅ ’dus par yaṅ gyur pa’o || chos bźin du mthun la ma ’dus pa gaṅ źe na | las de ñid kyis gsol ba byas te las gźan bsgrags la ma ’dus par gyur pa’o || chos bźin du mthun la ’dus pa gaṅ źe na |
-
-las de ñid kyis gsol ba byas śiṅ las gźan bsgrags la ’dus par yaṅ gyur pa’o || btsun pa ma ’dus pa’i las źes kyaṅ bgyi | ’dus pa’i las źes kyaṅ bgyi na | btsun pa ma ’dus pa’i las gaṅ lags | u pā li dge sloṅ ji sñed pa rnams kyis mtshams su yaṅ phyin | las la yaṅ bab par gyur | thams cad mṅon sum du ’dus par gyur | dad pa blaṅ pa’i rigs pa daṅ yaṅ dad pa blaṅs par gyur na dge sloṅ rnams ni zlog ciṅ ’khyal te | de dag slar zlog ciṅ ’khyal bźin du las byas na de ni ma ’dus pa’i las źes bya’o ||’dus pa’i las gaṅ źe na | dge sloṅ ji sñen pa rnams kyis mtshams su phyin ciṅ las la bab par gyur | thams cad kyaṅ mṅon su ma du ’dus par gyur |
-
-dad pa blaṅ pa’i rigs pa yaṅ dad pa blaṅs par gyur na dge sloṅ dag slar mi ldog ciṅ ’khyal bar mi byed de | de dag slar mi ’khyal bźin du las byed pas na de ni ’dus pa’i las źes bya’o || btsun pa dge ’dun thams cad ’dus te ’khod nas las bgyis kyaṅ las de ma ’dus pa’i las su ’gyur ba mchis sa | u pā li yod de ’di ltar gsol ba daṅ las byed pa na dge sloṅ dag slar zlog ciṅ ’khyal te | de dag slar zlog ciṅ ’khyal bźin las byed pa’o || btsun pa las bgyid pa chad pa khor ba źig gis las bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa chad pa khor ba źig gis dad pa blaṅs nas las bgyi sa na las bgyis pa źes bgyi’am |
-
-u pā li byas pa źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa dad pa gcig nas gcig tu blaṅs te las bgyis na las bgyis pa źes bya’am | u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa ma ’dus par las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge ’dun kyaṅ ’das pa daṅ bcas pa’o || btsun pa gcig gis gcig la | gcig gis gñis la | gcig gis gsum | gcig gis mad po la las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa gñis kyis gcig la | gñis kyis gñis la | gñis kyis gsum la | gñis kyis maṅ po la las rnams bgyir ruṅ dam | u pā li mi ruṅ ṅo ||
-
-btsun pa gsum gyis gcig la | gsum gyis gñis la | gsum gyis gsum la | gsum gyis maṅ po la las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa maṅ pos maṅ po las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa las bgyid pa gnas gcig tu mchis la gnas bźir las thams cad bgyir ruṅ ṅam | u pā li ruṅ ste | de ’di ltar las byed pa’i dge sloṅ des gnas bźi char gyi mtshams śiṅ ṅam | ’dam bu’am | re ldes mnan te las byed pa’o || btsun pa las bgyid pas mtshams gcig par gsol ba gcig daṅ las gcig gis gaṅ zag bźi la las bgyis na las bgyis pa źes bgyi’am | u pā li ma yin no || de ci’i phyir źe na | mtshams gcig par maṅ pos maṅ po la las byar mi ruṅ ṅo ||
-
-btsun pa dge sloṅ gis mtshams gcig la mtshuṅs par gnas pa’i dge sloṅ rnams la las bgyis kyaṅ noṅs par yaṅ mi ’gyur la dge ’dun ma ’dus par yaṅ mi ’gyur ba mchis sam | u pā li yod de | dad pa byin pas so || btsun pa las bgyid pa’i dge sloṅ gnas gcig na mchis pas gaṅ zag bźi la las bgyis na las de yaṅ bgyis par ’gyur la dge sloṅ de dag kyaṅ ’das pa daṅ bcas par yaṅ mi ’gyur ba mchis sam | u pā li yod de | ’di ltar las byed pa’i dge sloṅ de mtshams mnan mtshams bzuṅ nas mtshams su ’greṅ ṅam ’dug nas mtshams kyi naṅ du gñis ’dug | mtshams kyi phyir rol du gñis da’uga pa la las byed pa’o || || mdor na |
-
-mṅon sum gyur daṅ sṅa ma daṅ | las rnams gsum daṅ śi ba daṅ | mi spyad daṅ ni bde ba mtshams || ñes pa las kyaṅ de bźin no || btsun pa bcom ldan ’das kyis ni mṅon sum du gyur pa la las rnams gyis śig ces gsuṅs na | btsun pa dge ’dun gyis mṅon sum du ma gyur par las rnams bgyis kyaṅ las rnams bgyis par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ ma’i dge ’dun gyis phyag mi bya ba’i sdom pa ’am loṅs spyod daṅ bral ba’i sdom pa byin pa daṅ | dge sloṅ gi dge ’dun gyis dge sloṅ la smyon pa’i sdom pa byin par gyur pa’o || btsun pa sṅar las bsgrags te phyis gsol ba bgyis na bgyis pa źes bgyi’am |
-
-u pā li byas pa źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa bdag ñid kyis bdag ñid spaṅs pa źes bgyi’am | u pā li spaṅs pa źes bya’o || btsun pa bdag ñid spaṅs te bdag ñid kyis bdag ñid la bzod par bgyis na bzod pa bgyid pa źes bgyi’am | u pā li bzod pa byas pa źes bya’o || btsun pa bsdigs pa’i las bgyis pa la bsdigs pa’i las bgyid na las bgyis pa źes bgyi’am | u pā li ma yin no || de bźin du smad pa’i las bgyis pa la smad pa’i las bgyid pa daṅ | bskrag pa’i las bgyis pa daṅ | slar bsdus pa’i las bgyis pa daṅ | ma mthoṅ ba’i phyir spaṅs pa’i las bgyis pa daṅ | slar gyi las ma bgyis pa daṅ |
-
-sdig pa la lta ba slar ma btaṅ ba’i phyir spaṅ pa’i las bgyis pa daṅ | chad pas bcad pa la chad pa’i daṅ | yid mgu ba’i spyod pa la yid mgu ba’i daṅ | dbyuṅ ba’i phyir las bgyis pa la dbyuṅ ba’i phyir las bgyiṅ na las bgyis pa źes bgyi’am | u pā la ma yin no || btsun pa bsdigs pa’i las bgyis pa la smad pa’i las bgyid | bskrad pa’i daṅ | slar bsdum pa’i daṅ | ma mthoṅ ba’i phyir spaṅs pa daṅ | slar gyi las ma bgyis pa daṅ | sdig pa la lta bslar ma btaṅ ba’i phyir spaṅs pa’i las daṅ | chad pas bcad pa’i daṅ | yid mgu ba’i daṅ | dbyuṅ ba’i las bgyid na las bgyis pa źes gyi’am | u pā li byas pa źes bya’o ||
-
-de bźin du las thams cad kyaṅ ’khor lo’i rgyud lo’i rgyud bźin du bya’o || btsun pa bsdigs pa’i las su ’os pa źig la smad pa daṅ | bskrad pa daṅ | slar bsdus pa’i las rnams bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | sma dbab pa’i las so || btsun pa bsdigs pa’i las ’os pa źig la mthoṅ ba’i slad du spaṅs pa daṅ | slar las ma bgyis pa daṅ | sdig pa la lta ba slar ma btaṅ ba’i slad du spaṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā lim byas pa źes bya’o || de ci’i phyir źe na | u pā li sma dbab pa’i las ni gźan no || spaṅ ba’i las ni gźan no || btsun pa bsdigs pa’i las su ’os pa źig la chad pas bcad pa daṅ |
-
-yid mgu ba daṅ | dbyuṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de ci’i phyir źe na | sma dbab pa’i las ni gźan no || rnam par dag pa’i las ni gźan no || btsun pa ma mthoṅ ba’i slad du spaṅ ba’i las su ’os pa źig la slar las ma bgyis pa daṅ | sdig pa la lta ba slar ma btaṅ ba’i glad du spaṅ ba’i las śig bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || de ci’i phyir źe na | de dag thams cad ni spaṅ ba’i las so || btsun pa mthoṅ ba’i phyir spaṅ ba’i las su ’os pa źig la bstigs pa daṅ | smad pa daṅ | bskrad pa daṅ | slar bsdum pa’i las śig bgyis na las bgyis pa źes bgyi’am |
-
-u pā li ma byas pa źes bya’o || de ci’i phyir źe na | u pā li spaṅ ba’i las ni gźan | smra dbab pa’i las ni gźan no || btsun pa ma mthoṅ ba’i slad du spaṅ ba’i las su ’os pa źig la chad pas bcad pa daṅ | yid mgu ba daṅ | dbyuṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | de ci’i phyir źe na | u pā li spaṅ ba’i las ni gźan | rnam par dag pa’i las ni gźan no || btsun pa chad pas bcad par ’os pa źig la yid mgu ba daṅ | dbyuṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || de ci’i phyir źe na | u pā li ’di dag thams cad ni rnam par dag pa’i las so ||
-
-btsun pa chad pas gcad par ’os pa źig la bsdigs pa daṅ | smad pa daṅ | bskrad pa daṅ | slar bsdum pa’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de ci’i phyir źe na | u pā li rnam par dag pa’i las ni gźan | sma dbab pa’i las ni gźan no || btsun pa chad pas gcad par ’os pa źig la ma mthoṅ ba’i phyir spaṅ ba’i las bgyis sam | slar gyi las ma bgyis pa daṅ | sdig pa la lta ba slar ma btaṅ ba’i slad du spaṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de ci’i phyir źe na | u pā li rnam par dag pa’i las ni gźan | spaṅ ba’i las ni gźan no ||
-
-btsun pa las gźan gyis gsol ba bgyis la las gźan gyis bsgrags na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa bcom ldan ’das kyis ni gaṅ zag byis pa daṅ | glen pa daṅ | mi gsal ba daṅ | mi mkhas pa daṅ | ṅo tsha med pa daṅ | tshig mi brtan pa daṅ | yi dam las ñams pa daṅ | sṅon ñes pa byuṅ ba daṅ | sṅar ’khrugs pa daṅ | smyos pa daṅ rnam pa bcus ’khrugs kyaṅ ’khrugs par mi ’gyur ro źes gsuṅs na | btsun pa de ste chos bźin ma lags par bgyid ciṅ de dag kyaṅ slar bzlog | slar dkrug te | de dag gis slar bzlog slar dkrugs na slar dkrugs pa mi brtsan na |
-
-u pā li brtsan te | ṅas chos bźin gyi las la dgoṅs te gsuṅs pas na | gaṅ la chos bźin gyi las byed pa de la slar bzlog pa daṅ dkrugs pa ni mi brtsan no || btsun pa gaṅ zag bcu gñis kyi las bsko ba’i tshe daṅ bsñen par rdzogs par rdzogs par rigs pa la bsñen par rdzogs par bgyid pa’i tshe daṅ | dbyuṅ bar rigs pa la byin pa’i tshe slar bzlog ciṅ slar dkrugs te bdag la las ma byed cig ces mchi na de dag gis slar bzlog pa daṅ | slar dkrugs pa mi brtsan nam | u pā li brtsan no || chad pa’i las ni ṅas dgoṅs te gsuṅs so || btsun pa las bgyid pa źig las bgyid pa’i tshe dus las ’das na las bgyis pa źes bgyi’am |
-
-u pā li de ste las maṅ du byas la de yaṅ dus las ’das na las byas pa źes bya’o || btsun pa ñe bar phyogs pa daṅ lhan cig kun du mi spyad par bgyi | u pā li ñe bar phyogs pa daṅ lhan cig kun tu mi spyad par bya’o || btsun pa spaṅs pa de grogs źes bgyi’am | grogs ma lags pa źes bgyi | u pā li spaṅs pa thams cad ni grogs ma yin pa źes bya’o || btsun pa bcom ldan ’das kyis bsdigs pa’i las bgyis pa la bzod pa stsol cig ces gsuṅs na | btsun pa gaṅ du bzod pa stsal bar bgyi | mtshams kyi naṅ du’o || ji ltar bzod pa gsol bar bgyi | spu ’greṅ ba ñal bźin du dge ’dun la spu bsñal te ’byuṅ bar rtsol źiṅ phyag ’tshal bar ston mtshams kyi naṅ du ’dug nas bzod pa gsol te ñes pa mthoṅ ba’o ||
-
-btsun pa su gaṅ la dge ’dun gyi naṅ du lan gsum du bsgo yaṅ slar ma btaṅ ba de dag thams cad noṅs par ’gyur ram | su gaṅ la noṅs par byuṅ ba de dag thams cad kyaṅ lan gsum du bsgo bar bgyi’am | su gaṅ źig dge ’dun gyi naṅ du lan gsum du bsgo yaṅ slar ma btaṅ ba de dag thams cad la ñes par ’gyur ro || btsun pa noṅs pa byuṅ yaṅ de dge ’dun gyi naṅ du lan gsum du bsgo mi ’tshal bar ’gyur ba mchis sam | u pā li yod de | bsgo ba’i rigs pa źig bsgo bar ’os de lta bu’i chos daṅ ldan par gyur na de dag la yaṅ las de rnams bgyi’am | u pā li bya’o || btsun pa de ste dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams chos de dag daṅ ldan par gyur na |
-
-de dag la yaṅ las de rnams bgyi’am | u pā li rnam pa ma gtogs par de las ñes pa gźan byuṅ ba’o || btsun pa bcom ldan ’das kyis ni chos gaṅ daṅ ldan pa’i dge sloṅ de la sma dbab pa’i las daṅ spaṅs ba’i las daṅ | rnam par dag pa’i las rnams bya’o źes gsuṅs na | btsun pa de ste dge sloṅ ma la yaṅ par dag pa’i las ma gtogs par las gźan rnams rnams ni bya’o || ||
-
-mdor na |  
-smyon pa sems ’khrugs na ba daṅ ||
-
-< br/>’on glen gñid log ra ro ba ||
-
-< br/>myos pa sñoms źugs ’gro ba mtshan ||
-
-< br/>ma niṅ dag la sogs pa daṅ ||
-
-< br/>bslab pa byin pa tha ma’o ||
-
-btsun pa smyon pa la las bgyid na las bgyis pa źes bgyi’am | u pā li smyon pa la sdom pa byin pa ma gtogs pa’i las lhag ma rnams ni de ste slar dge sloṅ du ’du śes yod ciṅ las ’di ni bdag la byed do bar śes na las byas pa źes bya’o || sems ’khrugs pa daṅ | naṅ kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyaṅ de bźin no || btsun pa gñid log pa źig la las bgyid na las bgyis pa źes bgyi’am | u pā li de ste lus sam dag gis dmigs nas gsol ba daṅ las bya ba’i tshe gñid kyis log na las byas pa źes bya’o || de bźin du myos pa daṅ | ra ro ba daṅ | sñoms par źugs pa rnams la yaṅ brjod par bya’o ||
-
-btsun pa ’gro ba gźan du gnas pa źig la las bgyid na las bgyis pa źes bgyi’am | u pā li ltuṅ bzed khas dbub pa ma gtogs te las lhag ma rnams ni byas pa źes bya’o || btsun pa gaṅ la las bgyi ba de’i mtshan gyur na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || btsun pa ma niṅ źig la las bgyid na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de bźin du dge sloṅ ma sun phyuṅ ba nas | sṅar ’khrugs pa’i bar du brjod par bya’o || btsun pa za ma źig la las bgyid na las bgyid pa źes bgyi’am | u pā li ma byas pa źes bya’o || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams la las bgyid na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o | ||
-
-mdor na |  
-smon pa daṅ ni sems ’khrugs daṅ ||
-
-na ba ’on pa glen pa daṅ ||
-
-khyim pa dag la sogs pa daṅ ||
-
-bslab pa byin daṅ mtshams de bźin ||
-
-btsun pa las bgyid pa smyon pa źig gis las bgyis na las bgyis pa źes bgyi ’am ma bgyis pa źes bgyi | u pā li de ste dge sloṅ du ’du śes slar rñed ciṅ gsol ba byas te las ma ñams na byas pa źes bya’o || sems ’khrugs pa daṅ | nad kyis gzi ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyaṅ de bźin no || btsun pa las bgyid pa ’gro ba gźan du gnas pa źig gis las bgyis na las bgyis pa źes bgyi’am | u pā li de bźin no || de bźin du las bgyid pa khyim pa daṅ | za ma daṅ | ma niṅ daṅ | lhan cig mi gnas pa daṅ | so sor gnas pa nas sṅar ’khrugs pa’i bar du de dag gis las bgyid na las bgyis pa źes bgyi’am |
-
-u pā li ma yin no || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis las bgyid na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pas las bgyis pa na mtshan ’phos na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || ji ltar las byed pa de bźin du graṅs su bskaṅ bas kyaṅ brjod par bya’o ||
-
-las ki dṅos po ste dmar skya’i dṅos po rdzogs s+ho || ||
-
-mdor na |  
-chad pa rnams pa bdun du byas ||
-
-gnas gsum daṅ ni mu stegs can ||
-
-bsags pa daṅ ni ñes pa daṅ ||
-
-mtshan daṅ sbyin pa ma yin pa’o ||
-
-btsun pa gaṅ zag de ñid chad pa bgyid pa lags la de ñid chad pa khor ba yaṅ lags | de yid mgu bar spyod pa lags la gaṅ zag de ñid kyis yid mgu bar spyod pa yaṅ lags par ’gyur ba mchis sam | u pā li yod de | ’di ltar gaṅ zag yid mgu bar spyad pa las dge ’dun gyi lhag ma’i ñes pa byuṅ ste | de dge ’dun la yid mgu bar bya gsol te dge ’dun gyis de la yid mgu bar bya ba byin te de yid mgu bar bya ba spyod pa na de yaṅ dge ’dun gyi lhag ma’i ñes pa gñis byuṅ ste | gcig ni źag gcig tu bcabs pa | gcig ni źag gñis su bcabs nas des ñes pa de dag gi phyir dge ’dun las chad par bya bar gsol pa daṅ | de la dge ’dun gyis kyaṅ chad par byed pa byin no ||
-
-des źag gcig tu chad pa byas te | de’i ñes pa gcig gi chad pa ni byas so || gñis pa’i chad pa ni byed | gsum du ni yid mgu bar bya ba spyod | bźi pa ni yid mgu bar spyad pa’o || btsun pa chad pa bgyid pa’i rigs pa źig la yid mgu ba bgyis pa stsal na stsal ba źes bgyi’am | u pā li byin pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa chad pa bgyis pa’i rigs pa’i gaṅ zag gcig phyuṅ na phyuṅ ba źes bgyi’am | u pā li phyuṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa yid mgu ba bgyid par rigs pa’i gaṅ zag la chad pa bgyid pa stsal na stsal pa źes bgyi’am | u pā li ma yin te |
-
-dge ’dun la yaṅ ’das pa daṅ bcas pa’o || btsun pa yid mgu ba bgyid par rigs pa’i gaṅ zag gcig phyuṅ na phyuṅ ba źes bgyi’am | u pā li phyuṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa dbyuṅ bar rigs pa’i gaṅ zag la chad pa bgyid du stsal na stsal ba źes bgyi’am | u pā li ma yin te | dge ’dun la yaṅ ’das pa daṅ bcas pa’o || btsun pa dbyuṅ bar rigs pa’i gaṅ zag gcig yid mgu bar bgyid pa stsal na stsal ba źes bgyi’am | u pā li ma yin te | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa las bgyid pa phyogs gcig tu mchis la gnas bźir pa chad pa bgyid pa daṅ | yid mgu bar bgyid pa stsol ciṅ dbyuṅ ba’i las kyaṅ bgyid par ruṅ ṅam |
-
-u pā li de ’di ltar las byed pa’i dge sloṅ de gnas bźi’i mtshams su śiṅ ṅam | dbyig pa’am | re ldes mnan te las byed na ruṅ ṅo || btsun pa las bgyid pa’i gnas bźi’i mtshams su śiṅ ṅam | dbyig pa’am | re ldes mnan te gsol ba gcig daṅ | las gcig gis gaṅ zag bźi la chad pa bgyid pa daṅ | yid mgu bar bgyid pa daṅ | dbyuṅ ba’i las rnams bgyid na las bgyis pa źes bgyi’am | u pā li ma yin no || de ci’i phyir źe na | u pā li mtshams gcig pa la maṅ pos maṅ po la las byar mi ruṅ ṅo || btsun pa dge sloṅ źig gis mtshams gcig na gnas śiṅ lhan cig tu ’khod pi dge sloṅ de dag ma mchis bźin du chad pa bgyid pa daṅ |
-
-yid mgu bar bgyid pa daṅ | dbyuṅ ba’i las bgyid kyaṅ noṅs par mi ’gyur la des dge ’dun la yaṅ mi mthun par mi ’gyur ba mchis sam | u pā li yod de | dad pa rjes su phul ba’o || btsun pa las bgyid pa’i dge sloṅ phyogs gcig tu mchis nas gaṅ zag bźi la chaṅ pa bgyid pa daṅ yid mgu bar bgyid pa’i las bgyid na las kyaṅ bgyis par ’gyur la | dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam | u pā li yod de | ’di ltar las byed pa’i dge sloṅ des mtshams mnan mtshams bzuṅ ste mtshams su ’greṅ ṅam ’dug kyaṅ ruṅ gñis ni mtshams kyi naṅ du bźag gñis ni mtshams kyi phyi rol du bźag ste byed pa’o ||
-
-btsun pa bcom ldan ’das kyis ni chad pa bgyid pa gñis thog pa’i gnas su ma gnas śig ces gsuṅs na | btsun pa chad pa bgyid pa gñis thog gcig pa’i gnas su gnas kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | sṅon mu stegs can daṅ lhan cig gnas na’o || btsun pa noṅs pa gaṅ yaṅ ma byuṅ ba de yaṅ chad pa bgyid du mchis sam | u pā li yod de | sṅon mu stegs can no || btsun pa dge ’dun gyi lhag ma ma byuṅ ba źig la chad pa bgyid du stsal kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | mu stegs can la’o || btsun pa dge sloṅ źig gis noṅs pa’i miṅ daṅ rigs ma bsgrags na bcabs pa źes bgyi’am |
-
-u pā li bcabs pa źes bya’o || btsun pa de ste rigs bsgrags la miṅ ma bsgrags na bcabs pa źes bgyi’am | u pā li ma yin no || btsun pa dge ’dun gyi lhag ma du las ’byuṅ | u pā li bcu gsum las so || btsun pa dge sloṅ źig gis dge ’dun gyi lhag ma’i noṅs pa źig byuṅ la ma bśags śiṅ slar ma bgyis bźin byaṅ bar ’gyur ba mchis sam | u pā li yod de | ’di ltar dge sloṅ de thun moṅ ma yin pa’i dge ’dun gyi lhag ma źig byuṅ bar gyur la | de’i mtshan ’phos te dge sloṅ mar gyur na | de la dge ’dun gyi lhag ma las ni byuṅ gi ñes byas kyi ltuṅ ba ni bśags par bya’o || btsun pa dge sloṅ ma źig gis dge ’dun gyi lhag ma’i noṅs pa źig byuṅ la ma bśags śiṅ slar ma bgyis bźin byaṅ bar ’gyur ba mchis sam |
-
-u pā li yod de | ’di ltar dge sloṅ ma de thun moṅ ma yin pa’i dge ’dun gyi lhag ma’i ñes pa źig byaṅ bar gyur la | de’i mtshan ’phos te dge sloṅ phar gyur na dge ’dun gyi lhag ma las ni byuṅ gi lhag ma las ni byuṅ gi ñes byas kyi ltuṅ ba ni bśags par bya’o || btsun pa dge ’dun gyi lhag ma’i noṅs pa las byuṅ bźin slar yaṅ noṅs pa de bśaṅs par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ des thun moṅ ma yin pa’i dge ’dun gyi lhag ma’i ñes pa byuṅ bar gyur pa daṅ de’i mtshan ’phos te dge sloṅ mar gyur nas dge ’dun gyi lhag ma byuṅ ba daṅ | de slar yaṅ mtshan ’phos te dge sloṅ du gyur na ñes pa de bśags dgos so ||
-
-btsun pa dge sloṅ źig chad pa spyod pa las de mtshan ’phos te dge sloṅ mar gyur na chad pa bral ba źes bgyi’am | u pā li ma yin te | dge sloṅ ma la chad pa bya’o || btsun pa dge sloṅ de yid mgu bar bgyi ba spyod pa na mtshan ’phos te dge sloṅ mar gyur na chad pa bral ba źes bgyi’am | u pā li ma yin te | ji tsam du spyad pa de graṅs la dge ’dun sde gñis la zla phyed du skoṅs śig | btsun pa dge sloṅ ma źig chad pa spyod pa na mtshan ’phos te dge sloṅ phar gyur na chad pa bral ba źes bgyi’am | u pā li ma yin te | dge sloṅ pha la chad pa byos śig | btsun pa dge sloṅ ma źig yid mgu bar bgyi ba spyod pa na mtshan ’phos te dge sloṅ phar gyur na chad pa bral ba źes bgyi ’am |
-
-u pā li ma yin te | źag drug tu groṅs la phyuṅ śig | btsun pa bslab pa stsal pas dge sloṅ la chad par bgyi ba daṅ | yid mgu bar bgyi ba stsal bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa bslab pa stsal pa la chad par bgyi ba daṅ | yid mgu bar bgyi ba stsal bar ruṅ ṅam | u pā li mi ruṅ ṅo || ||
-
-mdor na |  
-ñes daṅ de bźin mtshan mo daṅ ||
-
-skad rnams daṅ yaṅ bźi pa daṅ || lus daṅ dben daṅ de dben daṅ de bźin sṅags ||
-
-bźi pa gñis daṅ sbyaṅs pa’o ||
-
-btsun pa noṅs pa daṅ bcas pas dge sloṅ la chad pa bgyi ba daṅ yid mgu bar bgyi pa stsal bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa noṅs pa daṅ bcas pa las chaṅ bar bagyiba’ama | yid mgu bar bgyi ba spyad du ruṅ ṅam | u pā li mi ruṅ ṅo || de bźin du graṅs su skoṅ ba yaṅ brjod par bya’o || btsun pa chad pa bgyid pa gźi gnas gcig na chad pa bgyid dam yid mgu bar bgyi ba spyod du ruṅ ṅam || u pā li mi ruṅ ste | maṅ pos maṅ po la chad par bya ba’am | yid mgu bar bya ba mi spyod do || btsun pa bcom ldan ’das kyis ni chad pa byed pa gnas gźan du ma gnas śig ces gsuṅs na | btsun pa de ste gnas gźan du gnas na źag bgraṅ bar bgyi’am |
-
-u pā li ma yin no || btsun pa ’phags pa źig gis ’phags pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ ’phags pa’i skrad ma ’tshal na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa ’phags pa źig gis mtha’ ’khob pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ mtha’ ’khob pa’i skaṅ ma ’tshal na smras pa źes bgyi’am | u pā li ma yin no || btsun pa mtha’ ’khob pa źig gis mtha’ ’khob pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na smras pa źes bgyi’am | u pā li ma yin no ||
-
-bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa mtha’ ’khob pa źig gis ’phags pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ ’phags pa’i skad ’tshal na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram || u pā li mi ’gyur ro || btsun pa noṅs pa lus kyis dmigs śiṅ ston na smras pa źes bgyi’am | u pā li ma yin no || btsun pa dben pa la mi dben par ’du śes nas smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa dge sloṅ źig gis sman nam sṅags kyis bdag mi snaṅ bar bgyis te noṅs pa smras na smras pa źes bgyi’am |
-
-u pā li ma yin no || bcabs par ’gyur ram || u pā li mi ’gyur ro || btsun pas la gnas pa dag gis nam mkha’ la gnas pa rnams la chad pa bgyi’am yid mgu bar bgyid pa’am | dbyuṅ ba’i las kyaṅ ruṅ bgyis na las bgyis pa źes bgyi’am | u pā li ma yin no || btsun pa nam mkha’ la gnas pa dag gis sa la gnas pa rnams la chad pa bgyi ba’am | yid mgu bar bgyi’am | dbyuṅ ba’i las kyaṅ ruṅ bgyid na bgyis pa źes bgyi’am | u pā li ma yin no || btsun pa sa la gnas pa dag gis nam mkha’ la gnas pa rnams kyi graṅs su bskaṅs te chad par bgyi ba’am yid mgu bar bgyi ba’am | dbyuṅ ba’i las kyaṅ ruṅ bgyid na las bgyis pa źes bgyi’am |
-
-u pā li ma yin no || btsun pa nam mkha’ la gnas pa dag gis sa la gnas pa rnams kyi graṅs su bskaṅs te chad pa bgyi ba’am | yid mgu bar bgyid pa’am | dbyuṅ ba’i las kyaṅ ruṅ bgyis na las bgyis pa źes bgyi’am | u pā li ma yin no ||
-
-de bźin du mtshams kyi naṅ nas gnas pa daṅ mtshams kyi phyi rol na gnas pa rnams su lhan cig rnam pa bźir byos śig |
-
-’bul ba gźuṅ dam pa | bam po ñi śu pa |
-
-saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa dge ’dun gyi lhag ma’i chos bcu gsum po ’di rnams las khu ba las byuṅ ba źag gcig bcabs pa nas | tshig bka’ blo mi bde ba las byuṅ bkag bcu gsum bcabs pa’i bar du ste | btsun pa noṅs pa bcu gsum po de dag dus tha dad pa mi ’dra bar bcabs pa’i rnams la gsol ba gcig daṅ | las gcig gis chad pa bgyid du stsal bar ruṅ ṅam | u pā li ruṅ ṅo || btsun pa chad pa khor nas yid mgu bar bgyid du stsal bar ruṅ ṅam | u pā li ruṅ ṅo || yid mgu bar bgyi ba spyad lags pa las dbyuṅ ba stsal du ruṅ ṅam | u pā li ruṅ ṅo | btsun pa dge ’dun lhag ma noṅs pa maṅ po mi ’dra ba las byuṅ ba’i rnams gsol pa gcig daṅ las gcig gis dus gcig tu gźan la chad pa bgyid pa daṅ |
-
-gźan la yid mgu bar bgyi ba daṅ | gźan la dbyuṅ pa stsal du ruṅ ṅam | u pā li mi ruṅ ṅe || btsun pa dge ’dun gyi lhag ma noṅs pa mad po mi ’dra ba las byuṅ ba’i rnams gsol ba gcig pa daṅ | las gcig gis dus gcig tu gaṅ zag gcig la chad pa daṅ yid mgu bar bgyi ba daṅ dbyuṅ ba rnams stsal tu ruṅ ṅam | u pā li mi ruṅ ṅo || ||
-
-mdor na |  
-smyon pa sems ’khrugs nad kyis gzir ||
-
-< br/>’on glen gñid log ra ro ba ||
-
-< br/>myos daṅ sñoms źugs ’gro ba mtshan ||
-
-< br/>khyim pa dag la sogs pa daṅ ||
-
-< br/>bslab pa byin pa tha ma’o ||
-
-btsun pa smyon pa źig gis noṅs pa smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba rnams so || btsun pa smyon pa źig la noṅs pa smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs pa źes bgyi’am | u pā li ma yin no || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | ’on pa daṅ | lkugs pa daṅ | gñid log pa daṅ | myos pa daṅ | ra ro ba daṅ | sñoms par źugs pa rnams la smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa ’gro ba gźan du gnas pa źig la noṅs pa smras na smras pa źes bgyi’am |
-
-u pā li ma smras pa źes bya’o || bcabs par ’gyur ram | u pā li ’gyur ro || de bźin du ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba nas | sṅar ’khrugs pa’i bar du de dag la noṅs pa smras na smras pa źes bgyi’am | u pā li smras pa źes bya’o || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa dge sloṅ gis za ma źig la noṅs pa smras na smras pa źes bgyi’am | u pā li smras pa źes bya’o || bcabs par ’gyur ram | u pā li mi ’gyur ro || de bźin tu dge ’dun gyi dbyin bgyis pa daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal pa rnams la noṅs pa smras na smras pa źes bgyi’am |
-
-u pā li smras ba źes bya’o || bcabs par ’gyur ram || u pā li mi ’gyur ro || btsun pa dge sloṅ gis noṅs pa smra ba na mtshan ’phos na smras pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis dge ’dun gyi lhag ma’i noṅs pa źig byuṅ na nam ’tsho’i bar du dbyuṅ du mi ruṅ ba mchis sam | u pā li yod de ||’di ltar dge sloṅ gis phas pham pa bźi’i ñes pa las gaṅ yaṅ ruṅ ste | ’das pade’i ’og tu dge ’dun gyi lhag ma’i ñes pa źig byuṅ ba’o || ||
-
-mdor na |  
-smyon pa sems ’khrugs na ba daṅ ||
-
-< br/>’on glen gñid log ra ro ba ||
-
-< br/>myos daṅ sñoms źugs ’gro ba mtshan ||
-
-< br/>mi niṅ dag la sogs pa daṅ ||
-
-< br/>bslab pa byin pa tha ma’o ||
-
-btsun smyon pa źig la chad pa daṅ | yid mgu bar bgyi ba daṅ | dbyuṅ ba’i las rnams bgyid na las bgyis pa źes bgyi’am | u pā li de ste slar dge sloṅ du ’du śes pa de ñid dam lus daṅ ṅag gis kyaṅ dmigs śiṅ las ’di ni bdag la byed par śes na las byas pa źes bya’o || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams la yaṅ brjod par bya’o || btsun pa gñid log pa daṅ | ra ro ba źig la chad pa daṅ | yid mgu bar bgyi pa daṅ | dbyuṅ ba’i las rnams bgyid na las bgyis pa źes bgyi’am | u pā li de ste lus sam ṅag gis dmigs pa las gsol ba byed pa’i tshe gñid kyis log na’aṅ byas pa źes bya’o ||
-
-de bźin du ra ro ba daṅ | myos pa daṅ | sñoms par źugs la rnams la yaṅ brjod par bya’o || btsun pa ’gro ba gźan du gnas pa’i dge sloṅ źig la chad pa daṅ | yid mgu bar bgyi ba daṅ | dbyuṅ ba yaṅ ruṅ las bgyid na las bgyis pa źes bgyi’am | u pā li ma yin no || de bźin du ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | mi gnas pa daṅ | so sor gnas pa nas | sṅar ’khrugs pa’i bar du brjod par bya’o || btsun pa dge sloṅ gis za ma źig la chad pa daṅ | yid mgu bar bgyi ba’am | dbyuṅ ba yaṅ ruṅ las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || btsun pa dge ’dun gyi dbyen bgyis pa’i dge sloṅ daṅ |
-
-ñe bar phyogs pa daṅ | bslab pa stsal pa źig la chad pa daṅ | yid mgu bar bgyi ba’am | dbyuṅ pa yaṅ ruṅ las bgyid na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge ’dun dag kyaṅ ’das pa daṅ bcas pa’o ||
-
-gaṅ zag gi dṅos po daṅ | chad pa’i dṅos po rdzogs s+ho || ||
-
-mdor na |  
-phrin pa spriṅ yig lag brda daṅ ||
-
-gźan zer ba daṅ gcig nas gcig ||
-
-smyon pa sems ’khrugs na ba daṅ ||’on pa dag daṅ glen pa daṅ ||
-
-ma niṅ dag la sogs pa daṅ ||
-
-bslab pa byin pa tha ma’o ||
-
-btsun pa dge sloṅ źig gis phrin gyis gso sbyoṅ bkag na bkag pa źes bgyi’am | u pā li ma yin no || de bźin du spriṅ yig daṅ | lag brda daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud de gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ ||’on pa daṅ | ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du soṅ ba daṅ || rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | sṅon ñes pa byuṅ ba daṅ | sṅar ’khrugs pa rnams kyaṅ de bźin no || btsun pa stsal ba źig gis gso sbyoṅ bkag na bkag pa źes bgyi’am | u pā li ma yin no || btsun pa za ma źig gis gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || ||
-
-mdor na | smyon par gyur daṅ sems ’khrugs daṅ || nad kyis gzir daṅ ’on glen pa daṅ || gñid log ra ro myos pa daṅ || sñoms par źugs daṅ ’gro ba mtshan || ma niṅ dag la sogs pa daṅ || bslab pa byin pa tha ma’o ||
-
-btsun pa smyon pa źig la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa daṅ | gñid log pa daṅ | ra ro ba daṅ | myos pa daṅ | ñoms par źugs pa la’aṅ brjod par bya’o || btsun pa ’gra ba gźan du gnas pa źig la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li bkag pa źes bya’o || btsun pa de bźin ma niṅ nas | bslab pa stsal ba rnams kyi bar du gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li bkag pa źes bya’o || btsun pa za ma źig la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li bkag pa źes bya’o || ||
-
-mdor na |  
-skad daṅ lus daṅ dben daṅ sṅags ||
-
-mig daṅ rna ba de bźin te ||
-
-mtshams daṅ sa daṅ de bźin gnas ||
-
-gso sbyoṅ yin te tha ma’o ||
-
-btsun pa ’phags sa źig gis ’phags pa’i skad du gso sbyoṅ bkag pa daṅ | dge sloṅ des kyaṅ ’phags pa’i skad ma ’tshal na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || de bźin du rnam pa bźir rgyas par bya’o || btsun pa dge sloṅ źig gis lus kyi dmigs pas gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa dben pa la mi dben par ’du śes te gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ źig gis sṅags sam sman gyis bdag mi snaṅ bar bgyis te gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa lha’i mig gis mthoṅ ste gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am |
-
-u pā li ma bkag pa źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa lha’i rna bas thos te gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin te | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa mtshams kyi naṅ na mchis pas mtshams kyi slad rol na mchis pa rnams la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa mtshams kyi slad rol na mchis pa źig gis mtshams kyi naṅ na mchis pa rnams la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pas la gnas pa źig gis nam mkha’ la gnas pa rnams kyi gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am |
-
-u pā li ma yin no || btsun pa nam mkha’ la gnas pa źig gis sa la gnas pa rnams kyi gso sbyoṅ bkag na gso sbyog bkag pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ źig phyogs gcig tu mchis nas gnas bźir gaṅ zag bźi la gso sbyoṅ bkag na gso sbyoṅ bkag par ’gyur ba mchis sam | u pā li yod de | ’di ltar dge sloṅ des gnas bźi’i mtshams su śiṅ dam | ’dam bu’am | re ldes mtshams su mnan te gso sbyoṅ bkag na bkag pa źes bya’o || btsun pa dge sloṅ gis dge sloṅ la gso sbyoṅ bkag pa kyaṅ bkag par mi ’gyur ba mchis sam | u pā li yod de | bkra śis gyi gso sbyoṅ ’don pa’o || ||
-
-mdor na |  
-gleṅ ba dran par bya de bźin ||
-
-skabs ’byed pa daṅ smra bar bya ||
-
-luṅ dbog pa daṅ ’gog pa daṅ ||
-
-gso sbyoṅ dag daṅ skabs dbye ba’o ||
-
-btsun pa bcom ldan ’das kyis skabs phye nas gleṅ bar bya’o || dran par bya’o źes gsuṅs na | btsun pa skabs phye ba la gleṅs śiṅ dran par bgyis na noṅs pa daṅ bcas par ’gyur ba mchis sam | u pā li yod de | skabs phye ba btaṅ nas gleṅs pa daṅ dran par byas pa’o || btsun pa chos bźin du gaṅ du gleṅ bar bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du gaṅ du dran par bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du gaṅ du skabs dbye bar bgyi | dge ’dun gyi naṅ du’o || btsun bcom bźin du gaṅ du smra bar bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du luṅ dbog pa gaṅ du dgag par bgyi |
-
-dge ’dun gyi naṅ du’o || btsun pa chos bźin du skabs ’byed pa gaṅ du dgag par bgyi | dge ’dun gyi naṅ du’o || btsun pa skabs dbye bar gsol ba gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa gaṅ du skabs dbye bar bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du bgyi ba’i rnam pa gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du rtsad pa gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin gyi yi dam gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du gso sbyoṅ dgag pa ni du | chos bźin ma lags pa ni du | chos bźin ma yin pas gso sbyoṅ dgag pa ni gcig go || chos bźin pa’aṅ gcig go ||
-
-chos bźin ma yin pa ni gñis te | chos bźin pa’aṅ gñis so || chos bźin ma yin pa ni gsum ste | chos bźin pa’aṅ gsum mo || chos bźin ma yin pa ni bźi ste | chos bźin pa’aṅ bźi’o || chos bźin ma yin pa ni lṅa ste | chos bźin pa’aṅ lṅa’o || chos bźin ma yin pa ni drug ste | chos bźin pa’aṅ drug go || chos bźin ma yin pa ni bdun te | chos bźin pa’aṅ bdun no || chos bźin ma yin pa ni brgyad de | chos bźin yid pa yaṅ brgyad do || chos bźin ma yin pa ni dgu ste | chos bźin pa’aṅ dgu’o || chos bźin ma yin pa ni bcu ste | chos bźin pa’aṅ bcu’o || chos bźin ma yin pas gso sbyoṅ dgag pa gcig gaṅ źe na | byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o ||
-
-byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o ||’di ni tshes bźin ma yin pas gso sbyoṅ ’gog pa gcig daṅ | chos bźin yaṅ gcig go || chos bźin ma yin pa gñis daṅ | chos bźin du gso sbyoṅ ’gog pa gñis po gaṅ źe na | ji ltar yaṅ de ni dge sloṅ gis dge sloṅ byas pa la gźi med pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || byas pa la gźi yod pa daṅ | ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa gsum daṅ | chos bźin du gso sbyoṅ ’gog pa gsum gaṅ źe na | ji ltar yaṅ de ni dge sloṅ gis dge sloṅ la byas pa la gźi med pa daṅ |
-
-ma byas pa la gźi med pa daṅ | byas pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’ogaga pa’o|| byas pa la gźi yod pa daṅ | ma byas pa la gźi yod pa daṅ | byas pa daṅ ma byas pa la gźi yod pas gso sbyoṅ ’gog pa pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa bźi daṅ | chos bźin du gso sbyoṅ ’gog pa bźi po gaṅ źe na | tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ | ’tsho ba ñams pa la gźi med pa bźis gso sbyoṅ ’gog pa ni chos bźin ma yi na pas gso sbyoṅ ’gog pa’o || tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ |
-
-’tsho ba ñams pa la gźi yod pa bźis gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa lṅa daṅ | chos bźi du gso sbyoṅ ’gog pa lṅa pa gaṅ źe na | phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba daṅ | so sor bśags pa daṅ | ñes byas rnams la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba deṅ | so sor ’chags pa daṅ | ñes byas rnams la gźi yod pas | gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa drug daṅ | chos bźin du gso sbyoṅ ’gog pa drug po gaṅ źe na |
-
-lhag ma yod ba byas pa la gźi med pa daṅ | lhag ma yod pa ma byas pa la gźi med pa daṅ | lhag ma yod pas byas pa daṅ ma byas pa la gźi med pa daṅ | lhag ma med pa byas ba la gźi med pa daṅ | lhag ma med pa ma byas pa la gźi med pa daṅ | lhag ma med pa byas pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || chos bźin du gso sbyoṅ ’gog pa drug po gaṅ źe na | lhag ma yod pa byas pa la gźi yoṅ ba daṅ | lhag ma yod pa ma byas pa la gźi yod pa daṅ | lhag ma yod pa byas pa daṅ ma byas pa la gźi yod pa daṅ | lhag ma med pa byas pa la gźi yod pa daṅ | lhag ma med pa ma byas pa la gźi yod pa daṅ |
-
-lhag ma med pa byas pa daṅ ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa bdun daṅ | chos bźin du gso sbyoṅ ’gog pa bdun po gaṅ źe na | phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba daṅ | so sor ’chags pa daṅ | ñes byas daṅ | lta ba ñams pa daṅ | ’tsho ba ñams pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba daṅ | so sor ’chags pa daṅ | ñes byas daṅ | lta ba ñams pa daṅ | ’tsho ba ñams pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o ||
-
-chos bźin ma yin pa brgyad daṅ | chos bźin du gso sbyoṅ ’gog pa brgyad gaṅ źe na | tshul khrims ñams pa daṅ | spyod pa ñams pa daṅ | lta ba ñams pa daṅ | ’tsho ba ñams par byas pa la gźi med pa daṅ | tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ | ’tsho ba ñams par ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || tshul khrims ñams pa daṅ | spyod pa ñams pa daṅ | lta ba ñams pa daṅ | ’tsho ba ñams par byas pas gźi yod pa daṅ | tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ | ’tsho ba ñams par ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o ||
-
-chos bźin ma yin pa dgu daṅ | chos bźin du gso sbyoṅ ’gog pa dgu po gaṅ źe na | lhag ma daṅ bcas pa byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa ma byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa byas pa daṅ ma byas pa la gźi med pa daṅ | lhag ma med pa byas pa la gźi med pa daṅ | lhag ma med pa ma byas pa la gźi med pa daṅ | lhag ma med pa byas pa daṅ ma byas pa la gźi med pa daṅ | lhag ma yod pa daṅ lham ma med pa byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa ma byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa byas pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o ||
-
-lhag ma daṅ bcas byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa ma byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa byas pa daṅ ma byas pa la gźi yod pa daṅ | lhag ma med pa byas pa la gźi yod pa daṅ | lhag ma med pa ma byas pa la gźi yod pa daṅ | lhag ma med pa byas pa daṅ ma byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa ma byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa byas pa daṅ ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa bcu daṅ |
-
-chos bźin du gso sbyoṅ ’gog pa bcu gaṅ źe na | phas pham pa yin | phas pham pa’i gtam la źugs pa yin | tshul khrims ñams pa yin | lta ba ñams pa yin | spyod pa ñams pa yin | ’tsho ba ñams pa yin | bslab pa phul ba yin | bslab pa phul ba’i gtam la źugs pa yin | dge ’dun la dpyas ’dogs pa daṅ | dge ’dun la dpyas ’dogs pa’i gtam la źugs pa yin no || de la ji ltar na phas pham yin źe na | gaṅ gi rnam pa daṅ | gaṅ gi tshul daṅ | gaṅ gi mtshan mas dge sloṅ phas pham pa’i ñes pa byuṅ ba de’i rnam pa daṅ | de’i tshul daṅ | de’i mtshan mas dge sloṅ phas pham pa’i ñes pa byuṅ bar mthoṅ ba yin no || de des mthoṅ bas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa yin te de ltar phas pham pa yin no ||
-
-ji ltar na phas pham pa’i gtam la źugs pa yin źe na | ji ltar yaṅ de ni gtsug lag khaṅ ṅam | gtsug lag khaṅ gi phyi rol yaṅ ruṅ | dge sloṅ maṅ po ’dus śiṅ ’khod par gyur pa’i rnams kyaṅ de las byuṅ ba de daṅ mthun pa de’i raṅ bźin gyi gtam la źugs pa yin te | dad pa las thos kyaṅ ruṅ bdag raṅ rnam pa la dogs pa sgyel kyaṅ ruṅ ste | de des thos pa daṅ dogs pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog po || ji ltar na tshul khrims ñams pa yin źe na | phas pham pa bźi las gaṅ yaṅ ruṅ phas pham pa śin tu ’das par gyur pa’o || ji ltar na lta ba ñams pa yin źe na | lta ba drug bcu rtsa gñis las gaṅ yaṅ ruṅ ste lta bar gyur pa rab tu thob pa yin no ||
-
-ji ltar na spyod pa ñams par gyur pa yin źe na | mi spyad pa’i rnams spyod pa ste | dge sloṅ gi bslab pa rnams la mi slob pa’o || ji ltar na ’tsho ba ñams pa yin źe na | ’tsho ba yoṅs su ma dag pa yin no || ji ltar na bslab pa phul ba yin źe na | gaṅ gi rnam pa daṅ | gaṅ gi tshul daṅ | gaṅ gi mtshan mas dge sloṅ bslab pa ’bul ba de’i rnam pa daṅ | de’i tshul daṅ | de’i mtshan mas dge sloṅ du mthoṅ ba yin te | de des mthoṅ nas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || ji ltar na bslab pa phul ba’i gtam la źugs pa yin źe na | ji ltar yaṅ de ni gtsug lag khaṅ ṅam | gtsug lag khaṅ gi phyi rol na’aṅ ruṅ dge sloṅ rnams ’dus te ’khod pa de dag kyaṅ de las byuṅ ba de daṅ mthun pa de’i raṅ bźin gyi gtam la źugs pa yin te |
-
-dad pa las thos kyaṅ ruṅ bdag ñid rnam pa la dogs pa skyes kyaṅ ruṅ ste | de des thos pa daṅ de’i dogs pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || ji ltar na dge ’dun la dpyas ’dogs pa yin źe na | gaṅ gi rnam pa daṅ | gaṅ gi tshul daṅ | gaṅ gi mtshan mas dge sloṅ dge ’dun la smod pa de lta bu’i rnam pa daṅ | de lta bu’i tshul daṅ | de lta bu’i mtshan mas dge ’dun la smod pa’i dge sloṅ du mthoṅ ba yin te | de des mthoṅ nas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || ji ltar na dge ’dun la dpyas ’dogs pa’i gtam la źugs pa yin źe na | ji ltar yaṅ de ni gtsug lag khaṅ ṅam |
-
-gtsug lag khaṅ gi phyi rol na’aṅ ruṅ | dge sloṅ rnams ’dus te ’khod pa de dag kyaṅ de las byu.uṅa ba de daṅ mthun pa de raṅ bźin gyi tam la źugs pa yin te | dad pa las thos kyaṅ ruṅ bdag raṅ rnam pa la dogs pa skyes kyaṅ ruṅ ste | de des thos pa daṅ de lta bu’i dogs pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o|| chos bźin bcu po ’di dag bzlog pa ni chos bźin ma yin par sbyar bar bya’o ||
-
-gso sbyoṅ dgag pa’i dṅos po rdzogs s+ho || ||
-
-mdor na |  
-dge tshul lor ma lon pa gcig ||
-
-kha dog ṅan dag gnas de bźin ||
-
-ma bskos pa daṅ phyag bya ba ||
-
-mṅon sum rdul zan med pa’o ||
-
-btsun pa dge tshul pha ñi tshe dbyar tshul du źugs na de dag gis mal stan bgo bar bgyi’am | u pā li ma yin no || de dag gis mal stan blaṅ par bgyi’am | u pā li blaṅ bar ni bya’o || btsun pa lo ma lon pa dag cig ñi tshe dbyar tshul du źugs na de dag gis mal stan bgo bar bgyi’am | u pā li ma yin no || de dag gis mal stan blaṅ bar bgyi’am | u pā li blaṅ bar ni bya’o || btsun pa dge sloṅ gcig gam | gñis sam | gsum mam | bźi dbyar tshul du źugs na de dag gis mal stan bgo bar bgyi’am | u pā li ma yin no || de dag gis mas stan blaṅ bar bgyi’am | u pā li blaṅ bar ni bya’o | u pā li gaṅ du dge sloṅ lṅa ’am |
-
-de las lhag par gnas na de dag gis gsol ba byas la ma la stan bged pa skos śig | bskos pa des mal stan bgo’o || btsun pa mal stan de ñid spyad pas noṅs par ’gyur ba daṅ | de ñid spyan pas noṅs par mi ’gyur ba mchis sam | u pā li yod de | gaṅ zag gi mal stan kha dog ṅan par ma bsgyur ba ’am | kha tshar riṅ ba spyad na ñes pa daṅ bcas pa’o || dge ’dun gyi spyad na ñes pa med do || btsun pa bcom ldan ’das kyis dge sloṅ gis dge ’dun gyi mal stan gnas gźan du khyer źiṅ ma spyod cig ces gsuṅs na | btsun pa dge sloṅ źig gis dge ’dun gyi mal stan gnas du ’tshal te spyad na cir ’gyur | ñes byas so || bar chad brgyad las gaṅ yaṅ ruṅ ste |
-
-baRa chad gcig byuṅ bar gyur pa daṅ | gnas de ñid du mal stan bsru bar mi nus pa daṅ | gnas der mi gnas par sdom pa bcas pa li ñes pa med do || btsun pa ma bskos pas mal stan bgo bar bgyi’am | u pā li ma yin no || btsun pa dge sloṅ źig gis dge ’dun gyi mal stan de ñid spyad na noṅs par ’gyur ba daṅ | de ñid spyad pas noṅs par mi ’gyur ba mchis sam | u pā li yod de | spu phyir bzlog ste gyon na ñes pa daṅ bcas pa’o || btiṅ na ñes pa med do || rdul zan med par gyon na ñes pa daṅ bcas pa’o | rdul zan daṅ bcas par gyon na ñes pa med do || btsun pa bcom ldan ’das kyis thams cad du ñe bar phyogs pa daṅ gnas par mi bya’o źes gsuṅs na |
-
-btsun pa ci ñe bar ma phyogs pas ñe bar phyogs pa rgan pa la’aṅ phyags bgyi’am | u pā li ma yin te | ñe bar phyogs pa thams cad kyis ñe bar ma phyogs pa rnams la phyag byos śig | dge sloṅ rnams kyi tha mar gźag go || btsun pa ci de dag la mal la ni byin cig | su la mi stsal | soṅ nas phyir mi ’oṅ ba la ni ma byin cig | btsun pa bcom ldan ’das kyis dge sloṅ dge ’dun gyi rdzas rdal za na ma mchis par ma spyad cig ces gsuṅs na | btsun pa dge sloṅ gis dge ’dun gyi rdzas rdul za na ma mchis par spyad kyaṅ noṅs par mi la ni byin cig | su la mi stsal | soṅ nas phyir mi ’oṅ ba la ni ma byin cig | btsun pa bcom ldan ’das kyis dge sloṅ dge ’dun gyi rdzas rdul zan ma mchis par ma spyad cig ces gsuṅs na |
-
-btsun pa dge sloṅ gis dge ’dun gyi rdzas rdul zan ma mchis par spyad kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar yaṅ de ni khyim bdag cig gis g-yog pa’am bgo ba źig rdul zan med par spyad par dge ’dun la phul ba yin no || ||
-
-mdor na |  
-kun dga’ bo daṅ gaṅ zag daṅ ||
-
-de ltar phyag daṅ ruṅ ba daṅ ||
-
-tha ma dbyar du gnas pa daṅ || sum cha ’bri ba de bźin te ||
-
-khyim pa dag la sogs pa daṅ ||
-
-bslab pa byin pa tha ma’o ||
-
-btsun pa bcom ldan ’das kyis kun dga’ bo khyod kyis mal stan lhag ma’i rnams gos śig ces gsuṅs na | lhag pa gaṅ lags | gaṅ gcig daṅ gñis po’i phyogs las lhag par gyur pa’o || btsun pa bcom ldan ’das kyis dge sloṅ gis dge ’dun gyi mal stan rdul zan ma mchis par ma spyad cig ces gsuṅs na | btsun pa dge sloṅ gis gaṅ zag gi mal stan spyad na cir ’gyur | ñes byas so || btsun pa bcom ldan ’das kyis gaṅ dge sloṅ glo bur du lhags pa daṅ || gźi ba rnams ji ltar rgan bźin phyag byos śig ces gsuṅs na | btsun pa de ste chad pa bgyid pa’i dge sloṅ rgan pa la ’aṅ phyag bgyi’am | u pā ma yin no || de ci’i phyir źe na |
-
-u pā li phyag bya ba’i mi rigs pa thams cad la phyar mi bya ste | kho na yod pa ni ma gtogs so || u pā li dge ’dun gyi naṅ na phyag bya ba’i mi rigs pa’i gaṅ zag rnams gaṅ źe na | bsdigs pa’i las byas pa daṅ | smad pa’i las byas pa daṅ | bskrad pa’i las byas pa daṅ | slar sdum pa’i las byas pa daṅ | ma mthoṅ ba’i phyir spaṅ ba’i las byas pa daṅ | las slar mi byed pa’i phyir spaṅ pa’i las byas pa daṅ | sdig pa la ltar bslar ma spaṅs pa’i phyir spaṅ pa’i las byas pa daṅ | chad pa byed pa daṅ | gźi nas bslaṅ ste | chad pa byed pa daṅ | chad pa khor ba daṅ | yid mgu bar bya ba sbyoṅ pa daṅ | gźi nas bslaṅ ste yid mgu bar bya ba spyod pa daṅ |
-
-khyim pa daṅ | ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | sṅar ñes ba byuṅ ba daṅ | sṅon ’khrugs pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba daṅ | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha daṅ | śin tu gźan pa rnams la phyag ma byed cig | bśaṅ ba byed pa la phyag mi bya’o || bśaṅ ba byed pas phyag mi bya’o || gci ba byed pa la phyag mi bya’o | gcig ba byed pas phyag mi bya’o ||
-
-so śiṅ za ba la phyag mi bya’o || so śiṅ za bas phyag mi bya’o || zas za ba la phyag mi bya’o || zas za bas phyag mi bya’o ||’thuṅ ba la phyag mi bya’o ||’thuṅ bas phyag mi bya’o || sgren mo la phyag mi bya’o || sgren mos phyag mi bya’o || gos gcig pas phyag mi bya’o || mi snaṅ bar ’dug pa la phyag mi bya’o || mi snaṅ bar ’dug pas phyag mi bya’o || mi bde bar ’dug pa la phyag mi bya’o || mi bde bar ’dug pas phyag mi bya’o || luṅ nod pa la źugs pa’am | yid la byed pa la źugs pa ’am | chos ñan par źugs pa la phyag mi bya’o || luṅ nod pa daṅ | yid la byed pa daṅ | chos ñan par źugs pas phyag mi bya’o ||
-
-yeṅs pa la phyag mi bya’o || khyim gyi naṅ du źugs pa la mi bya ste | gaṅ zag ’di dag ni phyag bya bar mi rigs pa’o || btsun pa dge sloṅ źig gis dge ’dun gyi khri’am mchis sam ñal kyaṅ noṅs pa ltuṅ bar mi ’gyur ba mchis sam | u pā li yod de | mi ruṅ ba la ’dug gam ñal ba ste | gaṅ dge sloṅ rnams spyad par mi ruṅ ba’o || btsun pa bcom ldan ’das kyis gaṅ chad pa bgyid pa’i dge sloṅ ni dge sloṅ rnams kyi tha mar stsal tam | u pā li ma yin te | rim gyis sbyin no || btsun pa bcom ldan ’das kyis gaṅ dbyar med pa daṅ | raṅ bźin du gnas pa rnams la mal stan sṅar byin cig | de’i ’og tu spaṅs pa’i rnams la’o źes gsuṅs na |
-
-de ste mal stan lhag par gyur na raṅ bźin du gnas pa daṅ lhan cig tu stsal tam | u pā li mi sbyin no || btsun pa dge sloṅ źig gis gnas bźi nas mal stan blaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar yaṅ de ni dge sloṅ źig gis gnas bźi’i mtshams śiṅ ṅam | ’dam bu’am | re ldes mnan te dbyar tshul du źugs pa yin no || btsun pa bcom ldan ’das kyis dge tshul pa rnams la ni rñed pa’i sum cha byin cig gsuṅs na | btsun pa ci mal stan kyaṅ sum cha stsal tam | u pā li ma yin te | skal ba mñam par byin cig | btsun pa bcom ldan ’das kyis gaṅ dge sloṅ gsar bu rnams kyis rgan po rnams las sṅon du ma la stan ma blaṅ śig ces gsuṅs na |
-
-btsun pa dge sloṅ gźon nus rgan pa las sṅar mal stan blaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | gaṅ gis dge ’dun las gnas kyi gnaṅ ba thob pa daṅ | ñe g-yog gi gnaṅ ba thob pa yin | ’jigs pa’i sa nas bros te ’oṅ ba yin no || btsun pa khyim pa mal stan ’god par bsko’am | u pā li ma yin no || de bźin du za ma nas | bslab pa stsal pa’i bar du rgyas par mal stan ’god par bsko’am | u pā li ma yin no || btsun pa smyon pa mal stan ’god par bsko’am | u pā li ma yin no || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams so || btsun pa ’gro ba gźan du gnas pa dag mal stan ’god par bsko’am |
-
-u pā li ma yin no || btsun pa ma niṅ la mal stan stsal smyon pa la mal stan stsal tam | u pā li de ste spyad pa bźin du mi spyad na ma sbyin cig | de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams la’aṅ brjod par bya’o || batsunapa dge ’dun gyi dbyer bgyis pa daṅ | bslab pa stsal ba la mal stan stsal tam | u pā li byin cig | btsun pa smyon pa la mal stan stsal tam | u pā li de ste spyad pa bźin du mi spyad na ma sbyin cig | de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams la’aṅ brjod par bya’o || btsun pa mal stan ’god par dge sloṅ bsko ba’i tshe mtshan ’phos na bskos pa źes bgyi’am | u pā li bskos pa źes bya’o || des mal stan bgo bar bgyi’am | u pā li ma yin no ||
-
-mal stan gyi dṅos po rdzogs s+ho || ||
-
-’dul ba gźuṅ dam pa | bam po ñi śu gcig pa ||
-
-mdor na |  
-gsum du byas pa’i gzu po daṅ ||
-
-rnam pa bźi ba’i mtshan de bźin ||
-
-gso sbyoṅ dag gi mṅon sum dag ||’byuṅ ba dag kyaṅ de bźin no ||
-
-saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa gzu bo chos du daṅ ldan na ’dul ba ’dzin ciṅ rtsod pa rnams źi bar bgyid nus pa lags | u pā li bcu gcig ste | bcu gcig gaṅ źe na | rtsod pa śes | rtsod pa ci las byuṅ ba śes | rtsod pa bsdu pa śes | rtsod pa rnam par źi ba śes | rtsod pa śin tu źibs phyis mi ’byuṅ bar śes | ’byuṅ ba śes | bcas pa śes | rjes su bcas pa śes | dgag pa śes | mṅon par rjes su gnaṅ ba śes | las byas pa daṅ ma byas pa śes pa ste | u pā li chos bcu gcig po ’di dag daṅ ldan pa’i gzu bo ni ’dul ba ’dzin pa rtsod pa rnam par źi bar byed nus pa yin no ||
-
-gźan yaṅ chos bcu gcig ste | bcu gcig po gaṅ źe na | ñes pa śes | ñes pa med pa śes | ñes pa lci ba śes | ñes pa yaṅ pa śes | ñes pa byuṅ ba śes | ñes pa las ’byuṅ ba śes | ’dod pa’i phyir mi ’gro ba | źe sdaṅ daṅ | ’jigs pa daṅ | gti mug gi phyir mi ’gro ba | chad pa’i las bya ba daṅ me bya ba śes pa ste | u pā li bcu gcig po ’di dag gis rnam par źi bar bya ba’i bar du rgyas par ro ||
-
-gźan yaṅ chos bcu gcig gi bar du ste | bcu gcig po gaṅ źe na || mdo ste la mkhas pa yin | ’dul ba la mkhas pa yin | rnam par ’byed pa la mkhas pa yin | luṅ la źugs pa yin | mdo sde ’byed pa yin | ’khrul pa mi ’dzin pa yin | gsaṅ ba’i tshig mi ’dzin pa yin | gdon mi za bar ’dzin pa yin | tshig maṅ po mi ’dzin pa yin | dam bcas pa ’dzin pa yin | lan gsum gyi bar du gźog pa yin te | u pā li chos bcu gcig po ’di dag daṅ ldan pa’i gzu bo ni ’dul ba ’dzin pa rtsod pa rnam par źi bar byed nus pa yin no || chos du daṅ ldan pas rtsod pa śin tu źi ba lags | u pā li ñi śu rtsa gcig ste | ñi śu rtsa gcig po gaṅ źe na |
-
-dge ’dun la bsgo ba yin | chos daṅ bcas pas rgyal ba’i bka’ daṅ | mthun pa yin | phyogs daṅ pha rol gyi phyogs kyi dge sloṅ dag go bar byed pa yin | rgol ba’i daṅ phyir rgol ba’i dge sloṅ la chos daṅ mthun pas rgol ba daṅ phyir rol ba’i dge sloṅ la ’dul ba mñams par byed pa yin | mi gtsaṅ ba’i gaṅ zag gi ñes pa ma bcabs pa yin | byuṅ ba chud ma gsan pa yin | bcas pa chud ma gsan pa yin | rjes su bcas pa chud ma gsan pa yin | dgag pa chud ma gsan pa yin | mṅon par rjes su gnaṅ ba chud ma gsan pa yin | ñes pa chud ma gsan pa yin | rgol ba’i dge sloṅ gi yi dam śin tu bzuṅ ba yin | lan ’debs pa’i yid ma śin tu bzuṅ ba yin |
-
-mdo sde’i tshig kyaṅ bstan pa yin | ’dul ba’aṅ mthun pa yin | chos kyi mig rjes su bzuṅ ba yin | bskos nas rnam par źi bar byed pa yin | ñes pa ston pa yin | chad pa’i las dmigs su bab pa yin | rnam par dag pa ston pa yin | chos daṅ ’dul ba daṅ ston pa’i bstan pas rtsod pa rnam par źi ba yin te | u pā li chos ñi śu rtsa gcig po ’di rnams daṅ ldan na rtsod pa rnam par źi ba źes bya’o | btsun pa rgol ba’am slar rgol ba’i dge sloṅ mtshan ’phos na rtsod pa źi ba źes bgyi’am | u pā li źi ba źes bya’o || btsun pa bcom ldan ’das kyis rtsod pa byuṅ ba byuṅ ma thag tu rtsod bźi bar byed pa’i chos bdun gyis rnam par źi bar bya’o źes gsuṅs na |
-
-btsun pa rtsod pa rnam pa bźi las gaṅ yaṅ ruṅ ste | rtsod ba źig byuṅ na źi bar bgyid pa’i chos bdun po las gaṅ yaṅ ruṅ ba’i rtsod pa źi bar bgyid pa’i chos kyis rnam par źi bar ma bgyis par rnam pa źi bar ’gyur ba mchis sam | u pā li yod de | de ni mthun pa’i gso sbyoṅ ṅo || btsun pa rtsod pa bźi las gaṅ yaṅ ruṅ ste | rtsod pa źig byuṅ na rgol ba daṅ slar rgol ba’i dge sloṅ rnams las gaṅ gi tshig gzuṅ bar bgyi | rgan rims kyi gzuṅ ṅo || btsun pa de ste gñi ga’i lo graṅs mñam na gaṅ gi tshig gzuṅ bar bgyi | gaṅ maṅ du thos pa’i yin no || btsun pa de ste gñi ga’aṅ gźuṅ la mtshugs par gyur na gaṅ gi tshigs gzuṅ bar bgyi |
-
-gaṅ byaṅ ba sin no || de ste gñig byaṅ bar gyur na gaṅ gi tshig gzuṅ bar bgyi | gaṅ byaṅ ba’i śas che ba yi na te | de’i tshig gis rtsod pa rnams rnam par źi bar bya’o || btsun pa bcom ldan ’das kyis gaṅ tshul śiṅ maṅ pos rtsod pa źi bar bya | ba las gaṅ gi phyogs su tshul śiṅ gcig gis kyaṅ lhag par gyur na | de’i phyogs des rnam par źi bar bya’o || źes gsuṅs na | btsun pa de ste phyogs gñi ga’i tshul śiṅ mñam par gyur na gaṅ gi dbaṅ gis rtsod pa rnam par źi bar bgyid | u pā li phyogs gaṅ gis dge sloṅ dag phal cher byaṅ ba’i śes che ba yin no || btsun pa gaṅ dge sloṅ rnams rtsod pa dge sloṅ rnams kyis rnam par źi bar bgyid ma nus na | btsun pa dge sloṅ mas rnam par źi bar bgyir ruṅ ṅam | u pā li ruṅ ṅo | de bźin du sde lṅa’i rnams kyaṅ phan tshun gcig la gcig sbyar bar bya’o ||
-
-mdor na |  
-phrin pa sprin yig lag brda daṅ ||
-
-< br/>gźan zer ba daṅ gcig nas gcig ||
-
-< br/>smyon pa sems ’khrugs na ba daṅ ||
-
-< br/>’on glen khyim pa dag la sogs ||
-
-< br/>bslab pa byin pa tha ma’o ||
-
-btsun pa phrin gyis rtsod pa rnam par źi bar bgyis na rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || de bźin du spriṅ yig daṅ | lag brda daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud de rnam par źi bar bgyis na rnam par źi bźes bgyi’am | u pā li rnam par źi bźes bya ste | dge ’dun ’das pa daṅ bcas pa’o || btsun pa smyon pa źig gis rtsod pa rnam par źi bar bgyi sa na rtsod pa rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o | de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ |
-
-lkugs pa daṅ | ’on pa rnams kyis rnam par źi bar bgyis na rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa khyim pa źig gis rtsod pa rnam par źi bar bgyis na rnan par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa de bźin du ma niṅ nas | bslab pa stsal ba rnams kyi bar du rgyas par de dag gis rtsod pa rnam par źi bar bgyis na rnam par źi ba źes bgyi’am | u pā li rnam pa źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa rgol ba’am slar rgol ba dus bgyis na rtsod pa rnam par źi ba źes bgyi’am |
-
-u pā li rnam par źi ba źes bya’o || de bźin du khyim pa lags par khas blaṅs pa nas | bslab pa stsal pa lags pa’i bar rgyas par khas blaṅs na rtsod pa rnams par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya’o | btsun pa rgol ba’am slar rgol ba’i dge sloṅ mtshan ’phos na rtsod pa rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya’o ||
-
-rtsod pa’i dṅos po rdzogs s+ho || ||
-
-mdor na |  
-bye ’byed dge ’dun ca co daṅ ||
-
-< br/>tha dad pa daṅ tshul bźin daṅ ||
-
-< br/>bskal ba kha na ma tho log ||
-
-< br/>dge ’dun dbye daṅ mi mkhas pa’o ||
-
-< br/>btsun pa dge ’dun bye ba źes kyaṅ bgyi ||
-
-btsun pa dge ’dun ’dus pa źes kyaṅ bgyi na | btsun pa dge ’dun bye ba gaṅ lags | u pā li gaṅ dbyen byed pas chos ma yin pa la chos ma yin par ’du śes | ’dul ba ma yin pa la ’dul ba ma yin par ’du śes par gyur bźin du des ’du śes bcabs | bzod pa bcabs | dad pa bacababa | blo gros daṅ | lta ba daṅ | rtog pa rnams bcabs te | ’di skad du ’di ni chos so ||’di ni ’dul ba’o ||’di ni ston pas bstan pa’o źes smras nas | des dge sloṅ dag la bsgo || yaṅ dag par bsgo | slob | len du ’jug | brtul źugs kyi gźi lṅa yaṅ rjes su bsgrubs te | ’di ltar tshe daṅ ldan pa khyed cag las gaṅ dad ciṅ bzod de mos pa de dag gis ni tshul śiṅ loṅ śig |
-
-de dag gis brtul źugs kyi gnas lṅa bsgrags te gsol ba byas | tshul śiṅ brims nas maṅ po khrid de ’gro ba ’di ni dge ’dun bye ba źes bya’o || dge ’dun ’dus pa gaṅ źe na | dge sloṅ mtshams kyi naṅ na ji sñed cig ’khod par gyur pa de dag las byed pa na de dag thams cad ’dus par gyur | mṅon sum du gyur | dad pa blaṅ bar rigs pa’i rnams las dad pa blaṅs par gyur | dge sloṅ rnams kyaṅ ’thab pa med | rtsod pa med la | de dag chos su ’du śes | ’dul ba ’du śes śiṅ gso sbyoṅ gi las byed pa ’di ni dge ’dun ’dus pa źes bya’o || btsun pa dge ’dun ’byed pas bstir med pa’i kha na ma tho ba skyes la mtshams med pa’i las su ’gyur ba gaṅ lags |
-
-u pā li nam dbyen byed pas chos ma yin pa la chos ma yin par ’du śes pa yin | bye ba la’aṅ chos ma yin par ’du śes bźin du des ’du śes bcabs | bzod pa bcabs | dad pa daṅ | blo gros daṅ | lta ba daṅ | rtog pa rnams bcabs te | ’di skad du chos ni ’di’o || ’dul ba bźi ’di’o || ston pas bstan pa ni ’di’o źes smras nas des dge sloṅ dag la bsgo | yaṅ dag par bsgo | slob | len du ’jug | brtul źugs kyi gźi lṅa rjes su bsgrags te | gaṅ dbyen byed pa des brtul źugs kyi gźi lṅa rjes su bsgrags te | gsol ba byas tshul śiṅ brims nas maṅ po khrid de soṅ ba ’di ni dge ’dun ’byed pa yin te bstiṅ med pa’i kha na ma tho ba’aṅ bskyed |
-
-yaṅ dag pa bsgo ba blaṅs śiṅ len du ’jug pas mtshams med pa’i las su’aṅ ’gyur ro || dge ’dun ’byed pas bstir med pa’i kha na ma tho ba ni skye la de mtshams med pa’i las su mi ’gyur ba gaṅ źe na | u pā li gaṅ dbyen byed pas chos ma yin pa la chos ma yin par ’du śes par ’du śes par gyur la bye ba la ni chos su ’du śes pa daṅ | chos ma yin pa la chos ma yin par ’du śes par gyur la bye ba la yaṅ chos ma yin par ’du śes pa daṅ | chos ma yin pa la chos ma yin par ’du śes par gyur la bye ba la the tshom za ba daṅ | chos ma yin la chos su ’du śes la bye ba la chos ma yin par ’du śes pa daṅ | chos ma yin pa la chos su ’du śes la bye ba la yaṅ chos su ’du śes pa daṅ |
-
-chos ma yin pa la chos su ’du śes la bye ba la the tshom du gyur pa daṅ | chos la chos su ’du śes la bye ba la chos ma yin par ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la chos su chu ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la the tshom du gyur pa daṅ | chos la chos ma yin par ’du śes la bye ba la’aṅ chos ma yin par ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la chos su ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la the tshom du gyur pa daṅ | chos daṅ chos ma yin pa la the tshom du gyur la bye ba la chos ma yin par ’du śes pa daṅ |
-
-chos ma yin pa la the tshom du gyur la bye ba la chos su ’du śes pa daṅ | chos ma yin pa la the tshom du gyur la bye ba la chos su ’du śes pa daṅ | chos ma yin pa la the tshom du gyur la bye ba la yaṅ the tshom du gyur pa daṅ | chos la the tshom du gyur la bye ba la chos ma yin par ’du śes pa daṅ | chos la the tshom du gyur la bye ba la chos su ’du śes pa daṅ | chos la the tshom du gyur la bye ba la’aṅ the tshom du gyur pa ste | des ’du śes bcabs | bzod pa bcabs | dad pa bcabs | blo gros daṅ | lta ba daṅ | rtog pa rnams bcabs te | ’di skad du ’di ni chos so ||’di ni ’dul ba’o ||’di ni ston pas bstan pa’o źes smras nas |
-
-des yaṅ dge sloṅ rnams la bsgo | yaṅ dag par bsgo | slob | len du ’jug | dge ’dun dbye ba’i phyir brtson pa ni dge ’dun ’byed par byed pa ste | bstir med pa’i kha na ma tho ba ni skye la | de mtshams med pa’i las su mi ’gyur ba źes bya’o || btsun pa gaṅ la las dge ’dun bye ba de dag thams cad dge ’dun ca cor ’gyur lags sam | dge ’dun bye la dge ’dun ca co med pa yaṅ yod la | dge ’dun ca cor gyur la dge ’dun mi ’bye ba yaṅ yod | dge ’dun yaṅ mi ’bye la dge ’dun ca cor yaṅ mi ’gyur ba yod de | de la dge ’dun bye la dge ’dun ca co med pa gaṅ źe na | gaṅ chos su ’du śes la dge ’dun ’byed pa’o || dge ’dun ca cor gyur la dge ’dun mi ’bye ba gaṅ źe na |
-
-dbyen du ’gyur ba’i dṅos po bcu bźi las gaṅ yaṅ ruṅ ste dbyen du ’gyur ba’i dṅos po źig śin tu gdon mi za bar bzuṅ bar gyur la dge ’dun ni bye bar ma gyur pa’o || dge ’dun yaṅ bye la dge ’dun gyi ca cor yaṅ ’gyur la gaṅ źe na | ’di ltar dge ’dun de dag bye bar gyur la dbyen du ’gyur ba’i dṅos po bcu bźi las gaṅ yaṅ ruṅ ste dbyen du ’gyur ba’i dṅos po źig śin tu gdon mi za bar bzuṅ bar gyur pa’o || dge ’dun yaṅ mi bye la dge ’dun gyi ca cor mi ’gyur ba gaṅ źe na | rnam ba ’dil bu dag ma gtogs pa’o || btsun pa gaṅ dge ’dun bye ba de thams cad dge ’dun tha dad par gyur pa lags sam | dge ’dun tha dad par gyur la dge ’dun mi ’bye ba yaṅ yod |
-
-dge ’dun bye la dge ’dun tha dad par mi ’gyur ba yod | dge ’dun bye la dge ’dun tha dad par ’gyur ba yaṅ yod | dge ’dun mi ’bye la dge ’dun tha dad par mi ’gyur ba’aṅ yod de | dge ’dun tha dad par gyur la dge ’dun mi ’bye ba ni de ’di ltar dge ’dun rnams gñis so so na gźi la gnas par gyur | rñed pa yaṅ tha dad gnas kyaṅ tha daṅ | mtshams kyaṅ tha dad pa gyur la dge ’dun ni bye ba’o || dge ’dun bye la dge ’dun tha dad par mi ’gyur ba ni gaṅ chos su ’du śes pas dge ’dun tha phye ba’o || dge ’dun bye la dge ’dun tha dad pa ni ’di ltar dge ’dun bye bar gyur la dge ’dun rnam gñis so sor na gnas par gyur rñed pa tha dad pa daṅ |
-
-gnas tha dad pa daṅ | mtshams tha dad par gyur pa’o || dge ’dun ma bye la dge ’dun tha dad par kyaṅ ma gyur pa ni rnam pa de lta bu dag ma gtogs pa’o || ji ltar dge ’dun tha daṅ pa la rnam pa bźir ’gyur ba bźin du dge ’dun gyi tshul la yaṅ rnam pa bźir brjod par bya’o || btsun pa gaṅ la las dge ’dun gyi dbyen bgyid pa de dag thams cad bskal par gnas sam | dge ’dun gyi dbyen byas la bskal par mi gnas pa’aṅ yod | bskal par gnas la dge ’dun gyi dbyen ma byas pa yaṅ yod | dge ’dun gyi dbyen byas la bskal par gnas pa’aṅ yod | dge ’dun gyi dbyen ma byas pa la bskal par mi gnas pa’aṅ yod do || dge ’dun gyi dbyen byas la bskal par mi gnas pa ni gaṅ gis chos su ’du śes pas dge ’dun na phye ba’o ||
-
-bskal par gnas la dge ’dun gyi dbyen byas pa ni glaṅ po a ra ba na daṅ | glaṅ po’i rgyal bo śin tu brtan pa daṅ | glaṅ po’i rgyal po yid du ’oṅ ba daṅ | glaṅ po’i rgyal po gśin rje daṅ | tshaṅs lha ñe phan gyi lha rnams so || dge ’dun phye la bskal par gnas pa ni lha sbyin no || dge ’dun kyaṅ ma phye la bskal par yaṅ mi gnas pa ni rnam pa de lta bu dag ma gtogs pa’o || gaṅ la las dge ’dun phye na de dag thams cad bskal par gnas pa’i kha na ma tho ba skye ba yaṅ rnam pa bźir brjod par bya ste | de yaṅ de bźin du dbye bar bya’o || gaṅ la las dge ’dun ’byed pa de dag thams cad log par ṅes pa lags sam |
-
-dge ’dun ’byed la log par ṅes pa ma yin pa’aṅ yod | log par ṅes la dge ’dun mi ’byed pa’aṅ yod | dge ’dun ’byed la log par ṅes pa’aṅ yod | dge ’dun ’byed pa yaṅ ma yin la log par ṅes pa ma yin pa’aṅ yod de | dge ’dun ’byed la log par ṅes pa ma yin pa ni gaṅ chos su ’du śes śiṅ dge ’dun ’byed pa’o || log par ṅes la dge ’dun ’byed pa ma yin pa ni de mtshams med pa bźi’o || dge ’dun ’byed la log par kyaṅ des pa ni lha sbyin no || dge ’byed pa’aṅ ma yin la log par ṅes pa’aṅ ma yin pa ni rnam pa ’di lta bu dag ma gtogs pa’o || gaṅ la las dge ’dun ’byed pa des dag thams mi mkhas pa ma rig par gyur pa lags sam |
-
-dge ’dun ’byed la mi mkhas pa ma yin źiṅ ma yin źiṅ ma rig par gyur pa ma yin pa’aṅ yod | mi mkhas pa daṅ rig pa yin la dge ’dun mi ’byed pa’aṅ yod | dge ’dun ’byed la mi mkhas pa ma rig par gyur pa’aṅ yod | dge ’dun yaṅ mi ’byed pa mkhas pa’aṅ yin ma rig par gyur pa’aṅ ma yin pa’aṅ ma yin pa’aṅ yod de | dge ’dun ’byed la mi mkhas pa’aṅ ma yin ma rig par gyur pa ma yin pa ni gaṅ chos su ’du śes pas dge ’dun ’byed pa’o || mi mkhas pa daṅ ma rig par gyur la dge ’dun mi ’byed pa ni ston pa drug go || dge ’dun ’byed la mi mkhas pa daṅ ma rig pa ni lha sbyin no || dge ’dun yaṅ mi ’byed la mi makasa pa’aṅ ma yin ma rig par gyur pa’aṅ ma yin pa ni rnam pa ’di dag ma gtogs pa’o || ||
-
-mdor na | phye ba rnam pa drug tu byas || rgol ba rnam bźi gso sbyoṅ daṅ || mtshams la rnam bźi gsum pa daṅ || bskal pa brtan min de bźin te || khyim pa dag la sogs pa daṅ || bslab pa byin pa tha ma’o ||
-
-btsun pa phye ba daṅ ldan pa gaṅ lags | kha na ma tho ba gaṅ la gnas | u pā li dge ’dun ni phye ba daṅ ldan pa’o ||’byed pa ni kha na mtho ba’o || btsun pa dge ’dun phye na cir ’gyur | ñes pa sbom por ’gyur ro || btsun pa dge ’dun phye na noṅs pa gaṅ bśags par bgyi | ñes pa sbom po’o || btsun pa ’di ltar dge sloṅ dag gis dge sloṅ gis dge sloṅ gi dge ’dun ’byed kyi | dge sloṅ mas ma lags | dge slob mas ma lags | dge tshul mas ma lags | dge tshul phas ma lags sam | u pā li de bźin te | dge sloṅ dag gis dge ’dun ’byed kyi | dge sloṅ mas ma yin | dge slob mas ma yin | dge slob mas ma yin | dge tshul mas ma yin |
-
-dge tshul phas ma yin no || u pā li de bźin du dge sloṅ ma dge sloṅ ma dag gis dge sloṅ ma’i dge sloṅ ma’i dge ’dun ’byed kyi dge sloṅ gis ma yin | dge slob mas ma yin dge tshul mas ma yin | dge tshul phas ma yin te | ’on kyaṅ dge ’dun ’byed pa’i phyir ni rtsol lo || btsun pa bcom ldan ’das kyis rnam pa gñis kyi slad du dge ’dun ’bye ste | rjes su bsgrags pa daṅ | tshul śiṅ len pa’o źes gsuṅs na | btsun pa gaṅ rtser mos ’tshal ba’am | ma ’tshal ba źig gis rjes su bsgrags śiṅ tshul śiṅ brims na dge ’dun phye ba źes bgyi’am | u pā li ma yin no ||’o na cir ’gyur | ñes byas so || dge ’dun ’byed pa’i dge sloṅ gis dge ’dun ’byed pa na mtshan ’phos na dge ’dun phye ba źes bgyi’am |
-
-u pā li ma yin no || btsun pa dge sloṅ ma’i dge ’dun bye nas phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ ma la zla ba phyed ciṅ bstan pa’i luṅ stsal tam | u pā li ma sbyin par ’di skad du sriṅ mo’i rnams rjes su mthun par gyis śig ces sgo śig | btsun pa dge sloṅ gi dge ’dun bye phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ mas zla ba phyed ciṅ bstan pa’i luṅ gsol bar bgyi’am | u pā li gsol bar bya’o || gaṅ las gsol | rjes su ma phyogs pa rnams so | btsun pa dge sloṅ gi dge ’dun phye ste phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ ma la bstan pa’i luṅ stsol bar bgyi’am | u pā li dge sloṅ ma yaṅ bye bar mi ’gyur ba’i phyir bas na byin cig |
-
-btsun pa dge sloṅ ma’i dge ’dun bye phyogs daṅ su gnas pa la gaṅ gis dge sloṅ ma la luṅ stsal bar bgyi || rjes su ma phyogs pa rnams kyis sbyin no | btsun pa dge sloṅ gi dge ’dun bye ste phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ mas gso sbyoṅ bgyi’am | u pā li bya’o || btsun pa dge sloṅ gi dge ’dun bye ste phyogs daṅ pha rol gyi phyogs su gnas na ñe bar phyogs pa’i dge sloṅ rnams kyis gso sbyoṅ bgyi’am | u pā li ma yin no || de ci’i phyir źe na | dge ’dun ’dus pa las ni gso sbyoṅ bya’o || btsun pa ñe bar phyogs pas ñe bar ma phyogs pa rnams kyi mtshams bkrol na mtshams bkrol ba źes bgyi’am |
-
-u pā li ma yin no || btsun pa ñe bar ma phyogs pa rnams kyi mtshams bskol na mtshams bkrol ba źes bgyi’am || u pā li bkrol ba źes bya’o || btsun pa gaṅ la la źig ñe bar phyogs pa de dag thams cad so sor gnas gnas pa źes bgyi’am | rnam pa bźir rgyas pa brjod do || btsun pa gaṅ la la źig ñe bar phyogs nas de dag thams cad mi gnas pa źes bgyi’am | rnam pa bźir rgyas par brjod do || btsun pa gaṅ la la so sor gnas na de dag thams cad mi gnas pa źes bgyi’am | rnam pa bźir rgyas par brjod do || btsun pa bcom ldan ’das kyis lcags rnam pa brgyar gyes pa’i dum bu yaṅ btsal bar bya’o źes gsuṅs na | lcags kyi dum bu źes bgyi ba gaṅ lags |
-
-dad pa btsal bar bya ba daṅ | mos pa btsal bar bya ba daṅ | ’dum pa btsal bar bya ba daṅ | dge ’dun ’dus pa btsal bar bya ste | dge ’dun dbye ba’i ni btsal bar mi bya’o || btsun pa dge ’dun bye ste phyogs daṅ pha rol gyi phyogs su gnas na gtan pa gaṅ gis dbyuṅ bar bgyi | ñe bar ma phyogs pa rnams kyis so || btsun pa ma niṅ źig dge ’dun phye na phye ba źes bagyisa’ama | u pā li ma yin no || btsun pa de bźin du dge sloṅ ma sun phyaṅ ba nas | bslab pa stsal ba’i bar du rgyas par de dag gis dge ’dun phye na dge ’dun phye na dge dge ’dun phye ba źes bgyi’am | u pā li ma yin no || btsun pa smyon pa źig gis dge ’dun phye na dge ’dun phye ba źes bgyi’am |
-
-u pā li ma yin no || btsun pa da bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyis dge ’dun phye na dge ’dun phye ba źes bgyi’am | u pā li ma yin no || de ci’i phyir źe na | u pā li raṅ bźin du gnas pa ma yin pas ni dge ’dun dbye bar mi nus so || ji ltar dge ’dun pa de bźin du graṅs su mi ’gyur bar yaṅ brjod par bya’o ||
-
-dge ’dun gyi dbyen gyi dṅos po rdzogs te | u pā lis dris pa rdzogs s+ho || ||
-
-## I. Vibhaṅga
+## Vibhaṅga
 
 [Vibhaṅga]de nas saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa dge sloṅ gis mi’i bud med sman tam | sṅags kyis byol soṅ gi skye gnas su skyes par bsgyur te mi tshaṅs par spyod pa bgyid na cir ’gyur | mthar ’gyur ro || btsun pa dge sloṅ gis sṅags sam | sman gyis bdag ñid byol soṅ gi skye gnas su skyes par bsgyur te mi’i bud med daṅ lhan cig tu mi tshaṅs par spyod par bgyid na cir ’gyur | de ste dge sloṅ du ’du śes yod na ’khrigs par sbyor ba bya ba yin pas mthar ’gyur ro || de ste dge sloṅ du ’du śes med na ñes pa sbom por ’gyur ro || btsun pa dge sloṅ gis sṅags sam |
 
@@ -1340,16 +388,17 @@ rtsa ba med par dge ’dun gyi lhag mas skur na ltuṅ bar ’gyur ro || rtsa ba
 
 dge ’dun gyi lhag ma’o || dge sloṅ mas dge sloṅ la skur na cir ’gyur | dge ’dun gyi lhag ma’o || dge tshul phas dge slob ma daṅ | dge tshul ma la skur na ñes byas su ’gyur ro || dge slob mas dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul pha daṅ | dge tshul ma rnams la skur na ñes byas su ’gyur ro || dge tshul gyis dge sloṅ daṅ | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma rnams la skur na ñes byas su ’gyur ro || dge tshul mas dge sloṅ daṅ | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul rnams la skur na ñes byas su ’gyur ro || btsun pa dge sloṅ bdag ñid kyis bris la ’di skad du yi ge ’di ni ’di skad zer te | khyod ni mi tshaṅs par spyad pa’i phas pham pa byuṅ ṅo źes mchi na cir ’gyur | ñes pa sbom por ’gyur ro || ji ltar rtsa ba med pa de bźin du chas skur na’aṅ de bźin du rgyas par brjod par bya’o || ||
 
-mdor na |  
-bsdum pa’i gsol ba btaṅ sñoms daṅ ||
+mdor na | bsdum pa’i gsol ba btaṅ sñoms daṅ ||
 
-< br/>gleṅ pa dran par bya ba daṅ ||
+gleṅ pa dran par bya ba daṅ ||
 
-< br/>bźi pa ’dug daṅ rtag par daṅ ||
+bźi  
+pa ’dug daṅ rtag par daṅ ||
 
-< br/>dad daṅ gcig pu nam mkha’ daṅ ||
+dad daṅ gcig pu nam mkha’ daṅ ||
 
-< br/>khyer ba rgyas pa de bźin bya ||
+khyer ba rgyas pa  
+de bźin bya ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa dge sloṅ bsdus par ma bsgo bar gsol ba daṅ bźi’i las kyis bsgo na bsgo ba źes bgyi ’am | ma bsgo ba źes bgyi | bsgo ba ’chags sam mi ’chags | u pā li mi ’chags te | dge ’dun la yaṅ ’das pa daṅ bcas par ’gyur ro || btsun pa bsdum par bsgo bas gsol ba daṅ bźi’i las kyis bsgo ba na bsgo ba źes bgyi ’am | ma bsgo ba źes bgyi | bsgo ba ’chags sam mi ’chags | u pā li ’chags te dge ’dun la yaṅ ’das pa daṅ bcas par mi ’gyur ro || btsun pa bskrad pa’i las ma bgyis par bsdum par bsgo na bsgo ba źes bgyi ’am | ma bsgo ba źes bgyi | bsgo ba ’chags sam |
 
@@ -1475,16 +524,17 @@ saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa
 
 glen ma daṅ | lkugs ma daṅ | ’on ma rnams la ’khrur bcug na thams cad kyaṅ ñes byas su ’gyur ro || btsun pa dge sloṅ gis ma niṅ ma la ’khrur stsal na cir ’gyur | ñes byas so || de bźin du dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | rkun gnas daṅ | so sor gnas pa daṅ | mi gnas pa daṅ | sṅar ’khrugs pa daṅ | sṅar ñes pa byuṅ ba rnams la ’khrur bcug na thams cad ñes byas su ’gyur ro || btsun pa dge sloṅ gis dge ’dun gyi dbyen ma daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams la ’khrur stsal na cir ’gyur | spaṅ ba’i ltuṅ bar ’gyur ro || ||
 
-mdor na |  
-thun mog bkrus daṅ dge ’dun daṅ ||
+mdor na | thun mog bkrus daṅ dge ’dun daṅ ||
 
-< br/>mtshan gñis daṅ ni mi ruṅ daṅ ||
+mtshan gñis daṅ ni mi ruṅ daṅ ||
 
-< br/>spaṅs daṅ gźan daṅ gyon pa daṅ ||
+spaṅs  
+daṅ gźan daṅ gyon pa daṅ ||
 
-< br/>bdun pa bźi pa de bźin te ||
+bdun pa bźi pa de bźin te ||
 
-< br/>dge sloṅ ma daṅ tha ma’o ||
+dge sloṅ ma daṅ tha ma’o  
+\||
 
 btsun pa dge sloṅ gis gos thun moṅ pa ’khrur stsal na cir ’gyur | ñes byas so || bkrus pa ’khrur stsal na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis dge ’dun gyi gos ’khrur stsal na cir ’gyur | ñes byas so || de ste gaṅ zag gis spyad par ’gyur ba źig yoṅs su spyad de dri ma can yaṅ ñes byas su ’gyur ro ||’on te mal stan gyi dṅos po ’khrur bcug na ñes pa med do || btsun pa dge sloṅ gis gñen ma lags pa’i dge sloṅ ma la gos rñiṅ pa ’khrur stsal ba na mtshan ’phos te dge sloṅ mar gyur na cir ’gyur | ñes byas so || btsun pa dge sloṅ ma la gñen ma lags pa’i dge sloṅ gis gos ’khrur stsal ba na mtshan ’phos te dge sloṅ du gyur na cir ’gyur |
 
@@ -1574,16 +624,17 @@ dge sloṅ mas dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma daṅ | dg
 
 dge sloṅ gis mthaṅ gos daṅ | stod g-yogs lhag pa phyir ma byin nam | lhag par bslaṅs na spaṅ bar ’gyur ro || lhag ma rnams ni ji ltar bslab pa’i gnas kyi gźuṅ sṅa ma’i rim pa de bźin du bslab pa’i gnas ’di la yaṅ bya’o || ||
 
-mdor na |  
-phrin pa spriṅ yig lag brda daṅ ||
+mdor na | phrin pa spriṅ yig lag brda daṅ ||
 
-< br/>gźan ther ba daṅ gcig nas gcig ||
+gźan ther ba daṅ gcig nas gcig ||
 
-< br/>smyon pa sems ’khrugs nad pa daṅ ||
+smyon  
+pa sems ’khrugs nad pa daṅ ||
 
-< br/>gñid log ra ro myos pa daṅ ||
+gñid log ra ro myos pa daṅ ||
 
-< br/>sñoms źugs ’gro ba phyi rol pa’o ||
+sñoms źugs ’gro  
+ba phyi rol pa’o ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis dge sloṅ la gñen ma lags pa’i khyim bdag gam | khyim bdag gi mchis ’braṅ gis gos kyi rin źig bźag par gyur pa daṅ | de la sṅar ma stsal bar dge sloṅ des gos sgrub pa’i phyir rteg pa cuṅ zad cig skyes nas mṅon par grub na spaṅ ba’i ltuṅ bar ’gyur ro źes gsuṅs na | btsun pa dge sloṅ gis rnam par rtog pa bskyed nas phrin gyis gos thob na cir ’gyur | ñes byas so || de bźin du spriṅ yig daṅ | lag brda daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud pa thams cad ñes byas su ’gyur ro || btsun pa dge sloṅ gis smyon pa ma rnam par rtog pa la bskyed nas gos thob na cir ’gyur | ñes byas so || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | gñid log pa daṅ | ra ro ba daṅ | myos pa daṅ | sñoms par źugs pa daṅ | ’di las phyi rol mu stegs can gźan dge sbyoṅ daṅ | bram ze daṅ | spyod pa pa daṅ | kun du rgyu ba rnams la rtog pa skyes te gos thob na cir ’gyur | ñes byas so ||
 
@@ -1670,7 +721,15 @@ thags su ma btags pa rnams ni ñes byas su ’gyur ro || btsun pa dge sloṅ gis
 
 btsun pa dge sloṅ gis lo drug tshun chad du bde bar gśegs pa’i chos gos kyi tshad du gdiṅ ba bgyid du stsal na cir ’gyur | ñes byas so || btsun pa bsñen par ma rdzogs pas lo drug tshun chad du brtsams te bsñen par ma rdzogs par lags na cir ’gyur | ñes byas so || bdun brgyud du yaṅ rgyas par bya’o || ||
 
-mdor | < br/>phrin pa spriṅ yig lag brda daṅ || gźan zer ba daṅ gcig nas gcig || smyon par gyur daṅ sems ’khrugs daṅ || nad pa ’on pa glen pa’o ||
+mdor |
+
+phrin pa spriṅ yig lag brda daṅ ||
+
+gźan zer ba daṅ gcig nas gcig ||
+
+smyon par gyur daṅ sems ’khrugs daṅ ||
+
+nad pa ’on pa glen pa’o ||
 
 btsun pa dge sloṅ gis lo drug tshun chad du phrin pa las gdiṅ ba bgyid du stsal na cir ’gyur | ñes byas so || de bźin du spriṅ yig daṅ | lag brṅa daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud pa daṅ | smyon pa daṅ | sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams thams cad la yaṅ ñes byas su ’gyur ro || ji ltar dge sloṅ gis lo drug tshun chad du gdiṅ ba byed du bcug na spaṅ ba’i ltuṅ bar ’gyur ba de bźin du bslab pa byin pa la yaṅ spaṅ ba’i ltuṅ bar ’gyur ro || dge sloṅ ma la ñes byas so || dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams la yaṅ ñes byas su ’gyur ro || ||
 
@@ -1804,16 +863,17 @@ saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa btsun pa d
 
 spaṅ bar ’gyur ro|| dge slob ma daṅ | dge tshul pha daṅ | dge tshul pha daṅ | dge tshul ma rnams la ñes byas so || bslab pa’i gnas ’dir ji lta ba de ltar ño ba daṅ | btsoṅ ba yaṅ rgyas par bya’o || ||
 
-mdor na |  
-de ñid daṅ ni stor ba daṅ ||
+mdor na | de ñid daṅ ni stor ba daṅ ||
 
-< br/>yul gźan mu stegs can rnams daṅ ||
+yul gźan mu stegs can rnams daṅ ||
 
-< br/>ma bsregs pa daṅ dkar po daṅ ||
+ma bsregs  
+pa daṅ dkar po daṅ ||
 
-< br/>smyon pa mtshan daṅ phrin pa daṅ ||
+smyon pa mtshan daṅ phrin pa daṅ ||
 
-< br/>yod daṅ ’tsho ba dge sloṅ ma ||
+yod daṅ ’tsho ba  
+dge sloṅ ma ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa lhuṅ bzed de ñid bcaṅs na noṅs par gyur pa daṅ | de ñid bcaṅs pas noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar yaṅ dge sloṅ gis lhuṅ bzed chen po źig bcaṅs pa na mtshan ’phos te dge sloṅ mar gyur nas bcaṅs na ñes byas su ’gyur ro || btsun pa dge sloṅ gis spaṅ ba’i lhuṅ bzed stor par gyur na ltuṅ ba bśags par bgyi’am | u pā li bśags par bya’o || noṅs pa bśags nas slar rñed na spaṅ bar bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis dge sloṅ gis dguṅ bcu las ’das par lhuṅ bzed lhag pa ma ’chaṅ śig ces gsuṅs na |
 
@@ -1834,16 +894,17 @@ nad pa’ona pa ’gro ba’o ||
 
 de nas saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis yaṅ dge sloṅ gaṅ lhan pa lṅa las ñuṅ ba’i lhuṅ bzed spyad du yod bźin du lhuṅ bzed gźan btsal na spaṅ bar ’gyur ro źes gsuṅs na | btsun pa dge sloṅ gis phrin pa las lhuṅ bzed gñis pa btsal te lhuṅ bzed rñed na cir ’gyur | ñes byas so | phrin pa las ji lta ba de bźin du spriṅ yig daṅ | lag brṅa daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud pa thams cad ñes byas su ’gyur ro || btsun pa dge sloṅ gis smyon pa las lhuṅ bzed gñis pa btsal na cir ’gyur | lhuṅ bzed rñed na ñes byas su ’gyur ro || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | dig pa daṅ | lkugs pa daṅ | ’on pa daṅ | ’gro ba gźan du gnas pa rnams las lhuṅ bzed gñis pa btsal te lhuṅ bzed rñed na thams cad ñes byas su ’gyur ro || ||
 
-mdor na |  
-mu stegs can daṅ za ma mtshan ||
+mdor na | mu stegs can daṅ za ma mtshan ||
 
-< br/>rnam pa bdun yaṅ de bźin te ||
+rnam pa bdun yaṅ de bźin te ||
 
-< br/>rnam pa bdun yaṅ de bźin te ||
+rnam pa bdun  
+yaṅ de bźin te ||
 
-< br/>thun moṅ pa daṅ bźi pa daṅ ||
+thun moṅ pa daṅ bźi pa daṅ ||
 
-< br/>yo byad rnams daṅ dge sloṅ ma ||
+yo byad rnams daṅ dge sloṅ ma  
+\||
 
 btsun pa dge sloṅ gis ’di las gźan phyi’i mu stegs can dge sbyoṅ gźan bram ze daṅ | spyod pa pa daṅ | kun du rgyub rnams la lhuṅ bzed gñis pa bslaṅs nas lhuṅ bzed thob na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis mu stegs can gyi snod gcig btsal te rñed na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis zam la lhuṅ bzed gñis pa btsal te lhuṅ bzed thob na cir ’gyur | ñes byas so || de bźin du ma niṅ pha daṅ | ma niṅ ma daṅ | mtshan gñis pa rnams las btsal te lhuṅ bzed thob na ñes byas su ’gyur ro || btsun pa dge sloṅ gis lhuṅ bzed spyad pa mchis bźin du lhug bzed gźan blaṅs pa daṅ de’i mtshan ’phos te dge sloṅ mar gyur nas thob na cir ’gyur |
 
@@ -2311,13 +1372,14 @@ pha daṅ ma bsad pa daṅ | dgra bcom pa bsad pa daṅ | dge ’dun gyi dbyen b
 
 mdor na ||
 
-< br/>skad daṅ lus daṅ dben pa daṅ ||
+skad daṅ lus daṅ dben pa daṅ ||
 
-< br/>mtshan daṅ bźi pa bdun pa daṅ ||
+mtshan daṅ bźi pa bdun pa daṅ ||
 
-< br/>khyim pa dag la sogs pa rnams ||
+khyim  
+pa dag la sogs pa rnams ||
 
-< br/>bskos pa dag daṅ ma bskos pa’o ||
+bskos pa dag daṅ ma bskos pa’o ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis noṅs pa ṅor brjod ciṅ dpyas ’dogs na ltuṅ bar ’gyur ro źes gsuṅs na | dge sloṅ gis noṅs pa ṅor brjod ciṅ dpyas btags kyaṅ ltuṅ bar mi ’gyur ba mchis sam | u pā li yod de | ji ltar yaṅ de ni mi ma yin pa las rab tu byuṅ źiṅ bsñen par rdzogs pa la noṅs pa ṅor brjod na ñes byas su ’gyur ro || btsun pa dge sloṅ ’phags pas ’phags pa’i skad du dge sloṅ la noṅs pa ṅor brjod ciṅ dpyas btags pa daṅ dge sloṅ des kyaṅ ’phags pa’i skad ma ’tshal na cir ’gyur | ñes byas so ||’phags pas mtha’ ’khob pa’i skad du dge sloṅ la noṅs pa ṅor brjod ciṅ dpyas btags pa daṅ |
 
@@ -2331,16 +1393,17 @@ btsun pa bsñen par ma rdzogs pa źig dge ’dun gyis noṅs pa ṅor brjod ci�
 
 sṅar nes pa byuṅ ba daṅ | sṅar ’khrugs pa rnams la ñes pa ṅor brjod ciṅ dpyas ’dogs na cir ’gyur thams cad ñes byas su ’gyur ro || btsun pa dge sloṅ gis dge ’dun gyi dbyen bgyis pa daṅ ñe bar phyogs pa daṅ bslab pa stsal ba’i dge sloṅ la noṅs pa ṅor brjod ciṅ dpyas ’dogs na cir ’gyur thams cad ltuṅ bar ’gyur ro || btsun pa dge sloṅ gis bskos sam ma bskos kyaṅ ruṅ ste | dge ’dun gyi źal ta byed pa ma gtogs par de las gźan la noṅs pa ṅor brjod ciṅ dpyas ’dogs na cir ’gyur | ñes byas so || ||
 
-mdor na |  
-phrin pa spriṅ yig lag brṅa daṅ ma ||
+mdor na | phrin pa spriṅ yig lag brṅa daṅ ma ||
 
-< br/>gźan zer ba daṅ gcig nas cig ||
+gźan zer ba daṅ gcig nas cig ||
 
-< br/>smyon pa sems ’khrugs na ba daṅ ||
+smyon  
+pa sems ’khrugs na ba daṅ ||
 
-< br/>’on pa glen pa gñid log daṅ ||
+’on pa glen pa gñid log daṅ ||
 
-< br/>ra ro ba daṅ myos pa daṅ ||
+ra ro ba daṅ  
+myos pa daṅ ||
 
 btsun pa dge sloṅ gis phrin pa las noṅs pa ṅor brjod cid dpyas ’dogs na cir ’gyur | ñes byas so || de bźin du spriṅ yig daṅ | lag brṅa daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud pa thams cad ñes byas su ’gyur ro || btsun pa dge sloṅ gis smyon pa la noṅs pa ṅor brjod ciṅ dpyas ’dogs na cir ’gyur | ñes byas so || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa daṅ | gñid log pa daṅ | ra ro ba daṅ | myos pa daṅ | sñoms par źugs pa daṅ | ’gro ba gźan du gnas pa rnams la ñes pa dor brjod na ñes byas su ’gyur ro || btsun pa dge sloṅ gis dge sloṅ ma daṅ |
 
@@ -2621,13 +1684,14 @@ btsun pa dge sloṅ gis gñen la gñen ma lags par ’du śes na cir ’gyur | �
 
 mdor na ||
 
-< br/>smyon ma sems ’khrugs na pa daṅ ||
+smyon ma sems ’khrugs na pa daṅ ||
 
-< br/>’on ma daṅ ni glen ma daṅ ||
+’on ma daṅ ni glen ma daṅ ||
 
-< br/>ma niṅ ’gro ba de bźin te ||
+ma  
+niṅ ’gro ba de bźin te ||
 
-< br/>bslab pa stsal daṅ dge sloṅ ma’o ||
+bslab pa stsal daṅ dge sloṅ ma’o ||
 
 btsun pa dge sloṅ gis dge sloṅ ma smyon ma’i gos bagyidana cir ’gyur | ñes byas so || de bźin du dge sloṅ ma sems ’khrugs ma daṅ | nad kyis gzir ma daṅ | glen ma daṅ | lkugs ma daṅ | ’on ma daṅ | dmus loṅ ma daṅ | ma niṅ ma daṅ | rkun gnas ma daṅ | mi gnas ma daṅ | so sor gnas ma daṅ | sṅar ’khrugs pa daṅ | sṅar ñes pa byuṅ ba daṅ | ’gro ba gźan du gnas pa rnams kyi gos byas na thams cad ñes byas su ’gyur ro || btsun pa dge sloṅ nas dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal pa rnams kyi gos bgyis na cir ’gyur | thams cad ltuṅ bar ’gyur ro || btsun pa dge sloṅ gis dge slob ma daṅ | dge tshul ma’i gos bgyis na cir ’gyur | ñes byas so || btsun pa dge sloṅ mas gñen ma lags pa’i dge sloṅ daṅ dge tshul pha rnams kyi gos bgyis na cir ’gyur | ñes byas so || btsun pa bslab pa stsal bas gñen ma lags pa’i dge sloṅ ma’i gos bgyis na cir ’gyur ltuṅ ba’o || ||
 
@@ -2991,13 +2055,14 @@ btsun pa bslab pa stsal pas bźag pa’i bca’ ba daṅ bza’ ba ’tshal na c
 
 mdor na ||
 
-< br/>smyon pa byin len bca’ ba daṅ ||
+smyon pa byin len bca’ ba daṅ ||
 
-< br/>myos pa gñis daṅ don med daṅ ||
+myos pa gñis daṅ don med daṅ ||
 
-< br/>mtshan daṅ bźi pa gliṅ rnams daṅ ||
+mtshan  
+daṅ bźi pa gliṅ rnams daṅ ||
 
-< br/>sprul pa mi snaṅ ’gro ba’o ||
+sprul pa mi snaṅ ’gro ba’o ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis yaṅ dge sloṅ gaṅ ma stsal bar khar bca’ ba mid na chab daṅ so śiṅ ma gtogs te ltuṅ bar ’gyur ro źes gsuṅs na | btsun pa dge sloṅ gis smyon pa las byin len bgyis na byin len bgyis pa źes bgyi’am | u pā li de ste gtoṅ ba’i ’du śes daṅ ldan na byin len byas pa źes bya’o || gal te gtoṅ ba’i ’du śes daṅ mi ldan na byin len ma byas pa źes bya’o || sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | ra ro ba daṅ | myos pa yaṅ de bźin du brjod par bya’o || btsun pa dge sloṅ gis bca’ ba daṅ bza’ ba byin len ma bgyis par ’tshal kyaṅ noṅs pa ltuṅ bar mi ’gyur ba mchis sam |
 
@@ -3185,16 +2250,17 @@ bsñen par ma rdzogs pa na mthoṅ la bsñen par rdzogs kar bcabs na cir ’gyur
 
 dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams kyi gnas ṅan len gyi noṅs pa bcabs na cir ’gyur | ñes byas so || btsun pa dge sloṅ mas dge sloṅ daṅ | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams kyi gnas ṅan len gyi noṅs pa bcabs na cir ’gyur | ñes byas so || btsun pa bslab pa stsal bas gnas ṅan len gyi noṅs pa bcabs na cir ’gyur | ltuṅ ba’o || btsun pa dge sloṅ mas dge sloṅ ma’i gnas ṅan len gyi noṅs pa bcabs na cir ’gyur | ltuṅ ba’o || dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams kyi gnas ṅan len gyi noṅs pa bcabs na cir ’gyur | ñes byas so || ||
 
-’dul ba gźuṅ dam pa | bam po bcu gcig pa | mdor na |  
-phrin pa spriṅ yig lag brṅa daṅ ||
+’dul ba gźuṅ dam pa | bam po bcu gcig pa | mdor na | phrin pa spriṅ yig lag brṅa daṅ || gźan
 
-< br/>gźan zer ba daṅ gcig nas gcig | smyon pa sems ’khrugs na ba daṅ ||
+zer ba daṅ gcig nas gcig | smyon pa sems ’khrugs na ba daṅ ||
 
-< br/>’on pa glen pa gñid log daṅ ||
+’on pa glen pa gñid
 
-< br/>ra ro ba daṅ | myos pa daṅ ||
+log daṅ ||
 
-< br/>sñoms źugs ’gro ba tha ma’o ||
+ra ro ba daṅ | myos pa daṅ ||
+
+sñoms źugs ’gro ba tha ma’o ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis yaṅ dge sloṅ gaṅ dge sloṅ la ’di skad du zas daṅ ’bral bar ’dod nas tshe daṅ ldan pa khyod ni kho bo daṅ lhan cig tu gtam zer ram | ’grogs kyaṅ ruṅ ste bde bar mi ’gyur gyis khyod soṅ śig ces smras nas | dge sloṅ de skad cig tsam yaṅ zas daṅ phral bar ’gyur ba de ’dra ba’i rkyen cig bgyis na ltuṅ bar ’gyur ro źes gsuṅs na | btsun pa dge sloṅ gis dge sloṅ pha la phrin gyis zas daṅ phral na cir ’gyur | ñes byas so | | de bźin du spriṅ yig daṅ || lag brda daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud de zas daṅ phral na thams cad ñes byas su ’gyur ro ||
 
@@ -3289,16 +2355,17 @@ ltuṅ ba’o || chos daṅ mthun pa’i las la chos daṅ mthun pa’i las ma l
 
 dge slob ma daṅ | dge tshul ma daṅ | dge tshul ma daṅ | dge tshul pha rnams la ’khyig pa’i chos bgyis na cir ’gyur | ñes byas so || btsun pa bslab pa stsal bas dge ’dun gyi chos daṅ mthun pa’i bgyi ba la dad pa stsal nas ’khyig pa’i chos bgyis na cir ’gyur | ltuṅ ba’o || btsun pa dge sloṅ gis dge ’dun gyi chos daṅ mthun pa’i bgyi ba la dad pa stsal ba las ’khyig pa’i chos bgyis na cir ’gyur | ltuṅ ba’o | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams la ñes byas su ’gyur ro || ||
 
-mdor na |  
-smyon par gyur daṅ sems ’khrugs pa ||
+mdor na | smyon par gyur daṅ sems ’khrugs pa ||
 
-< br/>na ba ’on pa ’gro ba sṅags ||
+na ba ’on pa ’gro ba sṅags ||
 
-< br/>nam mkha’ gñis daṅ bźi pa mtshan ||
+nam mkha’  
+gñis daṅ bźi pa mtshan ||
 
-< br/>de bźin sbrul pa la niṅ daṅ ||
+de bźin sbrul pa la niṅ daṅ ||
 
-< br/>g-yogs pa bskor ba dge sloṅ ma’o ||
+g-yogs pa bskor ba  
+dge sloṅ ma’o ||
 
 saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis yaṅ dge sloṅ gaṅ bsñen par ma rdzogs pa’i gaṅ zag daṅ lhan cig tu nub gñis las ’das par khyim gcig gi naṅ na ñal bar bgyid na ltuṅ bar ’gyur ro źes gsuṅs na | btsun pa dge sloṅ gis smyon pa daṅ lhan cig tu nub gñis khyim gyi naṅ na ñal la nub gsum pa la raṅ bźin du gnas pa daṅ lhag cig ñal na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis nub gñis su raṅ bźin du gnas pa daṅ ñal la nub gsum pa la smyon pa daṅ lhan cig tu ñal na cir ’gyur | ñes byas so || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ |
 
@@ -3470,14 +2537,14 @@ de nas gnas pa daṅ || gñug mar gnas pa’i dge sloṅ ma rnams kyis mthoṅ n
 
 de nas bcom ldan ’das kyis byuṅ ba ’di daṅ źes bya ba nas | bslab pa bca’ ba’i bar du mdzad de | yaṅ dge sloṅ ma gaṅ gaṅ zag bsñen par ma rdzogs pa la mi’i chos bla ma bden ba brjod na ltuṅ byed do || yaṅ dge sloṅ ma gaṅ źes bya ba ni chos ’di pa’o || bsñen par ma rdzogs pa la źes bya ba la bsñen par rdzogs pa ni gñis so || lhag ma rnams ni bsñen par ma rdzogs pa’o || bden pa źes bya ba ni yaṅ dag bar yod po || ltuṅ byed do źes bya ba ni goṅ ma bźin no || de la ltuṅ bar ji ltar ’gyur źe na || ||
 
-bar sdom la |  
-mthoṅ daṅ ’du śe dgon pa daṅ ||
+bar sdom la | mthoṅ daṅ ’du śe dgon pa daṅ ||
 
-< br/>khyim rnams su ni stan bkra daṅ ||
+khyim rnams su ni stan bkra daṅ ||
 
-< br/>raṅ gi mtshan ñid ’dzin byed daṅ ||
+raṅ  
+gi mtshan ñid ’dzin byed daṅ ||
 
-< br/>bdag ñid bar s+hona pa’o ||
+bdag ñid bar s+hona pa’o ||
 
 dge sloṅ mas ’du śes daṅ | bjod pa daṅ | ’dod pa daṅ | blo gros daṅ | rtog pa daṅ | lta ba ma bsgyur bar ’di skad ces lha mthoṅ ṅo źes zer la | bden pa yin na ltuṅ byed do || de bźin du gnod sbyin rnams daṅ | klu rnams daṅ | dri za rnams daṅ | mi ’am ci rnams daṅ | lto ’phye chen po rnams daṅ | grul bum rnams dag | yi dgas rnams daṅ | śa za rnams dag | slul po rnams kyaṅ bde na ltuṅ byed do || tha na phyag dar khrod kyi śa za yaṅ bden na ñes byas so || de bźin du lha rnams la blta ba’i phyir ’gro’o źes bya ba nas lus srul po rnams la źes bya ba’i bar te bden na ltuṅ byed do || tha na phyag dar khrod kyi śa za yaṅ bden na ñes byas so ||
 
@@ -3525,7 +2592,19 @@ yoṅs gduṅ ba daṅ | de bźin du bslab pa’i gźi daṅ ldan pa’i mdo ’
 
 ltuṅ byed daṅ po’i tshigs su bcad pa’i sdom rdzogs s+ho || ||
 
-sdom ni || < br/>rṅa źiṅ rṅar ’jug ’bya ba daṅ || rnal gźon daṅ gnas mal daṅ || gdiṅ ba dag ni lṅa pa yin || yaṅ thog khri rtsi ’byuṅ ba daṅ || rtswa dag daṅ ni khaṅ chen daṅ || gnas gcig de bźin ’khod pa’o ||
+sdom ni ||
+
+rṅa źiṅ rṅar ’jug ’bya ba daṅ ||
+
+rnal gźon daṅ gnas mal daṅ ||
+
+gdiṅ ba dag ni lṅa pa yin ||
+
+yaṅ thog khri rtsi ’byuṅ ba daṅ ||
+
+rtswa dag daṅ ni khaṅ chen daṅ ||
+
+gnas gcig de bźin ’khod pa’o ||
 
 gleṅ gźi ni mñan yod na’o ||
 
@@ -3951,13 +3030,13 @@ saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa || btsun p
 
 mdor na ||
 
-< br/>skad daṅ lus daṅ dben pa daṅ ||
+skad daṅ lus daṅ dben pa daṅ ||
 
-< br/>sṅags mtshan daṅ ni bźi pa daṅ ||
+sṅags mtshan daṅ ni bźi pa daṅ ||
 
-< br/>mi ruṅ zas daṅ khyim pa daṅ ||
+mi ruṅ zas daṅ khyim pa daṅ ||
 
-< br/>bslab pa byin daṅ dge sloṅ ma’o ||
+bslab pa byin daṅ dge sloṅ ma’o ||
 
 btsun pa dge sloṅ ’phags pas ’phags pa’i skad du dge sloṅ mal bsgo ba daṅ | dge sloṅ ma des kyaṅ ’phags pa’i skad ma ’tshal na cir ’gyur | ñes byas so ||’phags pas mtha’ ’khob pa’i skad du bsgo ba daṅ | dge sloṅ ma des kyaṅ mkha’ ’khob pa’i skad ma ’tshal na cir ’gyur | ñes byas so || mtha’ ’khob pas mtha’ ’khob pa’i skad du bsgo ba daṅ | dge sloṅ ma des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na cir ’gyur | ñes byas so || mtha’ ’khob pas ’phags pa’i skad du bsgo ste ’tshal ba daṅ | dge sloṅ ma des kyaṅ ’phags pa’i skad ma ’tshal na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis lus kyi dmigs pa bsgo ste ’tshal na cir ’gyur |
 
@@ -4026,3 +3105,964 @@ u pā li yod de | ’di ltar yaṅ dge sloṅ des rkun po’i sde ñe bar gnas b
 rab tu yaṅ dag par ma rtogs pa la rab tu yaṅ dag par rtogs par ’du śes te ’tshal na cir ’gyur | ñes pa med do || rab tu yaṅ dag par rtogs pa la rab tu yaṅ dag par ma rtogs par ’du śes te ’tshal na cir ’gyur | so sor bśags par bya ba’o || de bźin du mi la mir ’du śes pa yaṅ brjod par bya’o || btsun pa bslab pa stsal bas rab tu yaṅ dag par ma rtogs pa’i nags su bca’ ba daṅ ba daṅ bza’ ba blaṅs te ’tshal na cir ’gyur | so sor bśags par bya ba’o || btsun pa dge sloṅ mas rab tu yaṅ dag par ma gtogs pa’i gnas kyi kun dga’i naṅ du bca’ ba daṅ bza’ ba blaṅs te ’tshal na cir ’gyur | so sor bśaṅs par bya ba’o | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams la ñes byas su ’gyur ro||
 
 ’dul ba’i gźuṅ dam pa las so sor thar pa rnam par ’byed pa’i bslab pa rdzogs s+ho || ||
+
+## Vastu
+
+Vastuåmdor na | dbyibs daṅ kha dog bar chad daṅ || mkhan po gñis daṅ sun phyuṅ daṅ || gnas daṅ gaṅ zag gliṅ rnams daṅ || sa daṅ mtshams daṅ bsñen par rdzogs || lṅa pa daṅ ni las gsum daṅ || khyim pa mtha’ ’khob tha ma’o ||
+
+saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis skyes pa bud med ’dra ba rab tu dbyuṅ źiṅ bsñen par rdzogs par ma byed cig ces gsuṅs na | btsun pa skyes pa mdog bud med ’dra ba | mtshan ma bud med ’dra ba | skad bud med ’dra ba | dbyibs bud med ’dra ba źig dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa dad bcas pa’o || btsun pa bud med gcig mdor skyes pa daṅ ’dra pa | mtshan ma skyes pa daṅ ’dra ba | skad skyes pa daṅ ’dra ba | dbyibs skyes pa daṅ ’dra ba źig bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bar chad kyi chos daṅ ldan pa źig bdag bar chad kyi chos daṅ ldan no źes smra ba’i gaṅ zag de dge sloṅ rnams kyis dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || bar chad kyi chos rnams daṅ ldan pa źig bdag ni bar chad kyi chos daṅ mi ldan no źes smra ba’i gaṅ źag de dge sloṅ rnams kyis dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bar chad kyi chos rnams daṅ mi ldan pa la bdag ni ldan no źes smra ba’i gaṅ zag de dge sloṅ dag gis dge sloṅ gi dbos por bsñen par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñan par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || bar chad kyi chos rnams daṅ mi ldan pa bdag mi ldan no źes smra ba’i gaṅ zag de dge sloṅ rnams kyis dge sloṅ gi dṅos por bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes ni bya ste |
+
+bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas par mi ’gyur ro || btsun pa bsñen par rdzogs par bgyid pas bar chad kyi chos rnams ma dris par bsñen par rdzogs par bgyid na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas par ’gyur ro || btsun pa lo ñi śur ma lags pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li śes par nus pa ma gtogs par lhag ma rnams ni bsñen par rdzogs pa źes bya’o || btsun pa lhuṅ bzed ma mchis | chos gos ma mchis par bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o | btsun pa pha daṅ mas ma gnaṅ bar bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa pa daṅ mas ma na gnaṅ bar bsñen par rdzogs par bgyis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā lis yod de || de’i pha daṅ ma dus las ’das par gyur tam | byol soṅ du gyur tam | jo bos gnaṅ bar gyur pa’o || btsun pa bu skal źig na de gaṅ la gsol | gaṅ gi bu yin par khas blaṅs pa’o || btsun pa bran bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa brkus pa daṅ | rñed brtson daṅ | rgyal po la gces pa daṅ | rgyal po daṅ ’khon pa daṅ | rgyal po la gnod pa’i las byed pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa za ma bsñen par rdzogs par bgyis na bsñen bar rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun pa ma niṅ bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa dge sloṅ ma sun phyuṅ ba bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am || u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ gis dge sloṅ ma la mi tshaṅs par spyad pas sun phyuṅ bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na yaṅ mi snaṅ bar byos śig | gaṅ gis dge sloṅ ma lus la reg pa tsam gyis sun phyuṅ bar gyur pa ni bsñen par rdzogs pa źes bya ste | ma bskrad cig | btsun pa ma bsad pa’i gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ gis gźan du ’du śes nas ma ’tsho ba daṅ phral bar gyur tam | gźan du sbyor ba yaṅ ruṅ ste | ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma byed cig | gaṅ gis śes bźin du ma’i ’tsho ba daṅ phral bar gyur pa ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na mig lam na mig lam na snaṅ bar ma byed cig | ji ltar ma bsad pa de bźin pha bsad pa daṅ | dgra bcom pa bsad pa la yaṅ brjod par bya’o || btsun pa dge ’dun gyi dbyen bgyis pa’i gaṅ zag gis bslab pa phul te ñams par bgyis pa daṅ |
+
+des slar yaṅ legs par gsuṅs pa’i chos ’dul ba la dad de rab tu byuṅ nas bsñen par rdzogs te dge sloṅ gi dṅos por ’tshab ba de dge sloṅ gis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ gis chos ma yin par ’du śes pas dge ’dun phye bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar byos śig | gaṅ gis chos su ’du śes te dge ’dun phye bar gyur pa ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma byed cig |
+
+btsun pa de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa źes bya’o || gaṅ gis de bźin gśegs pa la śes bźin du ṅan sems kyis khrag phyuṅ bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na yaṅ mi snaṅ bar byos śig | gaṅ gis de bźin gśegs pa la śes bźin ma yin par ṅan sems med pas khrag phyuṅ bar gyur na ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma byed cig | btsun pa mu stegs can bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa ste | gaṅ des lta ba ma spaṅs pa ’di ni bsñen par ma rdzogs pa źes bya ste | ñe bar gnas pa na mig lam na mi snaṅ bar phyos śig | de ste des lta ba spaṅs na bsñen par rdzogs pa źes bya ste | ñe bar gnas na mig lam na mi snaṅ bar ma bya źig | btsun pa mu stegs can du soṅ ba’i gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par rdzogs pa źes bya ste | gaṅ gis bslab pa ma phul bar mu stegs can gyi rgyal mtshan bzuṅ bar gyur la | de’i lṅa pa la yaṅ dga’ ba ’di ni bsñen par ma rdzogs pa źes bya ste |
+
+ñe bar gnas na yaṅ mig lam na yaṅ mi snaṅ bar byos śig | gaṅ gis bslab pa phul la mu stegs kyi rgyal mtshan bzuṅ bar gyur nas kyaṅ de’i lta ba la yaṅ mi dga’ bar gyur pa de ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma bya źig | btsun pa sku thabs su gnas pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | kha cig ni bsñen par ma rdzogs pa’o || kha cig ni bsñen par rdzogs pa źes bya ste | gaṅ gis brku sems kyis raṅ gi mtshan ma blaṅs te | lan gñis lan gsum du gso sbyoṅ gi las ñams su myoṅ bar gyur pa ’di ni bsñen par ma rdzogs pa źes bya ste |
+
+ñe bar gnas na’aṅ mig lam na mi snaṅ bar byos śig | gaṅ gis brku sems kyis rab tu ma byuṅ la gso sbyoṅ gi las lan gcig myoṅ ṅam ma myoṅ bar gyur pa ’di ni bsñen par rdzogs pa źes bya ste | ñe bar gnas na yaṅ mig lam na mi snaṅ bar ma bya śig | btsun pa so sor gnas pa’i gaṅ zag bslab pa phul nas khyim pa’i dṅos por mchis ba las de slar legs par gsuṅs pa’i chos ’dul ba la bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes ni bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa sṅar noṅs pa byuṅ ba bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun pa ji tsam gyis na sṅar noṅs pa byuṅ ba źes bgyi || u pā li gaṅ gis sṅar rab tu byuṅ la bslab pa ma phul bar phas pham pa bźi las gaṅ yaṅ ruṅ ba’i phas pham pa byuṅ bar gyur pa daṅ | des bslab pa ma phul nas khyim pa’i dṅos por soṅ ba las des slar yaṅ legs par gsuṅs pa’i chos ’dal pa la rab tu byuṅ bsñen par rdzogs nas dge sloṅ gi dṅos por ’dod pa ’di ni sṅon ñes pa byuṅ ba’i gaṅ zag ces bya’o || btsun pa bcom ldan ’das kyis sṅon noṅs pa byuṅ ba’i gaṅ zag bsñen par rdzogs par ma bya źig ces gsuṅs na |
+
+btsun pa sṅon noṅs pa byuṅ ba’i gaṅ zag bsñen par bgyis na bsñen par rdzogs par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ des dge sloṅ ma thun moṅ ma yin pa’i phas pham par gyur pa daṅ | des bslab pa phul te khyim pa’i dṅos por soṅ na der mtshan ’phos te skyes par gyur nas legs par gsuṅs pa’i chos ’dul ba la rab tu byuṅ źiṅ bsñen par rdzogs te dge sloṅ gi dṅos por ’dod pa daṅ | dge sloṅ gis bsñen par rdzogs par byas na ’di ni bsñen par rdzogs pa źes bya’o || btsun pa bcom ldan ’das kyis dge sloṅ ma lan gcig slar babs pa rab tu dbyuṅ źiṅ bsñen par rdzogs par ma bya źig ces gsuṅs na | de ste btsun pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+bsñen par ma rdzogs pa źes bgyi | bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun ba sṅar ’khrugs pa’i gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | bsñen par ma rdzogs pa źes bgyi | bsñen par ma rdzogs pa źes bya | kha cig ni bsñen par ma rdzogs pa źes bya ste | gaṅ gis lo śur ma lon par śes pa daṅ | des chos par ’dul ba ’di yin źes khas blaṅs pa’i gaṅ zag de dge sloṅ gis bsñen par rdzogs par byas na ’di ni bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa de ni ’das pa daṅ bcas par mi ’gyur ro || btsun pa ñe bar phyogs pas bslab pa phul te khyim pa’i dṅos por mchis nas legs par gsuṅs pa’i chos ’dul ba la bsñen par rdzogs par bgyis na |
+
+bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bslab pa stsal bas bslab pa phul te khyim pa’i dṅos por mchis pa las | de slar legs par gsuṅs pa’i chos ’dul ba la rab tu byuṅ źiṅ bsñen par rdzogs te dge sloṅ gi dṅos por ’tshal ba daṅ de dge sloṅ gis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bu lon chags pa bsñen par rdzogs par bgyis na bsñan par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste |
+
+bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa nad pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa mkhan po ma mchis par bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs kar mkhan po spoṅ na bsñen par rdzogs pa źes bgyi’am | u pā li kha cig ni bsñen par rdzogs pa źes bya’o || kha cig ni bsñen par ma rdzogs pa źes bya ste |
+
+gaṅ gis dge sloṅ ñid la mi rigs pa’o|| ṅo tsha med pa’o ||’dzem pa med pa’o źes smod ciṅ mkhan po spoṅ ba ’di ni bsñen par ma rdzogs pa źes bya’o || gaṅ gis mkhan po la mi rigs pa’o || ṅo tsha med pa’o źes smod kyis dge sbyoṅ ñid la ma yin pa mkhan po spaṅs pa ’di ni bsñen par rdzogs pa źes bya’o || btsun pa bcom ldan ’das kyis ’khor sun ’byin pa’i gaṅ zag rab tu dbyuṅ źiṅ bsñen par rdzogs par ma bya źig ces gsuṅs na | btsun pa des bsñen par rdzogs par bgyis na bsñen par bgyis na bsñen par rdzogs par rdzogs pa źes bgyi’am | u pā li ’khor sun ’byin pa bźi ste | sṅar ’khrugs pa ma gtogs pa’i lhag ma rnams ni bsñen par rdzogs pa źes bya ste |
+
+bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pa phyogs gcig tu mchis la gnas bźir gaṅ zag bźi bsñen par rdzogs par bgyid du gnaṅ ṅam | gnaṅ ste | de yaṅ ’di ltar las byed pa’i dge sloṅ gnas bźi char gyi mtshams su śiṅ ṅam | khar ba’am | re lde rnams kyis mnan te re re nas sam | gñis gñis nas sam | gsum gsum nas bsñen par rdzogs par bya ste | bźir ma tshaṅ na’o || btsun pa las gcig gis gñis sam gsum bsñen par rdzogs par gnaṅ ṅam | u pā li gnaṅ ṅo || btsun pa las bgyid pa’i dge sloṅ phyogs gcig tu mchis na gsol ba gcig daṅ las gcig gis gaṅ zag bźi bsñen par rdzogs par bgyis na las kyaṅ bgyis la dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam |
+
+u pā li yod de | ’di ltar yaṅ las byed pa’i dge sloṅ gis mtshams mnan te | mtshams su gnas sam | mtshams su ’greṅ ṅam | mtshams su ’dug nas | gñis ni mtshams kyi naṅ du bźag gñis ni mtshams kyi phyi rol du bźag ste las byed pa’o || btsun pa nub kyi ba laṅ spyod pa’am | śar gyi lus ’phags kyi gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || btsun pa byaṅ gi sgra mi sñan gyi gaṅ zag bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste |
+
+bsñen par rdzogs par byed pa yaṅ ’das pa daṅ bcas pa’o || btsun pa dogs la mchis pas graṅs su bskaṅs te nam mkha’ la mchis pa bsñen par rdzogs par gnaṅ ṅam | u pā li mi gnaṅ ṅo || btsun pa nam mkha’ la mchis pas graṅs su bskaṅs te dog sa la mchis pa bsñen par rdzogs par gnaṅ ṅam | u pā li mi gnaṅ ṅo || btsun pa dog sal mchis pa’i las bgyid pas nam mkha’ la mchis pa’i las bgyid par gnaṅ ṅam | u pā li mi gnaṅ ṅo || btsun pa nam mkha’ la mchis pa’i las bgyid pas dog sa la mchis pa’i las bgyid du gnaṅ ṅam | u pā li mi gnaṅ ṅo || de bźin du mtshams kyi naṅ na ’dug pa daṅ | mtshams kyi phyi rol na ’dug pa yaṅ bźir bya’o || ||’dul ba gźuṅ dam pa |
+
+bam po bcu drug ba | btsun pa bcom ldan ’das kyis ljoṅs mtha’ ’khob tu ’dul ba ’dzin pa daṅ lṅas bsñen par rdzogs par byos śig ces gsuṅs na | btsun pa bcur yaṅ mchis la | mchis bźin du ’dul ba ’dzin pa daṅ bźis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bcom ldan ’das kyis ljoṅs kyi dbus su ’dul ba ’dzin pa daṅ graṅs bcus lhag pa yaṅ ruṅ bas bsñen par rdzogs par ’gyur ro źes gsuṅs na | btsun pa graṅs ñi śu ’am lhag par kyaṅ ruṅ ste | mchis bźin pa las graṅs ñi śu las ñuṅ bas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+bsñen par ma rdzogs pa źes bgyi | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bcom ldan ’das kyis rnam pa lṅas ni bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par ’dod pa’i miṅ nas brjod nas las mi ñams par byed pa’i bar du’o źes gsuṅs na | btsun pa las bgyid pas bsñen par rdzogs par bgyid pa na bsñen par rdzogs par ’tshal pa’i miṅ nas ma brjod la | mkhan po’i miṅ nas brjod | dge ’dun gyi miṅ nas brjod | gsol ba yaṅ bgyis | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste |
+
+bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bsñen par rdzogs par ’tshal ba’i miṅ nas brjod | dge ’dun gyi miṅ nas brjod la | mkhan po’i miṅ nas ma brjod | gsol pa yaṅ bgyis | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bsñen par rdzogs par ’tshal ba’i miṅ nas brjod mkhan po’i miṅ nas brjod de | dge ’dun gyi miṅ nas ma brjod la | gsol ba ni bgyis | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o||
+
+bsñen par rdzogs par ’tshal ba’i miṅ nas brjod | mkhan po’i miṅ nas brjod | dge ’dun gyi miṅ nas kyaṅ brjod | gsol ba ni ma bgyis la | las kyaṅ ma ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || bsñen par rdzogs par ’tshal ba’i miṅ nas brjod | mkhan po’i miṅ nas brjod | dge ’dun gyi miṅ nas brjod | gsol ba yaṅ bgyis la | las ni ñams na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || btsun pa dge tshul pha dge sloṅ ma’i las kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa dge slob ma dge sloṅ gi las kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pa bsñen par rdzogs par bgyid pa’i tshe dus las ’das na bsñen par rdzogs pa źes bgyi’am | u pā li de ste las maṅ du byas par gyur na ni bsñen par rdzogs pa źes bya’o || btsun pa bsñen par rdzogs kar ṅag gcog ciṅ bdag bsñen par ma bgyi śig ces slar smra na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs kar khyim ba lags par ’tshal na bsñen par rdzogs pa źes bgyi’am | bsñen par ma rdzogs pa źes bgyi | ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pa ’phags pa’i skad du bsñen par rdzogs par bgyis pa daṅ | mtha’ ’khob pa des kyaṅ ’phags pa’i skad ma ’tshal na bsñen par rdzogs pa źes bgyi’am | de ste gsuṅ rab ’di daṅ ldan źiṅ rab tu ldan la khas len pa’i sems yod na bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni mi bya ba mṅon par spyad de bsñen par rdzogs par byas pas ’das pa daṅ bcas par ’gyur ro || ||
+
+mdor na |  
+smyon pa sems ’khrugs na ba daṅ ||’on pa glen pa gñid log daṅ ||
+
+ra ro ba daṅ myos pa daṅ ||
+
+sñoms par źugs daṅ ’gro ba mtshan ||
+
+btsun pa smyon pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li de ste bsñen par rdzogs pa’i ’du śes yod la lus sam tshig gis dmigs pas khas blaṅs na bsñen par rdzogs pa źes bya’o || ji ltar smon pa bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyaṅ rgyas par brjod par bya’o || btsun pa gñid log pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li de ste lus daṅ tshig gis dmigs la gsol pa daṅ las byed pa’i tshe gñid kyis log kyaṅ bsñen par rdzogs pa źes bya’o || ji ltar gñid kyis log pa de bźin dur ro ba daṅ |
+
+sñoms par źugs pa rnams la yaṅ brjod par bya’o || btsun pa ’gro ba gźan du gnas pa bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs kar mtshan ’phos na bsñen par rdzogs pa źes bgyi’am | bsñen par rdzogs pa źes bya ste | dge sloṅ ma’i naṅ du sbos śig ||
+
+mdor na |  
+smyon par gyur daṅ sems ’khrugs daṅ ||
+
+na ba ’on pa glen pa daṅ ||
+
+khyim pa dag la sogs pa rnams ||
+
+bslab pa byin daṅ de ltar mtshan ||
+
+btsun pa las bgyid pa’i smon pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li gal te las byed pa’i dge sloṅ gis dge ’adunagyi ’du śes daṅ ldan źiṅ gsol bya byas la las kyaṅ mñams na bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || de bźin ṅu sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | lkugs pa daṅ | ’on pa daṅ | de bźin dur ro ba rnams la yaṅ brjod par bya’o || btsun pa las bgyid pa khyim pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste || bsñen par rdzogs par byad pa rnams ni ’das pa daṅ bcas pa’o ||
+
+de bźin du ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ ma daṅ dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | sṅar ñes pa byuṅ ba daṅ | sṅar ’khrugs pas las bgyid na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o || btsun pa las bgyid pa za mas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams kyaṅ ’das pa daṅ bcas pa’o ||
+
+btsun pa las bgyid pa dge ’dun gyi dbyer na bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o | btsun pa las bgyid pa ’gro ba gźan du gnas pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par ma rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa bsñen par rdzogs par bgyid pa na las bgyid pa’i mtshan ’phos na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || ||
+
+mdor na | smyon pa sems ’khrugs na ba daṅ ||’on pa glen pa gñid log daṅ ||
+
+ra ro ba daṅ myos pa daṅ ||
+
+sñoms par źugs daṅ ’gro ba mtshan ||
+
+khyim pa dag la sogs pa rnams ||
+
+bslab pa byin pa tha ma’o ||
+
+btsun pa mkhan po smyon pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || de bźin du mkhan po sems ’khrugs pa daṅ | nad kyis gzir ba nas | sñoms par źugs pa’i bar rnams so || btsun pa mkhan pa’o ’gro ba gźan du gnas pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa dge tshul pha bsñen par rdzogs par bgyid pa na mkhan po’i mtshan ’phos na bsñen par rdzogs pa źes bgyi’am |
+
+u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o || btsun pa mkhan po khyim pas bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa ni ’das pa daṅ bcas pa’o || de bźin du mkhan po za ma daṅ | ma niṅ nas rgyas par bslab pa stsal ba’i bar du de rnams kyis bsñen par rdzogs par bgyis na bsñen par rdzogs pa źes bgyi’am | u pā li bsñen par rdzogs pa źes bya ste | bsñen par rdzogs par byed pa rnams ni ’das pa daṅ bcas pa’o ||
+
+’dul ba gźuṅ dam pa las bsñen par rdzogs pa’i dṅos po rdzogs s+ho || ||
+
+mdor na | phyed daṅ gsum daṅ bskor ba daṅ ||
+
+bźi pa daṅ ni mtshams daṅ mtshan ||
+
+źig  
+daṅ sṅa ma mtshams daṅ śiṅ ||
+
+dbyuṅ daṅ mi ruṅ khyim pa daṅ ||
+
+dbyuṅ ba tha  
+ma smras pa’o ||
+
+saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa bcom ldan ’das kyis mtshams chen po chod cig ces gsuṅs na | btsun pa mtshams chen po tshad ji tsam | u pā li dpag tshad phyed daṅ gsum mo || de tshun chad ni thams cad kyaṅ chuṅ du ste | dkyil ’khor gaṅ du graṅs bźi bcu bskor bar śoṅ ba’o || btsun pa dpag tshad phyed daṅ gsum las ’das par mtshams bkum na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams so || de las ’das pa ni mtshams ma yin no || de ste mtshams bcad na yaṅ ma bcad pa źes bya’o|| dge sloṅ rnams kyaṅ ’das pa daṅ bcas pa ste |
+
+de bźin du thams cad śes par bya’o || btsun pa ’og gi mtshams gaṅ lags | u pā li chu yod pa’i bar du’o || btsun pa dpag tshad phyed daṅ gsum las ’das pa na chab mchis na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams so || de man chad ni mtshams ma yin no || btsun pa steṅ gi nam mkha’ mtshams gaṅ lags | u pā li ji tsam rtsig rgal lam śiṅ gi rtse mo yod pa’o || btsun pa dpag tshad phyed daṅ gsum las ’das pa na rtsig rgal lam śiṅ gi rtse mo mchis na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams źes bya’o | de yan chad ni mtshams ma yin no ||
+
+btsun pa ri’i rtse mo’i mtshams gaṅ lags | u pā li chu mig yod pa’o || btsun pa dpag tshad phyed daṅ gsum las ’das pa na chab mig mchis na de mtshams źes bgyi’am | u pā li ma yin te | dpag tshad phyed daṅ gsum ni mtshams so || de yan chad ni mtshams ma yin no || btsun pa mtshams la yaṅ mtshams kyis bskor bar gnaṅ ṅam | u pā li mi gnaṅ ste | rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams daṅ | chus bskor pa’i dkyil ’khor ni ma gtogs so || btsun pa las bgyid pa ’phags pas ’phags pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na mtshams bkum pa źes bgyi’am | u pā li mtshams bcad pa źes bya ste |
+
+las byed pa ni ’das pa daṅ bcas pa’o || btsun pa ’phags pas mtha’ ’khob pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na mtshams bskum pa źes bgyi’am | u pā li bcad pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pas mtha’ ’khob pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na mtshams bkum pa źes bgyi’am | u pā li mtshams bcad pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pas ’phags pa’i skad du mtshams bkum pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na mtshams bkum pa źes bgyi’am |
+
+u pā li mtshams bcad pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa steṅ gi nam mkha’ la mtshams dgum par ruṅ dam | u pā li mi ruṅ ste | u pā li de ci’i phyir źe na | mtshams bstan du med pa’i phyir ro || btsun pa ñi ma daṅ zla ba daṅ skar mas mtshams dgum du ruṅ ṅam || u pā li ma ruṅ ṅo || u pā li de ci’i phyir źe na | de ni ’di ltar ñi ma daṅ | zla ba daṅ | skar ma ni mi brtan źiṅ g-yo ba’i phyir ro || btsun pa chu rlabs daṅ | chu rlabs kyi rgyud dam | kluṅ gi ’gram du mtshams dgum du ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na | de ni ’di ltar chu rlabs daṅ |
+
+chu rlabs kyi rgyud daṅ | kluṅ gi ’gram ni g-yo źiṅ mi brtan pa’i phyir ro || btsun pa de ste kluṅ gi ’gram brtan par gyur na mtshams dgum du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa rdzu ’phrul lam sgyu mas mtshams dgum du ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na | de ni ’di ltar ’phrul daṅ sgyu ma ni tha sñad du mi ’dogs pa’i phyir ro || btsun pa kluṅ ṅam | yur ba las mtshams bzlar ruṅ ṅam | u pā li mi ruṅ ste | de kluṅ ṅam yur chu rtag tu mi ’bab par gyur pa’o || btsun pa rtag tu ’bab pa’i chu gtiṅ zab pa las mtshams bzla bar ruṅ ṅam | u pā li ruṅ ste | ’di ltar yaṅ kluṅ daṅ yur chu de las śiṅ ṅam rtsig pa ’am re lde rnams kyis bkab par gyur pa’o||
+
+btsun pa de ste śiṅ dam re lde ’jig pa’i chos su gyur na źig pa źes bgyi’am | de ste sbyor ba btaṅ na źig pa źes bya’o ||’on te slar dgab par sbyor ba ma btaṅ na ma źig pa źes bya’o || btsun pa las bgyid pa mtshams gcod pa na mtshan gyur na mtshams bcad pa źes bgyi’am | u pā li mtshams bcad pa źes bya’o || btsun pa mtshams kyis mtshams dgrol du ruṅ ṅam | u pā li rgyaṅ grags kyi mtshams daṅ || rtsig pa’i mtshams ma gtogs pa gźan mi ruṅ ṅo || btsun pa mtshams ’jig pa rnam pa du mchis | u pā li lṅa ste | mtshams med pa daṅ | dge sloṅ med pa daṅ | re ba med pa daṅ | gsol ba daṅ | las daṅ lṅa yin no ||
+
+btsun pa sṅon gyi mtshams ma bkrol bar mtshams gźan dgum du ruṅ ṅam | u pā li rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams daṅ | dkyil ’khor gyi mtshams ma gtogs par mi ruṅ ṅo || u pā li de ci’i phyir źe na | gsol ba daṅ las kyis mtshams bcad do || gsol ba daṅ las kyis mtshams dgrol lo || btsun pa mtshams bkum pas mtshams dgrol ba’am | mtshams bkrol bas mtshams bkum par ’gyur ba mchis sam | u pā li yod de | las kyis mtshams bcad na rgyaṅ grags daṅ | rtsig pa’i mtshams dgrol ba źes bya’o || las kyis mtshams bkrol na rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams bcad pa źes bya’o || btsun pa mchi ba’i rjes su mchi ba gaṅ u pā li mtshams so ||
+
+btsun pa mchis pa’i rjes su mchis pa gaṅ | u pā li mtshams so || btsun pa gnas bźi ’am | lṅa ’am | de las maṅ yaṅ ruṅ śiṅ gcig gis mtshams dgum par ruṅ ṅam | u pā li ruṅ ste | ji tsam du mtshams bsgrags śiṅ gźag par nus pa’i bar du’o || btsun pa mtshams nas mtshams spo bar ruṅ ṅam | u pā li mi ruṅ ste | rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams ni ma gtogs so || btsun pa spo mi ’tshal ba’i mtshams du | u pā li gcig ste | las kyi mtshams sam chu mig gam khron pa’o || btsun pa ruṅ ba’i sa daṅ | mi ruṅ ba’i sa’o źes bgyi na | btsun pa ruṅ pa’i sa gaṅ lags u pā li gnas gaṅ na mtshams kyi naṅ na ruṅ ba’i gnas su byin gyis brlabs par gyur pa ’di ni ruṅ ba’i sa źes bya’o ||
+
+btsun pa mi ruṅ ba’i sa gaṅ lags | u pā li mtshams kyi naṅ du ruṅ ba’i gnas byin gyis ma rlabs par gyur pa ’di ni mi ruṅ ba’i sa źes bya’o || u pā li dam pa’i chos yod pa’i bar du mi ruṅ ba’i sa yaṅ yod do || u pā li dam pa’i chos med par gyur na thamasacada kyaṅ ruṅ ba’i sa’o|| btsun pa ji tsam gyis na dam pa’i chos mchis pa źes bgyi | u pā li gaṅ gi tshe nan tan byed pa rnams nan tan byed ciṅ las kyaṅ byed de nan tan du bya bas nan tan byed la las kyaṅ byed pa’i bar du ni dam pa’i chos yod pa źes bya’o || btsun pa ji tsam gyis na dam pa’i chos mchis par gyur pa źes bgyi | u pā li gaṅ gi tshe nan tan mi byed ciṅ las kyaṅ mi byed de nan tan byed pas nan tan mi byed la las mi byed pa’i tshe |
+
+dam pa’i chos med par gyur pa źes bya’o || btsun pa las bgyid pa khyim pas mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || de bźin du las byed pa za ma daṅ ma niṅ daṅ | dge sloṅ ma sun phyuṅ daṅ | pha daṅ | ma daṅ dgra bcom pa bsad pa daṅ || de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ || mu stegs can daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | sṅar ’khrugs pa rnams kyis mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || btsun pa las bgyid pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis mtshams bkum na mtshams bkum pa źes bgyi’am |
+
+u pā li mtshams bcad pa źes ni bya la | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pa smyon pas mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li de ste dge sloṅ gi ’du śes daṅ ldan la mtshan ma rnams kyaṅ ston nus śiṅ gsol ba yaṅ byas te las mñams na mtshams bcad pa źes bya’o || de bźin du las byed pa sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | ’on pa rnams kyaṅ brjod par bya’o || btsun pa las byed pa ’gro ba gźan du gnas pas mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || btsun pa mtshams bkum pa na las bgyid pa’i dge sloṅ dus las ’das na mtshams bkum pa źes bgyi’am |
+
+u pā li de ste mtshams bsgrags par yaṅ rtogs la | las kyaṅ maṅ du byas par gyur na mtshams bcad pa źes bya’o || u pā li de ste mtshams bsgrags par yaṅ ma rtogs la las kyaṅ maṅ du ma byas par gyur na mtshams ma bcad pa źes bya’o || de bźin du khyim pa yin par śes pa daṅ | ma niṅ yin pa daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba yin pa daṅ | mu stegs can daṅ | mu stegs can du soṅ ba yin pa daṅ | rkun gnas daṅ | mi gnas pa yin pa daṅ | so sor gnas pa yin pa daṅ | sṅar ñes pa byuṅ ba yin pa daṅ | sṅar ’khrugs pa yin par śes pa nas |
+
+de bźin du ’gro ba gźan du gnas pa bdag ñid yin par śes pa’aṅ rgyas par brjod par bya’o|| btsun pa mtshams ’gums pa na dge ’dun gyi dbyen bgyis par ’tshal ba daṅ ñe bar phyogs pa daṅ | bslab pa stsal ba lags par ’tshal na mtshams bkum pa źes bgyi’am | u pā li mtshams bcad pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa khyim pas graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || de bźin du ma niṅ nas sṅar ’khrugs pa rnams kyi bar du de dag gis graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ za mas graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am |
+
+u pā li bcad pa źes mi bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis graṅs su bskaṅs te mtshams bkum na mtshams bkum pa źes bgyi’am | u pa li mtshams bcad pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ||
+
+mdor na |  
+mtshams daṅ ruṅ ba’i gnas dag daṅ ||
+
+las gcig kluṅ yaṅ de bźin te ||
+
+źig pa daṅ ni gliṅ gsum daṅ ||
+
+groṅ daṅ gsum pa de bźin no ||
+
+btsun pa mtshams kyi mtshan ma mchis par gyur na mtshams źig pa źes bgyi’am | u pā li źig pa źes bya’o || btsun pa mtshams źig na ruṅ ba’i gnas kyaṅ źig pa źes bgyi’am | u pā li źig pa źes bya’o || btsun pa las gcig daṅ gsol ba gcig gis las bgyid pa phyogs gcig tu mchis te gnas bźir mtshams dgum par ruṅ ṅam | u pā li ruṅ ste | ji ltar yaṅ las byed pa’i dge sloṅ des gnas bźi’i mtshams su śiṅ ṅam | dbyig pa ’am | re lde la mnan te mtshams bcad pa’o || btsun pa mtshams dgum pa’i gnas su kluṅ ṅam yur chus mtshams non na mtshams źig pa źes bgyi’am | u pā li de ste mtshams kyi mtshan ma brtan pa yod na ma źig pa źes bya’o||
+
+de ste mtshams kyi mtshan ma med par gyur na źes bya’o || btsun pa mtshams źig na chos gos daṅ mi ’bral ba’i sdom pa yaṅ ma mchis pa źes bgyi’am | mchis pa źes bgyi | u pā li yod pa źes bya’o || btsun pas ni las kyi mtshams su chos gos daṅ mi ’bral ba’i sdom pa skos śig ces gsuṅs na | btsun pa rgyaṅ grags kyi mtshams daṅ | rtsig pa’i mtshams la yaṅ chos gos daṅ mi ’bral ba’i sdom pa bsko bar bgyi’am | de ste dgos par gyur na skos śig | btsun pa groṅ daṅ gtsug lag khaṅ lhan cig tu mchis te mtshams ’brel bar gyur na de la chos gos daṅ mi ’bras bar gaṅ tshun chad bsko bar bgyi | groṅ gi ñen kor ma gtogs pa’o ||
+
+btsun pa bcom ldan ’das kyis ni groṅ ṅam groṅ gi ñen kor ma gtogs par gos daṅ mi ’bral ba’i sdom pa’o źes gsuṅs na | chos gos daṅ mi ’bral ba’i sdom pa bskos pa las groṅ źig der btsugs na de phyogs su chos gos daṅ mi ’bral ba’i sdom pa źig par ’gyur ram | u pā li źig pa źes bya’o || btsun pa chos gos daṅ mi ’bral ba’i sdom pa bskos pa las groṅ gud du ’phos na btsun pa ci’i phyir phyogs der yaṅ chos gos daṅ mi ’bral bar sdom par bsko bar bgyi’am | u pā li mi dgos te | sṅon gyi sdom pa gsos pas chog go || ||
+
+mdor na | dran pa bźi pa gsum pa daṅ || lṅa pa daṅ ni gñis mtshan daṅ || ñes pa gñis daṅ skabs ’byed daṅ || sems pa ’dug pa laṅs pa daṅ || khyim pa dag la sogs pa daṅ || smyon pa ’chad daṅ maṅ po’o ||
+
+btsun pa dge ’dun gyis skya reṅs śar ba’i tshe deṅ ni bdag cag gi gsol sbyoṅ ṅo źes dran par gyur na | dge sloṅ de dag gis gso sbyoṅ ji ltar bgyi | deṅ bdag cag gi gso sbyoṅ ṅo źes sems las tshig du brjod ciṅ | ’on te de na so sor thar pa klog na bklags pa źes bya ste | dge sloṅ de dag gis gso sbyoṅ yaṅ byas mod kyi ’das pa daṅ bcas par ’gyur ro || btsun pa bcom ldan ’das kyis gso sbyoṅ gi las la rnam pa bźi ste | chos bźin ma yin par byed ciṅ ma ’dus pa daṅ | chos bźin ma yin pa la ’dus pa daṅ | chos bźin la ma ’dus pa daṅ | chos bźin la ’dus pa rnams so źes gsuṅs na | chos bźin ma yin par byed ciṅ ma ’dus pa gaṅ źe na |
+
+gaṅ gi tshe so sor thar pa bklag par bya ba de’i tshe mi klog | gaṅ gis bklag par bya ba des mi klog | ji ltar bklag par bya ba de ltar mi klog | ji srid du bklag par bya ba de srid du mi klog pa daṅ ma ’dus par gyur pa’o || chos bźin ma yin pa la ’dus pa gaṅ źe na | gaṅ gi tshe na so sor thar pa bklag par bya ba de’i tshe mi klog pa nas rgyas par ji srid du bklag par bya ba de srid du mi klog ciṅ ’dus par gyur pa’o || chos bźin la ma ’dus pa gaṅ źe na | gaṅ gi tshe so sor thar pa bklag par bya ba de’i tshe klog | gaṅ gis bklag par bya ba des klog | ji ltar bklag par bya ba de ltar klog | ji tsam du bklag par bya ba de tsam du bklags pa daṅ ma ’dus par gyur pa’o ||
+
+chos bźin las ’dus pa gaṅ źe na | gaṅ gi so sor thar pa bklag par bya ba de’i tshe klog pa nas rgyas par ji srid du bklag pa de srid du klog ciṅ ’dus par gyur pa’i bar du’o || btsun pa ’phags pas ’phags pa’i skad du so sor thar bklags pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | so sor thar pa’i mdo klog pa yaṅ ’das pa daṅ bcas pa’o || mtha’ ’khob pas ’phags pa’i skad du so sor thar pa bklags pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste |
+
+so sor thar klog pa yaṅ ’das pa daṅ bcas pa’o ||’phags pas mtha’ ’khob pa’i skad du so sor thar pa bklags pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na gsol sbyoṅ bgyis pa źes bgyi’am | u pā li byas pa źes mi bya ste | so sor thar pa’i mdo klog pa yaṅ ’das pa daṅ bcas pa’o || mtha’ ’khob pas mtha’ ’khob pa’i skad du so sor thar pa’i mdo bklags pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na gso sbyoṅ bgyis pa źes bgyi’am | u pā li byas pa źes mi bya ste || so sor thar pa’i mdo klog pa yaṅ ’das pa daṅ bcas pa’o || btsun pas la gnas pa’i graṅs nam mkha’ la gnas pas bskaṅs te so sor thar pa’i mdo klog pa bklags na gso sbyoṅ bgyis pa źes bgyi’am |
+
+u pā li ma byas po źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa nam mkha’ la gnas pa’i graṅs sa la gnas pas bskaṅs te so sor thar pa’i mdo klog pa bklags na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa sa la gnas pa rnams la nam mkhar gnas pas so sor thar pa’i mdo klog ciṅ gso sbyoṅ bgyis na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge ’dun de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa nam mkha’ la gnas pa rnams las la gnas pas so sor thar pa’i mdo klog ciṅ gso sbyoṅ bgyis na gso sbyoṅ bgyis pa źes bgyi’am |
+
+u pā li ma byas pa źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || de bźin du mtshams kyi naṅ na ’dug pa daṅ | mtshams kyi phyi rol na ’dug par lhan cig rgyas par bźir bya’o || btsun pa so sor thar pa bklag pa la rnam pa du mchis | u pā li rnam pa lṅa ste | gsol ba byas nas gleṅ gźi bklags te lhag ma rnams thos par zad do źes bsgrags pa ’di ni so sor thar pa’i mdo bklag pa daṅ po’o || gsol pa byas nas gleṅ gźi bklags te phas pham pa bźi bklags nas lhag ma rnams thos pa’o źes bsgrags pa ’di ni so sor thar pa’i mdo klog pa gñis pa’o || gsol ba byas te gleṅ gźi bklags te phas pham pa bźi bklags |
+
+dge ’dun gyi lhag ma bcu gsum bklags la lhag ma rnams thos pa’o źes bsgrags pa ’di ni so sor thar pa’i mdo bklag pa gsum pa’o || gsol ba byas te gleṅ gźi bklags | phas pham pa bźi daṅ | dge ’dun gyi lhag ma bcu gsum daṅ | mi mṅon pa gñis bklags nas lhag ma rnams thos pa’o źes bsgrags pa ’di ni so sor thar pa’i mdo bklag pa bźi pa ste | rgyas par klog pa daṅ ’di lṅa’o || btsun pa gso sbyoṅ gi las la rnam pa du | u pā li lṅa ste | bklags pa daṅ | mi bklag par sems bskyed pa daṅ | byin gyis brlabs pa daṅ | yoṅs su dag pa daṅ | skabs ’byed pa daṅ rnam lṅa’o|| btsun pa so sor thar pa’i mdo klog pas klog pa’i mtshan gyur na gso sbyoṅ bgyis pa źes bgyi’am |
+
+u pā li byas pa źas bya’o || btsun pa dge sloṅ phyogs gcig tu mchis pas gnas bźir so sor thar pa’i mdo bklags la gso sbyoṅ yaṅ bgyis na dge sloṅ de dag ’das pa daṅ bcas par mi ’gyur ba mchis sam | u pā li yod de | ’di ltar so sor thar pa’i mdo klog pa’i dge sloṅ de gnas pa’i mtshams su śiṅ ṅam | dbyig pa’am | re ldes mnan te so sor thar mdo bklags pa’o || btsun pa gnas gcig pa’i mtshams kyi naṅ du gnas gcig pa’i dge sloṅ rnams kyis phyogs bźir so sor gso sbyoṅ bgyis na gso sbyoṅ kyaṅ bgyis la | dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam | u pā li yod de | gcig gi gcig dad pa byin pa’o ||
+
+btsun pa so sor thar pa’i mdo klog pa’i dge sloṅ phyogs gcig tu mchis pa mtshams kyi naṅ daṅ mtshams kyi naṅ daṅ mtshams kyi slad rol na gnas pa rnams la so sor thar pa bklags na gso sbyoṅ kyaṅ bgyis la | dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam || u pā li yod de | ’di ltar yaṅ so sor thar pa’i mdo klog pa’i dge sloṅ gis mtshams non te mnan nas mtshams su ’greṅ ṅam ’dug la mtshams kyi naṅ daṅ mtshams kyi phyi rol na nags pa rnams la so sor thar pa bklags pa’o || btsun pa dge sloṅ gis so sor thar pa’i mdo klog pa lṅa las gaṅ yaṅ ruṅ ste | so sor thar pa’i mdo klog pa ma bklags kyaṅ gso sbyoṅ bgyis par ’gyur ba mchis sam |
+
+u pā li yod de skabs ’byed pa’i tshe skabs ’byed pas skabs phye ba’o || btsun pa dge sloṅ gis tshig tu ma smras kyaṅ gso sbyoṅ bgyis par ’gyur ba mchis sam | u pā li yod de | sems bskyed pas so || btsun pas ’khor rnams ma laṅs dge sloṅ rnams ni ma doṅ ba’o źes gsuṅs na | btsun pa ji tsam gyis na ’khor ma laṅs pa źes bgyi | u pā li gaṅ du dge sloṅ bźi ’am | de las maṅ du ’dug par gyur na ma laṅs pa źes bya’o || bźir ma tshaṅ na ni laṅs pa źes bya’o || btsun pa dge sloṅ gis so sor thar pa’i mdo klog pa bklags pa daṅ stan las laṅs te mchis nas dge sloṅ mchis bźin du ’tshal bar ma bgyis kyaṅ kun du ltuṅ bar mi ’gyur ba mchis sam |
+
+u pā li yod de | bśaṅ pa daṅ gci ba’i sor soṅ ste de na yaṅ thos pa’i ñe ’khor las ma ’das pa’o || khyim pas so sor thar pa’i mdo klog pa bgyis te gso sbyoṅ bgyis na gso sbyoṅ bgyis pa źes bgyi’am | u pā li gso sbyoṅ ma byas pa źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du za ma daṅ | ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ’gro ba gźan du gnas pa nas | sṅar ’khrugs pa’i bar du de dag ni | u pā li gso sbyoṅ ma byas pa źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis so sor thar pa’i mdo klog pa bgyis te gso sbyoṅ bgyis na bgyis pa źes bgyi’am |
+
+u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa smyon pas so sor thar pa’i mdo klog pa bgyis na gso sbyoṅ bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | ’on pas so sor thar pa’i mdo klog pa bgyis te gso sbyoṅ bgyis pa źes bgyi’am | gso sbyoṅ byas pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ji ltar so sor thar pa’i mdo klog pa de bźin du maṅ por bskaṅ pa yaṅ rgyas par sbyar ro || ||
+
+mdor na | ma phul blaṅs pa dge ’dun daṅ ||
+
+bźi pa daṅ ni gñis pa mtshan ||
+
+khor ba daṅ ni gcig nas gcig ||
+
+byin daṅ lam daṅ de bźin maṅ ||
+
+saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs te steṅ gi nam mkha’ las re ba med par mchis sam | mtshams kyi slad rol du mchis na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa de ste re ba daṅ bcas pas mchi na dad pa daṅ yoṅs su dag pa ma phul bźes bgyi’am | u pā li ma yin no || btsun pas la gnas pas nam mkha’ la gnas pa rnams la dad pa daṅ yoṅs su dag pa stsal du ruṅ ṅam | u pā li mi ruṅ ṅo || blaṅ du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa nam mkha’ la gnas pas sa la gnas pa rnams la dad pa daṅ yoṅs su dag pa stsal bar ruṅ ṅam |
+
+u pā li mi ruṅ ṅo || blaṅ bar ruṅ ṅam | u pā li mi ruṅ ṅo || de bźin du mtshams kyi nad du ’dug pa daṅ mtshams kyi phyi rol na ’dug pa rnams la yaṅ bźir bya’o || btsun pa dge sloṅ gis dge ’dun thams cad ’dus śiṅ tshogs pa la dad pa daṅ yoṅs su dag pa phul na des dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya’o || sus rma bar bgyi | sus kyaṅ ma yin no || btsun pa dge sloṅ ’phags pas ’phags pa’i skad du dad pa daṅ yoṅs su dag pa phul ba daṅ | dge sloṅ des kyaṅ ’phags pa’i skad ma ’tshal na dad pa daṅ daṅ yoṅs su dag pa phul ba źes bgyi’am || u pā li ma yin no ||’phags pas mtha’ ’akoba pa’i skad du dad pa daṅ yoṅs su dag pha phul ba daṅ |
+
+dge sloṅ des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || mtha’ ’khob pas mtha’ ’khob pa’i skad du dad pa daṅ yoṅs su dag pa phul ba daṅ | dge sloṅ des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || mtha’ ’khob pas ’phags pa’i skad du dad pa daṅ yoṅs su dag pa phul ba daṅ | dge sloṅ des kyaṅ ’phags pa’i skad du ma ’tshal na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis lus kyi dmigs pas skad ma brjod na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am |
+
+u pā li phul ba źes bya’o || tshig gis smras pa lus kyis ma lags na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya’o || lus daṅ tshig gis smras na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya’o || lus kyis kyaṅ ma lags tshig gis kyaṅ ma lags na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ yoṅs su dag pa stsal ba las dad pa daṅ yoṅs su dag pa len pa’i dge sloṅ mtshan ’phos na ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa gcig nas gcig tu brgyud de dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am |
+
+u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa chad pa khor bas dad pa daṅ yoṅs su dag pa phul na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa phul nas khyim par khas blaṅs na dad pa phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || de bźin du ma niṅ lags par khas blaṅs pa nas | sṅar ’khrugs pa lags par khas blaṅs pa’i bar du rgyas par dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa phul nas za ma lags par khas blaṅs na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am |
+
+u pā li ma phul ba źes bya’o || de ste dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams lags par khas blaṅs na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs nas khyim ba lags par khas blaṅs na dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || de bźin du ma niṅ lags par khas blaṅs pa nas | sṅar ’khrugs pa lags par khas blaṅs pa’i bar du rgyas par dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs pa daṅ |
+
+za ma daṅ | mi gnas pa daṅ | so sor gnas pa rnams lags par kas blaṅs na dad pa daṅ yoṅs sudaga pa ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dge sloṅ gis dge ’dun gyi dbyen bgyis pa lags par khas blaṅs pa’am | ñe bar phyogs pa daṅ | bslab pa stsal ba lags par khas blaṅs na dad pa daṅ yoṅs sudaga pa ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs te dge ’dun gyi naṅ du mchis nas khyim pa lags par khas blaṅs na dad pa daṅ yoṅs sudaga pa ma phul ba źes bgyi’am | u pā li phul ba źes bya’o | de bźin du mi niṅ nas sṅar ’khrugs pa lags par khas blaṅs pa’i bar du rgyas par dad par dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am |
+
+u pā li phul ba źes bya’o || btsun pa dge sloṅ gis dad pa daṅ yoṅs su dag pa blaṅs te dge ’dun gyi naṅ du mchis nas za ma lags par khas blaṅs na dad pa daṅ yoṅs su dag pa phul ba źes bgyi’am | u pā li ma yinano || de bźin du dge ’dun gyi dbyen bgyis pa daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams lags par khas blaṅs na | btsun pa dad pa daṅ yoṅs su dag pa ma phul ba źes bgyi’am | u pā li ma yin no ||
+
+gso sbyoṅ gi dṅos po rdzogs so || ||
+
+’dul ba gźud dam pa | bam po bcu bdun pa |
+
+mdor na | bźi pa rnam bźi pa daṅ ||
+
+dṅos po gnas gñis de bźin te ||
+
+dran pa ’gro ba  
+spaṅs pa daṅ ||
+
+’dug pa dag daṅ laṅs pa mtshan ||
+
+khyim pa dag la sogs pa daṅ  
+\||
+
+smyon pa daṅ ni chad pa’i graṅs | saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa skabs ’byed pa’i las la rnam pa du mchis | u pā li bźi ste | chos bźin ma yin pas bskabs ’byed ciṅ ma ’dul ba daṅ | chos bźin ma yin par ’dus pa daṅ | chos bźin du ma ’dus pa daṅ chos bźin du ’dus pa’o || chos bźin ma yin pas skabs ’byed pa gaṅ źe na | gaṅ gi tshe skabs ’byed par bya ba de’i tshe na skabs ’byed pa’i mi byed pa daṅ | ji ltar skabs dbye ba de ltar skabs ’byed pa de mi byed pa daṅ | ji tsam du skabs dbye bar bya ba de tsam du skabs ’byed par mi byed pa daṅ | gaṅ gis skyabs dbye bar bya ba des skabs dbye bar mi byed pa daṅ |
+
+ma ’dus par kyaṅ gyur pa’o || chos ma yin pas ’dus pa gaṅ źe na | gaṅ gi tshe skabs dbye bar bya ba de’i tshe na skabs ’byed par mi byed pa nas | gaṅ gis skabs dbye bar bya ba des skabs ’byed par mi byed pa’i bar du rgyas par brjod de ’dus par yaṅ gyur pa’o || chos bźin du ma ’dus pa gaṅ źe na | gaṅ gi tshe skabs dbye bar bya ba de’i tshe na skabs ’byed par byed pa daṅ | ji ltar skabs dbye ba de ltar skabs ’byed par byed pa daṅ | ji tsam du skabs dbye bar bya ba de tsam du skabs ’byed par byed pa daṅ | gaṅ gis skabs dbye bar bya ba des skabs ’byed par byed ciṅ ma ’dus par kyaṅ gyur pa’o || chos bźin du ’dus pa gaṅ źe na |
+
+gaṅ gi tshe skabs dbye bar bya ba de’i tshe na skabs byed pa nas gaṅ gis skabs dbye bar bya ba des skabs ’byed pa’i bar du rgyas par brjod de ’dus par kyaṅ gyur pa’o || btsun pa ’phags pas ’phags pa’i skad du skabs phye ba daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na skabs phye pa źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o ||’phags pas mtha’ ’khob pa’i skad du skabs phye ba daṅ | dge sloṅ de dag kyaṅ mtha’ ’khob pa’i skad ma ’tshal na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o ||
+
+mtha’ ’khob pas mtha’ ’khob pa’i skad du skabs phye ba daṅ | dge sloṅ de dag kyaṅ mtha’ ’khob pa’i skad ma ’tshal na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || mtha’ ’khob pas ’phags pa’i skad du skabs phye ba daṅ | dge sloṅ de dag kyaṅ ’phags pa’i skad ma ’tshal na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas so || btsun pa sa la gnas pa’i graṅs nam mkha’ la gnas pas bskaṅs te skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o ||
+
+btsun pa nam mkha’ la gnas pa’i graṅs sa la gnas pas bskaṅs te skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa sa la gnas pas nam mkha’ la gnas pa rnams la skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa nam mkha’ la gnas pas sa la gnas pa rnams la skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || de bźin du mtshams kyi naṅ na ’khod pa daṅ | mtshams kyi phyi rol na ’khod pa rnams lhan cig tu rnam pa bźir bya’o ||
+
+btsun pa bcom ldan ’das kyis gaṅ skabs ’byed pa de ñid kyi tshe dṅos po ni yod | gaṅ zag ni med do źes gsuṅs na | btsun pa dṅos po ni gaṅ lags | gaṅ zag ni gaṅ lags | ñes pa ni dṅos po’o || ñes pa byed pa ni gaṅ zag ces bya’o || btsun pa tshig tu ma brjod ciṅ skabs phye bar ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ des spriṅ yig gam lag brdas skabs phye ba źes bya’o || btsun pa dge sloṅ źig phyogs gcig tu ’greṅ nas gnas bźir skabs ’byed na skabs phye bar ’gyur ba mchis sam || u pā li yod de | ’di ltar yaṅ skabs ’byed pa’i dge sloṅ des gnas bźi’i mtshams su śiṅ dam re ldes mnan te skabs ’byed pa’o ||
+
+btsun pa gnas kyaṅ gcig mtshams kyaṅ gcig par lhan cig gnas pa’i dge sloṅ de dag gis phyogs bźir skabs phye na skabs phye bar yaṅ ’gyur la dge ’dun de dag kyaṅ ma ’dus par ’gyur ba mchis sam | u pā li yod de | gcig la gcig dad pa byin pa’o || btsun pa dge ’dun thams cad kyis skya reṅs śar ba na dran par gyur na dge sloṅ dag gis skabs ji ltar dbye bar bgyi | deṅ ni bdag cag gis skabs dbye ba’o źes tshig tu brjod par bya’o || yaṅ na de ni tshig gsum pas skabs phye na phye ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || bcom ldan ’das kyis gaṅ gñen gyi don gyi slad du dbyar gyi naṅ du skabs phye śig ces gsuṅs na |
+
+btsun pa thabs ji ltar stsal bar bgyi | u pā li gaṅ riṅ du gnas la skabs ’byed pa’i tshe ’oṅ mi nus pa’o || btsun pa dge sloṅ gis gñen gyi don gyi slad du dbyar gyi naṅ du skabs phye ste źag bdun nam | bźi bcur yaṅ ruṅ byin gyis brlabs nas mchis pa las btsun pa de ste skabs ’byed pa bcwa lṅa pa’i skabs dbye ba de ñid kyi tshe slar mchis na ci des kyaṅ skabs dbye bar bgyi’am | u pā li ma yin te | de la ni skabs phye ba des chog go || btsun pa dge sloṅ źig skabs ’byed pa tshes bcwa lṅa pa ñid kyi tshe spaṅs na de daṅ lhan cig skabs dbye bar bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis gaṅ dge sloṅ gi ’khor rnams ma laṅs ma doṅ pa’o źes gsuṅs na |
+
+btsun pa ji tsam gyis na ’khor ma laṅs pa bgyi u pā li gaṅ du dge sloṅ bźi ’am | lṅa ’am de las maṅ yaṅ ruṅ ste ’khod par gyur na ma laṅs pa źes bya’o || bźi las ñuṅ na ma laṅs pa źes bya’o || btsun pa skabs dbye ba bcwa lṅa pa de ñid kyi tshe stan las laṅs te soṅ nas dge sloṅ mchis bźin du ’tshal bar ma bgyis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar dge sloṅ bśaṅ pa daṅ gci ba’i sar soṅ la de yaṅ thos pa’i ñe ’khor las ma ’das pa’o || btsun pa skabs ’byed par bgyid pa skabs ’byed pa’i tshe mtshan ’phos te dge sloṅ mar gyur nas skabs phye na skabs phye ba źes bgyi’am | u pā li skabs phye ba źes bya’o ||
+
+btsun pa skabs ’byed pa khyim pas phye na phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du za ma daṅ | ma niṅ daṅ | mi gnas pa daṅ | ’gro ba gźan du gnas pa nas | rgyas par sṅar ’khrugs pa rnams kyi bar du yaṅ skabs ma phye ba źes bya ste | dge ’dun de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa dge ’dun gyi dbyen bgyi ba daṅ | ñe bar phyogs pa daṅ | bslab pa stsal bas skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa skabs ’byed pa smyon pas skabs phye na skabs phye ba źes bgyi ’am |
+
+u pā li skabs phye ba źes bya ste || dge ’dun ni ’das pa daṅ bcas pa’o || de bźin du skabs ’byed pa sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyis skabs phye na skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa phrin gyis skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du spriṅ yig daṅ | lag brda daṅ | gcig nas gcig tu brgyud de skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa gźan zer ro źes skabs phye na skabs phye ba źes bgyi ’am |
+
+u pā li ma yin no || btsun pa khyim pas graṅs su bskaṅs te skabs phye na skabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin du za ma daṅ | ma niṅ daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ’gro ba gźan du gnas pa nas sṅar ’khrugs pa rnams kyi bar du sbyar bar bya’o || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis graṅs su bskaṅs te skabs phye na skabs phye ba źes bgyi ’am | u pā li skabs phye ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa de bźin du sems ’khrugs pa daṅ |
+
+nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa daṅ | gñid log pa daṅ | myos pa daṅ | ra ro ba daṅ | sñoms par źugs pa daṅ | ’gro ba gźan du gnas pa rnams kyis graṅs su bskaṅs te skabs phye na bskabs phye ba źes bgyi’am | u pā li skabs ma phye ba źes ste | dge ’dun ni ’das pa daṅ bcas pa’o || ||
+
+mdor na |  
+phul daṅ blaṅs daṅ dge ’dun daṅ ||
+
+bźi pa daṅ ni gñis daṅ mtshan ||
+
+chad pa bra ba gcig nas gcig ||
+
+lam daṅ maṅ po de bźin no ||
+
+btsun pa dge sloṅ gis dad pa daṅ skabs phye ba blaṅs te steṅ gi nam mkha’ las mtshams gyi slad rol du re ba ma mchis par mchis na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa de ste re ba daṅ bcas nas mchis na ma phul ba źes bgyi’am | u pā li ma yin mod kyi ’das pa daṅ bcas par ’gyur ro | btsun pa sa la gnas pa rnams kyis nam mkha’ la gnas pa rnams la dad pa daṅ skabs dbye ba dbul du ruṅ ṅam | u pā li ma yin no || btsun pa blaṅ du ruṅ ṅam | u pā li ma yin no || btsun pa nam mkha’ la gnas pa rnams kyis sa la gnas pa rnams la dad pa daṅ skabs dbye ba dbul du ruṅ ṅam |
+
+u pā li ma yin no || de bźin du mtshams kyi naṅ na ’khod pa rnams daṅ | mtshams kyi phyi rol na ’khod pa rnams kyaṅ rnam pa bźir brjod par bya’o || btsun pa dge sloṅ dge ’dun thams cad tshogs śiṅ ’khod pa la dad pa daṅ skabs dbye ba phul na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li phul ba źes bya’o || sus bsgrag par bgyi | sus kyaṅ ma yin no || btsun pa dge sloṅ ’phags pas ’phags pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ | dge sloṅ de dag gis kyaṅ ’phags pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no ||’phags pas mtha’ ’khob pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ |
+
+dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa mtha’ ’khob pas mtha’ ’khob pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa mtha’ ’khob pas ’phags pa’i skad du dad pa daṅ skabs dbye ba phul ba daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ skabs ’byed pa ’bul ba’i dge sloṅ gis lus kyis dmigs kyi tshig gis ma lags na dad pa daṅ skabs dbye ba phul ba źes bgyi’am |
+
+u pā li phul ba źes bya’o || de bźin du tshig gis smras kyi lus kyis ma lags pa daṅ | tshig daṅ lus kyis dmigs pas kyaṅ dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li phul ba źes bya’o || btsun pa de ste lus kyis kyaṅ ma dmigs tshig gis ma smras na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ skabs dbye ba ’bul ba’i dge sloṅ mtshan gyur na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li ma yin no || btsun pa chad pa daṅ bra bas dad pa daṅ skabs dbye ba phul na dad pa daṅ skabs dbye ba phul ba źes bgyi’am | u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o ||
+
+btsun pa dad pa daṅ skabs dbye ba gcig nas gcig tu brgyud de smras na dad pa daṅ skabs phye ba phul ba źes bgyi’am | u pā li phul ba źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || dad pa daṅ skabs dbye ba phul nas khyim pa lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || de bźin du ma niṅ lags par khas blaṅs ba nas rgyas par sṅar ’khrugs pa lags pa’i bar du khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes bya’o || btsun pa dad pa daṅ skabs ’byed pa ’bul ba’i dge sloṅ dad pa daṅ skabs dbye ba ’dul ba’i tshe za ma lags par khas blaṅs na dad pa daṅ skabs dbye ba ma phul ba źes bgyi’am |
+
+u pā li ma phul ba źes bya’o || btsun pa de ste dge ’dun gyi dbyen bgyis pa lags par khas blaṅs pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma yin no || btsun pa dad pa daṅ skabs dbye ba len pa’i dge sloṅ gis dad pa daṅ skabs phye ba blaṅs nas dge ’dun gyi naṅ du mchis te khyim pa lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma phul ba źes mi bya’o || de bźin du ma niṅ lags par khas blaṅs pa nas rgyas par sṅar ’khrugs pa lags pa’i bar du khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am |
+
+u pā li ma phul ba źes mi bya’o || btsun pa de ste za ma lags par khas blaṅs na dad pa daṅ skabs phye ba ma phul bźes bgyi’am | u pā li ma yin no || de bźin du dge ’dun gyi dbyen bgyis pa nas bslab pa stsal ba lags pa’i bar du khas blaṅs na dad pa daṅ skabs phye ba ma phul ba źes bgyi’am | u pā li ma yin no ||
+
+skabs ’byed pa’i dṅos po rdzogs s+ho || ||
+
+mdor na |  
+gru daṅ nam mkha’ gsum pa daṅ ||
+
+spyod yul the tshom soṅ ba daṅ ||
+
+mtshan daṅ gsum pa gnas rnams daṅ ||
+
+dbyar gsum pa ’am de bźin no ||
+
+btsun pa dge sloṅ gis phur pa la btags pa’i grur dbyar tshul du źugs na tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || btsun pa de ste dbyar gyi naṅ logs su gru btaṅ na dbyar źig pa źes bgyi’am | u pā li ma yin no || btsun pa dbyar tshul du źugs pa’i dge sloṅ źig źag bdun du byin gyis brlabs te steṅ gi nam mkha’ las mtshams kyi slad rol du mchis na mchis na dbyar źig pa źes bgyi’am | dbyar ma źig pa źes bgyi | u pā li dbyar ma źig pa źes bya’o || btsun pa dge sloṅ gis steṅ gi nam mkha’ la dbyar tshul du źugs na tshul du źugs pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis steṅ gi nam mkha’ la gźal med khaṅ du dbyar tshul du źugs na tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || btsun pa de ste gźal med khaṅ
+
+de nas gnas gźan du mchis na dbyar źig pa źes bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis gaṅ spyod yul la rten te tshul du źugs śig ces gsuṅs na | btsun pa dge sloṅ gi spyod yul ma mchis par dbyar tshul du źugs na tshul daya źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || btsun pa dge sloṅ gis spyod yul la brten te dbyar tshul du źugs par gyur na ci der źag bdun du byin gyis gyis rlabs te mchi bar bgyi’am | u pā li ma yin te | des de ñid la brten nas dbyar tshul du źugs pa’i phyir ro || btsun pa dge sloṅ gis dbyar tshur du źugs te bdag tshul du źugs sam ma źugs źes the tshom za źiṅ dogs par gyur na |
+
+tshul du źugs pa źes bgyi ’am | u pā li tshul du źugs pa źes bya’o || btsun pa de ste the tshom daṅ dogs pa las the tshom daṅ dogs pa bsal ma nus na des slar yaṅ dbyar tshur du ’jug par bgyi’am | u pā li tshul du ’ajugapara bya’o|| btsun pa de’i dbyar gyi tshul gaṅ lags | u pā li sṅa ma’o || btsun pa dge sloṅ gis gnas ’dir dbyar dbyar gnas par bya’o sñam du soṅ ste des der phyin pa daṅ skya reṅs śar nas dbyar phyi mar gyur na dbyar na dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya ste | des der tshul du ’jug par bsams pa’i phyir ro || btsun pa dge sloṅ gis gtsug lag khaṅ źig tu soṅ ste gnas ’dir bdag tshul du ’ajugago źes bsams nas des rkaṅ pa ya gcig ni mtshams kyi naṅ du bźag |
+
+rkaṅ pa gcig ni mtshams kyi phyi rol du bźag pa daṅ skya reṅs śar nas dbyar phyi mar gyur na dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes pa ste | des der tshul du ’jug par bsams pa’i phyir ro || btsun pa dge sloṅ gis dbyar tshul du źugs pa na mtshan gyur na tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || des gnas der gnas par bgyi’am | u pā li ma yin te | dge sloṅ ma’i dbyar mo khaṅ du soṅ la gnas par gyis śig | btsun pa dge sloṅ gis gnas bźir dbyar tshul du źugs kyaṅ dbyar tshul du źugs par ’gyur ba mchis sam | u pā li yod de | ’di ltar dge sloṅ des gnas bźi’i mtshams su śiṅ ṅam |
+
+’od ma ’am | re ldes mnan te dbyar tshul du źugs pa’o || de gaṅ du gnas par bgyi | gaṅ dga’ bar ro || btsun pa de ste śiṅ ṅam | ’od ma’am | re ldes ni ’jig pa’i chos can du ’gyur na dbyar źig pa źes bgyi’am | u pā li ma yinano || des dbyar gaṅ du gnas par bgyi | gar dga’ ba’i gnas gcig tu’o || de’i dbyar gaṅ du gtogs sems kyis gaṅ du bsams pa’o || lhag ma rnams ni btaṅ ba źes bya’o || btsun pa de ste phan chad źag bdun du byin gyis ma brlabs par gnas
+
+de nas gñis por mchis na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o || btsun pa dge sloṅ gis gnas bźi ’am de las maṅ pa’i gnas rnams mtshams gcig tu bgyis te dbyar tshul du źugs na gnas de dag thams cad du dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || des gaṅ du gnas par bgyi | gaṅ dga’ bar ro || btsun pa dge sloṅ gis gnas gcig tu dbyar tshul du źugs te de slan chad gnas gñis pa daṅ | gsum pa daṅ | bźi par dbyar tshul du źugs na źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya’o || gnas gaṅ du | phyi mar ro || btsun pa gaṅ la dbyar gyi tshul sṅa ma yaṅ ma mchis |
+
+phyi ma yaṅ ma mchis na de’i miṅ ji skad ces bgyi | u pā li dbyar źig pa źes bya’o || btsun pa gaṅ las sṅa ma daṅ phyi ma’i dbyar gyi tshul mchis la des kyaṅ źag bdun du byin gyis ma brlabs par mtshams kyi slad rol du don cig gi slad du mchis te slar mchi bar bsams na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o || ci des kyaṅ slar dbyar tshul du ’jug par bgyi’am | u pā li ma yin te | de’i yi dam las ’gal bas na ñes pa ’chags su chug śig | btsun pa ji srid du dbyar tshul du ’jug | u pā li zla ba gsum mo || btsun pa gaṅ dbyar slad mar tshul du źugs par gyur pa des ji ltar tshul nas ’byuṅ bar bgyi |
+
+nam źugs pa na zla ba gsum du gnas pa’i graṅs pa’i graṅs tshaṅ ba’am | yaṅ na rkyen cig byuṅ na yaṅ ruṅ ṅo || || mdo na | skya reṅs bsam pa spaṅs ba daṅ || gnas daṅ rta ba laṅ khyim || śiṅ daṅ grog po phug de bźin || źig pa ’gro yaṅ de bźin te || sde lṅa daṅ ni bsam pa daṅ || btsun po daṅ ni mi gnas pa’o || btsun pa dbyar gyi naṅ logs su dge ’dun ’khrugs nas der yaṅ dge soṅ gis bsams bźin du chos kyi phyogs daṅ | chos ma lags pa’i phyogs la gnas na dbyar źig pa źes bgyi’am | u pā li de ste lta ba sgrogs bźin pa las skya reṅs śar na ni dbyar źig pa źes bya’o || btsun pa bcom ldan ’das kyis yaṅ dge sloṅ gi mdun du dbyar tshul du źugs śig ces gsuṅs na |
+
+btsun pa dge sloṅ gis dge sloṅ ma mchis nas sems bskyed de dbyar tshul du źugs pa źes bgyi’am | u pā li tshul du źugs pa źes bya ste | dge sloṅ yod bźin na ni ’das pa daṅ bcas pa’o || btsun pa dge sloṅ dbyar gyi naṅ logs su spaṅs pa de daṅ lhan cig dbyar gyi gnas su gnas par bgyi’am | u pā li gnas par bya ste | skabs phye nas ma gnas śig | btsun pa bcom ldan ’das kyis ni gaṅ dge sloṅ gis gnas ’di na bdag la dge sloṅ mdo sde ’dzin pa daṅ | ma lta bu ’dzin pa’i dge sloṅ de lta bu dag gis the tshom ma skyes pa dag ni mi skyed | skyes pa ni sel bar byed pa yod dam med pa’i gnas rtogs la dbyar tshul du źugs śig ces gsuṅs na |
+
+btsun pa mdo sde ’dzin pa daṅ | ma lta bu ’dzin pa ma mchis par dbyar tshul du ’jug tu ruṅ ṅam | u pā li ruṅ ṅo || btsun pa ’dul ba ’dzin pa ma mchis par dbyar tshul du ’jug tu ruṅ ṅam | u pā li mi ruṅ ṅo || de ste btsun pa ’dul ba ’dzin pa ma mchis na so sor thar pa’i mdo ’don pa’i dge sloṅ btsal ’tshal lam | so sor thar pa ’don pa med na dbyar tshul du ’jug tu mi gnaṅ ṅo || btsun pa śig rta spyod pa’i khyim mam | ba laṅ rdzi’i khyim du gnas te dbyar tshul tu ’jug tu ruṅ ṅam | u pā li de ste des ’di sñam du dbyar gnas ’di nas gdu du mi ’doṅ bar des bsams na ruṅ ṅo || btsun pa de ste tshul du źugs pa las doṅ na dbyar źig pa źes bgyi’am |
+
+u pā li ma yin no | btsun pa śiṅ druṅ ṅam | ri phrag gam | phug gam | spyil bur dbyar tshul du ’jug tu ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa dge sloṅ gis don źig gi slad du źag bdun nam | bźi bcur byin gyis brlabs te mchis pa las de yaṅ dus ’das par gyur na źag bdun nam | źag bźi bcu byin gyis brlabs pa de źig ces bgyi’am | u pā li ma yin te | don gźan gyis zad par gyis śig | btsun pa dge sloṅ gis źag bdun na skabs ’byed par ’gyur ro sñam nas byin gyis brlabs par mchis na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o || btsun pa de ste źag drug gam | lṅa ’am | bźi ’am | gcig nas tshul nas ’byuṅ bar ’gyur ro sñam nas byin gyis brlabs par mchis na dbyar źig pa źes bgyi’am |
+
+u pā li dbyar źig pa źes bya’o || btsun pa bcom ldan ’das kyis źag bdun du byin gyis rlobs la soṅ śig ces gsuṅs na | btsun pa gaṅ gis byin gyis brlab par bgyi | u pā li sde lṅas so || gaṅ du byin gyis brlab par bgyi | mtshams kyi naṅ du’o || ji ltar byin gyis brlab par bgyi | sems bskyed la tshig tu brjod par bya ste bdag miṅ ’di źes bgyi ba mtshams kyi naṅ gi gnas ’dir dbyar sṅa ma tshul du źugs te | bdag miṅ ’di źes bgyi ba don ’di lta bu’i phyir mtshams kyi slad rol du mchi bar byin gyis brlabs te | bdag gi dbyar ni ’di ñid de dbyar ni ’di ñid du gnas so || btsun pa gaṅ gi don du byin gyis brlab par bgyi |
+
+u pā li sde bdun gyi phyir ro || btsun pa bcom ldan ’das kyis ni źag bźi bcu’i sdom pa stsol cig ces gsuṅs na | gaṅ la stsal bar bgyi | u pā li sde lṅa la’o || btsun pa bcom ldan ’das kyis ni dge ’dun gyi don gyi slad du ni źag bźi bcu’i sdom pa byin cig ces gsuṅs na | btsun pa dge sloṅ daṅ | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha daṅ | dge bsñen pa daṅ | gñen gnas daṅ | ’di las slad rol gyi mu stegs can dge sbyoṅ gźan bram ze daṅ | spyod pa pa daṅ | kun du rgyu ba rnams kyi don gyi slad du źag bźi bcu’i sṅom pa stsal bar bgyi’am | u pā li mi ruṅ ṅo || btsun pa bcom ldan ’das kyis ni źag bcur bsgo bar bya’o źes gsuṅs na |
+
+btsun pa źag sum bcu rtsa dgu la | źag sum bcu’am | źag ñi śur bsgo bar ruṅ ṅam | u pā li ruṅ ṅo || btsun pa źag bźi bcu’i steṅ du yaṅ źag sum bcu rtsa dgu ’am | źag sum bcu ’am | źag ñi śu’am | źag bcu ’am | źag bdun du bsgo bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa źag sum bcu rtsa dgu’i steṅ du źag sum bcu ’am | źag ñi śu ’am | źag bcu ’am | źag bdun du bsgo bar ruṅ ṅam | btsun pa źag bźi bcu’i steṅ du źag bdun du byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na mtshams kyi naṅ du ni źag maṅ du gnas par bya’o || mtshams kyi phyi rol du ni źag ñuṅ ṅu gnas par bya’o ||
+
+btsun pa źag sum bcu rtsa dgu’i steṅ du źag bdun byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa źag sum bcu’am | źag ñi śu ’am | źag bdun gyi steṅ du źag bdun du byin gyis brlab tu ruṅ ṅam | u pā li ruṅ ṅo || btsun pa źag bdun gyi steṅ du źag bźi bcur bsgo bar ruṅ ṅam | u pa li mi ruṅ ṅo || u pā li de ci’i phyir źe na | mtshams kyi naṅ du ni źag maṅ du gnas par bya’o || mtshams kyi phyi rol du ni źag ñuṅ ṅu gnas par bya’o || btsun pa źag bdun gyi steṅ du źag sum bcu rtsa dgur bsgo bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa źag bdun gyi steṅ du źag sum bcu ’am | źag ñi śu ’am | źag bcu ’am |
+
+źag bdun du bsgor ruṅ ṅam | u pā li ruṅ ṅo || btsun pa źag bdun gyi steṅ du yaṅ źag bdun du bsgor ruṅ ṅam | u pā li ruṅ ṅo || btsun pa dge sloṅ dbyar tshul du źugs pa las slob dpon daṅ mkhan po dus bgyis nas des gnas bca’ ba ma rñed de mchis na dbyar źig pa źes bgyi’am | u pā li dbyar źig pa źes bya’o ||
+
+dbyar gyi dṅos po rdzogs so || ||
+
+mdor na |  
+lham gñis pags pa rnam gñis daṅ ||
+
+dom lpags yaṅ na mjug ma daṅ ||
+
+mal stan mtho daṅ mal stan che ||
+
+lham yu can daṅ śiṅ lha ma mo ||
+
+btsun pa bcom ldan ’das kyis lham mi ruṅ ba rnam pa lṅa ma ’chaṅ śig ces gsuṅs na | btsun pa gźan yaṅ gcan gzan mi srun pa daṅ | bal glaṅ ṅan pa daṅ | rta ṅan pa gźan dag mchis na de dag gi pags pa’i lham yaṅ bcaṅ bar mi bgyi’am | u pā li lham de dag kyaṅ ma bcaṅ śig | btsun pa bcom ldan ’das kyis khyim pas bsgos pa’i lham sman ma bor ba choṅs śig ces gsuṅs na | btsun pa dge sloṅ khyim pas bor ba’i lham sman ma bcaṅs kyaṅ noṅs pa daṅ bcas par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ des thams cad ri mo can nam | gser gyis brgyan pa’am | dṅul gyis brgyan pa bcaṅs pa’o || btsun pa dge sloṅ gis mi ruṅ ba rnam pa lṅa bcaṅs kyaṅ noṅs bar mi ’gyur ba mchis sam |
+
+u pā li yod de | ’di ltar yaṅ des ri dgas phra mo ’am | klus ’jigs par gyur na’o || btsun pa bcom ldan ’das kyis dge sloṅ gis pags pa ma ’chaṅ śig pags pa’i steṅ du ma ’dug śig ces gsuṅs na | btsun pa ji tsam gyis pags pa’i steṅ du ’dug pa źes bgyi | u pā li ji tsam rkub tsos bźag par gyur pa’o || btsun pa ji tsam gyis na ñal bźes bgyi | u pā li lus kyis ’phros pa’o || btsun pa bcom ldan ’das kyis dge sloṅ gis pags pam ’chaṅ śig ces gsuṅs na | btsun pa dge sloṅ gis pags pa bcaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | na bas ni pags pa choṅs śig | mi na bas ni ma yin no || btsun pa bcom ldan ’das kyis dom gyi pags pa choṅs śig ces gsuṅs na |
+
+btsun pa nad pas bcaṅ bar bgyi’am | ’on te mi na bas kyaṅ bcaṅ bar bgyi | u pā li na ba daṅ | mi na pa gñis kas choṅs śig | bcom ldan ’das kyis mjug ma lṅa las ’jus te kluṅ rgol cig ces gsuṅs na | btsun pa rkaṅ pa bźi pa gźan dag kyaṅ mchis na de dag gis las rgal bar yaṅ ruṅ ṅam | u pā li rgol cig | btsun pa de ste pho ma mchis na mo’i las rgal bar bgyi’am | u pā li de ni bar chad cig byuṅ na rgal bar bya’o || btsun pa bcom ldan ’das kyis dge sloṅ mal stan mthon por ma ’dug śig ces gsuṅs na | btsun pa mal stan mthon po’i tshad ji tsam | bde bar gśegs pa’i sor brgyad las lhag pa ni mal stan mthon po’o||
+
+btsun pa bcom ldan ’das kyis dge sloṅ rnams la mal stan mtho źiṅ che ba la ma ’dug ces gsuṅs na | btsun pa dge sloṅ mal stan mtho źiṅ che bar mchis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | lha’i khyim daṅ | klu’i khyim daṅ | gnod sbyin gyi khyim daṅ | rgyal po’i khyim daṅ | blon po’i khyim de dag tu stan gźan med na’o || btsun pa dge sloṅ gis bźon pa la ’tshal na noṅs pa gsum du ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ bźon pa de mo yin pa daṅ | gser gyis brgyan bar gyur pa’o || btsun pa bcom ldan ’das kyis ljoṅs kha ba can du lham yu ba can choṅs śig ces gsuṅs na | btsun pa dge sloṅ gis de las gźan pa’i ljoṅs su lham yu ba can bcaṅs kyaṅ noṅs par mi ’gyur ba mchis sam |
+
+u pā li yod de | gaṅ du lham yu ba can med na ’tsho bar mi nus pa’o || btsun pa bcom ldan ’das kyis dge sloṅ gis śiṅ lham ma ’chaṅ śig ces gsuṅs na | btsun pa dge sloṅ gis śiṅ lham bcaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | chu yod pa’i yul chus gaṅ bas śiṅ lham med par ’gro mi nus pa der ro ||
+
+bags pa’i dṅos po rdzogs so || ||
+
+mdor na |  
+sman gñis lan tshwa rnam pa gñis ||
+
+mar la rnam gñis de bźin te ||
+
+sa daṅ btsos daṅ bu ram daṅ ||’bru mar phan pa tha ma’o ||
+
+saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa sman de ñid sṅa dro’i lags la de ñid slad dro’i yaṅ lags de ñid źag bdun pa’i yaṅ lags | de ñid nam ’tsho’i bar du bcad ba lags pa ’gyur ba mchis sam | u pā li yod de | bu ram śiṅ ni sṅa dro’i’o || khu ba ni phyi dro’i’o || bu ram ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho ba’i bar du’o || u pā li źo ni sṅa dro’i’o || chu ni phyir dro’i’o || mar ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho’i bar du’o || u pā li śa ni sṅa dro’i’o || źag ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho’i bar du’o ||
+
+u pā li ’bru ni sṅa dro’i’o ||’bru mar ni źag bdun pa’i’o || bsregs pa’i thal ba ni nam ’tsho’i bar du’o || btsun pa sṅa dro ba daṅ phyi dro ba daṅ | źag bdun pa’i daṅ | nam ’tsho’i bar gyi sman ’di dag rnams phan tshun ’dres na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa blaṅs pa daṅ | byin len ma bgyis pa daṅ | blaṅs pa la byin len bgyis pa daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa’i rnams ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa dge sloṅ gis sṅa dro’i daṅ | slad dro’i daṅ | źag bdun pa’i daṅ | nam ’tsho’i bar gyi sman gaṅ lags pa de dag blaṅs pa daṅ | byin len ma bgyis pa daṅ |
+
+blaṅs pa la byin len bgyis pa daṅ | nad du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa daṅ | dge sloṅ gis btsos pa’i rnams ’tshal na cir ’gyur | ñes byas so || btsun pa dge sloṅ mas sṅa dro ba’i daṅ | slad dro ba’i daṅ | źag bdun pa’i daṅ | nam ’tsho’i bar gyi sman gaṅ lags pa de dag blaṅs pa daṅ | byin len ma bgyis pa daṅ | blaṅs pa la byin len bgyis pa daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa daṅ | dge sloṅ mas btsos pa rnams ’tshal na cir ’gyur | ñes byas so || btsun pa dge sloṅ gis blaṅs pa la byin len bgyis pa daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ |
+
+raṅ gis btsos pa daṅ | dge sloṅ gis btsos pa ’tshal ba na mtshan ’phos te dge sloṅ mar gyur na cir ’gyur | ñes byas so || btsun pa dge sloṅ mas blaṅs pa la byin len bgyi ba daṅ | naṅ du bźag pa daṅ | naṅ du btsos pa daṅ | raṅ gis btsos pa daṅ | dge sloṅ mas btsos pa ’tshal ba na ’phos te dge sloṅ phar gyur na cir ’gyur | ñes byas so || btsun pa sṅa dro ba gaṅ lags pa daṅ | slad dro ba gaṅ lags pa daṅ | źag bdun pa gaṅ lags pa daṅ | nam ’tsho’i bar gyi sman rnams gaṅ lags pa phan tshun ’dres te ma phyed na nam ’tsho’i bar du byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ste | sṅa dro ba daṅ | phyi dro ba daṅ |
+
+źag bdun pa de rnams kyis nam ’tsho’i bar du bya ba byar mi ruṅ ste | byin gyis brlab tu mi ruṅ ṅo || de ste sṅa dro ba’i daṅ | phyi dro ba’i daṅ | źag bdun pa rnams dbye bar nus na byin gyis brlab tu ruṅ ṅo || btsun pa mi ruṅ ba’i źag gis lan tshwa btsos nas ’tshal bar bgyi’am | u pā li min bas bza’ bar mi bya’o || śa las btsos pa’am | mar las btsos pa’am | ’bru mar las btsos pa yaṅade bźin no|| btsun pa mi ruṅ ba’i lan tshas ’bru mar ram mar btsos pa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa mar ram ’bru mar chaṅ daṅ lhan cig btsos pa ’tshal du ruṅ ṅam | u pā li bzar ruṅ ṅo || btsun pa mar ram ’bru mar chaṅ daṅ lhan cig tu ’dres par gyur pa ’tshal du ruṅ ṅam |
+
+u pā li mi ruṅ ṅo || btsun pa chaṅ gis spaṅs pa’i sman ’tshal du ruṅ ṅam | u pā li na ba la ni ruṅ gi min ba la ni ma yin no || btsun pa mi ruṅ ba’i sa la śiṅ źig skyes la mi ruṅ ba’i sar ’bras bu źig lhuṅ na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || mi ruṅ ba’i sa las śiṅ źig skyes la ruṅ ba’i sar ’bras bu lhuṅ na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ruṅ ba’i sa la śiṅ źig skyes la mi ruṅ ba’i sar ’bras bu lhuṅ na ’tshal du ruṅ ṅam | de ste źag gcig ma lon par gyur na ni bza’ bar bya’o || ruṅ ba’i sa las śiṅ skyes la ruṅ pa’i sar ’bras bu lhuṅ na ’tshal du ruṅ ṅam | u pā li bzar ruṅ ṅo || ruṅ ba’i sa na źugs mchis la mi ruṅ ba’i sa na mchis pas źugs sam źugs lce’am |
+
+źugs lce chad pas ruṅ bar bgyid na ruṅ bar bgyis pa źes bgyi’am | bgyis pa źes brjod dam | ’tshal bar bgyi’am | u pā li mi ruṅ ṅo || ruṅ ba’i sa na źugs mchis la mi ruṅ ba’i sa na mchis pas źugs su bcug na ruṅ źes bgyi’am | bgyis pa źes bgyi’am | ’tshal du ruṅ ṅam | u pā li ma yin no || mi ruṅ pa’isa na źugs mchis la ruṅ ba’i sa na mchis pa źugs sam | źugs lce ’am | źugs lce chad pas ruṅ bar bgyid na ruṅ bar bgyis pa źes bgyi’am | u pā li ruṅ bar byas pa źes bya ste | bza’ bar bya’o || mi ruṅ ba’i sa na źugs mchis la ruṅ ba’i sa na mchis pas źugs su stsal na ruṅ bar bgyis pa źes bgyi’am | ruṅ par byas pa źes bya’o ||’tshal du ruṅ ṅam |
+
+u pā li bza’ bar bya’o || mi ruṅ ba’i sa na sgyed po gsum mchis la ruṅ ba’i sa na źugs mchis pa’i źugs lce des bsgral na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || mi ruṅ ba’i sa na źugs mchis la ruṅ ba’i sa na sgyed po gñis mchis pa daṅ | mi ruṅ ba’i sa na sgyed po gcig mchis pa’i źugs lce des bsgral na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || mi ruṅ ba’i sa na sgyed po gcig mchis la ruṅ ba’i sa na źugs mchis pa de’i źugs lces bsgral na ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ruṅ ba’i sa na źugs mchis la ruṅ ba’i sa na sgyed po gñis mchis pa daṅ | mi ruṅ ba’i sa na sgyed po gcig mchis la źugs lce des bsgral na ’tshal du ruṅ ṅam |
+
+u pā li bza’ bar bya’o || ruṅ ba’i sa na sgyed po gsum mchis la ruṅ ba’i sa na źugs mchis na źugs lce des bsgral na ’tshal du ruṅ ṅam | u pā li ruṅ ṅo || btsun pa dge sloṅ gis sa bon gyi rigs lṅa las źugs sam mtshon tam sen mos ruṅ bar bgyid na ruṅ bar bgyis pa źes bgyi’am | ruṅ bar byas pa źes bya ste | ruṅ bar byas pa na bza’ bar bya’o || med ruṅ bas byas pa ma gtogs te lhag ma rnams ni bza’ bar bya’o || btsun pa bcom ldan ’das kyis btuṅ ba rnam pa brgyad ’thuṅ śig ces gsuṅs na | rtsa ba daṅ | sdoṅ bu daṅ | lo ma daṅ | ’bras bu daṅ | bsṅal bar bsres pa ’di dag ’tshal du ruṅ ṅam | u pā li ruṅ ṅo ||
+
+btsun pa bu ram chab dguṅ bdun du byin gyis brlab tu ruṅ ṅam | u pā li ruṅ ṅo || ji srid du btuṅ bar bgyi | dṅos po ma gyur pa’i bar du’o || btsun pa mi ruṅ ba’i sman bu ram du bsgral ba ’tshal bar bgyi’am | u pā li ma yin no || btsun pa nad pa’i g-yog ji ltar bgyi | ston pa’i ’du śes pas sman phan pa daṅ mthun pas g-yog bya’o || btsun pa nad pa la ci stsal bar bgyi | u pā li raṅ bźin gyis kha na ma tho bam gtogs par gaṅ gis nad pa sol bar ’gyur ba de dag byin cig ||
+
+mdor na |’ug pa ’ol ba bya rgod daṅ ||
+
+bya rog kaṅ ka chu sbyar mo ||
+
+mi ro za ba’i bya rnams daṅ ||
+
+sen mo mchu stobs gaṅ ldan pa’o ||
+
+btsun pa ’ug pa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo ||’ol ba’i śa daṅ | bya rgod kyi śa daṅ | bya rog gi śa daṅ | bya kaṅ ka’i śa daṅ | chu sbyar mo’i śa daṅ | gźan yaṅ bya mi ro ’tshal ba rnams daṅ | sen mo daṅ mchu stobs daṅ ldan pa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ||
+
+mdor na |  
+srog chags kan du śa daṅ pad pa daṅ ||
+
+srin bu sbal pa’aṅ de bźin te ||
+
+sre mo sbrul daṅ go d+ha daṅ ||
+
+sbal pa dkar po boṅ bu mo sram ||
+
+btsun pa srog chags kan du śa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa pad pa’i śa daṅ | sbal pa’i śa daṅ | sre mo’i śa daṅ | sbrul gyi śa daṅ | go d+ha’i śa daṅ | sbal pa dkar po’i śa daṅ | sram gyi śa daṅ | bya rog gi śa daṅ | gźan yaṅ chu na gnas pa daṅ | sen mo daṅ | mche ba stobs daṅ ldan pa daṅ | gźan yaṅ mi ro ba de dag gi śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || ||
+
+mdor na |  
+bal glaṅ daṅ wa daṅ rta ||
+
+spre’u daṅ mi yaṅ de bźin te ||
+
+seṅ ge stag daṅ dom dag daṅ ||
+
+sen mo mche ba gaṅ mthu ldan ||
+
+btsun pa bal klaṅ gi śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa rta daṅ wa’i śa daṅ | spre’u’i śa daṅ | mi’i śa daṅ | seṅ ge’i śa daṅ | stag gi śa daṅ | ṅom gyi śa daṅ gźan yaṅ rkaṅ bźi pa sen mo daṅ mche ba stobs daṅ ldan pa de dag gi śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa gaṅ gis śa ’tshal du mi ruṅ ba de’i źag daṅ | ’o ma ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || u pā li de ci’i phyir źe na | u pā li gaṅ gi śa mi ruṅ ba de’i thams cad kyaṅ mi ruṅ ba’o || btsun pa śa rjen ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo || bdag gi phyir bsad pa’i śa ’tshal du ruṅ ṅam | u pā li mi ruṅ ṅo ||
+
+sman gyi dṅos po rdzogs so || ||
+
+’dul ba gźuṅ dam pa | bam po bcwa brgyad pa | mdor na |  
+dbyar gñis phye bar gyur pa’i gnas ||
+
+rñed daṅ dge ’dun dag gi gñis ||
+
+smyon pa chad pa gsum pa daṅ ||
+
+sbyor ba ’gron pa maṅ po dbyar ||
+
+btsun pa khyim bdag cig gis dbyar tshul du źugs pa la chos gos ’di ’bul lo źes mchis ste | dbyar gnas pa rnams la chos gos śig phul na de la dbyar gyi zla ba tha mar yaṅ ma gyur la | gtan pa yaṅ ma btiṅ na gaṅ gis ’thob | u pā li dbyar gnas pa rnams kyis so || btsun pa khyim bdag cig gis chos gos ’di ni dbyar tshul du źugs pa rnams la ’bul lo źes mchi ste | dbyar tshul du źugs pa’i dge ’dun rnams la phul na der dbyar gyi zla ba yaṅ tha mar gyur la gnas der gtan pa btiṅ na gaṅ gis ’thob | dbyar gnas pa rnams kyis so|| btsun pa khyim bdag cig gis dge ’dun la gnas ’dir dge sloṅ gaṅ gnas pa de dag la chos gos ’di ’bul lo źes mchi ste |
+
+gos śig phul na gaṅ gis ’thob | gaṅ la byin pas so || de bźin du gñis pa daṅ | gsum pa nas | bcu pa’i bar du rgyas par de dag la phul na gaṅ gis ’thob | gaṅ la byin pas so || btsun pa khyim bdag cig gis dge ’dun la gos śig phul te | gos ’di ni gnas ’dir saṅ phod gnas pi dge sloṅ de dag la ’abulalo źes mchi na gaṅ gis ’thob | gaṅ la byin pas so || de bźin du gñis pa daṅ | gsum pa nas lo bcu’i bar du gnas pa de dag la ’bul lo źes mchi na gaṅ gis ’thob | gaṅ la byin pas so ||’on te gnas de na da ltar mi gnas par gyur na dge sloṅ de dag gis gos de dag bgo bar bgyi’am | u pā li bgo bar gyis śig | btsun pa dbyar gyi naṅ logs su dge ’dun dag byen dbyar gyi rñed pa de dag stsal bar bgyi’am |
+
+u pā li ma yin no || btsun pa dbyar gyi gnas su riṅ du gnas par gyur pa las dge ’dun byen dbyar gyi rñed pa de dag stsal bar bgyi’am | byin cig | sul phyogs gñis ga la’o|| btsun pa dbyar gyi naṅ logs su dge sloṅ gis lhuṅ bzed daṅ chos btsal te mchis na de’i dbyar gyi rñed pa stsal bar bgyi’am | u pā li ma yin no || btsun pa de ste dbyar gyi gnas su yun riṅ du gnas par gyur na | de la dbyar gyi rñed pa stsal tam | u pā li byin cig | sul | gaṅ la stsol ba’am bsṅos par gyur pa la’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig dus bgyis na de la dbyar gyi rñed pa stsal bar bgyi’am | ma sbyin cig |
+
+de ste dbyar gyi gnas su yun riṅ du gnas par gyur te dus la ’das na dbyar gyi rñed pa stsal tam | u pā li byin cig | su la | gaṅ la bsṅos par gyur pa la’o ||’on te su la ’aṅ bsṅos par gyur pa ma mchis na su la stsal | dge ’dun la’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig dge tshul pha lags par khas blaṅs na | de la dbyar gyi rñed pa stsal bar bgyi ’am | sbyin par bya’o || de la ji tsam źig stsal | dge tshul pha’i skal ba’o || de ste dbyar gyi gnas su yun riṅ du gnas par gyur nas dge tshul pa lags par khas blaṅs na ji tsam stsal bar bgyi | dge sloṅ gi skal pa’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig khyim pa lags par khas blaṅs na |
+
+de la dbyar gyi rñed pa stsal bar bgyi’am | mi sbyin no || de ste dbyar gyi gnas su yun riṅ du gnas par gyur nas khyim pa lags par khas blaṅs na | de la dbyar gyi rñed pa stsal bar bgyi’am | byin cig | su la | gaṅ la bsṅos par gyur pa la’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig ma niṅs lags par khas blaṅs pa daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | dge ’dun gyi dbyen bgyis pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | sṅar ñes pa byuṅ ba daṅ | sṅar ’khrugs pa rnams lags par khas blaṅs na de dag la dbyar gyi rñed pa stsal bar bgyi’am |
+
+u pā li mi sbyin no || btsun pa de ste dbyar gyi gnas su yun riṅ du gnas par gyur nas rab tu śes na | de la dbyar gyi rñed pa stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa dbyar gyi naṅ logs su dge sloṅ ma lags par khas blaṅs pa daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams lags par khas blaṅs na | de dag la dbyar gyi rñed pa stsal bar bgyi’am | u pā li mi sbyin no || btsun pa de ste dbyar gyi gnas su riṅ du gnas sam dbyar raṅs par gnas pa de dag la khas blaṅs na de dag la dbyar gyi rñed pa stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa dge sloṅ gis gnas bźi nas chos gos kyi skal ba bdag gir bgyis kyaṅ noṅs par mi ’gyur ba mchis sam |
+
+u pā li yod de | ’di ltar yaṅ dge sloṅ des gnas bźi char mtshams gcig tu byas nas dbyar tshul du źugs pa’o || btsun pa ji tsam gyis na chos gos rñed pa źes bgyi | u pā li ’di lta ste | ’di ni bdag gi chos gos so sñam nas mig gis mthoṅ bar gyur pa’am | lag pa’am | phrag pa’am | baṅ par bźag par gyur pa’o || btsun pa dge sloṅ gcig pus dge ’dun gyi rñed pa bdag gir bgyis kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ gcig pu gnas par gyur la | der yaṅ mi dag gis dge ’dun gyi phyir gos phul na’o || btsun pa dge sloṅ gis dge ’dun gyi rñed pa btags pa bdag gir bgyis kyaṅ noṅs pa daṅ bcas par ’gyur ba mchis sam |
+
+u pā li yod de | dge ’dun la bsṅos par gyur pa’o || btsun pa dge sloṅ smyon pa | chos gos bged par bsko bar bgyi’am | u pā li ma yin no || sems ’khrugs pa daṅ | nad kyis gzir pa daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa ’aṅ de bźin no || btsun pa dge sloṅ dmus loṅ chos gos bged par bsko bar bgyi’am | u pā li ma yin no || btsun pa smyon pa’i chos gos gaṅ nas bzuṅ ste bsṅo bar bgyi | nam raṅ gi sems sor chud pa tshun chad do || btsun pa smyon pa las chos gos blaṅ bar bgyi’am | mi blaṅ bar bgyi | kha cig las ni blaṅ bar bya | kha cig las ni mi blaṅ bar bya’o || gaṅ las daṅ ba ra bya | gaṅ la ’a mkhas ’am |
+
+spun nam | sriṅ mo gson pa’am | raṅ gi khyim nas byin yaṅ ruṅ ste | yoṅs su gtoṅ ba’i ’du śes kyaṅ yod pa’o || btsun pa dbyar źig pa las dbyar gyi rñed pa stsal bar bgyi’am | kha cig la ni sbyin | kha cig la ni mi sbyin no || gaṅ la mi sbyin źe na | gaṅ dbyar sṅa ma’i tshul yaṅ med la | phyi ma’i tshul yaṅ med par śes pa’o || gaṅ la sbyin par bya źe na | gaṅ la dbyar sṅa ma’i tshul yaṅ yod la | phyi ma’i yaṅ yod par śes pa’o || btsun pand g-yog gis sbyor ba btaṅ bar gyur te gźan la yaṅ spro bar bgyis la nad pa dus bgyis na nad g-yog gaṅ la gos stsal bar bgyi | phyi ma la’o || btsun pa nad g-yog mtshams kyi slad rol du mchis pa las nad pa dus bgyis na nad g-yog de la gos stsal bar bgyi’am |
+
+de ste naṅ pa’i don cig la soṅ bar gyur na de la nad g-yog la gos sbyin par bya’o ||’on te gźan gyi don cig la soṅ na ni mi sbyin no || btsun pa nad g-yog gnas gźan du dbyar tshul du źugs par gyur na | de la nad g-yog la gos stsal bar bgyi’am | mi stsal bar bgyi | sbyin par bya’o || btsun pa dge tshul phas nad g-yog bgyis na | de la nad g-yog la gos stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa dge sloṅ mas nad g-yog bgyis pa las nad pa dus bgyis na da la nad g-yog la gos stsal bar bgyi’am | mi sbyin no || dge slob ma daṅ | dge tshul ma rnams kyaṅ de bźin no || btsun pa ’gron pa maṅ po bcom pa’i gos rñed na blaṅ bar bgyi’am |
+
+mi blaṅ bar bgyi | u pā li de ste tshoṅ pas byin na blaṅ bar bya’o ||’on te rkun pos byin na de’i tshe mi blaṅ ṅo || btsun pa bcom ldan ’das kyis dge sloṅ gis dbyar gyi naṅ logs su dbyar gyi rñed pa ma ’god cig ces gsuṅs na | btsun pa khyim bdag cig gis gnas maṅ źig nas dge sloṅ dag mgron du bos te gnas gcig tu ’tshal ma ’tshal nas dge ’dun de dag la ma ṅon sum du gos phul na dge sloṅ de dag gis gos bgo bar bgyi’am | u pā li gos de dag ni rkyen ’byuṅ ba’i gos pas bgo bar bya’o || btsun pa dbyar gyi naṅ logs su dge sloṅ źig dus bgyis na dge sloṅ de dag gis gos de dag bgo bar bgyi’am | śi ba’i gos pas na bgo bar bya’o || ||
+
+mdor na |  
+groṅ gñis spu can phyi rol mtshams || de bźin du yaṅ mchod rten no ||
+
+mtshams las bsṅos par byas pa daṅ ||
+
+chad pa tha mar gyur pa’o ||
+
+btsun pa groṅ gi naṅ na gtsug lag khaṅ źig mchis la der dbyar tshul du źugs pa’i dge ’dun nams don cig gi slad du mtshams kyi slad rol du mchis par gyur pa daṅ | de’i mtha’ na ’khod pa’i dge sloṅ dag groṅ khyer gyi mtshams kyi naṅ na mchis pa las der mi dag gis dge ’dun la dbyar gyi rñed pa źig phul na gaṅ gis ’thob | groṅ khyer gyi dge ’dun gyis so || btsun pa groṅ khyer du dge ’dun tshul du źugs nas dbyar gyi naṅ logs su bye na dbyar gyi rñed pa gaṅ gis ’thob | u pā li chos la phyogs pas so || btsun pa dge sloṅ gis spu can las chos gos gsu ma du byin gyis brlabs na byin gyis brlabs pa źes bgyi’am |
+
+gos gźan yod na ni byin gyis ma brlab śig | byin gyis brlabs na ni ’das pa daṅ bcas par ’gyur ro || btsun pa dge sloṅ gis mtshams kyi slad rol du mchis nas dge ’dun gyi rñed pa bdag ñid kyis bdag gir bgyis na cir ’gyur | ñes byas so || btsun pa dbyar tshul du źugs pa’i dge ’dun dbyar gyi naṅ logs su mchod rten gyi rñed pa bgo sa kyaṅ noṅs par mi ’gyur źiṅ ruṅ bar ’gyur ba mchis sam | u pā li yod de | ñan thos kyi mchod rten la bsṅos par gyur pa ni śi ba’i yo byad pas na bgo bar bya’o || btsun pa bcom ldan ’das kyis gum pa ’i yo byad mtshams kyi naṅ na ’kho da pas bgo bar bgyis śig ces gsuṅs na |
+
+btsun pa dge sloṅ gis bum pa’i yo byad byin gyis brlabs te mtshams kyi slad rol du mchis na gum pa’i yo byad kyi skal ba stsal tam | u pā li sbyin no || de ste byin gyis ma brlabs par mchis na stsal tam | u pā li ma yin no || btsun pa gum pa’i yo byad daṅ gos byin gyis ma brlabs par dge sloṅ gźan dag cig mchis na de dag la gum pa’i yo byad kyi skal ba stsal bar bgyi’am | u pā li sbyin par bya’o || btsun pa de ste byin gyis brlabs nas mchis na stsal bar bgyi’am | u pā li ma yin no || btsun pa bcom ldan ’das kyis gum pa’i yo byad rnams gsol pa daṅ las kyis byin gyis rlobs śig ces gsuṅs na | btsun pa gnas gaṅ na dge sloṅ gcig pu mchis na des ji ltar byin gyis brlab par bgyi |
+
+u pā li dge sloṅ des sems bskyed nas tshig tu smra bar bya ste | bgo pa las rdzas ’di ni bdag gis ’thob pas na bdag gis chos gos ’di bsdu bar bgyi’o || bdag gir bya’o ||’di ni byin gyis brlab par bya’o źes byin gyis brlab par bya’o || gnas gaṅ na dge sloṅ gñis sam gsum yaṅ ruṅ gnas na de dag kyaṅ gcig la gcig smra bar bya’o || btsun pa gos ma dras pa la byin gyis brlab tu ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa de daṅ ’dra ba’i rkyen cig byuṅ na ruṅ ṅam | u pā li ruṅ ṅo ||
+
+gos kyi dṅos po rdzogs so || ||
+
+mdor na | rñiṅ pa gñis daṅ bźag pa daṅ || sar pa gtan pa źigs pa daṅ || zin pa daṅ ni ma zin pa || dus su rñed daṅ ma bgos gñis || mi ruṅ mtshams kyi phyi rol daṅ || ma bskos gaṅ zag de bźin bcu ||
+
+btsun pa gos rñiṅ pa gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || gos rñiṅ pa gaṅ źe na | gaṅ gis sṅar dge ’dun gyis gtan pa btiṅ par gyur pa’o || gos rñiṅ pa bcaṅs pa gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun mi ’das pa daṅ bcas pa’o || gos rñiṅ pa bcas pa gaṅ źe na | gaṅ dge sloṅ gis spyad pa’o || btsun pa ñe bar bźag pa’i gos gtan par btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ñe bar bźag pa’i gos gaṅ źe na | spaṅs pa’o || btsun pa gos sar pa gtan par btiṅ na btiṅ ba źes bgyi’am |
+
+u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas par mi ’gyur ro || gos sar pa gaṅ źe na | dge ’dun gyis thog mar gtan par btiṅ ba’o || btsun pa gtan ba’i gos gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || gtan pa’i gos gaṅ źe na | gos gaṅ dbyar tha ma’i zla ba la rñed pa’o || btsun pa gos źigs pa źig gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || gos źigs pa gaṅ źe na | gos rul pa’o || btsun pa gos ma lags pa źig gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste |
+
+dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa gos lags pa gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas par mi ’gyur ro || btsun pa bcom ldan ’das gaṅ dus su rñed pa’i gos gtan par thig śig ces gsuṅs na | dus su rñed pa’i gos gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya’o || dus kyi gos gaṅ źe na | gos gaṅ zla ba gsum ’das nas de ñid kyi ña bri źag gcig la rñed pa’o || btsun pa bcom ldan ’das kyis ma gyon pa’i gos gtan par btiṅ na btiṅ ba źes bya’o źes gsuṅs na | ma gyon pa’i gos gaṅ lags | sar pa btags ma thag pa’o || btsun pa bcom ldan ’das kyis ma gyon pa’i gos ruṅ ba gtan par thiṅ śig ces gsuṅs na |
+
+btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya’o || gos ma gyon pa ruṅ ba gaṅ źe na | kha dog can no || btsun pa mi ruṅ ba’i gos śig gtan par btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || mi ruṅ ba’i gos gaṅ źe na | raṅ gi rgyud kyis mi ruṅ ba’o || btsun pa gos sam gtan par btiṅ bar ma bgos pas gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa mtshams kyi slad rol du bskos pa’i chos gos gtan par ’diṅ na btiṅ ba źes bgyi’am | u pā li btiṅ pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o ||
+
+btsun pa gtan pa ’diṅ ba chad pas bcad pas gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa de bźin du gtan pa ’diṅ ba chad pa khor pa daṅ | yid mgu bar spyod pa daṅ | yid mgu bar spyad pa lags pa daṅ | bslab pa stsal pa daṅ | dbyar ma mchis pa daṅ | źig pa daṅ | dbyar phyi mar du źugs pa daṅ | smyon po rnams kyis gtan pa btiṅ na btiṅ pa źes bgyi’am | u pā li btiṅ pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || ||
+
+mdor na |  
+lṅa pa gñis daṅ sems gñis daṅ ||
+
+śol bor gñis daṅ de bźin te ||
+
+bud med mtshan daṅ gtan pa daṅ ||
+
+gnas la rnam pa drug tu bya ||
+
+btsun pa bcom ldan ’das kyis gaṅ zag lṅa gtan pa ’diṅ bar mi bsko ste | de ni chad pa bgyid pa daṅ | chad pa khor ba daṅ | yid mgu bar spyod pa daṅ | yid mgu bar spyad pa lags pa daṅ | bslab pa stsal ba rnams so źes gsuṅs na | btsun pa chad pa bgyid pa’i gaṅ zag gis gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa de bźin du chad pa khor pa daṅ | yid mgu bar spyod pa daṅ | yid mgu bar spyad pa lags pa daṅ | bslab pa stsal ba rnams kyis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o ||
+
+gźan yaṅ gaṅ zag lṅa gtan pa gdiṅ bar mi bsko ste | dbyar med pa daṅ | dbyar źig pa daṅ | dbyar phyi mar tshul du źugs pa daṅ | dbyar gźan du gnas pa daṅ | spaṅs pa rnams so || btsun pa bcom ldan ’das kyis gźan yaṅ gaṅ zag lṅa ste | dbyar med pa daṅ | dbyar źig pa daṅ | dbyar phyi mar tshul du źugs pa daṅ | dbyar gźan du gnas pa daṅ | spaṅs pa rnams kyis gtan pa btiṅ na btiṅ bar bya’o źes gsuṅs na | btsun pa de ste dbyar ma mchis pas gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li kha cig ni btiṅ ba źes bya’o || kha cig ni ma btiṅ ba źes bya’o || btsun pa gaṅ gis btiṅ ba lags | gaṅ gis ma btiṅ ba lags |
+
+u pā li ’di ltar dge tshul pa dbyar tshul du źugs pa la dbyar phyi ma’i gnas su bsñen par rdzogs te zla ba gsum ’das pas gtan pa btiṅ na de la gtan pa btiṅ ba źes bya’o || de ci’i phyir źe na | u pā li zla ba gsum ’das nas gtan pa źes bya ste de yaṅ zla ba gsum du mṅon no || u pā li gaṅ phyi mar źugs pa las rab tu byuṅ ste bsñen par rdzogs la de yaṅ zla ba gsum du gnas pa’i dge sloṅ daṅ lhan cig gtan pa btiṅ na de ni gtan ba źes bya’o || u pā li zla ba gsum lon nas gtan pa btiṅ ba źes bya ste | de zla ba gsum ma lon par mṅon no || btsun pa dbyar źig gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am |
+
+u pā li kha cig ni btiṅ ba źes bya’o || kha cig ni ma btiṅ ba źes bya’o | btsun pa gaṅ gis btiṅ ba źes bgyi | gaṅ gis ma btiṅ ba źes bgyi | u pā li gaṅ gi dbyar sṅa mar yaṅ śes pa med la dbyar phyi ma’i tshul kyaṅ med pa ste | de zla ba gsum du dge sloṅ daṅ lhan cig gnas pa daṅ cig char gtan pa btiṅ na de’i gtan pa ma btiṅ ba źes bya’o || u pā li zla ba gsum gnas nas gtan pa źes bya ste | de la ni zla ba gsum du źes pa’aṅ med do || u pā li gaṅ dbyar sṅa mar gnas pa ’am | phyi ma’aṅ śes la des źag bdun nam | bźi bcur byin gyis brlab par mtshams kyi phyi rol du soṅ nas skya reṅs śar ba de yaṅ zla ba gsum du gnas pas gtan pa btiṅ na de’i gtan pa btiṅ ba źes bya’o ||
+
+u pā li zla ba gsum du gnas nas gtan pa źes bya ste | de la yaṅ zla ba gsum du mṅon no || yi dam las ’gal bas ñes byas su ’gyur ro || btsun pa dbyar phyi mar tshul du źugs pa źig gtan pa btiṅ na btiṅ ba źes bgyi’am | u pā li kha cig ni gtan pa btiṅ ba źes bya’o || btsun pa gaṅagi gtan pa btiṅ ba źes bgyi | u pā li gaṅ dbyar sṅa mar tshul du źugs pi dge sloṅ gi dge ’dun gtan pa ’diṅ ba’i dge sloṅ gi dge ’dun gtan pa ’diṅ ba’i dge sloṅ daṅ | dbyar phyi mar tshul du źugs pa de dag lhan cig tu gtan pa ’diṅ na de’i gtan pa btiṅ ba źes bya’o || u pā li zla ba gsum du gnas nas gtan pa źes bya ste | de ni zla ba gsum du śes pa’aṅ med do ||
+
+u pā li dge ’dun thams cad dbyar phyi mar tshul du źugs la zla ba gsum du gnas nas gtan pa ’diṅ na de dag gi gtan pa btiṅ ba źes bya’o || u pā li zla ba gsum du gnas nas gtan pa źes bya ste | de dag ni zla ba gsum du mṅon no || btsun pa dbyar gźan du gnas pa źig gis gtan pa btiṅ na gtad pa btiṅ ba źes bgyi’am | u pā li kha cig ni gtan pa btiṅ ba źes bya’o | kha cig ni ma btiṅ ba źes bya’o || btsun pa gaṅ gi gtan pa btiṅ ba źes bgyi | gaṅ gi gtan pa ma btiṅ ba źes bgyi | u pā li dge sloṅ dag mtshams so sor bcad pa’i gnas na dbyar gźan du gnas la gźan du soṅ ste gtan pa btiṅ na de’i gtan pa ma btiṅ ba źes bya’o ||
+
+u pā li gtan pa gaṅ źe na | zla ba gsum gnas nas gtan pa btiṅ ba de la ni zla ba gsum du śes pa yaṅ med do || u pā li gaṅ zla ba gsum du gnas pa’i dge sloṅ gi dge ’dun rnams dbyar zla ba gsum ’das pa daṅ | de ñid kyi ña bri źag gcig la mtshams chen po bkrol te gnas bźi ’am lṅa’i mtshams gcig tu byas nas gtan pa btiṅ na gnas de dag thams cad du gtan pa btiṅ ba źes bya’o || de bźin du gnas la gnas gźan du gtan btiṅ ba źes bya’o || btsun pa spaṅs pas gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li kha cig ni btiṅ ba źes bya’o || kha cig ni ma btiṅ ba źes bya’o || btsun pa gaṅ gis gtan pa ma btiṅ ba źes bgyi |
+
+u pā li dbyar tshul du źugs pa’i dge sloṅ gaṅ la dge ’dun ’dus pa rnams kyis spaṅ ba’i las byas pa de dag kyaṅ bzod pa ma gsol bar dbyar gnas pa dag kyaṅ lan cig gtan pa btiṅ na de’i gtan pa ni btiṅ ba źes bya’o || gaṅ gi btiṅ ba źes bgyi | u pā li dge sloṅ gaṅ dbyar tshul du źugs pa la dge ’dun ’dus pa rnams kyis mñam du mi spyod pa’i sdom pa bcas par gyur tam | bkar ba’i las byas par gyur la | des kyaṅ bzod pa gsol na dbyar gnas pa’i dge ’dun rnams daṅ lhan cig tu gtan pa btiṅ na de’i gtan pa btiṅ ba źes bya’o || btsun pa bcom ldan ’das kyis dge sloṅ gtan pa ’diṅ bas gtan pa blaṅs nas bkru ba daṅ |
+
+brkyaṅ ba daṅ | dra ba daṅ | bcom pa thams cad daṅ khab so tha ma’i bar du thog mar ’gro bar byos la bdag gis chos gos ’dis dge ’dun gyi gtan pa gdiṅ bar bya ba gdiṅ ṅo || bdag gis btiṅ ṅo źes sems rnam pa gsum skyed cig | sems rnam pa gsum bskyed kyaṅ chos gos ’dis dge ’dun gyi gtan pa gdiṅ bar bya | bdag gis btiṅ ṅo źes sems rnam pa gñis basku.eda na gtan pa btiṅ ba źes bya’o || btsun pa sems bskyed pa gcig gis gtan pa gdiṅ du ruṅ ṅam | u pā li ruṅ ste | ’di ltar yaṅ gtan pa gdiṅ ba’i dge sloṅ gis gtan pa gdiṅ bar bdag miṅ ’di źes bgyi bas gos ’dis dge ’dun gyi gtan pa gdiṅ ṅo źes sems bskyed na gtan pa gdiṅ ba źes bya’o ||
+
+btsun pa tshul nas ’byuṅ ba’i tshe rgyal pos śol bor na dge sloṅ de dag gis gtan pa ji ltar gdiṅ bar bgyi | ji ltar tshul nas byuṅ ba bźin no || btsun pa gtan pa de ñid ruṅ la de ñid mi ruṅ bar ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ de dag kha cig ni śol bor | kha cig ni śol ma bor bar tshul du źugs te de ñid du khyim bdag gis śol ma bor ba’i gnas su tshul nas ’byuṅ ba de ñid kyi ña bri źag gcig la dge ’dun gñi ga za na byin te gtan pa’i gos phul na gos de śol ma bor ba la ni ruṅ ṅo || śol bor ba la ni mi ruṅ ṅo || btsun pa gaṅ ma lta bu’i tshig brgyad po ’di dag gis ni gtan pa las ’byuṅ bar ’gyur ro ||
+
+de la thun moṅ pa ni du | thun moṅ ma lags pa ni du | u pā li thog ma daṅ tha ma ma gtogs par lhag ma rnams ni thun moṅ ba’o || btsun pa gtan pa ’diṅ ba’i dge sloṅ gis gtan pa ’diṅ ba’i tshe mtshan gyur na gtan pa ’diṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | gtan pa sbed pa’i dge sloṅ dad par byos śig | btsun pa gtan pa źes kyaṅ bgyi | gtan pa ’diṅ ba źes kyaṅ bgyi | gtan pa ’byin pa źes kyaṅ bgyi na | btsun pa gtan pa ni gaṅ | gtan pa ’diṅ ba ni gaṅ | gtan pa ’byin pa ni gaṅ lags | u pā li gos ni gtan pa’o || sems bskyed pa ni gtan pa ’diṅ ba’o || ma lta bu’i tshig brgyad po ni gtan pa ’byin pa’o ||
+
+btsun pa dge sloṅ rnams kyis gnas bźi ’am lṅa mtshams kyi naṅ du bgyis nas dbyar tshul du źugs te de dag tshul nas byuṅ ste | gtan pa btiṅ na gnas de dag thams cad du gtan pa btiṅ ba źes bgyi’am | u pā li thams cad du gtan pa btiṅ ba źes bya’o || btsun pa de ste gtan pa btiṅ nas mtshams chen po bkrol te so sor mtshams bkum na gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin no || gnas de dag thams cad du gtan pa btiṅ ba źes bgyi’am | u pā li gtan pa btig ba źes bya’o || de ste so sor mtshams bcad nas gtan pa phyuṅ na gnas de dag thams cad du gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin te | gaṅ dag ’byin pa de dag ni gtan pa phyuṅ ba źes bya’o ||
+
+gaṅ dag mi ’byin pa de dag ni gtan pa ma phyuṅ ba źes bya’o || btsun pa tshul nas byuṅ ba daṅ dge sloṅ rnams kyis gnas bźi ’am | lṅa mtshams gcig tu byas nas gtan pa btiṅ na gnas de dag thams cad du gtan pa btiṅ ba źes bgyi’am | u pā li thams cad du tan pa btiṅ ba źes bya’o || btsun pa de ste gtan pa btiṅ nas mtshams chen po bkrol te so sor mtshams bkum na gtan pa ma btiṅ ba źes bgyi’am | u pā li ma yin te | de dag thams cad du gtan pa btiṅ ba źes bya’o || btsun pa de ste so sor mtshams bkum nas gtan pa phyuṅ na gnas de dag thams cad du gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin te | gaṅ ’byin pa de dag ni gtan pa phyuṅ ba źes bya’o || gaṅ mi ’byin pa de dag ni gtan pa ma phyuṅ ba źes bya’o || ||
+
+mdor na | zla ba gsum daṅ lṅa pa daṅ ||
+
+gso sbyoṅ gi ni mtha’ lṅa gsum ||
+
+sbyar ma  
+daṅ ni ras chen rkyen ||
+
+’byin pa gñis daṅ ’byed pa gñis ||
+
+tshad gñis pa yaṅ de  
+bźin te ||
+
+khyim pa dag la sogs pa dag | bslab ba byin pa tha ma’o || btsun pa ji srid cig tu gtan pa gdiṅ bar bgyi | u pā li zla ba gsum ste | ji ltar zla ba gsum du gnas par tshul du źugs pa’o || btsun pa ji srid cig tu gtan pa bcaṅ bar bgyi | zla ba lṅa’o || btsun pa gaṅ dbyar phyi ma’i mthar gtan pa btiṅ ba na de dag kyaṅ zla ba lṅar gtan pa btiṅ bar ’gyur ram | u pā li gaṅ gis gtan pa ji ltar btiṅ bar ’gyur ba de dag gi graṅs bźin zla ba slaṅ bcaṅ bar bya’o || btsun pa gsol sbyoṅ gi mtha’ gtan pa gdiṅ bar bgyi’am | u pā li gso sbyoṅ gi mthar bya’o || btsun pa gtan pa gso sbyoṅ gi gyur pa daṅ | ’jigs pa daṅ bcas dogs pa daṅ bcas pa’i yul daṅ char ’bab pa’am |
+
+char ’bab par dogs par gyur pa daṅ | dus ma yin par groṅ gźan du ’gro ’dod par gyur pa daṅ | gnas na gtan pa btiṅ bar gyur pa daṅ | gsol ba daṅ las ni tha mthar dbyuṅ bar bgyi’am | u pā li gso sbyoṅ gi mthar bya’o || btsun pa dbyar ma ruṅ bar gźag pa la rgyu du | rkyen du | bcom ldan ’das kyis bka’ stsal pa rgyu lṅa daṅ rkyen lṅa ste | lṅa po de gaṅ źe na | dge sloṅ daṅ bcas sgo glegs daṅ bcas pa’i gnas su ma’o|| btsun pa dbyar gyi gos ras chen ruṅ bar gźag pa la rgyu du rkyen du | u pā li gsum ste | char pa mi ’bab ciṅ char pa ’bab par mi dogs par gyur pa daṅ | dus ma yin par groṅ gźan nam groṅ khyer gźan nam |
+
+kluṅ rgal ’dod par gyur pa daṅ | kluṅ gi druṅ ṅam khron pa’i druṅ na mi gnas pa’o || btsun pa dbyar gyi gos ras chen ji srid du bcaṅ bar bgyi | zla ba phyed lṅa’o || btsun pa gtan pa ’diṅ ba’i gnas su rkyen med par ’gyur ba du | u pā li bcu ste | źag gcig gis ’bral ba med pa daṅ | źag bcu las ’da’ ba med pa daṅ | zla ba gcig las ’da’ ba med pa daṅ | gos ma bsṅos pa rnams bcad pa daṅ | chos gos stod g-yogs daṅ mthaṅ gos gñis dus ljoṅs spyod du ’gro ba daṅ | maṅ po za ba med pa daṅ | yaṅ yaṅ za ba med pa daṅ | spyan ma draṅs par ’gro ba daṅ | gos rnams ci bder tshol ba daṅ | ston zla tha chuṅs nas |
+
+dpyid zla ra ba’i bar du ste | gaṅ gis rñed pa thob pa de dag ni dbyar gnas pa’i dge ’dun gyis bgo bar bya’o || btsun pa ci bslab pa’i bslab pa’i gnas sam | chos gos byin gyis brlabs pa de dag ma mchis par ’gyur ram | u pā li ma yin te | ’di dag ni yon tan no || btsun pa gsol ba daṅ las ma byas pas sṅar gtan pa dbyuṅ bar ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ gźi ba de dag gis de ñid kyi ña bri źag gcig la gtan pa btiṅ bar gyur pa daṅ | dge sloṅ glo bur ba maṅ źig lhags nas de dag ni de’i ñin mo bcwa lṅar gyur te | gso sbyoṅ byed | so sor thar pa klog pa daṅ | de ste dge sloṅ gźi ba rnams kyaṅ de dag gi rjes su źu gas nas gso sbyoṅ byas na gsol ba daṅ las ma byas par gtan pa phyuṅ pa źes bya’o ||
+
+btsan pa dge sloṅ gźi pa rnams kyis gtan pa btiṅ ste mtshams kyi slad rol du mchis pa daṅ | glo bur du dge sloṅ rnams lhags te gtan pa phyuṅ ba źes bgyi’am | u pā li ma yin no | de ci’i phyir źe na | u pā li gaṅ gis gtan pa btiṅ ba de ñid gyis gtan pa phyuṅ ba źes bya’o || btsun pa dbyar tshul du źugs pa las dge ’dun bye na gaṅ gis gdiṅ | chos bźin du smra ba rnams kyis so || btsun pa gtan pa btiṅ ba’i gnas su dge ’dun bye na dbyar gyi rñed pa sus ’thob | phyogs gñis kas so || btsun pa de ste mṅon sum du gyur pa las rñed na sus ’thob | chos kyi phyogs kyis so || btsun pa tshad las chuṅ ba’i chos gos du ma bur byas te gos su btsems śiṅ ||
+
+gtan par btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya’o || btsun pa tshad las chuṅ bźig gtan par btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ gźes bya’o || btsun pa gos ji lta bus gtan pa gdiṅ bar bgyi | u pā li mchur lṅa źeṅ du gsum pas so || btsun pa gtan pa ’diṅ ba khyim pa źig gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya’o || dge ’dun yaṅ ’das pa daṅ bcas pa’o || de bźin tu gtan pa ’diṅ ba ma niṅ daṅ | mi gnas pa daṅ | so sor gnas pa nas | sṅar ’khrugs pa’i bar du de dag gis gtan pa btiṅ na gtan pa na gtan pa btiṅ ba źes bgyi’am |
+
+u pā li ma btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba za ma źig gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba dge ’dun gyis dbyen bgyis pa daṅ | ne bar phyogs pa daṅ | bslab pa stsal ba rnams kyis gtan ba btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba smyon pa daźiga gis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li ma btiṅ ba źes bya’o || de ste dge sloṅ gi ’du śes yod la bdag miṅ ’di śes bgyi bas dge ’dun gyi gtan pa ’diṅ ṅo ||
+
+bdag gis btiṅ ṅo źes sems bskyed na gtan pa btiṅ ba źes bya’o || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba rnams su śes par bya’o || btsun pa gtan pa gdiṅ ba glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyis gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa gtan pa ’diṅ ba gźan du gnas pas gtan pa btiṅ na gtan pa btiṅ ba źes bgyi’am | u pā li btiṅ ba źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o ||
+
+gtan pa’i dṅos po rdzogs so || ||
+
+mdor na | gaṅ du gaṅ gis mtshams bźi daṅ ||
+
+bsgo ba gos daṅ gso sbyoṅ bźi ||
+
+gtan  
+bźi bye ba gaṅ zag go ||
+
+btsun pa yul kau śām+bīra dge ’dun gaṅ gi tshe bye bar gyur | nam mtshams kyi naṅ na gcig pu gnas pa las gso sbyoṅ byed pa daṅ | dge ’dun gyi bya ba daṅ | dge ’dun gyi don rnams tha dad pa byas pa na’o || btsun pa yul kau śām+bīra daṅ por dge da’una gaṅ gis phye | chos ma yi na par smra bas de dag gis thog mar mtshams kyi naṅ du gso sbyoṅ daṅ | dge ’dun gyi bya ba daṅ | dge ’dun gyi don rnams tha dad par byas pas so || btsun pa yul kau śām+bīra bas mtshams bśig na mtshams źig pa źes bgyi’am | u pā li ma yin no || btsun pa de ste yul yaṅs pa can na gnas pas mtshams bźig na mtshams źig pa źes bgyi’am |
+
+u pā li ma yin no || btsun pa dge sloṅ ma’i dge ’dun bye nas phyogs gźan gyi phyogs su gnas pa la zla ba phyed phyed ciṅ luṅ dbog pa daṅ bstan par bgyi’am | ’di skad du sriṅamo rnams je mthun par gyis źes sgo śig | btsun pa dge sloṅ ma’i dge ’dun bye nas phyogs su gnas pa’i dge sloṅ ma dag gis zla ba phyed phyed ciṅ luṅ dbog ciṅ bstan pa btsal bar bgyi’am | btsal bar bya’o || su las btsal | chos la phyogs pa las so || btsun pa dge slog gi dge ’dun bye nas phyogs gñis su gnas pa dag gis dge sloṅ ma dag la luṅ dbog ciṅ bstan pa stsal bar bgyi’am | dge sloṅ ma’i dge ’dun mi bye ba’i phyir byin cig |
+
+btsun pa yul kau śām+bīra phyogs gñis ka ’dus śiṅ ’khod par byed na gzu bos gaṅ du dge sloṅ ma la luṅ dbog par bgyi | mtshams kyi phyi rol du soṅ ba’o || btsun pa yul kau śām+bīra phyogs gñis kar ’dus śiṅ ’khod par gyur la | dge sloṅ gzu bo dag kyaṅ matsamasa kyi slad rol du mchis par gyur pa daṅ | khyim bdag cig mchis nas dge ’dun la gos śig phul na gaṅ gis ’thob | phyogs gñis kas so || yul kau śām+bīra na gnas pas yul yaṅs pa can na gnas pa dag daṅ lhan cig gso sbyoṅ bgyid na gso sbyoṅ bgyi sa pa źes bgyi’am | u pā li ma yin no || yul yaṅs pa can na gnas sa yul ko.au śām+bīra gnas pa dag daṅ lhan cig tu gso sbyoṅ bgyid na |
+
+gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma yin no || gzu bo rnams yul ko śām+bī na gnas pa dag daṅ lhan cig tu gso sbyoṅ bgyid na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma yin no || gzu bo dag yul yaṅs pa can na gnas pa daṅ lhan cig gso sbyoṅ bgyid na gso sbyoṅ bgyis pa źes bgyi’am | u pā li ma yin no || de ste byed na gzu bo’i dṅos po med do || btsun pa gtan pa btiṅ ba’i gnas su dge ’dun bye na gtan pa gaṅ gis gdiṅ bar bgyi | chos su smra ba dag gis so || btsun pa gtan pa ’diṅ ba’i gnas su dge ’dun bye na gtan pa gaṅ gis dbyuṅ bar bgyi | chos su smra ba rnams kyis so || btsun pa gaṅ ñe bar phyogs pa de thams cad so sor gnas pa lags sam |
+
+ñe bar phyogs pa so sor gnas pa ma yin pa yaṅ yod | so sor gnas la ñe bar ma phyogs pa yaṅ yod || ñe bar phyogs la sa sor gnas pa’aṅ yod | ne bar yaṅ ma phyogs la so sor gnas pa ma yin pa yaṅ yod do || ñe bar phyogs la so sor gnas pa ma yin pa ni gaṅ dṅos po lṅa la ñe bar phyogs par gyur pa ste | ma mthoṅ ba’i phyir dge ’dun gyis spaṅs par gyur pa daṅ | slar las ma byas pa’i phyir daṅ | sdig pa la lta ba ma btaṅ ba’i phyir spaṅs par gyur pa daṅ | so sor gnas la ñe bar ma phyogs pa ni ’di ltar dge sloṅ de ma mthoṅ ba’i phyir dge ’dun gyis spaṅs par gyur pa daṅ | slar las ma byas pa’i phyir daṅ |
+
+sdigs pa la lta ba ma btaṅ ba’i phyir spaṅs par gyur pa daṅ | dṅos po lga la yaṅ ñe bar phyogs par ma gyur pa’o || ñe bar yaṅ phyogs la so sor yaṅ gnas pa ni de ’di ltar dge sloṅ de dṅos po lga la ñe bar phyogs par yaṅ gyur la | ma mthoṅ ba’i phyir dge ’dun gyis kyaṅ spaṅs par gyur pa daṅ | slar las ma byas pa’i phyir daṅ | sdig pa la lta ba ma btaṅ pa’i phyir spaṅs par gyur pa’o || ñe bar phyogs pa’aṅ ma yin la so sor gnas pa’aṅ ma yin po ni rnam pa de lta bu dag ma gtogs pa’o || gaṅ ñe bar phyogs pa de thams cad mi gnas pa lags sam | ñe bar phyogs la mi gnas pa ma yin pa yaṅ yod mi gnas la ñe bar ma phyogs pa yaṅ yod |
+
+ñe bar yaṅ phyogs la mi gnas pa yaṅ yod | ñe bar yaṅ ma pyogs la mi gnas pa ma yin pa yaṅ yod de || ñe bar phyogs la mi gnas pa ma yin pa ni ’di ltar dge sloṅ de dṅos po lṅa la ñe byar phyogs bar gyur la | phas pham pa bźi’i ñes pa gaṅ yaṅ ruṅ ba byuṅ bar ma gyur ba’o || mi gnas la ñe bar yaṅ ma phyogs pa ni de ’di ltar dge sloṅ de phas pham pa bźi las gaṅ yaṅ ruṅ ba’i ñes pa byuṅ bar gyur la | dṅos po lṅa la ni ñe bar ma phyogs pa yin no || ñe bar yaṅ phyogs la mi gnas pa yaṅ yin pa ni ’di ltar dge sloṅ de dṅos po lṅa la ñe ba | phyogs par gyur ciṅ phas pham pa bźi las gaṅ yaṅ ruṅ ba’i ñes pa byuṅ ba yin no ||
+
+ñe bar phyogs pa yaṅ ma yin la mi gnas pa ’aṅ ma yin pa ni rnam pa de lta bu ma gtogs pa’o || gaṅ so sor gnas pa de thams cad mi gnas pa las sam | so sor gnas la mi gnas pa ma yin pa yaṅ yod | mi gnas la so sor gnas pa ma yin pa yaṅ yod | so sor yaṅ gnas la mi gnas pa yaṅ yod | mi gnas pa’aṅ ma yin so sor gnas pa yaṅ ma yin pa yod do || so sor gnas la mi gnas pa ma yin pa ni ’di ltar dge sloṅ de ma mthoṅ ba’i phyir spaṅs par gyur ciṅ slar las ma byas pa daṅ sdig pa la lta ba ma btaṅ ba’i phyir spaṅs par gyur la phas pham pa bźi las ñes pa gaṅ yaṅ ruṅ ba ma byuṅ ba yin no || mi gnas la so sor gnas pa ma yin pa ni gaṅ ’di ltar dge sloṅ de phas pham pa bźi’i ñes pa gaṅ yaṅ ruṅ ba byuṅ bar gyur gyi ma mthoṅ ba’i phyir dge ’dun gyis spaṅ ba ma byas par gyur ciṅ slar las ma byas pa daṅ |
+
+sdig pa la lta ba ma btaṅ ba’i phyir spaṅs par ma gyur pa’o || mi gnas la so sor yaṅ gnas pa niṅ ’di ltar dge sloṅ de ma mthoṅ ba’i phyis spaṅs pa yaṅ yin la | phas pham pa bźi’i ñes pa gaṅ yaṅ ba byuṅ bar gyur ba’o || mi gnas pa’aṅ ma yin so sor gnas pa yaṅ ma yin pa ni rnam pa de lta bu ma gtogs pa’o || btsun pa dge sloṅ ñid kyis dge sloṅ gi dge ’dun ’byed kyi | dge sloṅ mas ma lags | dge slob mas ma lags | dge tshul mas ma lags | dge tshul phas ma lags sam | u pā li dge sloṅ ñid kyis dge sloṅ gi dge ’dun ’byed kyi | dge sloṅ mas ma yin | dge slob mas ma yin | dge tshul mas ma yin | dge tshul phas ma yin mod kyis |
+
+’on kyaṅ dge sloṅ ma rnams ni dge ’dun dbye ba’i phyir rtsol lo || btsun pa dge sloṅ ma ñid kyis dge sloṅ ma’i dge ’dun ’byed kyi | dge sloṅ gis ma lags | dge slob mas ma lags | dge tshul mas ma lags | dge tshul phas ma lags sam | u pā li dge sloṅ ma ñid kyis dge sloṅ ma’i dge ’dun ’byed kyi | dge sloṅ phas ma yin dge slob mas ma yi | dge tshul mas ma yin | dge tshul phas ma yin mod kyi | ’on kyaṅ dge sloṅ rnams ni dge ’dun dbye ba’i phyir rtsol lo || btsun pa dbye ba ni gaṅ | kha na ma tho pa daṅ ldan pa ni gaṅ lags | dbye ba ni dge ’dun no || kha na ma tho ba daṅ ldan pa ni ’byed pa’o || btsun pa dge ’dun phye na cir ’gyur |
+
+sbom po ste | gsol ba daṅ las ma mñan na dge ’dun gyi lhan ma’o || btsun pa ji tsam gyis na dge ’dun phye ba źes bgyi | u pā li gaṅ gi tshe ji sñed pa’i dge sloṅ rnams mtshams su byin | bya ba la bab par gyur | de dag thams cad ’dus śiṅ mṅon sum du gyur | dad pa blaṅ ba’i rig pa las dad pa blaṅs par gyur | dge sloṅ rnams kyis mtshams kyi naṅ la mtshams kyi naṅ yin par ’du śes te gso sbyoṅ daṅ las tha dad du byed pa de lta na dge ’dun bye ba źes bya’o || dge bdun phye bas noṅs pa gaṅ bśags par bgyi | ñes pa sbom po’o || btsun pa bcom ldan ’das kyis de lta bu’i gaṅ zag la gleṅ bar ma byed cig | dran par ma byed cig ces gsuṅs na |
+
+de lta bu’i gaṅ zag lags | gaṅ zag gaṅ mdo sde ’dzin pa ma lta bu ’dzin pa daṅ | bsod nams chen po | ’khor g-yog maṅ po | graṅs pa de’i || de lta bu’i gaṅ zag cig spaṅs na cir ’gyur | ñes pa sbom por ’gyur ro ||
+
+yul ko.au śām+bī ka’i dṅos po rdzogs so || ||
+
+’dul ba gźuṅ dam pa | bam po bcu dgu pa |
+
+mdor na |  
+skad daṅ nam mkha’ mtshams daṅ sa ||
+
+chos gñis daṅ ni ma ’dus pa ||
+
+chad pa ’khor daṅ gcig nas gcig ||
+
+ma ’dus gaṅ zag gnas de bźin ||
+
+btsun pa ’phags pa źig gis ’phags pa’i skad du las bgyis pa daṅ | dge sloṅ de dag gis kyaṅ ’phags pa’i skad ma ’tshal na las bgyis pa źes bgyi’am | u pā li las byas pa źes bya ste | las byed pa’i dge sloṅ ni ’das pa daṅ bcas pa’o || btsun pa ’phags pa źig gis mtha’ ’khob pa’i skad du las bgyis pa daṅ | dge sloṅ de dag gis mtha’ ’khob pa’i skad ma ’tshal na las bgyis pa źes bgyi’am | u pā li las byas pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pa źig gis mtha’ ’khob pa’i skad du las bgyi sa pa daṅ | dge sloṅ de dag gis kyaṅ mtha’ ’khob pa’i skad ma ’tshal na las bgyis pa źes bgyi’am |
+
+u pā li las byas pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pa mtha’ ’khob pa źig gis mtha’ ’khob pa’i skad du las bgyi sa pa daṅ | dge sloṅ de dag gis ’phags pa’i skad ma ’tshal na las bgyis pa źes bgyi’am | u pā li las byas pa źes bya ste | las byed pa ni ’das pa daṅ bcas pa’o || btsun pas la gnas bas nam mkha’ la gnas pa’i graṅs su bskaṅs na las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa nam mkha’ la gnas pas sa la gnas pa’i graṅs su bskaṅs na las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa las bgyis pas la gnas pas nam mkha’ la gnas pa rnams kyi las bgyir duṅ ṅam |
+
+u pā li mi ruṅ ṅo || btsun pa las bgyid pa nam mkha’ la gnas pas sa la gnas pa rnams kyi las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || de bźin du mtshams kyi naṅ na gnas pa daṅ | mtshams kyi phyi rol du gnas pa rnams daṅ lhan cig bźir bya’o || btsun pa sa la gnas pas sa la gnas pa rnams daṅ lhan cig las bgyir ruṅ ṅam | u pā li ruṅ ṅo ||’dir ltar yaṅ des sa la gnas pas graṅs bskaṅ źiṅ sa la gnas pa rnams las dad pa blaṅs par gyur pa’o || ji ltar sa la gnas pas sa la gnas pa daṅ lhan cig pa de bźin du sa la gnas pa daṅ | rtsig pa la gnas par ro || sa la gnas pa daṅ śiṅ la gnas par ro || rtsig pa la gnas pa daṅ |
+
+rtsig pa la gnas par ro || rtsig pa la gnas pa daṅ la gnas par ro|| rtsig pa la gnas pa daṅ śiṅ la gnas par ro || śiṅ la gnas pa daṅ śiṅ la gnas par ro || śiṅ la gnas pa daṅ sa la gnas par ro || śiṅ la gnas pa daṅ rtsig pa la gnas pa lhan cig tu las bgyir ruṅ ṅam | u pā li ruṅ ste | ji ltar yaṅ śiṅ la gnas pa rnams kyis graṅs su bskaṅs te sa la gnas pa rnams las dad pa blaṅs par gyur pa’o || las rnam pa bźi sa te | chos bźin ma yi na par byed ciṅ ma ’dus pa daṅ | chos bźin ma yin par ’dus pa daṅ | chos bźin du ma ’dus pa daṅ | chos bźin du ’dus pa’o || chos bźin ma yin par byed ciṅ ma ’dus pa gaṅ źe na |
+
+gsol ba byas nas las ma bsgrags te ma ’dus par yaṅ gyur pa’o || chos bźin ma yin par ’dus pa gaṅ źe na | gsol ba byas nas las ma bsgrags par ’dus par yaṅ byur pa’o|| chos bźin du ma ’dus pa gaṅ źe na | gsol ba byas la las bsgrags pa dad ma ’dus par yaṅ gyur pa’o || chos bźin du ’dus pa gaṅ źe na | gsol byas śiṅ las bsgrags la ’dus par gyur pa’o ||
+
+gźan yaṅ las rnam pa bźi ste | chos bźin ma yin par mthun la ma ’dus pa daṅ | chos bźin ma yin par mthun la ’dus pa daṅ | chos bźin du mthun la ma ’dus pa daṅ | chos bźin du mthun la ’dus pa’o || chos bźin ma yin par mthun la ma ’dus pa gaṅ źe na | sṅar las bsgrags la phyis gsol ba byed ciṅ ma ’dus par gyur pa’o || chos bźin ma yin par mthun źiṅ ’dus pa gaṅ źe na | sṅar las bsgrags la phyis gsol ba byed ciṅ ’dus par yaṅ gyur pa’o || chos bźin du mthun la ma ’dus pa gaṅ źe na | las de ñid kyis gsol ba byas te las gźan bsgrags la ma ’dus par gyur pa’o || chos bźin du mthun la ’dus pa gaṅ źe na |
+
+las de ñid kyis gsol ba byas śiṅ las gźan bsgrags la ’dus par yaṅ gyur pa’o || btsun pa ma ’dus pa’i las źes kyaṅ bgyi | ’dus pa’i las źes kyaṅ bgyi na | btsun pa ma ’dus pa’i las gaṅ lags | u pā li dge sloṅ ji sñed pa rnams kyis mtshams su yaṅ phyin | las la yaṅ bab par gyur | thams cad mṅon sum du ’dus par gyur | dad pa blaṅ pa’i rigs pa daṅ yaṅ dad pa blaṅs par gyur na dge sloṅ rnams ni zlog ciṅ ’khyal te | de dag slar zlog ciṅ ’khyal bźin du las byas na de ni ma ’dus pa’i las źes bya’o ||’dus pa’i las gaṅ źe na | dge sloṅ ji sñen pa rnams kyis mtshams su phyin ciṅ las la bab par gyur | thams cad kyaṅ mṅon su ma du ’dus par gyur |
+
+dad pa blaṅ pa’i rigs pa yaṅ dad pa blaṅs par gyur na dge sloṅ dag slar mi ldog ciṅ ’khyal bar mi byed de | de dag slar mi ’khyal bźin du las byed pas na de ni ’dus pa’i las źes bya’o || btsun pa dge ’dun thams cad ’dus te ’khod nas las bgyis kyaṅ las de ma ’dus pa’i las su ’gyur ba mchis sa | u pā li yod de ’di ltar gsol ba daṅ las byed pa na dge sloṅ dag slar zlog ciṅ ’khyal te | de dag slar zlog ciṅ ’khyal bźin las byed pa’o || btsun pa las bgyid pa chad pa khor ba źig gis las bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa chad pa khor ba źig gis dad pa blaṅs nas las bgyi sa na las bgyis pa źes bgyi’am |
+
+u pā li byas pa źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa dad pa gcig nas gcig tu blaṅs te las bgyis na las bgyis pa źes bya’am | u pā li byas pa źes bya ste | dge ’dun rnams ni ’das pa daṅ bcas pa’o || btsun pa ma ’dus par las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge ’dun kyaṅ ’das pa daṅ bcas pa’o || btsun pa gcig gis gcig la | gcig gis gñis la | gcig gis gsum | gcig gis mad po la las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa gñis kyis gcig la | gñis kyis gñis la | gñis kyis gsum la | gñis kyis maṅ po la las rnams bgyir ruṅ dam | u pā li mi ruṅ ṅo ||
+
+btsun pa gsum gyis gcig la | gsum gyis gñis la | gsum gyis gsum la | gsum gyis maṅ po la las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa maṅ pos maṅ po las bgyir ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa las bgyid pa gnas gcig tu mchis la gnas bźir las thams cad bgyir ruṅ ṅam | u pā li ruṅ ste | de ’di ltar las byed pa’i dge sloṅ des gnas bźi char gyi mtshams śiṅ ṅam | ’dam bu’am | re ldes mnan te las byed pa’o || btsun pa las bgyid pas mtshams gcig par gsol ba gcig daṅ las gcig gis gaṅ zag bźi la las bgyis na las bgyis pa źes bgyi’am | u pā li ma yin no || de ci’i phyir źe na | mtshams gcig par maṅ pos maṅ po la las byar mi ruṅ ṅo ||
+
+btsun pa dge sloṅ gis mtshams gcig la mtshuṅs par gnas pa’i dge sloṅ rnams la las bgyis kyaṅ noṅs par yaṅ mi ’gyur la dge ’dun ma ’dus par yaṅ mi ’gyur ba mchis sam | u pā li yod de | dad pa byin pas so || btsun pa las bgyid pa’i dge sloṅ gnas gcig na mchis pas gaṅ zag bźi la las bgyis na las de yaṅ bgyis par ’gyur la dge sloṅ de dag kyaṅ ’das pa daṅ bcas par yaṅ mi ’gyur ba mchis sam | u pā li yod de | ’di ltar las byed pa’i dge sloṅ de mtshams mnan mtshams bzuṅ nas mtshams su ’greṅ ṅam ’dug nas mtshams kyi naṅ du gñis ’dug | mtshams kyi phyir rol du gñis da’uga pa la las byed pa’o || || mdor na |
+
+mṅon sum gyur daṅ sṅa ma daṅ | las rnams gsum daṅ śi ba daṅ | mi spyad daṅ ni bde ba mtshams || ñes pa las kyaṅ de bźin no || btsun pa bcom ldan ’das kyis ni mṅon sum du gyur pa la las rnams gyis śig ces gsuṅs na | btsun pa dge ’dun gyis mṅon sum du ma gyur par las rnams bgyis kyaṅ las rnams bgyis par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ ma’i dge ’dun gyis phyag mi bya ba’i sdom pa ’am loṅs spyod daṅ bral ba’i sdom pa byin pa daṅ | dge sloṅ gi dge ’dun gyis dge sloṅ la smyon pa’i sdom pa byin par gyur pa’o || btsun pa sṅar las bsgrags te phyis gsol ba bgyis na bgyis pa źes bgyi’am |
+
+u pā li byas pa źes bya ste | dge sloṅ de dag ni ’das pa daṅ bcas pa’o || btsun pa bdag ñid kyis bdag ñid spaṅs pa źes bgyi’am | u pā li spaṅs pa źes bya’o || btsun pa bdag ñid spaṅs te bdag ñid kyis bdag ñid la bzod par bgyis na bzod pa bgyid pa źes bgyi’am | u pā li bzod pa byas pa źes bya’o || btsun pa bsdigs pa’i las bgyis pa la bsdigs pa’i las bgyid na las bgyis pa źes bgyi’am | u pā li ma yin no || de bźin du smad pa’i las bgyis pa la smad pa’i las bgyid pa daṅ | bskrag pa’i las bgyis pa daṅ | slar bsdus pa’i las bgyis pa daṅ | ma mthoṅ ba’i phyir spaṅs pa’i las bgyis pa daṅ | slar gyi las ma bgyis pa daṅ |
+
+sdig pa la lta ba slar ma btaṅ ba’i phyir spaṅ pa’i las bgyis pa daṅ | chad pas bcad pa la chad pa’i daṅ | yid mgu ba’i spyod pa la yid mgu ba’i daṅ | dbyuṅ ba’i phyir las bgyis pa la dbyuṅ ba’i phyir las bgyiṅ na las bgyis pa źes bgyi’am | u pā la ma yin no || btsun pa bsdigs pa’i las bgyis pa la smad pa’i las bgyid | bskrad pa’i daṅ | slar bsdum pa’i daṅ | ma mthoṅ ba’i phyir spaṅs pa daṅ | slar gyi las ma bgyis pa daṅ | sdig pa la lta bslar ma btaṅ ba’i phyir spaṅs pa’i las daṅ | chad pas bcad pa’i daṅ | yid mgu ba’i daṅ | dbyuṅ ba’i las bgyid na las bgyis pa źes gyi’am | u pā li byas pa źes bya’o ||
+
+de bźin du las thams cad kyaṅ ’khor lo’i rgyud lo’i rgyud bźin du bya’o || btsun pa bsdigs pa’i las su ’os pa źig la smad pa daṅ | bskrad pa daṅ | slar bsdus pa’i las rnams bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | sma dbab pa’i las so || btsun pa bsdigs pa’i las ’os pa źig la mthoṅ ba’i slad du spaṅs pa daṅ | slar las ma bgyis pa daṅ | sdig pa la lta ba slar ma btaṅ ba’i slad du spaṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā lim byas pa źes bya’o || de ci’i phyir źe na | u pā li sma dbab pa’i las ni gźan no || spaṅ ba’i las ni gźan no || btsun pa bsdigs pa’i las su ’os pa źig la chad pas bcad pa daṅ |
+
+yid mgu ba daṅ | dbyuṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de ci’i phyir źe na | sma dbab pa’i las ni gźan no || rnam par dag pa’i las ni gźan no || btsun pa ma mthoṅ ba’i slad du spaṅ ba’i las su ’os pa źig la slar las ma bgyis pa daṅ | sdig pa la lta ba slar ma btaṅ ba’i glad du spaṅ ba’i las śig bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || de ci’i phyir źe na | de dag thams cad ni spaṅ ba’i las so || btsun pa mthoṅ ba’i phyir spaṅ ba’i las su ’os pa źig la bstigs pa daṅ | smad pa daṅ | bskrad pa daṅ | slar bsdum pa’i las śig bgyis na las bgyis pa źes bgyi’am |
+
+u pā li ma byas pa źes bya’o || de ci’i phyir źe na | u pā li spaṅ ba’i las ni gźan | smra dbab pa’i las ni gźan no || btsun pa ma mthoṅ ba’i slad du spaṅ ba’i las su ’os pa źig la chad pas bcad pa daṅ | yid mgu ba daṅ | dbyuṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | de ci’i phyir źe na | u pā li spaṅ ba’i las ni gźan | rnam par dag pa’i las ni gźan no || btsun pa chad pas bcad par ’os pa źig la yid mgu ba daṅ | dbyuṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || de ci’i phyir źe na | u pā li ’di dag thams cad ni rnam par dag pa’i las so ||
+
+btsun pa chad pas gcad par ’os pa źig la bsdigs pa daṅ | smad pa daṅ | bskrad pa daṅ | slar bsdum pa’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de ci’i phyir źe na | u pā li rnam par dag pa’i las ni gźan | sma dbab pa’i las ni gźan no || btsun pa chad pas gcad par ’os pa źig la ma mthoṅ ba’i phyir spaṅ ba’i las bgyis sam | slar gyi las ma bgyis pa daṅ | sdig pa la lta ba slar ma btaṅ ba’i slad du spaṅ ba’i las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de ci’i phyir źe na | u pā li rnam par dag pa’i las ni gźan | spaṅ ba’i las ni gźan no ||
+
+btsun pa las gźan gyis gsol ba bgyis la las gźan gyis bsgrags na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge sloṅ de dag kyaṅ ’das pa daṅ bcas pa’o || btsun pa bcom ldan ’das kyis ni gaṅ zag byis pa daṅ | glen pa daṅ | mi gsal ba daṅ | mi mkhas pa daṅ | ṅo tsha med pa daṅ | tshig mi brtan pa daṅ | yi dam las ñams pa daṅ | sṅon ñes pa byuṅ ba daṅ | sṅar ’khrugs pa daṅ | smyos pa daṅ rnam pa bcus ’khrugs kyaṅ ’khrugs par mi ’gyur ro źes gsuṅs na | btsun pa de ste chos bźin ma lags par bgyid ciṅ de dag kyaṅ slar bzlog | slar dkrug te | de dag gis slar bzlog slar dkrugs na slar dkrugs pa mi brtsan na |
+
+u pā li brtsan te | ṅas chos bźin gyi las la dgoṅs te gsuṅs pas na | gaṅ la chos bźin gyi las byed pa de la slar bzlog pa daṅ dkrugs pa ni mi brtsan no || btsun pa gaṅ zag bcu gñis kyi las bsko ba’i tshe daṅ bsñen par rdzogs par rdzogs par rigs pa la bsñen par rdzogs par bgyid pa’i tshe daṅ | dbyuṅ bar rigs pa la byin pa’i tshe slar bzlog ciṅ slar dkrugs te bdag la las ma byed cig ces mchi na de dag gis slar bzlog pa daṅ | slar dkrugs pa mi brtsan nam | u pā li brtsan no || chad pa’i las ni ṅas dgoṅs te gsuṅs so || btsun pa las bgyid pa źig las bgyid pa’i tshe dus las ’das na las bgyis pa źes bgyi’am |
+
+u pā li de ste las maṅ du byas la de yaṅ dus las ’das na las byas pa źes bya’o || btsun pa ñe bar phyogs pa daṅ lhan cig kun du mi spyad par bgyi | u pā li ñe bar phyogs pa daṅ lhan cig kun tu mi spyad par bya’o || btsun pa spaṅs pa de grogs źes bgyi’am | grogs ma lags pa źes bgyi | u pā li spaṅs pa thams cad ni grogs ma yin pa źes bya’o || btsun pa bcom ldan ’das kyis bsdigs pa’i las bgyis pa la bzod pa stsol cig ces gsuṅs na | btsun pa gaṅ du bzod pa stsal bar bgyi | mtshams kyi naṅ du’o || ji ltar bzod pa gsol bar bgyi | spu ’greṅ ba ñal bźin du dge ’dun la spu bsñal te ’byuṅ bar rtsol źiṅ phyag ’tshal bar ston mtshams kyi naṅ du ’dug nas bzod pa gsol te ñes pa mthoṅ ba’o ||
+
+btsun pa su gaṅ la dge ’dun gyi naṅ du lan gsum du bsgo yaṅ slar ma btaṅ ba de dag thams cad noṅs par ’gyur ram | su gaṅ la noṅs par byuṅ ba de dag thams cad kyaṅ lan gsum du bsgo bar bgyi’am | su gaṅ źig dge ’dun gyi naṅ du lan gsum du bsgo yaṅ slar ma btaṅ ba de dag thams cad la ñes par ’gyur ro || btsun pa noṅs pa byuṅ yaṅ de dge ’dun gyi naṅ du lan gsum du bsgo mi ’tshal bar ’gyur ba mchis sam | u pā li yod de | bsgo ba’i rigs pa źig bsgo bar ’os de lta bu’i chos daṅ ldan par gyur na de dag la yaṅ las de rnams bgyi’am | u pā li bya’o || btsun pa de ste dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha rnams chos de dag daṅ ldan par gyur na |
+
+de dag la yaṅ las de rnams bgyi’am | u pā li rnam pa ma gtogs par de las ñes pa gźan byuṅ ba’o || btsun pa bcom ldan ’das kyis ni chos gaṅ daṅ ldan pa’i dge sloṅ de la sma dbab pa’i las daṅ spaṅs ba’i las daṅ | rnam par dag pa’i las rnams bya’o źes gsuṅs na | btsun pa de ste dge sloṅ ma la yaṅ par dag pa’i las ma gtogs par las gźan rnams rnams ni bya’o || ||
+
+mdor na | smyon pa sems ’khrugs na ba daṅ ||
+
+’on glen gñid log ra ro ba ||
+
+myos pa  
+sñoms źugs ’gro ba mtshan ||
+
+ma niṅ dag la sogs pa daṅ ||
+
+bslab pa byin pa tha ma’o  
+\||
+
+btsun pa smyon pa la las bgyid na las bgyis pa źes bgyi’am | u pā li smyon pa la sdom pa byin pa ma gtogs pa’i las lhag ma rnams ni de ste slar dge sloṅ du ’du śes yod ciṅ las ’di ni bdag la byed do bar śes na las byas pa źes bya’o || sems ’khrugs pa daṅ | naṅ kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyaṅ de bźin no || btsun pa gñid log pa źig la las bgyid na las bgyis pa źes bgyi’am | u pā li de ste lus sam dag gis dmigs nas gsol ba daṅ las bya ba’i tshe gñid kyis log na las byas pa źes bya’o || de bźin du myos pa daṅ | ra ro ba daṅ | sñoms par źugs pa rnams la yaṅ brjod par bya’o ||
+
+btsun pa ’gro ba gźan du gnas pa źig la las bgyid na las bgyis pa źes bgyi’am | u pā li ltuṅ bzed khas dbub pa ma gtogs te las lhag ma rnams ni byas pa źes bya’o || btsun pa gaṅ la las bgyi ba de’i mtshan gyur na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || btsun pa ma niṅ źig la las bgyid na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || de bźin du dge sloṅ ma sun phyuṅ ba nas | sṅar ’khrugs pa’i bar du brjod par bya’o || btsun pa za ma źig la las bgyid na las bgyid pa źes bgyi’am | u pā li ma byas pa źes bya’o || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams la las bgyid na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o | ||
+
+mdor na |  
+smon pa daṅ ni sems ’khrugs daṅ ||
+
+na ba ’on pa glen pa daṅ ||
+
+khyim pa dag la sogs pa daṅ ||
+
+bslab pa byin daṅ mtshams de bźin ||
+
+btsun pa las bgyid pa smyon pa źig gis las bgyis na las bgyis pa źes bgyi ’am ma bgyis pa źes bgyi | u pā li de ste dge sloṅ du ’du śes slar rñed ciṅ gsol ba byas te las ma ñams na byas pa źes bya’o || sems ’khrugs pa daṅ | nad kyis gzi ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyaṅ de bźin no || btsun pa las bgyid pa ’gro ba gźan du gnas pa źig gis las bgyis na las bgyis pa źes bgyi’am | u pā li de bźin no || de bźin du las bgyid pa khyim pa daṅ | za ma daṅ | ma niṅ daṅ | lhan cig mi gnas pa daṅ | so sor gnas pa nas sṅar ’khrugs pa’i bar du de dag gis las bgyid na las bgyis pa źes bgyi’am |
+
+u pā li ma yin no || btsun pa dge ’dun gyi dbyen bgyis pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba rnams kyis las bgyid na las bgyis pa źes bgyi’am | u pā li byas pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa las bgyid pas las bgyis pa na mtshan ’phos na las bgyis pa źes bgyi’am | u pā li byas pa źes bya’o || ji ltar las byed pa de bźin du graṅs su bskaṅ bas kyaṅ brjod par bya’o ||
+
+las ki dṅos po ste dmar skya’i dṅos po rdzogs s+ho || ||
+
+mdor na |  
+chad pa rnams pa bdun du byas ||
+
+gnas gsum daṅ ni mu stegs can ||
+
+bsags pa daṅ ni ñes pa daṅ ||
+
+mtshan daṅ sbyin pa ma yin pa’o ||
+
+btsun pa gaṅ zag de ñid chad pa bgyid pa lags la de ñid chad pa khor ba yaṅ lags | de yid mgu bar spyod pa lags la gaṅ zag de ñid kyis yid mgu bar spyod pa yaṅ lags par ’gyur ba mchis sam | u pā li yod de | ’di ltar gaṅ zag yid mgu bar spyad pa las dge ’dun gyi lhag ma’i ñes pa byuṅ ste | de dge ’dun la yid mgu bar bya gsol te dge ’dun gyis de la yid mgu bar bya ba byin te de yid mgu bar bya ba spyod pa na de yaṅ dge ’dun gyi lhag ma’i ñes pa gñis byuṅ ste | gcig ni źag gcig tu bcabs pa | gcig ni źag gñis su bcabs nas des ñes pa de dag gi phyir dge ’dun las chad par bya bar gsol pa daṅ | de la dge ’dun gyis kyaṅ chad par byed pa byin no ||
+
+des źag gcig tu chad pa byas te | de’i ñes pa gcig gi chad pa ni byas so || gñis pa’i chad pa ni byed | gsum du ni yid mgu bar bya ba spyod | bźi pa ni yid mgu bar spyad pa’o || btsun pa chad pa bgyid pa’i rigs pa źig la yid mgu ba bgyis pa stsal na stsal ba źes bgyi’am | u pā li byin pa źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa chad pa bgyis pa’i rigs pa’i gaṅ zag gcig phyuṅ na phyuṅ ba źes bgyi’am | u pā li phyuṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa yid mgu ba bgyid par rigs pa’i gaṅ zag la chad pa bgyid pa stsal na stsal pa źes bgyi’am | u pā li ma yin te |
+
+dge ’dun la yaṅ ’das pa daṅ bcas pa’o || btsun pa yid mgu ba bgyid par rigs pa’i gaṅ zag gcig phyuṅ na phyuṅ ba źes bgyi’am | u pā li phyuṅ ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa dbyuṅ bar rigs pa’i gaṅ zag la chad pa bgyid du stsal na stsal ba źes bgyi’am | u pā li ma yin te | dge ’dun la yaṅ ’das pa daṅ bcas pa’o || btsun pa dbyuṅ bar rigs pa’i gaṅ zag gcig yid mgu bar bgyid pa stsal na stsal ba źes bgyi’am | u pā li ma yin te | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa las bgyid pa phyogs gcig tu mchis la gnas bźir pa chad pa bgyid pa daṅ | yid mgu bar bgyid pa stsol ciṅ dbyuṅ ba’i las kyaṅ bgyid par ruṅ ṅam |
+
+u pā li de ’di ltar las byed pa’i dge sloṅ de gnas bźi’i mtshams su śiṅ ṅam | dbyig pa’am | re ldes mnan te las byed na ruṅ ṅo || btsun pa las bgyid pa’i gnas bźi’i mtshams su śiṅ ṅam | dbyig pa’am | re ldes mnan te gsol ba gcig daṅ | las gcig gis gaṅ zag bźi la chad pa bgyid pa daṅ | yid mgu bar bgyid pa daṅ | dbyuṅ ba’i las rnams bgyid na las bgyis pa źes bgyi’am | u pā li ma yin no || de ci’i phyir źe na | u pā li mtshams gcig pa la maṅ pos maṅ po la las byar mi ruṅ ṅo || btsun pa dge sloṅ źig gis mtshams gcig na gnas śiṅ lhan cig tu ’khod pi dge sloṅ de dag ma mchis bźin du chad pa bgyid pa daṅ |
+
+yid mgu bar bgyid pa daṅ | dbyuṅ ba’i las bgyid kyaṅ noṅs par mi ’gyur la des dge ’dun la yaṅ mi mthun par mi ’gyur ba mchis sam | u pā li yod de | dad pa rjes su phul ba’o || btsun pa las bgyid pa’i dge sloṅ phyogs gcig tu mchis nas gaṅ zag bźi la chaṅ pa bgyid pa daṅ yid mgu bar bgyid pa’i las bgyid na las kyaṅ bgyis par ’gyur la | dge sloṅ de dag kyaṅ ’das pa daṅ bcas par mi ’gyur ba mchis sam | u pā li yod de | ’di ltar las byed pa’i dge sloṅ des mtshams mnan mtshams bzuṅ ste mtshams su ’greṅ ṅam ’dug kyaṅ ruṅ gñis ni mtshams kyi naṅ du bźag gñis ni mtshams kyi phyi rol du bźag ste byed pa’o ||
+
+btsun pa bcom ldan ’das kyis ni chad pa bgyid pa gñis thog pa’i gnas su ma gnas śig ces gsuṅs na | btsun pa chad pa bgyid pa gñis thog gcig pa’i gnas su gnas kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | sṅon mu stegs can daṅ lhan cig gnas na’o || btsun pa noṅs pa gaṅ yaṅ ma byuṅ ba de yaṅ chad pa bgyid du mchis sam | u pā li yod de | sṅon mu stegs can no || btsun pa dge ’dun gyi lhag ma ma byuṅ ba źig la chad pa bgyid du stsal kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | mu stegs can la’o || btsun pa dge sloṅ źig gis noṅs pa’i miṅ daṅ rigs ma bsgrags na bcabs pa źes bgyi’am |
+
+u pā li bcabs pa źes bya’o || btsun pa de ste rigs bsgrags la miṅ ma bsgrags na bcabs pa źes bgyi’am | u pā li ma yin no || btsun pa dge ’dun gyi lhag ma du las ’byuṅ | u pā li bcu gsum las so || btsun pa dge sloṅ źig gis dge ’dun gyi lhag ma’i noṅs pa źig byuṅ la ma bśags śiṅ slar ma bgyis bźin byaṅ bar ’gyur ba mchis sam | u pā li yod de | ’di ltar dge sloṅ de thun moṅ ma yin pa’i dge ’dun gyi lhag ma źig byuṅ bar gyur la | de’i mtshan ’phos te dge sloṅ mar gyur na | de la dge ’dun gyi lhag ma las ni byuṅ gi ñes byas kyi ltuṅ ba ni bśags par bya’o || btsun pa dge sloṅ ma źig gis dge ’dun gyi lhag ma’i noṅs pa źig byuṅ la ma bśags śiṅ slar ma bgyis bźin byaṅ bar ’gyur ba mchis sam |
+
+u pā li yod de | ’di ltar dge sloṅ ma de thun moṅ ma yin pa’i dge ’dun gyi lhag ma’i ñes pa źig byaṅ bar gyur la | de’i mtshan ’phos te dge sloṅ phar gyur na dge ’dun gyi lhag ma las ni byuṅ gi lhag ma las ni byuṅ gi ñes byas kyi ltuṅ ba ni bśags par bya’o || btsun pa dge ’dun gyi lhag ma’i noṅs pa las byuṅ bźin slar yaṅ noṅs pa de bśaṅs par ’gyur ba mchis sam | u pā li yod de | ’di ltar yaṅ dge sloṅ des thun moṅ ma yin pa’i dge ’dun gyi lhag ma’i ñes pa byuṅ bar gyur pa daṅ de’i mtshan ’phos te dge sloṅ mar gyur nas dge ’dun gyi lhag ma byuṅ ba daṅ | de slar yaṅ mtshan ’phos te dge sloṅ du gyur na ñes pa de bśags dgos so ||
+
+btsun pa dge sloṅ źig chad pa spyod pa las de mtshan ’phos te dge sloṅ mar gyur na chad pa bral ba źes bgyi’am | u pā li ma yin te | dge sloṅ ma la chad pa bya’o || btsun pa dge sloṅ de yid mgu bar bgyi ba spyod pa na mtshan ’phos te dge sloṅ mar gyur na chad pa bral ba źes bgyi’am | u pā li ma yin te | ji tsam du spyad pa de graṅs la dge ’dun sde gñis la zla phyed du skoṅs śig | btsun pa dge sloṅ ma źig chad pa spyod pa na mtshan ’phos te dge sloṅ phar gyur na chad pa bral ba źes bgyi’am | u pā li ma yin te | dge sloṅ pha la chad pa byos śig | btsun pa dge sloṅ ma źig yid mgu bar bgyi ba spyod pa na mtshan ’phos te dge sloṅ phar gyur na chad pa bral ba źes bgyi ’am |
+
+u pā li ma yin te | źag drug tu groṅs la phyuṅ śig | btsun pa bslab pa stsal pas dge sloṅ la chad par bgyi ba daṅ | yid mgu bar bgyi ba stsal bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa bslab pa stsal pa la chad par bgyi ba daṅ | yid mgu bar bgyi ba stsal bar ruṅ ṅam | u pā li mi ruṅ ṅo || ||
+
+mdor na |  
+ñes daṅ de bźin mtshan mo daṅ ||
+
+skad rnams daṅ yaṅ bźi pa daṅ || lus daṅ dben daṅ de dben daṅ de bźin sṅags ||
+
+bźi pa gñis daṅ sbyaṅs pa’o ||
+
+btsun pa noṅs pa daṅ bcas pas dge sloṅ la chad pa bgyi ba daṅ yid mgu bar bgyi pa stsal bar ruṅ ṅam | u pā li mi ruṅ ṅo || btsun pa noṅs pa daṅ bcas pa las chaṅ bar bagyiba’ama | yid mgu bar bgyi ba spyad du ruṅ ṅam | u pā li mi ruṅ ṅo || de bźin du graṅs su skoṅ ba yaṅ brjod par bya’o || btsun pa chad pa bgyid pa gźi gnas gcig na chad pa bgyid dam yid mgu bar bgyi ba spyod du ruṅ ṅam || u pā li mi ruṅ ste | maṅ pos maṅ po la chad par bya ba’am | yid mgu bar bya ba mi spyod do || btsun pa bcom ldan ’das kyis ni chad pa byed pa gnas gźan du ma gnas śig ces gsuṅs na | btsun pa de ste gnas gźan du gnas na źag bgraṅ bar bgyi’am |
+
+u pā li ma yin no || btsun pa ’phags pa źig gis ’phags pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ ’phags pa’i skrad ma ’tshal na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa ’phags pa źig gis mtha’ ’khob pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ mtha’ ’khob pa’i skaṅ ma ’tshal na smras pa źes bgyi’am | u pā li ma yin no || btsun pa mtha’ ’khob pa źig gis mtha’ ’khob pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ mtha’ ’khob pa’i skad ma ’tshal na smras pa źes bgyi’am | u pā li ma yin no ||
+
+bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa mtha’ ’khob pa źig gis ’phags pa’i skad du dge sloṅ la noṅs pa smras pa daṅ | dge sloṅ des kyaṅ ’phags pa’i skad ’tshal na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram || u pā li mi ’gyur ro || btsun pa noṅs pa lus kyis dmigs śiṅ ston na smras pa źes bgyi’am | u pā li ma yin no || btsun pa dben pa la mi dben par ’du śes nas smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa dge sloṅ źig gis sman nam sṅags kyis bdag mi snaṅ bar bgyis te noṅs pa smras na smras pa źes bgyi’am |
+
+u pā li ma yin no || bcabs par ’gyur ram || u pā li mi ’gyur ro || btsun pas la gnas pa dag gis nam mkha’ la gnas pa rnams la chad pa bgyi’am yid mgu bar bgyid pa’am | dbyuṅ ba’i las kyaṅ ruṅ bgyis na las bgyis pa źes bgyi’am | u pā li ma yin no || btsun pa nam mkha’ la gnas pa dag gis sa la gnas pa rnams la chad pa bgyi ba’am | yid mgu bar bgyi’am | dbyuṅ ba’i las kyaṅ ruṅ bgyid na bgyis pa źes bgyi’am | u pā li ma yin no || btsun pa sa la gnas pa dag gis nam mkha’ la gnas pa rnams kyi graṅs su bskaṅs te chad par bgyi ba’am yid mgu bar bgyi ba’am | dbyuṅ ba’i las kyaṅ ruṅ bgyid na las bgyis pa źes bgyi’am |
+
+u pā li ma yin no || btsun pa nam mkha’ la gnas pa dag gis sa la gnas pa rnams kyi graṅs su bskaṅs te chad pa bgyi ba’am | yid mgu bar bgyid pa’am | dbyuṅ ba’i las kyaṅ ruṅ bgyis na las bgyis pa źes bgyi’am | u pā li ma yin no ||
+
+de bźin du mtshams kyi naṅ nas gnas pa daṅ mtshams kyi phyi rol na gnas pa rnams su lhan cig rnam pa bźir byos śig |
+
+’bul ba gźuṅ dam pa | bam po ñi śu pa |
+
+saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa dge ’dun gyi lhag ma’i chos bcu gsum po ’di rnams las khu ba las byuṅ ba źag gcig bcabs pa nas | tshig bka’ blo mi bde ba las byuṅ bkag bcu gsum bcabs pa’i bar du ste | btsun pa noṅs pa bcu gsum po de dag dus tha dad pa mi ’dra bar bcabs pa’i rnams la gsol ba gcig daṅ | las gcig gis chad pa bgyid du stsal bar ruṅ ṅam | u pā li ruṅ ṅo || btsun pa chad pa khor nas yid mgu bar bgyid du stsal bar ruṅ ṅam | u pā li ruṅ ṅo || yid mgu bar bgyi ba spyad lags pa las dbyuṅ ba stsal du ruṅ ṅam | u pā li ruṅ ṅo | btsun pa dge ’dun lhag ma noṅs pa maṅ po mi ’dra ba las byuṅ ba’i rnams gsol pa gcig daṅ las gcig gis dus gcig tu gźan la chad pa bgyid pa daṅ |
+
+gźan la yid mgu bar bgyi ba daṅ | gźan la dbyuṅ pa stsal du ruṅ ṅam | u pā li mi ruṅ ṅe || btsun pa dge ’dun gyi lhag ma noṅs pa mad po mi ’dra ba las byuṅ ba’i rnams gsol ba gcig pa daṅ | las gcig gis dus gcig tu gaṅ zag gcig la chad pa daṅ yid mgu bar bgyi ba daṅ dbyuṅ ba rnams stsal tu ruṅ ṅam | u pā li mi ruṅ ṅo || ||
+
+mdor na | smyon pa sems ’khrugs nad kyis gzir ||
+
+’on glen gñid log ra ro ba ||
+
+myos  
+daṅ sñoms źugs ’gro ba mtshan ||
+
+khyim pa dag la sogs pa daṅ ||
+
+bslab pa byin  
+pa tha ma’o ||
+
+btsun pa smyon pa źig gis noṅs pa smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba rnams so || btsun pa smyon pa źig la noṅs pa smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs pa źes bgyi’am | u pā li ma yin no || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | ’on pa daṅ | lkugs pa daṅ | gñid log pa daṅ | myos pa daṅ | ra ro ba daṅ | sñoms par źugs pa rnams la smras na smras pa źes bgyi’am | u pā li ma yin no || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa ’gro ba gźan du gnas pa źig la noṅs pa smras na smras pa źes bgyi’am |
+
+u pā li ma smras pa źes bya’o || bcabs par ’gyur ram | u pā li ’gyur ro || de bźin du ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba nas | sṅar ’khrugs pa’i bar du de dag la noṅs pa smras na smras pa źes bgyi’am | u pā li smras pa źes bya’o || bcabs par ’gyur ram | u pā li mi ’gyur ro || btsun pa dge sloṅ gis za ma źig la noṅs pa smras na smras pa źes bgyi’am | u pā li smras pa źes bya’o || bcabs par ’gyur ram | u pā li mi ’gyur ro || de bźin tu dge ’dun gyi dbyin bgyis pa daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal pa rnams la noṅs pa smras na smras pa źes bgyi’am |
+
+u pā li smras ba źes bya’o || bcabs par ’gyur ram || u pā li mi ’gyur ro || btsun pa dge sloṅ gis noṅs pa smra ba na mtshan ’phos na smras pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ gis dge ’dun gyi lhag ma’i noṅs pa źig byuṅ na nam ’tsho’i bar du dbyuṅ du mi ruṅ ba mchis sam | u pā li yod de ||’di ltar dge sloṅ gis phas pham pa bźi’i ñes pa las gaṅ yaṅ ruṅ ste | ’das pade’i ’og tu dge ’dun gyi lhag ma’i ñes pa źig byuṅ ba’o || ||
+
+mdor na | smyon pa sems ’khrugs na ba daṅ ||
+
+’on glen gñid log ra ro ba ||
+
+myos daṅ  
+sñoms źugs ’gro ba mtshan ||
+
+mi niṅ dag la sogs pa daṅ ||
+
+bslab pa byin pa  
+tha ma’o ||
+
+btsun smyon pa źig la chad pa daṅ | yid mgu bar bgyi ba daṅ | dbyuṅ ba’i las rnams bgyid na las bgyis pa źes bgyi’am | u pā li de ste slar dge sloṅ du ’du śes pa de ñid dam lus daṅ ṅag gis kyaṅ dmigs śiṅ las ’di ni bdag la byed par śes na las byas pa źes bya’o || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams la yaṅ brjod par bya’o || btsun pa gñid log pa daṅ | ra ro ba źig la chad pa daṅ | yid mgu bar bgyi pa daṅ | dbyuṅ ba’i las rnams bgyid na las bgyis pa źes bgyi’am | u pā li de ste lus sam ṅag gis dmigs pa las gsol ba byed pa’i tshe gñid kyis log na’aṅ byas pa źes bya’o ||
+
+de bźin du ra ro ba daṅ | myos pa daṅ | sñoms par źugs la rnams la yaṅ brjod par bya’o || btsun pa ’gro ba gźan du gnas pa’i dge sloṅ źig la chad pa daṅ | yid mgu bar bgyi ba daṅ | dbyuṅ ba yaṅ ruṅ las bgyid na las bgyis pa źes bgyi’am | u pā li ma yin no || de bźin du ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | mi gnas pa daṅ | so sor gnas pa nas | sṅar ’khrugs pa’i bar du brjod par bya’o || btsun pa dge sloṅ gis za ma źig la chad pa daṅ | yid mgu bar bgyi ba’am | dbyuṅ ba yaṅ ruṅ las bgyis na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya’o || btsun pa dge ’dun gyi dbyen bgyis pa’i dge sloṅ daṅ |
+
+ñe bar phyogs pa daṅ | bslab pa stsal pa źig la chad pa daṅ | yid mgu bar bgyi ba’am | dbyuṅ pa yaṅ ruṅ las bgyid na las bgyis pa źes bgyi’am | u pā li ma byas pa źes bya ste | dge ’dun dag kyaṅ ’das pa daṅ bcas pa’o ||
+
+gaṅ zag gi dṅos po daṅ | chad pa’i dṅos po rdzogs s+ho || ||
+
+mdor na |  
+phrin pa spriṅ yig lag brda daṅ ||
+
+gźan zer ba daṅ gcig nas gcig ||
+
+smyon pa sems ’khrugs na ba daṅ ||’on pa dag daṅ glen pa daṅ ||
+
+ma niṅ dag la sogs pa daṅ ||
+
+bslab pa byin pa tha ma’o ||
+
+btsun pa dge sloṅ źig gis phrin gyis gso sbyoṅ bkag na bkag pa źes bgyi’am | u pā li ma yin no || de bźin du spriṅ yig daṅ | lag brda daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud de gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ ||’on pa daṅ | ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du soṅ ba daṅ || rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | ñe bar phyogs pa daṅ | sṅon ñes pa byuṅ ba daṅ | sṅar ’khrugs pa rnams kyaṅ de bźin no || btsun pa stsal ba źig gis gso sbyoṅ bkag na bkag pa źes bgyi’am | u pā li ma yin no || btsun pa za ma źig gis gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || ||
+
+mdor na | smyon par gyur daṅ sems ’khrugs daṅ || nad kyis gzir daṅ ’on glen pa daṅ || gñid log ra ro myos pa daṅ || sñoms par źugs daṅ ’gro ba mtshan || ma niṅ dag la sogs pa daṅ || bslab pa byin pa tha ma’o ||
+
+btsun pa smyon pa źig la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa daṅ | gñid log pa daṅ | ra ro ba daṅ | myos pa daṅ | ñoms par źugs pa la’aṅ brjod par bya’o || btsun pa ’gra ba gźan du gnas pa źig la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li bkag pa źes bya’o || btsun pa de bźin ma niṅ nas | bslab pa stsal ba rnams kyi bar du gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li bkag pa źes bya’o || btsun pa za ma źig la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li bkag pa źes bya’o || ||
+
+mdor na |  
+skad daṅ lus daṅ dben daṅ sṅags ||
+
+mig daṅ rna ba de bźin te ||
+
+mtshams daṅ sa daṅ de bźin gnas ||
+
+gso sbyoṅ yin te tha ma’o ||
+
+btsun pa ’phags sa źig gis ’phags pa’i skad du gso sbyoṅ bkag pa daṅ | dge sloṅ des kyaṅ ’phags pa’i skad ma ’tshal na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || de bźin du rnam pa bźir rgyas par bya’o || btsun pa dge sloṅ źig gis lus kyi dmigs pas gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa dben pa la mi dben par ’du śes te gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ źig gis sṅags sam sman gyis bdag mi snaṅ bar bgyis te gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa lha’i mig gis mthoṅ ste gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am |
+
+u pā li ma bkag pa źes bya ste | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa lha’i rna bas thos te gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin te | dge ’dun yaṅ ’das pa daṅ bcas pa’o || btsun pa mtshams kyi naṅ na mchis pas mtshams kyi slad rol na mchis pa rnams la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pa mtshams kyi slad rol na mchis pa źig gis mtshams kyi naṅ na mchis pa rnams la gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am | u pā li ma yin no || btsun pas la gnas pa źig gis nam mkha’ la gnas pa rnams kyi gso sbyoṅ bkag na gso sbyoṅ bkag pa źes bgyi’am |
+
+u pā li ma yin no || btsun pa nam mkha’ la gnas pa źig gis sa la gnas pa rnams kyi gso sbyoṅ bkag na gso sbyog bkag pa źes bgyi’am | u pā li ma yin no || btsun pa dge sloṅ źig phyogs gcig tu mchis nas gnas bźir gaṅ zag bźi la gso sbyoṅ bkag na gso sbyoṅ bkag par ’gyur ba mchis sam | u pā li yod de | ’di ltar dge sloṅ des gnas bźi’i mtshams su śiṅ dam | ’dam bu’am | re ldes mtshams su mnan te gso sbyoṅ bkag na bkag pa źes bya’o || btsun pa dge sloṅ gis dge sloṅ la gso sbyoṅ bkag pa kyaṅ bkag par mi ’gyur ba mchis sam | u pā li yod de | bkra śis gyi gso sbyoṅ ’don pa’o || ||
+
+mdor na |  
+gleṅ ba dran par bya de bźin ||
+
+skabs ’byed pa daṅ smra bar bya ||
+
+luṅ dbog pa daṅ ’gog pa daṅ ||
+
+gso sbyoṅ dag daṅ skabs dbye ba’o ||
+
+btsun pa bcom ldan ’das kyis skabs phye nas gleṅ bar bya’o || dran par bya’o źes gsuṅs na | btsun pa skabs phye ba la gleṅs śiṅ dran par bgyis na noṅs pa daṅ bcas par ’gyur ba mchis sam | u pā li yod de | skabs phye ba btaṅ nas gleṅs pa daṅ dran par byas pa’o || btsun pa chos bźin du gaṅ du gleṅ bar bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du gaṅ du dran par bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du gaṅ du skabs dbye bar bgyi | dge ’dun gyi naṅ du’o || btsun bcom bźin du gaṅ du smra bar bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du luṅ dbog pa gaṅ du dgag par bgyi |
+
+dge ’dun gyi naṅ du’o || btsun pa chos bźin du skabs ’byed pa gaṅ du dgag par bgyi | dge ’dun gyi naṅ du’o || btsun pa skabs dbye bar gsol ba gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa gaṅ du skabs dbye bar bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du bgyi ba’i rnam pa gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du rtsad pa gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin gyi yi dam gaṅ du bgyi | dge ’dun gyi naṅ du’o || btsun pa chos bźin du gso sbyoṅ dgag pa ni du | chos bźin ma lags pa ni du | chos bźin ma yin pas gso sbyoṅ dgag pa ni gcig go || chos bźin pa’aṅ gcig go ||
+
+chos bźin ma yin pa ni gñis te | chos bźin pa’aṅ gñis so || chos bźin ma yin pa ni gsum ste | chos bźin pa’aṅ gsum mo || chos bźin ma yin pa ni bźi ste | chos bźin pa’aṅ bźi’o || chos bźin ma yin pa ni lṅa ste | chos bźin pa’aṅ lṅa’o || chos bźin ma yin pa ni drug ste | chos bźin pa’aṅ drug go || chos bźin ma yin pa ni bdun te | chos bźin pa’aṅ bdun no || chos bźin ma yin pa ni brgyad de | chos bźin yid pa yaṅ brgyad do || chos bźin ma yin pa ni dgu ste | chos bźin pa’aṅ dgu’o || chos bźin ma yin pa ni bcu ste | chos bźin pa’aṅ bcu’o || chos bźin ma yin pas gso sbyoṅ dgag pa gcig gaṅ źe na | byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o ||
+
+byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o ||’di ni tshes bźin ma yin pas gso sbyoṅ ’gog pa gcig daṅ | chos bźin yaṅ gcig go || chos bźin ma yin pa gñis daṅ | chos bźin du gso sbyoṅ ’gog pa gñis po gaṅ źe na | ji ltar yaṅ de ni dge sloṅ gis dge sloṅ byas pa la gźi med pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || byas pa la gźi yod pa daṅ | ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa gsum daṅ | chos bźin du gso sbyoṅ ’gog pa gsum gaṅ źe na | ji ltar yaṅ de ni dge sloṅ gis dge sloṅ la byas pa la gźi med pa daṅ |
+
+ma byas pa la gźi med pa daṅ | byas pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’ogaga pa’o|| byas pa la gźi yod pa daṅ | ma byas pa la gźi yod pa daṅ | byas pa daṅ ma byas pa la gźi yod pas gso sbyoṅ ’gog pa pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa bźi daṅ | chos bźin du gso sbyoṅ ’gog pa bźi po gaṅ źe na | tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ | ’tsho ba ñams pa la gźi med pa bźis gso sbyoṅ ’gog pa ni chos bźin ma yi na pas gso sbyoṅ ’gog pa’o || tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ |
+
+’tsho ba ñams pa la gźi yod pa bźis gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa lṅa daṅ | chos bźi du gso sbyoṅ ’gog pa lṅa pa gaṅ źe na | phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba daṅ | so sor bśags pa daṅ | ñes byas rnams la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba deṅ | so sor ’chags pa daṅ | ñes byas rnams la gźi yod pas | gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa drug daṅ | chos bźin du gso sbyoṅ ’gog pa drug po gaṅ źe na |
+
+lhag ma yod ba byas pa la gźi med pa daṅ | lhag ma yod pa ma byas pa la gźi med pa daṅ | lhag ma yod pas byas pa daṅ ma byas pa la gźi med pa daṅ | lhag ma med pa byas ba la gźi med pa daṅ | lhag ma med pa ma byas pa la gźi med pa daṅ | lhag ma med pa byas pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || chos bźin du gso sbyoṅ ’gog pa drug po gaṅ źe na | lhag ma yod pa byas pa la gźi yoṅ ba daṅ | lhag ma yod pa ma byas pa la gźi yod pa daṅ | lhag ma yod pa byas pa daṅ ma byas pa la gźi yod pa daṅ | lhag ma med pa byas pa la gźi yod pa daṅ | lhag ma med pa ma byas pa la gźi yod pa daṅ |
+
+lhag ma med pa byas pa daṅ ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa bdun daṅ | chos bźin du gso sbyoṅ ’gog pa bdun po gaṅ źe na | phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba daṅ | so sor ’chags pa daṅ | ñes byas daṅ | lta ba ñams pa daṅ | ’tsho ba ñams pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || phas pham pa daṅ | dge ’dun gyi lhag ma daṅ | ltuṅ ba daṅ | so sor ’chags pa daṅ | ñes byas daṅ | lta ba ñams pa daṅ | ’tsho ba ñams pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o ||
+
+chos bźin ma yin pa brgyad daṅ | chos bźin du gso sbyoṅ ’gog pa brgyad gaṅ źe na | tshul khrims ñams pa daṅ | spyod pa ñams pa daṅ | lta ba ñams pa daṅ | ’tsho ba ñams par byas pa la gźi med pa daṅ | tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ | ’tsho ba ñams par ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o || tshul khrims ñams pa daṅ | spyod pa ñams pa daṅ | lta ba ñams pa daṅ | ’tsho ba ñams par byas pas gźi yod pa daṅ | tshul khrims ñams pa daṅ | lta ba ñams pa daṅ | spyod pa ñams pa daṅ | ’tsho ba ñams par ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o ||
+
+chos bźin ma yin pa dgu daṅ | chos bźin du gso sbyoṅ ’gog pa dgu po gaṅ źe na | lhag ma daṅ bcas pa byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa ma byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa byas pa daṅ ma byas pa la gźi med pa daṅ | lhag ma med pa byas pa la gźi med pa daṅ | lhag ma med pa ma byas pa la gźi med pa daṅ | lhag ma med pa byas pa daṅ ma byas pa la gźi med pa daṅ | lhag ma yod pa daṅ lham ma med pa byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa ma byas pa la gźi med pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa byas pa daṅ ma byas pa la gźi med pas gso sbyoṅ ’gog pa ni chos bźin ma yin pas gso sbyoṅ ’gog pa’o ||
+
+lhag ma daṅ bcas byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa ma byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa byas pa daṅ ma byas pa la gźi yod pa daṅ | lhag ma med pa byas pa la gźi yod pa daṅ | lhag ma med pa ma byas pa la gźi yod pa daṅ | lhag ma med pa byas pa daṅ ma byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa ma byas pa la gźi yod pa daṅ | lhag ma daṅ bcas pa daṅ lhag ma med pa byas pa daṅ ma byas pa la gźi yod pas gso sbyoṅ ’gog pa ni chos du gso sbyoṅ ’gog pa’o || chos bźin ma yin pa bcu daṅ |
+
+chos bźin du gso sbyoṅ ’gog pa bcu gaṅ źe na | phas pham pa yin | phas pham pa’i gtam la źugs pa yin | tshul khrims ñams pa yin | lta ba ñams pa yin | spyod pa ñams pa yin | ’tsho ba ñams pa yin | bslab pa phul ba yin | bslab pa phul ba’i gtam la źugs pa yin | dge ’dun la dpyas ’dogs pa daṅ | dge ’dun la dpyas ’dogs pa’i gtam la źugs pa yin no || de la ji ltar na phas pham yin źe na | gaṅ gi rnam pa daṅ | gaṅ gi tshul daṅ | gaṅ gi mtshan mas dge sloṅ phas pham pa’i ñes pa byuṅ ba de’i rnam pa daṅ | de’i tshul daṅ | de’i mtshan mas dge sloṅ phas pham pa’i ñes pa byuṅ bar mthoṅ ba yin no || de des mthoṅ bas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa yin te de ltar phas pham pa yin no ||
+
+ji ltar na phas pham pa’i gtam la źugs pa yin źe na | ji ltar yaṅ de ni gtsug lag khaṅ ṅam | gtsug lag khaṅ gi phyi rol yaṅ ruṅ | dge sloṅ maṅ po ’dus śiṅ ’khod par gyur pa’i rnams kyaṅ de las byuṅ ba de daṅ mthun pa de’i raṅ bźin gyi gtam la źugs pa yin te | dad pa las thos kyaṅ ruṅ bdag raṅ rnam pa la dogs pa sgyel kyaṅ ruṅ ste | de des thos pa daṅ dogs pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog po || ji ltar na tshul khrims ñams pa yin źe na | phas pham pa bźi las gaṅ yaṅ ruṅ phas pham pa śin tu ’das par gyur pa’o || ji ltar na lta ba ñams pa yin źe na | lta ba drug bcu rtsa gñis las gaṅ yaṅ ruṅ ste lta bar gyur pa rab tu thob pa yin no ||
+
+ji ltar na spyod pa ñams par gyur pa yin źe na | mi spyad pa’i rnams spyod pa ste | dge sloṅ gi bslab pa rnams la mi slob pa’o || ji ltar na ’tsho ba ñams pa yin źe na | ’tsho ba yoṅs su ma dag pa yin no || ji ltar na bslab pa phul ba yin źe na | gaṅ gi rnam pa daṅ | gaṅ gi tshul daṅ | gaṅ gi mtshan mas dge sloṅ bslab pa ’bul ba de’i rnam pa daṅ | de’i tshul daṅ | de’i mtshan mas dge sloṅ du mthoṅ ba yin te | de des mthoṅ nas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || ji ltar na bslab pa phul ba’i gtam la źugs pa yin źe na | ji ltar yaṅ de ni gtsug lag khaṅ ṅam | gtsug lag khaṅ gi phyi rol na’aṅ ruṅ dge sloṅ rnams ’dus te ’khod pa de dag kyaṅ de las byuṅ ba de daṅ mthun pa de’i raṅ bźin gyi gtam la źugs pa yin te |
+
+dad pa las thos kyaṅ ruṅ bdag ñid rnam pa la dogs pa skyes kyaṅ ruṅ ste | de des thos pa daṅ de’i dogs pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || ji ltar na dge ’dun la dpyas ’dogs pa yin źe na | gaṅ gi rnam pa daṅ | gaṅ gi tshul daṅ | gaṅ gi mtshan mas dge sloṅ dge ’dun la smod pa de lta bu’i rnam pa daṅ | de lta bu’i tshul daṅ | de lta bu’i mtshan mas dge ’dun la smod pa’i dge sloṅ du mthoṅ ba yin te | de des mthoṅ nas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o || ji ltar na dge ’dun la dpyas ’dogs pa’i gtam la źugs pa yin źe na | ji ltar yaṅ de ni gtsug lag khaṅ ṅam |
+
+gtsug lag khaṅ gi phyi rol na’aṅ ruṅ | dge sloṅ rnams ’dus te ’khod pa de dag kyaṅ de las byu.uṅa ba de daṅ mthun pa de raṅ bźin gyi tam la źugs pa yin te | dad pa las thos kyaṅ ruṅ bdag raṅ rnam pa la dogs pa skyes kyaṅ ruṅ ste | de des thos pa daṅ de lta bu’i dogs pas gso sbyoṅ ’gog pa ni chos bźin du gso sbyoṅ ’gog pa’o|| chos bźin bcu po ’di dag bzlog pa ni chos bźin ma yin par sbyar bar bya’o ||
+
+gso sbyoṅ dgag pa’i dṅos po rdzogs s+ho || ||
+
+mdor na |  
+dge tshul lor ma lon pa gcig ||
+
+kha dog ṅan dag gnas de bźin ||
+
+ma bskos pa daṅ phyag bya ba ||
+
+mṅon sum rdul zan med pa’o ||
+
+btsun pa dge tshul pha ñi tshe dbyar tshul du źugs na de dag gis mal stan bgo bar bgyi’am | u pā li ma yin no || de dag gis mal stan blaṅ par bgyi’am | u pā li blaṅ bar ni bya’o || btsun pa lo ma lon pa dag cig ñi tshe dbyar tshul du źugs na de dag gis mal stan bgo bar bgyi’am | u pā li ma yin no || de dag gis mal stan blaṅ bar bgyi’am | u pā li blaṅ bar ni bya’o || btsun pa dge sloṅ gcig gam | gñis sam | gsum mam | bźi dbyar tshul du źugs na de dag gis mal stan bgo bar bgyi’am | u pā li ma yin no || de dag gis mas stan blaṅ bar bgyi’am | u pā li blaṅ bar ni bya’o | u pā li gaṅ du dge sloṅ lṅa ’am |
+
+de las lhag par gnas na de dag gis gsol ba byas la ma la stan bged pa skos śig | bskos pa des mal stan bgo’o || btsun pa mal stan de ñid spyad pas noṅs par ’gyur ba daṅ | de ñid spyan pas noṅs par mi ’gyur ba mchis sam | u pā li yod de | gaṅ zag gi mal stan kha dog ṅan par ma bsgyur ba ’am | kha tshar riṅ ba spyad na ñes pa daṅ bcas pa’o || dge ’dun gyi spyad na ñes pa med do || btsun pa bcom ldan ’das kyis dge sloṅ gis dge ’dun gyi mal stan gnas gźan du khyer źiṅ ma spyod cig ces gsuṅs na | btsun pa dge sloṅ źig gis dge ’dun gyi mal stan gnas du ’tshal te spyad na cir ’gyur | ñes byas so || bar chad brgyad las gaṅ yaṅ ruṅ ste |
+
+baRa chad gcig byuṅ bar gyur pa daṅ | gnas de ñid du mal stan bsru bar mi nus pa daṅ | gnas der mi gnas par sdom pa bcas pa li ñes pa med do || btsun pa ma bskos pas mal stan bgo bar bgyi’am | u pā li ma yin no || btsun pa dge sloṅ źig gis dge ’dun gyi mal stan de ñid spyad na noṅs par ’gyur ba daṅ | de ñid spyad pas noṅs par mi ’gyur ba mchis sam | u pā li yod de | spu phyir bzlog ste gyon na ñes pa daṅ bcas pa’o || btiṅ na ñes pa med do || rdul zan med par gyon na ñes pa daṅ bcas pa’o | rdul zan daṅ bcas par gyon na ñes pa med do || btsun pa bcom ldan ’das kyis thams cad du ñe bar phyogs pa daṅ gnas par mi bya’o źes gsuṅs na |
+
+btsun pa ci ñe bar ma phyogs pas ñe bar phyogs pa rgan pa la’aṅ phyags bgyi’am | u pā li ma yin te | ñe bar phyogs pa thams cad kyis ñe bar ma phyogs pa rnams la phyag byos śig | dge sloṅ rnams kyi tha mar gźag go || btsun pa ci de dag la mal la ni byin cig | su la mi stsal | soṅ nas phyir mi ’oṅ ba la ni ma byin cig | btsun pa bcom ldan ’das kyis dge sloṅ dge ’dun gyi rdzas rdal za na ma mchis par ma spyad cig ces gsuṅs na | btsun pa dge sloṅ gis dge ’dun gyi rdzas rdul za na ma mchis par spyad kyaṅ noṅs par mi la ni byin cig | su la mi stsal | soṅ nas phyir mi ’oṅ ba la ni ma byin cig | btsun pa bcom ldan ’das kyis dge sloṅ dge ’dun gyi rdzas rdul zan ma mchis par ma spyad cig ces gsuṅs na |
+
+btsun pa dge sloṅ gis dge ’dun gyi rdzas rdul zan ma mchis par spyad kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar yaṅ de ni khyim bdag cig gis g-yog pa’am bgo ba źig rdul zan med par spyad par dge ’dun la phul ba yin no || ||
+
+mdor na |  
+kun dga’ bo daṅ gaṅ zag daṅ ||
+
+de ltar phyag daṅ ruṅ ba daṅ ||
+
+tha ma dbyar du gnas pa daṅ || sum cha ’bri ba de bźin te ||
+
+khyim pa dag la sogs pa daṅ ||
+
+bslab pa byin pa tha ma’o ||
+
+btsun pa bcom ldan ’das kyis kun dga’ bo khyod kyis mal stan lhag ma’i rnams gos śig ces gsuṅs na | lhag pa gaṅ lags | gaṅ gcig daṅ gñis po’i phyogs las lhag par gyur pa’o || btsun pa bcom ldan ’das kyis dge sloṅ gis dge ’dun gyi mal stan rdul zan ma mchis par ma spyad cig ces gsuṅs na | btsun pa dge sloṅ gis gaṅ zag gi mal stan spyad na cir ’gyur | ñes byas so || btsun pa bcom ldan ’das kyis gaṅ dge sloṅ glo bur du lhags pa daṅ || gźi ba rnams ji ltar rgan bźin phyag byos śig ces gsuṅs na | btsun pa de ste chad pa bgyid pa’i dge sloṅ rgan pa la ’aṅ phyag bgyi’am | u pā ma yin no || de ci’i phyir źe na |
+
+u pā li phyag bya ba’i mi rigs pa thams cad la phyar mi bya ste | kho na yod pa ni ma gtogs so || u pā li dge ’dun gyi naṅ na phyag bya ba’i mi rigs pa’i gaṅ zag rnams gaṅ źe na | bsdigs pa’i las byas pa daṅ | smad pa’i las byas pa daṅ | bskrad pa’i las byas pa daṅ | slar sdum pa’i las byas pa daṅ | ma mthoṅ ba’i phyir spaṅ ba’i las byas pa daṅ | las slar mi byed pa’i phyir spaṅ pa’i las byas pa daṅ | sdig pa la ltar bslar ma spaṅs pa’i phyir spaṅ pa’i las byas pa daṅ | chad pa byed pa daṅ | gźi nas bslaṅ ste | chad pa byed pa daṅ | chad pa khor ba daṅ | yid mgu bar bya ba sbyoṅ pa daṅ | gźi nas bslaṅ ste yid mgu bar bya ba spyod pa daṅ |
+
+khyim pa daṅ | ma niṅ daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha daṅ | ma daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du soṅ ba daṅ | rkun gnas daṅ | mi gnas pa daṅ | so sor gnas pa daṅ | sṅar ñes ba byuṅ ba daṅ | sṅon ’khrugs pa daṅ | ñe bar phyogs pa daṅ | bslab pa stsal ba daṅ | dge sloṅ ma daṅ | dge slob ma daṅ | dge tshul ma daṅ | dge tshul pha daṅ | śin tu gźan pa rnams la phyag ma byed cig | bśaṅ ba byed pa la phyag mi bya’o || bśaṅ ba byed pas phyag mi bya’o || gci ba byed pa la phyag mi bya’o | gcig ba byed pas phyag mi bya’o ||
+
+so śiṅ za ba la phyag mi bya’o || so śiṅ za bas phyag mi bya’o || zas za ba la phyag mi bya’o || zas za bas phyag mi bya’o ||’thuṅ ba la phyag mi bya’o ||’thuṅ bas phyag mi bya’o || sgren mo la phyag mi bya’o || sgren mos phyag mi bya’o || gos gcig pas phyag mi bya’o || mi snaṅ bar ’dug pa la phyag mi bya’o || mi snaṅ bar ’dug pas phyag mi bya’o || mi bde bar ’dug pa la phyag mi bya’o || mi bde bar ’dug pas phyag mi bya’o || luṅ nod pa la źugs pa’am | yid la byed pa la źugs pa ’am | chos ñan par źugs pa la phyag mi bya’o || luṅ nod pa daṅ | yid la byed pa daṅ | chos ñan par źugs pas phyag mi bya’o ||
+
+yeṅs pa la phyag mi bya’o || khyim gyi naṅ du źugs pa la mi bya ste | gaṅ zag ’di dag ni phyag bya bar mi rigs pa’o || btsun pa dge sloṅ źig gis dge ’dun gyi khri’am mchis sam ñal kyaṅ noṅs pa ltuṅ bar mi ’gyur ba mchis sam | u pā li yod de | mi ruṅ ba la ’dug gam ñal ba ste | gaṅ dge sloṅ rnams spyad par mi ruṅ ba’o || btsun pa bcom ldan ’das kyis gaṅ chad pa bgyid pa’i dge sloṅ ni dge sloṅ rnams kyi tha mar stsal tam | u pā li ma yin te | rim gyis sbyin no || btsun pa bcom ldan ’das kyis gaṅ dbyar med pa daṅ | raṅ bźin du gnas pa rnams la mal stan sṅar byin cig | de’i ’og tu spaṅs pa’i rnams la’o źes gsuṅs na |
+
+de ste mal stan lhag par gyur na raṅ bźin du gnas pa daṅ lhan cig tu stsal tam | u pā li mi sbyin no || btsun pa dge sloṅ źig gis gnas bźi nas mal stan blaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | ji ltar yaṅ de ni dge sloṅ źig gis gnas bźi’i mtshams śiṅ ṅam | ’dam bu’am | re ldes mnan te dbyar tshul du źugs pa yin no || btsun pa bcom ldan ’das kyis dge tshul pa rnams la ni rñed pa’i sum cha byin cig gsuṅs na | btsun pa ci mal stan kyaṅ sum cha stsal tam | u pā li ma yin te | skal ba mñam par byin cig | btsun pa bcom ldan ’das kyis gaṅ dge sloṅ gsar bu rnams kyis rgan po rnams las sṅon du ma la stan ma blaṅ śig ces gsuṅs na |
+
+btsun pa dge sloṅ gźon nus rgan pa las sṅar mal stan blaṅs kyaṅ noṅs par mi ’gyur ba mchis sam | u pā li yod de | gaṅ gis dge ’dun las gnas kyi gnaṅ ba thob pa daṅ | ñe g-yog gi gnaṅ ba thob pa yin | ’jigs pa’i sa nas bros te ’oṅ ba yin no || btsun pa khyim pa mal stan ’god par bsko’am | u pā li ma yin no || de bźin du za ma nas | bslab pa stsal pa’i bar du rgyas par mal stan ’god par bsko’am | u pā li ma yin no || btsun pa smyon pa mal stan ’god par bsko’am | u pā li ma yin no || de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams so || btsun pa ’gro ba gźan du gnas pa dag mal stan ’god par bsko’am |
+
+u pā li ma yin no || btsun pa ma niṅ la mal stan stsal smyon pa la mal stan stsal tam | u pā li de ste spyad pa bźin du mi spyad na ma sbyin cig | de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams la’aṅ brjod par bya’o || batsunapa dge ’dun gyi dbyer bgyis pa daṅ | bslab pa stsal ba la mal stan stsal tam | u pā li byin cig | btsun pa smyon pa la mal stan stsal tam | u pā li de ste spyad pa bźin du mi spyad na ma sbyin cig | de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams la’aṅ brjod par bya’o || btsun pa mal stan ’god par dge sloṅ bsko ba’i tshe mtshan ’phos na bskos pa źes bgyi’am | u pā li bskos pa źes bya’o || des mal stan bgo bar bgyi’am | u pā li ma yin no ||
+
+mal stan gyi dṅos po rdzogs s+ho || ||
+
+’dul ba gźuṅ dam pa | bam po ñi śu gcig pa ||
+
+mdor na |  
+gsum du byas pa’i gzu po daṅ ||
+
+rnam pa bźi ba’i mtshan de bźin ||
+
+gso sbyoṅ dag gi mṅon sum dag ||’byuṅ ba dag kyaṅ de bźin no ||
+
+saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa gzu bo chos du daṅ ldan na ’dul ba ’dzin ciṅ rtsod pa rnams źi bar bgyid nus pa lags | u pā li bcu gcig ste | bcu gcig gaṅ źe na | rtsod pa śes | rtsod pa ci las byuṅ ba śes | rtsod pa bsdu pa śes | rtsod pa rnam par źi ba śes | rtsod pa śin tu źibs phyis mi ’byuṅ bar śes | ’byuṅ ba śes | bcas pa śes | rjes su bcas pa śes | dgag pa śes | mṅon par rjes su gnaṅ ba śes | las byas pa daṅ ma byas pa śes pa ste | u pā li chos bcu gcig po ’di dag daṅ ldan pa’i gzu bo ni ’dul ba ’dzin pa rtsod pa rnam par źi bar byed nus pa yin no ||
+
+gźan yaṅ chos bcu gcig ste | bcu gcig po gaṅ źe na | ñes pa śes | ñes pa med pa śes | ñes pa lci ba śes | ñes pa yaṅ pa śes | ñes pa byuṅ ba śes | ñes pa las ’byuṅ ba śes | ’dod pa’i phyir mi ’gro ba | źe sdaṅ daṅ | ’jigs pa daṅ | gti mug gi phyir mi ’gro ba | chad pa’i las bya ba daṅ me bya ba śes pa ste | u pā li bcu gcig po ’di dag gis rnam par źi bar bya ba’i bar du rgyas par ro ||
+
+gźan yaṅ chos bcu gcig gi bar du ste | bcu gcig po gaṅ źe na || mdo ste la mkhas pa yin | ’dul ba la mkhas pa yin | rnam par ’byed pa la mkhas pa yin | luṅ la źugs pa yin | mdo sde ’byed pa yin | ’khrul pa mi ’dzin pa yin | gsaṅ ba’i tshig mi ’dzin pa yin | gdon mi za bar ’dzin pa yin | tshig maṅ po mi ’dzin pa yin | dam bcas pa ’dzin pa yin | lan gsum gyi bar du gźog pa yin te | u pā li chos bcu gcig po ’di dag daṅ ldan pa’i gzu bo ni ’dul ba ’dzin pa rtsod pa rnam par źi bar byed nus pa yin no || chos du daṅ ldan pas rtsod pa śin tu źi ba lags | u pā li ñi śu rtsa gcig ste | ñi śu rtsa gcig po gaṅ źe na |
+
+dge ’dun la bsgo ba yin | chos daṅ bcas pas rgyal ba’i bka’ daṅ | mthun pa yin | phyogs daṅ pha rol gyi phyogs kyi dge sloṅ dag go bar byed pa yin | rgol ba’i daṅ phyir rgol ba’i dge sloṅ la chos daṅ mthun pas rgol ba daṅ phyir rol ba’i dge sloṅ la ’dul ba mñams par byed pa yin | mi gtsaṅ ba’i gaṅ zag gi ñes pa ma bcabs pa yin | byuṅ ba chud ma gsan pa yin | bcas pa chud ma gsan pa yin | rjes su bcas pa chud ma gsan pa yin | dgag pa chud ma gsan pa yin | mṅon par rjes su gnaṅ ba chud ma gsan pa yin | ñes pa chud ma gsan pa yin | rgol ba’i dge sloṅ gi yi dam śin tu bzuṅ ba yin | lan ’debs pa’i yid ma śin tu bzuṅ ba yin |
+
+mdo sde’i tshig kyaṅ bstan pa yin | ’dul ba’aṅ mthun pa yin | chos kyi mig rjes su bzuṅ ba yin | bskos nas rnam par źi bar byed pa yin | ñes pa ston pa yin | chad pa’i las dmigs su bab pa yin | rnam par dag pa ston pa yin | chos daṅ ’dul ba daṅ ston pa’i bstan pas rtsod pa rnam par źi ba yin te | u pā li chos ñi śu rtsa gcig po ’di rnams daṅ ldan na rtsod pa rnam par źi ba źes bya’o | btsun pa rgol ba’am slar rgol ba’i dge sloṅ mtshan ’phos na rtsod pa źi ba źes bgyi’am | u pā li źi ba źes bya’o || btsun pa bcom ldan ’das kyis rtsod pa byuṅ ba byuṅ ma thag tu rtsod bźi bar byed pa’i chos bdun gyis rnam par źi bar bya’o źes gsuṅs na |
+
+btsun pa rtsod pa rnam pa bźi las gaṅ yaṅ ruṅ ste | rtsod ba źig byuṅ na źi bar bgyid pa’i chos bdun po las gaṅ yaṅ ruṅ ba’i rtsod pa źi bar bgyid pa’i chos kyis rnam par źi bar ma bgyis par rnam pa źi bar ’gyur ba mchis sam | u pā li yod de | de ni mthun pa’i gso sbyoṅ ṅo || btsun pa rtsod pa bźi las gaṅ yaṅ ruṅ ste | rtsod pa źig byuṅ na rgol ba daṅ slar rgol ba’i dge sloṅ rnams las gaṅ gi tshig gzuṅ bar bgyi | rgan rims kyi gzuṅ ṅo || btsun pa de ste gñi ga’i lo graṅs mñam na gaṅ gi tshig gzuṅ bar bgyi | gaṅ maṅ du thos pa’i yin no || btsun pa de ste gñi ga’aṅ gźuṅ la mtshugs par gyur na gaṅ gi tshigs gzuṅ bar bgyi |
+
+gaṅ byaṅ ba sin no || de ste gñig byaṅ bar gyur na gaṅ gi tshig gzuṅ bar bgyi | gaṅ byaṅ ba’i śas che ba yi na te | de’i tshig gis rtsod pa rnams rnam par źi bar bya’o || btsun pa bcom ldan ’das kyis gaṅ tshul śiṅ maṅ pos rtsod pa źi bar bya | ba las gaṅ gi phyogs su tshul śiṅ gcig gis kyaṅ lhag par gyur na | de’i phyogs des rnam par źi bar bya’o || źes gsuṅs na | btsun pa de ste phyogs gñi ga’i tshul śiṅ mñam par gyur na gaṅ gi dbaṅ gis rtsod pa rnam par źi bar bgyid | u pā li phyogs gaṅ gis dge sloṅ dag phal cher byaṅ ba’i śes che ba yin no || btsun pa gaṅ dge sloṅ rnams rtsod pa dge sloṅ rnams kyis rnam par źi bar bgyid ma nus na | btsun pa dge sloṅ mas rnam par źi bar bgyir ruṅ ṅam | u pā li ruṅ ṅo | de bźin du sde lṅa’i rnams kyaṅ phan tshun gcig la gcig sbyar bar bya’o ||
+
+mdor na | phrin pa sprin yig lag brda daṅ ||
+
+gźan zer ba daṅ gcig nas gcig ||
+
+smyon  
+pa sems ’khrugs na ba daṅ ||
+
+’on glen khyim pa dag la sogs ||
+
+bslab pa byin  
+pa tha ma’o ||
+
+btsun pa phrin gyis rtsod pa rnam par źi bar bgyis na rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || de bźin du spriṅ yig daṅ | lag brda daṅ | gźan zer ba daṅ | gcig nas gcig tu brgyud de rnam par źi bar bgyis na rnam par źi bźes bgyi’am | u pā li rnam par źi bźes bya ste | dge ’dun ’das pa daṅ bcas pa’o || btsun pa smyon pa źig gis rtsod pa rnam par źi bar bgyi sa na rtsod pa rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o | de bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ |
+
+lkugs pa daṅ | ’on pa rnams kyis rnam par źi bar bgyis na rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa khyim pa źig gis rtsod pa rnam par źi bar bgyis na rnan par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa de bźin du ma niṅ nas | bslab pa stsal ba rnams kyi bar du rgyas par de dag gis rtsod pa rnam par źi bar bgyis na rnam par źi ba źes bgyi’am | u pā li rnam pa źi ba źes bya ste | dge ’dun ni ’das pa daṅ bcas pa’o || btsun pa rgol ba’am slar rgol ba dus bgyis na rtsod pa rnam par źi ba źes bgyi’am |
+
+u pā li rnam par źi ba źes bya’o || de bźin du khyim pa lags par khas blaṅs pa nas | bslab pa stsal pa lags pa’i bar rgyas par khas blaṅs na rtsod pa rnams par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya’o | btsun pa rgol ba’am slar rgol ba’i dge sloṅ mtshan ’phos na rtsod pa rnam par źi ba źes bgyi’am | u pā li rnam par źi ba źes bya’o ||
+
+rtsod pa’i dṅos po rdzogs s+ho || ||
+
+mdor na | bye ’byed dge ’dun ca co daṅ ||
+
+tha dad pa daṅ tshul bźin daṅ ||
+
+bskal ba  
+kha na ma tho log ||
+
+dge ’dun dbye daṅ mi mkhas pa’o ||
+
+btsun pa dge ’dun bye ba  
+źes kyaṅ bgyi ||
+
+btsun pa dge ’dun ’dus pa źes kyaṅ bgyi na | btsun pa dge ’dun bye ba gaṅ lags | u pā li gaṅ dbyen byed pas chos ma yin pa la chos ma yin par ’du śes | ’dul ba ma yin pa la ’dul ba ma yin par ’du śes par gyur bźin du des ’du śes bcabs | bzod pa bcabs | dad pa bacababa | blo gros daṅ | lta ba daṅ | rtog pa rnams bcabs te | ’di skad du ’di ni chos so ||’di ni ’dul ba’o ||’di ni ston pas bstan pa’o źes smras nas | des dge sloṅ dag la bsgo || yaṅ dag par bsgo | slob | len du ’jug | brtul źugs kyi gźi lṅa yaṅ rjes su bsgrubs te | ’di ltar tshe daṅ ldan pa khyed cag las gaṅ dad ciṅ bzod de mos pa de dag gis ni tshul śiṅ loṅ śig |
+
+de dag gis brtul źugs kyi gnas lṅa bsgrags te gsol ba byas | tshul śiṅ brims nas maṅ po khrid de ’gro ba ’di ni dge ’dun bye ba źes bya’o || dge ’dun ’dus pa gaṅ źe na | dge sloṅ mtshams kyi naṅ na ji sñed cig ’khod par gyur pa de dag las byed pa na de dag thams cad ’dus par gyur | mṅon sum du gyur | dad pa blaṅ bar rigs pa’i rnams las dad pa blaṅs par gyur | dge sloṅ rnams kyaṅ ’thab pa med | rtsod pa med la | de dag chos su ’du śes | ’dul ba ’du śes śiṅ gso sbyoṅ gi las byed pa ’di ni dge ’dun ’dus pa źes bya’o || btsun pa dge ’dun ’byed pas bstir med pa’i kha na ma tho ba skyes la mtshams med pa’i las su ’gyur ba gaṅ lags |
+
+u pā li nam dbyen byed pas chos ma yin pa la chos ma yin par ’du śes pa yin | bye ba la’aṅ chos ma yin par ’du śes bźin du des ’du śes bcabs | bzod pa bcabs | dad pa daṅ | blo gros daṅ | lta ba daṅ | rtog pa rnams bcabs te | ’di skad du chos ni ’di’o || ’dul ba bźi ’di’o || ston pas bstan pa ni ’di’o źes smras nas des dge sloṅ dag la bsgo | yaṅ dag par bsgo | slob | len du ’jug | brtul źugs kyi gźi lṅa rjes su bsgrags te | gaṅ dbyen byed pa des brtul źugs kyi gźi lṅa rjes su bsgrags te | gsol ba byas tshul śiṅ brims nas maṅ po khrid de soṅ ba ’di ni dge ’dun ’byed pa yin te bstiṅ med pa’i kha na ma tho ba’aṅ bskyed |
+
+yaṅ dag pa bsgo ba blaṅs śiṅ len du ’jug pas mtshams med pa’i las su’aṅ ’gyur ro || dge ’dun ’byed pas bstir med pa’i kha na ma tho ba ni skye la de mtshams med pa’i las su mi ’gyur ba gaṅ źe na | u pā li gaṅ dbyen byed pas chos ma yin pa la chos ma yin par ’du śes par ’du śes par gyur la bye ba la ni chos su ’du śes pa daṅ | chos ma yin pa la chos ma yin par ’du śes par gyur la bye ba la yaṅ chos ma yin par ’du śes pa daṅ | chos ma yin pa la chos ma yin par ’du śes par gyur la bye ba la the tshom za ba daṅ | chos ma yin la chos su ’du śes la bye ba la chos ma yin par ’du śes pa daṅ | chos ma yin pa la chos su ’du śes la bye ba la yaṅ chos su ’du śes pa daṅ |
+
+chos ma yin pa la chos su ’du śes la bye ba la the tshom du gyur pa daṅ | chos la chos su ’du śes la bye ba la chos ma yin par ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la chos su chu ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la the tshom du gyur pa daṅ | chos la chos ma yin par ’du śes la bye ba la’aṅ chos ma yin par ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la chos su ’du śes pa daṅ | chos la chos ma yin par ’du śes la bye ba la the tshom du gyur pa daṅ | chos daṅ chos ma yin pa la the tshom du gyur la bye ba la chos ma yin par ’du śes pa daṅ |
+
+chos ma yin pa la the tshom du gyur la bye ba la chos su ’du śes pa daṅ | chos ma yin pa la the tshom du gyur la bye ba la chos su ’du śes pa daṅ | chos ma yin pa la the tshom du gyur la bye ba la yaṅ the tshom du gyur pa daṅ | chos la the tshom du gyur la bye ba la chos ma yin par ’du śes pa daṅ | chos la the tshom du gyur la bye ba la chos su ’du śes pa daṅ | chos la the tshom du gyur la bye ba la’aṅ the tshom du gyur pa ste | des ’du śes bcabs | bzod pa bcabs | dad pa bcabs | blo gros daṅ | lta ba daṅ | rtog pa rnams bcabs te | ’di skad du ’di ni chos so ||’di ni ’dul ba’o ||’di ni ston pas bstan pa’o źes smras nas |
+
+des yaṅ dge sloṅ rnams la bsgo | yaṅ dag par bsgo | slob | len du ’jug | dge ’dun dbye ba’i phyir brtson pa ni dge ’dun ’byed par byed pa ste | bstir med pa’i kha na ma tho ba ni skye la | de mtshams med pa’i las su mi ’gyur ba źes bya’o || btsun pa gaṅ la las dge ’dun bye ba de dag thams cad dge ’dun ca cor ’gyur lags sam | dge ’dun bye la dge ’dun ca co med pa yaṅ yod la | dge ’dun ca cor gyur la dge ’dun mi ’bye ba yaṅ yod | dge ’dun yaṅ mi ’bye la dge ’dun ca cor yaṅ mi ’gyur ba yod de | de la dge ’dun bye la dge ’dun ca co med pa gaṅ źe na | gaṅ chos su ’du śes la dge ’dun ’byed pa’o || dge ’dun ca cor gyur la dge ’dun mi ’bye ba gaṅ źe na |
+
+dbyen du ’gyur ba’i dṅos po bcu bźi las gaṅ yaṅ ruṅ ste dbyen du ’gyur ba’i dṅos po źig śin tu gdon mi za bar bzuṅ bar gyur la dge ’dun ni bye bar ma gyur pa’o || dge ’dun yaṅ bye la dge ’dun gyi ca cor yaṅ ’gyur la gaṅ źe na | ’di ltar dge ’dun de dag bye bar gyur la dbyen du ’gyur ba’i dṅos po bcu bźi las gaṅ yaṅ ruṅ ste dbyen du ’gyur ba’i dṅos po źig śin tu gdon mi za bar bzuṅ bar gyur pa’o || dge ’dun yaṅ mi bye la dge ’dun gyi ca cor mi ’gyur ba gaṅ źe na | rnam ba ’dil bu dag ma gtogs pa’o || btsun pa gaṅ dge ’dun bye ba de thams cad dge ’dun tha dad par gyur pa lags sam | dge ’dun tha dad par gyur la dge ’dun mi ’bye ba yaṅ yod |
+
+dge ’dun bye la dge ’dun tha dad par mi ’gyur ba yod | dge ’dun bye la dge ’dun tha dad par ’gyur ba yaṅ yod | dge ’dun mi ’bye la dge ’dun tha dad par mi ’gyur ba’aṅ yod de | dge ’dun tha dad par gyur la dge ’dun mi ’bye ba ni de ’di ltar dge ’dun rnams gñis so so na gźi la gnas par gyur | rñed pa yaṅ tha dad gnas kyaṅ tha daṅ | mtshams kyaṅ tha dad pa gyur la dge ’dun ni bye ba’o || dge ’dun bye la dge ’dun tha dad par mi ’gyur ba ni gaṅ chos su ’du śes pas dge ’dun tha phye ba’o || dge ’dun bye la dge ’dun tha dad pa ni ’di ltar dge ’dun bye bar gyur la dge ’dun rnam gñis so sor na gnas par gyur rñed pa tha dad pa daṅ |
+
+gnas tha dad pa daṅ | mtshams tha dad par gyur pa’o || dge ’dun ma bye la dge ’dun tha dad par kyaṅ ma gyur pa ni rnam pa de lta bu dag ma gtogs pa’o || ji ltar dge ’dun tha daṅ pa la rnam pa bźir ’gyur ba bźin du dge ’dun gyi tshul la yaṅ rnam pa bźir brjod par bya’o || btsun pa gaṅ la las dge ’dun gyi dbyen bgyid pa de dag thams cad bskal par gnas sam | dge ’dun gyi dbyen byas la bskal par mi gnas pa’aṅ yod | bskal par gnas la dge ’dun gyi dbyen ma byas pa yaṅ yod | dge ’dun gyi dbyen byas la bskal par gnas pa’aṅ yod | dge ’dun gyi dbyen ma byas pa la bskal par mi gnas pa’aṅ yod do || dge ’dun gyi dbyen byas la bskal par mi gnas pa ni gaṅ gis chos su ’du śes pas dge ’dun na phye ba’o ||
+
+bskal par gnas la dge ’dun gyi dbyen byas pa ni glaṅ po a ra ba na daṅ | glaṅ po’i rgyal bo śin tu brtan pa daṅ | glaṅ po’i rgyal po yid du ’oṅ ba daṅ | glaṅ po’i rgyal po gśin rje daṅ | tshaṅs lha ñe phan gyi lha rnams so || dge ’dun phye la bskal par gnas pa ni lha sbyin no || dge ’dun kyaṅ ma phye la bskal par yaṅ mi gnas pa ni rnam pa de lta bu dag ma gtogs pa’o || gaṅ la las dge ’dun phye na de dag thams cad bskal par gnas pa’i kha na ma tho ba skye ba yaṅ rnam pa bźir brjod par bya ste | de yaṅ de bźin du dbye bar bya’o || gaṅ la las dge ’dun ’byed pa de dag thams cad log par ṅes pa lags sam |
+
+dge ’dun ’byed la log par ṅes pa ma yin pa’aṅ yod | log par ṅes la dge ’dun mi ’byed pa’aṅ yod | dge ’dun ’byed la log par ṅes pa’aṅ yod | dge ’dun ’byed pa yaṅ ma yin la log par ṅes pa ma yin pa’aṅ yod de | dge ’dun ’byed la log par ṅes pa ma yin pa ni gaṅ chos su ’du śes śiṅ dge ’dun ’byed pa’o || log par ṅes la dge ’dun ’byed pa ma yin pa ni de mtshams med pa bźi’o || dge ’dun ’byed la log par kyaṅ des pa ni lha sbyin no || dge ’byed pa’aṅ ma yin la log par ṅes pa’aṅ ma yin pa ni rnam pa ’di lta bu dag ma gtogs pa’o || gaṅ la las dge ’dun ’byed pa des dag thams mi mkhas pa ma rig par gyur pa lags sam |
+
+dge ’dun ’byed la mi mkhas pa ma yin źiṅ ma yin źiṅ ma rig par gyur pa ma yin pa’aṅ yod | mi mkhas pa daṅ rig pa yin la dge ’dun mi ’byed pa’aṅ yod | dge ’dun ’byed la mi mkhas pa ma rig par gyur pa’aṅ yod | dge ’dun yaṅ mi ’byed pa mkhas pa’aṅ yin ma rig par gyur pa’aṅ ma yin pa’aṅ ma yin pa’aṅ yod de | dge ’dun ’byed la mi mkhas pa’aṅ ma yin ma rig par gyur pa ma yin pa ni gaṅ chos su ’du śes pas dge ’dun ’byed pa’o || mi mkhas pa daṅ ma rig par gyur la dge ’dun mi ’byed pa ni ston pa drug go || dge ’dun ’byed la mi mkhas pa daṅ ma rig pa ni lha sbyin no || dge ’dun yaṅ mi ’byed la mi makasa pa’aṅ ma yin ma rig par gyur pa’aṅ ma yin pa ni rnam pa ’di dag ma gtogs pa’o || ||
+
+mdor na | phye ba rnam pa drug tu byas || rgol ba rnam bźi gso sbyoṅ daṅ || mtshams la rnam bźi gsum pa daṅ || bskal pa brtan min de bźin te || khyim pa dag la sogs pa daṅ || bslab pa byin pa tha ma’o ||
+
+btsun pa phye ba daṅ ldan pa gaṅ lags | kha na ma tho ba gaṅ la gnas | u pā li dge ’dun ni phye ba daṅ ldan pa’o ||’byed pa ni kha na mtho ba’o || btsun pa dge ’dun phye na cir ’gyur | ñes pa sbom por ’gyur ro || btsun pa dge ’dun phye na noṅs pa gaṅ bśags par bgyi | ñes pa sbom po’o || btsun pa ’di ltar dge sloṅ dag gis dge sloṅ gis dge sloṅ gi dge ’dun ’byed kyi | dge sloṅ mas ma lags | dge slob mas ma lags | dge tshul mas ma lags | dge tshul phas ma lags sam | u pā li de bźin te | dge sloṅ dag gis dge ’dun ’byed kyi | dge sloṅ mas ma yin | dge slob mas ma yin | dge slob mas ma yin | dge tshul mas ma yin |
+
+dge tshul phas ma yin no || u pā li de bźin du dge sloṅ ma dge sloṅ ma dag gis dge sloṅ ma’i dge sloṅ ma’i dge ’dun ’byed kyi dge sloṅ gis ma yin | dge slob mas ma yin dge tshul mas ma yin | dge tshul phas ma yin te | ’on kyaṅ dge ’dun ’byed pa’i phyir ni rtsol lo || btsun pa bcom ldan ’das kyis rnam pa gñis kyi slad du dge ’dun ’bye ste | rjes su bsgrags pa daṅ | tshul śiṅ len pa’o źes gsuṅs na | btsun pa gaṅ rtser mos ’tshal ba’am | ma ’tshal ba źig gis rjes su bsgrags śiṅ tshul śiṅ brims na dge ’dun phye ba źes bgyi’am | u pā li ma yin no ||’o na cir ’gyur | ñes byas so || dge ’dun ’byed pa’i dge sloṅ gis dge ’dun ’byed pa na mtshan ’phos na dge ’dun phye ba źes bgyi’am |
+
+u pā li ma yin no || btsun pa dge sloṅ ma’i dge ’dun bye nas phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ ma la zla ba phyed ciṅ bstan pa’i luṅ stsal tam | u pā li ma sbyin par ’di skad du sriṅ mo’i rnams rjes su mthun par gyis śig ces sgo śig | btsun pa dge sloṅ gi dge ’dun bye phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ mas zla ba phyed ciṅ bstan pa’i luṅ gsol bar bgyi’am | u pā li gsol bar bya’o || gaṅ las gsol | rjes su ma phyogs pa rnams so | btsun pa dge sloṅ gi dge ’dun phye ste phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ ma la bstan pa’i luṅ stsol bar bgyi’am | u pā li dge sloṅ ma yaṅ bye bar mi ’gyur ba’i phyir bas na byin cig |
+
+btsun pa dge sloṅ ma’i dge ’dun bye phyogs daṅ su gnas pa la gaṅ gis dge sloṅ ma la luṅ stsal bar bgyi || rjes su ma phyogs pa rnams kyis sbyin no | btsun pa dge sloṅ gi dge ’dun bye ste phyogs daṅ pha rol gyi phyogs su gnas na dge sloṅ mas gso sbyoṅ bgyi’am | u pā li bya’o || btsun pa dge sloṅ gi dge ’dun bye ste phyogs daṅ pha rol gyi phyogs su gnas na ñe bar phyogs pa’i dge sloṅ rnams kyis gso sbyoṅ bgyi’am | u pā li ma yin no || de ci’i phyir źe na | dge ’dun ’dus pa las ni gso sbyoṅ bya’o || btsun pa ñe bar phyogs pas ñe bar ma phyogs pa rnams kyi mtshams bkrol na mtshams bkrol ba źes bgyi’am |
+
+u pā li ma yin no || btsun pa ñe bar ma phyogs pa rnams kyi mtshams bskol na mtshams bkrol ba źes bgyi’am || u pā li bkrol ba źes bya’o || btsun pa gaṅ la la źig ñe bar phyogs pa de dag thams cad so sor gnas gnas pa źes bgyi’am | rnam pa bźir rgyas pa brjod do || btsun pa gaṅ la la źig ñe bar phyogs nas de dag thams cad mi gnas pa źes bgyi’am | rnam pa bźir rgyas par brjod do || btsun pa gaṅ la la so sor gnas na de dag thams cad mi gnas pa źes bgyi’am | rnam pa bźir rgyas par brjod do || btsun pa bcom ldan ’das kyis lcags rnam pa brgyar gyes pa’i dum bu yaṅ btsal bar bya’o źes gsuṅs na | lcags kyi dum bu źes bgyi ba gaṅ lags |
+
+dad pa btsal bar bya ba daṅ | mos pa btsal bar bya ba daṅ | ’dum pa btsal bar bya ba daṅ | dge ’dun ’dus pa btsal bar bya ste | dge ’dun dbye ba’i ni btsal bar mi bya’o || btsun pa dge ’dun bye ste phyogs daṅ pha rol gyi phyogs su gnas na gtan pa gaṅ gis dbyuṅ bar bgyi | ñe bar ma phyogs pa rnams kyis so || btsun pa ma niṅ źig dge ’dun phye na phye ba źes bagyisa’ama | u pā li ma yin no || btsun pa de bźin du dge sloṅ ma sun phyaṅ ba nas | bslab pa stsal ba’i bar du rgyas par de dag gis dge ’dun phye na dge ’dun phye na dge dge ’dun phye ba źes bgyi’am | u pā li ma yin no || btsun pa smyon pa źig gis dge ’dun phye na dge ’dun phye ba źes bgyi’am |
+
+u pā li ma yin no || btsun pa da bźin du sems ’khrugs pa daṅ | nad kyis gzir ba daṅ | glen pa daṅ | lkugs pa daṅ | ’on pa rnams kyis dge ’dun phye na dge ’dun phye ba źes bgyi’am | u pā li ma yin no || de ci’i phyir źe na | u pā li raṅ bźin du gnas pa ma yin pas ni dge ’dun dbye bar mi nus so || ji ltar dge ’dun pa de bźin du graṅs su mi ’gyur bar yaṅ brjod par bya’o ||
+
+dge ’dun gyi dbyen gyi dṅos po rdzogs te | u pā lis dris pa rdzogs s+ho || ||

@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Catuḥṣaṣṭisaṃvarastotram"
 bdrc_id: PB5BF2B4F
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PB5BF2B4F"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/cakrasaṁvara/Catuḥṣaṣṭisaṃvarastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Catuḥṣaṣṭisaṃvarastotram
 
 catuḥṣaṣṭisaṃvarastotram
 

@@ -4,6 +4,7 @@ bdrc_id: I8C8E8CE8
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I7EEEE577"
 bdrc_work: MW8LS16854
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

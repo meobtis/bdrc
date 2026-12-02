@@ -1,5 +1,5 @@
 ---
-title: "Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's"
+title: "Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's Śārīrakamīmāṃsābhāṣya"
 bdrc_id: P3C8D7FF0
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/P3C8D7FF0"
 source_url: "https://github.com/Openpecha-Data/P3C8D7FF0"
 ---
-# Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's
+# Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's Śārīrakamīmāṃsābhāṣya
 
 brahmasūtraśāṅkarabhāṣyam  
 bhāṣyaratnaprabhāvyākhyā śrīrāmānandayatipraṇītā /

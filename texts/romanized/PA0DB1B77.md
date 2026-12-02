@@ -1,5 +1,5 @@
 ---
-title: "The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu"
+title: "Adhikaraṇavastu"
 bdrc_id: PA0DB1B77
 language: sa
 script: iast
@@ -19,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/अधिकरणवस्तु.md"
 ---
-# The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu
+# Adhikaraṇavastu
 
 The adhikaraṇavastu
 

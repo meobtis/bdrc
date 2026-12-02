@@ -1,5 +1,5 @@
 ---
-title: "तत्त्वज्ञानसंसिद्धिटीका"
+title: "Tattvajñānasaṃsiddhiṭīkā"
 bdrc_id: PFD96B95C
 language: sa
 script: iast
@@ -15,7 +15,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/योगिनीतन्त्रटीका/तत्त्वज्ञानसंसिद्धिटीका.md"
 ---
-# tattvajñānasaṃsiddhiṭīkā
+# Tattvajñānasaṃsiddhiṭīkā
 
 tattvajñānasaṃsiddhiṭīkā
 
@@ -67,10 +67,7 @@ nirmāṇālītyādi| vo yuṣmākaṃ cetasi vārāhikā sphuratviti saṃbandh
 praṇipatya vajrapūrvāṃ vārāhīṃ vajrayoginīm|  
 śirasā svasmṛtaye vakṣye'haṃ tattvajñānasya saṃsiddhim|| 3||
 
-praṇipatyetyādi| tattvajñānasya saṃsiddhiṃ vakṣye iti sambandhaḥ| tasya svabhāvastatvaṃ| anutpādalakṣaṇaṃ anutpāda tatva iti vacanāt| tasya jñānaṃ samyagavabodhaṃ tasya samyaksiddhimabhidhāsye vārāhīṃ praṇipatya vajrapūrvāṃ vajravārāhīmityarthaḥ| vajrayoginīṃ vajramanupalambhajñānaṃ tena saha yogo asyāstīti| śirasā uttamāṃgena|
-
-kimarthaṃ vakṣye svasmṛtaye ātmasmaraṇāyetyarthaḥ|  
-auddhatya parihāra eva ācāryyavarasya|| 3||
+praṇipatyetyādi| tattvajñānasya saṃsiddhiṃ vakṣye iti sambandhaḥ| tasya svabhāvastatvaṃ| anutpādalakṣaṇaṃ anutpāda tatva iti vacanāt| tasya jñānaṃ samyagavabodhaṃ tasya samyaksiddhimabhidhāsye vārāhīṃ praṇipatya vajrapūrvāṃ vajravārāhīmityarthaḥ| vajrayoginīṃ vajramanupalambhajñānaṃ tena saha yogo asyāstīti| śirasā uttamāṃgena| kimarthaṃ vakṣye svasmṛtaye ātmasmaraṇāyetyarthaḥ| auddhatya parihāra eva ācāryyavarasya|| 3||
 
 vijanamano'nukūlasthānaṃ nāthāṃkakaḥ praviśetsudhīḥ||
 
@@ -141,10 +138,7 @@ pratidivasaṃ pratipakṣaṃ pratimāsaṃ vā tithau daśamyāṃ||
 
 kuryādyathoktapūjāvidhimasyāḥ siddhimākāṃkṣaṇaḥ|| 14||
 
-pratidivasamityādi yathoktapūjāvidhiṃ kuryāditi sambandhaḥ|
-
-pratyahamvā pratipakṣamvā pratimāsamvā daśamyāṃ tithau vā samasudhīḥ asyā vajrayoginyāḥ siddhimākāṃkṣaṇaḥ|  
-laukikalokottarāṃ siddhi manasi kurvāṇaḥ iyameva bhagavatī sarvasukhasandohaṃ dadātītyabhiprāyaḥ|| 14||
+pratidivasamityādi yathoktapūjāvidhiṃ kuryāditi sambandhaḥ| pratyahamvā pratipakṣamvā pratimāsamvā daśamyāṃ tithau vā samasudhīḥ asyā vajrayoginyāḥ siddhimākāṃkṣaṇaḥ| laukikalokottarāṃ siddhi manasi kurvāṇaḥ iyameva bhagavatī sarvasukhasandohaṃ dadātītyabhiprāyaḥ|| 14||
 
 iti śrītattvajñānasaṃsiddhau madhyamakarucibhikṣuśrīdhyānacandraviracitāyāṃ mahāsukhaprakāśikāyāṃ ṭīkāyāṃ vāhyapūjāvidhiḥ prathamaḥ|| 1||
 

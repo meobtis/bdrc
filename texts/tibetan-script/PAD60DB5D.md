@@ -4,6 +4,7 @@ bdrc_id: PAD60DB5D
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "P69E2A9E2"
 sanskrit_lines: 396
 total_lines: 13577
 source_repository: "https://github.com/Openpecha-Data/PAD60DB5D"

@@ -1,5 +1,5 @@
 ---
-title: "Sanskrit Manuscripts in China"
+title: "Svapnādhyāya"
 bdrc_id: PCA14CD9F
 language: sa
 script: deva
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PCA14CD9F"
 source_edition: "ed. Ernst Steinkellner. China Tibetology Publishing House, 2009."
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/चिकित्सविद्या/स्वप्नाध्याय.md"
 ---
-# Sanskrit Manuscripts in China
+# Svapnādhyāya
 
 स्वप्नाध्याय
 

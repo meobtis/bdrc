@@ -1,5 +1,5 @@
 ---
-title: "बौद्ध मनीषा- बौद्धेषु प्रमाणमीमांसा"
+title: "Bauddha manīṣā- bauddheṣu pramāṇamīmāṃsā"
 bdrc_id: PDCEE288D
 language: sa
 script: iast
@@ -15,7 +15,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/प्रमाण/बौद्ध मनीषा- बौद्धेषु प्रमाणमीमांसा.md"
 ---
-# bauddha manīṣā- bauddheṣu pramāṇamīmāṃsā
+# Bauddha manīṣā- bauddheṣu pramāṇamīmāṃsā
 
 bauddha manīṣā
 

@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Ṣaṭtriṃśatsaṃvarastutiḥ"
 bdrc_id: PD4D5BEED
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PD4D5BEED"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/cakrasaṁvara/Ṣaṭtriṃśatsaṃvarastutiḥ.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Ṣaṭtriṃśatsaṃvarastutiḥ
 
 ṣaṭtriṃśatsaṃvarastutiḥ
 
@@ -56,7 +56,7 @@ bhairavāliṅgaṇaṃ vīraṃ tanuyugodbhavaṃ name || 12 ||
 triśakunyadbhavaṃ nāthaṃ mahāvīrākhyasaṃvaram |  
 vāyuvegāsamāpannaṃ nābhideśasthitaṃ name || 13 ||
 
-kauśalāyāṃ samudbhūtaṃ vajrahūkārasaṃvaram |  
+kauśalāyāṃ samudbhūtaṃ vajrahūm̐kārasaṃvaram |  
 surābhakṣīsamāpannaṃ namāmi nāsikāgrajam || 14 ||
 
 kaliṅgapīṭhasaṃjātaṃ suprabhānāma saṃvaram |  

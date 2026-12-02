@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Buddhabhaṭṭārakastotram"
 bdrc_id: PF64EB86F
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PF64EB86F"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/śākyamuni/Buddhabhaṭṭārakastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Buddhabhaṭṭārakastotram
 
 buddhabhaṭṭārakastotram  
 om namo buddhāya  

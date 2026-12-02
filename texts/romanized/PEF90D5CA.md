@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "(Ārya) tārānamaskāraikaviṃśatistotram"
 bdrc_id: PEF90D5CA
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PEF90D5CA"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/āryatārā/(Ārya) tārānamaskāraikaviṃśatistotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# (Ārya) tārānamaskāraikaviṃśatistotram
 
 (ārya) tārānamaskāraikaviṃśatistotram  
 om namo bhagavatyai āryaśrī-ekaviṃśatitārāyai  
@@ -57,7 +57,7 @@ namaḥ kalpāntahutabhugajvālāmālāntare(ra)sthite|
 ālīḍhamudi(dri)tābaddharipucakravināśinī(ni)|| 13||
 
 namaḥ karatarā(lā)ghāṭa(ta)caraṇāhatabhūtale|  
-bhṛkuṭīkṛtahukārasaptapātālabhedinī(ni)|| 14||
+bhṛkuṭīkṛtahum̐kārasaptapātālabhedinī(ni)|| 14||
 
 namaḥ śive śubhe śānte śāntanirvāṇagocare|  
 svāhāpraṇavasaṃyukte mahāpātakanāśanī(śini)|| 15||

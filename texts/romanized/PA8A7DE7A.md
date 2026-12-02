@@ -1,5 +1,5 @@
 ---
-title: "Mahāyāna-sūtra-saṃgrahaḥ ( part 1)"
+title: "Karmavibhaṅgopadeśaḥ"
 bdrc_id: PA8A7DE7A
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PA8A7DE7A"
 source_edition: "ed. Vaidya, P.L. The Mithila Institute of Post-Graduate Studies and Research in Sanskrit, 1961."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogācāra/Karmavibhaṅgopadeśaḥ.md"
 ---
-# Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
+# Karmavibhaṅgopadeśaḥ
 
 karmavibhaṅgopadeśaḥ |
 
@@ -60,7 +60,7 @@ etaddarśayati-na mama mātāpitṛsaṃbhavena śarīreṇa kiṃcinniṣṭhā
 
 (taṃ ca ) śarīrapūjā kṛtā, na dharmo dhāritaḥ | yāvaddharmo'ntarhitaḥ | evamāpūryamapyevaṃ kari-------(apa) cayitavyaḥ | etanmama śarīram | etaddarśayatimayi parinirvṛte yatkartavyam | dharmaṃ satkariṣyata evoktam | dharmakāyāsta (thāgatāḥ) | mahāparinivāṇe āryānandaḥ pṛcchati-kathamasmābhirbhagavati parinirvṛte bhagavaccharīrapratipattiḥ kāryā ? bhagavānāha-alpotsukairyuṣmābhirbhavitavyam | upāsakāḥ śarīraṃ yathā jñāsyanti, tathā kariṣyanti | etaddarśayati-yadetaddharmaśarīram, etadyuṣmābhiḥ paripālitavyam | upāsakābahuvyagrāḥ | asamartha dharmadhāraṇaṃ kartum | anena cirasthitenāhaṃ cirasthitiko bhaviṣyāmīti |
 
-yathā ca devāvatārasūtre utpalavarṇābhikṣuṇyā cakravartirūpaṃ nirmāya bhagavān devalokāvatīrṇaḥ prathamaṃ vanditaḥ | sā tuṣṭā | mayā bhagavān prathamaṃ vanditaḥ | tasyāśca (-------) taṃ jñātvā srotāpattiphalaṃ prāptam | etaddarśayati-na mātāpitṛsaṃbhavena śarīreṇa varṇitena vandito bhavāmi | yena phalaṃ prāptaṃ vanditaḥ | etadarthameva ca tatra gāthoktāḥmanuṣyapratilābhena svargāṇāṃ gamanena ca |
+yathā ca devāvatārasūtre utpalavarṇābhikṣuṇyā cakravartirūpaṃ nirmāya bhagavān devalokāvatīrṇaḥ prathamaṃ vanditaḥ | sā tuṣṭā | mayā bhagavān prathamaṃ vanditaḥ | tasyāśca (-------) taṃ jñātvā srotāpattiphalaṃ prāptam | etaddarśayati-na mātāpitṛsaṃbhavena śarīreṇa varṇitena vandito bhavāmi | yena phalaṃ prāptaṃ vanditaḥ | etadarthameva ca tatra gāthoktāḥ- manuṣyapratilābhena svargāṇāṃ gamanena ca |
 
 pṛthivyāmekarājyaṃ ca srotāpattiphalaṃ param ||
 

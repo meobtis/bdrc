@@ -1,5 +1,5 @@
 ---
-title: "Mahāyāna-sūtra-saṃgrahaḥ ( part 1)"
+title: "Dharmasaṃgrahaḥ"
 bdrc_id: PACCFC1EF
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PACCFC1EF"
 source_edition: "ed. Vaidya, P.L. The Mithila Institute of Post-Graduate Studies and Research in Sanskrit, 1961."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Dharmasaṃgrahaḥ.md"
 ---
-# Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
+# Dharmasaṃgrahaḥ
 
 dharmasaṃgrahaḥ  
 dharmasaṃgrahaḥ|  
@@ -321,7 +321,7 @@ tatheyaṃ duḥkhamārgagāminī pratipadityāryasatyamiti pratyekam| iyaṃ du
 
 136\. catvāraḥ samādhayaḥ| tadyathā-śūraṃgamaḥ, gaganagañjaḥ vimalaprabhaḥ, siṃhavikrīḍitaśceti|
 
-137\. caturdaśāvyākṛtavastūni| tadyathā-śāśvato lokaḥ, aśāśvato lokaḥ, śāśvataścāśāśvataśca, naiva śāśvato nāśāśvataśca| antavāllokaḥ, anantavāllokaḥ, antavāṃścānantavāllokaśca, naivāntavānnānantavāṃśca| bhavati tathāgataḥ paraṃ maraṇāt, na bhavati tathāgataḥ paraṃ maraṇāt, bhavati na ca bhavati ca tathāgataḥ paraṃ maraṇāt, naiva bhavati na bhavati tathāgataḥ paraṃ maraṇāt| sa jīvastaccharīram, anyo jīvo'nyaccharīraṃ ceti||
+137\. caturdaśāvyākṛtavastūni| tadyathā-śāśvato lokaḥ, aśāśvato lokaḥ, śāśvataścāśāśvataśca, naiva śāśvato nāśāśvataśca| antavām̐llokaḥ, anantavām̐llokaḥ, antavāṃścānantavām̐llokaśca, naivāntavānnānantavāṃśca| bhavati tathāgataḥ paraṃ maraṇāt, na bhavati tathāgataḥ paraṃ maraṇāt, bhavati na ca bhavati ca tathāgataḥ paraṃ maraṇāt, naiva bhavati na bhavati tathāgataḥ paraṃ maraṇāt| sa jīvastaccharīram, anyo jīvo'nyaccharīraṃ ceti||
 
 138\. trīṇi kuśalamūlāni| tadyathā-adveṣaḥ, alobhaḥ, amohaśceti||
 

@@ -1,5 +1,5 @@
 ---
-title: "Dhīh Journal"
+title: "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā"
 bdrc_id: PDCF68FA8
 language: sa
 script: iast
@@ -19,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/महायोगतन्त्रटिका/गुह्यासमाजतन्त्रप्रदीपोद्योतनटीका षट्कोटिव्याख्या.md"
 ---
-# Dhīh Journal
+# Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
 
 ācāryacandrakīrtikṛtā
 

@@ -45,7 +45,7 @@ saddharmasmṛtyupasthānasūtra (Second Chapter)
 
 <1.5.1> sa yadā bhikṣur aṣṭādaśamanovyabhicārān paśyati, tadānanditatarā antarīkṣacarā yakṣā bhaumānāṃ yakṣānām abhinivedayanti| bhaumāś cāntarīkṣacarā yakṣāś caturṇām mahārajñāṃ pramuditamanaso'bhinivedayanti| te catvāro mahārājānaś cāturmahārājakāyikānāṃ devānāṃ nivedayanti: "yo'sau jambūdvīpāt kulaputro amuṣmād grāmād amuṣmān nigramād amuṣmād viṣayād amuṣmāt kulāt keśaśmāśrūṇy avatārya kāṣāyāṇi vāsāṃsy ācchādya, śraddhayā āgārād anagārikāṃ pravrajitaḥ, so'ṣṭādaśamanovyabhicārān pratarkayati sākṣīkurute vivekābhirata ekāntacārī|"
 
-<1.5.2> tac chrutvā caturṇāṃ mahārājñāṃ sakāśāt, ānanditatarā bhavanti devāś cāturmahārājakāyikāḥ: "hīyate mārapakṣaḥ| abhyudd_hriyate saddharmapakṣaḥ|"
+<1.5.2> tac chrutvā caturṇāṃ mahārājñāṃ sakāśāt, ānanditatarā bhavanti devāś cāturmahārājakāyikāḥ: "hīyate mārapakṣaḥ| abhyuddhriyate saddharmapakṣaḥ|"
 
 <1.5.3> te devāś cāturmahārājakāyikās tridaśeśvarāya śakrāyābhinivedayanti: "yo'sau, deva, jambudvīpāt kulaputro .... yāvat.... amukāt kulāt keśaśmaśrūṇy avatārya kāṣāyāṇi vāsāṃsy ācchādya,
 
@@ -108,39 +108,25 @@ saddharmasmṛtyupasthānasūtra (Second Chapter)
 manaḥpūrvaṅgamā dharmā manaḥśreṣṭhā manojavāḥ| manasā suprasannena bhāṣate vā karoti vā|
 
 nirdhūtapāpakalmāṣaś cyutyupapattivijānakaḥ|  
-karmaṇām phalatattvajñaḥ prāpnoti padam acyutam||
-
-<2.10.1>
+karmaṇām phalatattvajñaḥ prāpnoti padam acyutam|| <2.10.1>
 
 sarvendriyavidhātā yaḥ sarvabhūtahite rataḥ|  
-śānto dāntendriyaḥ svastho bhikṣur bhavati tādṛśaḥ||
-
-<2.10.2>
+śānto dāntendriyaḥ svastho bhikṣur bhavati tādṛśaḥ|| <2.10.2>
 
 ṣaḍindriyarathārūḍho rāgaśatrunivartakaḥ|  
-prājño dhīraḥ kriyāvān yaḥ sa śāntaṃ padam āpnute||
-
-<2.10.3>
+prājño dhīraḥ kriyāvān yaḥ sa śāntaṃ padam āpnute|| <2.10.3>
 
 araṇyavāsī santuṣṭo bhūmiśāyī samāhitaḥ|  
-dhunoti pāpakān dharmān vāyur meghān ivāmbare||
-
-<2.10.4>
+dhunoti pāpakān dharmān vāyur meghān ivāmbare|| <2.10.4>
 
 śubhavāgdehakarmāntaḥ śubhacaryāsu saṃrataḥ|  
-tattvadṛṣṭiḥ kriyādakṣo nāśayen mārasādanam||
-
-<2.10.5>
+tattvadṛṣṭiḥ kriyādakṣo nāśayen mārasādanam|| <2.10.5>
 
 rāgādayo na bādhante śubhacittam alolupam|  
-maitryākāruṇyabahulaṃ bhikṣur nairyāṇike sthitaḥ||
-
-<2.10.6>
+maitryākāruṇyabahulaṃ bhikṣur nairyāṇike sthitaḥ|| <2.10.6>
 
 yasya rūpā dayo neṣṭā viṣayā bandhahetavaḥ|  
-sa yāti paramāṃ śāntiṃ yatra gatvā na śocate||
-
-<2.10.7>
+sa yāti paramāṃ śāntiṃ yatra gatvā na śocate|| <2.10.7>
 
 <3.1> punar api yogācāra ādhyātmike dharme dharmānupaśyī viharati: kim asau bhikṣuḥ prathamam aṣṭādaśamanovyabhicārabhūmyantarāt prathamād dvitīyaṃ bhūmyāntaram ārūḍhaḥ ṣaḍdhātutattvajñabhūmim idānīṃ kindharmānusmṛtibhūmin ākramet? sa paśyati śrutamayena jñānena divyena vā cakṣuṣā:
 
@@ -237,157 +223,97 @@ sa yāti paramāṃ śāntiṃ yatra gatvā na śocate||
 || bhavanti cātra gāthāḥ||
 
 hetupratyayatattvajñaḥ sūkṣmārthe kṛtaniścayaḥ|  
-mokṣasrotasy abhiratas tṛṣṇayā naiva vāhyate||
-
-<4.2.24.1>
+mokṣasrotasy abhiratas tṛṣṇayā naiva vāhyate|| <4.2.24.1>
 
 karmapratisarāḥ sarve dehinaḥ karmayonijāḥ|  
-karmaṇā phalasambaddhā bhramanti bhavasaṅkaṭe||
-
-<4.2.24.2>
+karmaṇā phalasambaddhā bhramanti bhavasaṅkaṭe|| <4.2.24.2>
 
 yo nādatte'śubhaṃ karma śubhakarmarataḥ sadā|  
-candrāṃśunirmalaratir yogī bhavati tādṛśaḥ||
-
-<4.2.24.3>
+candrāṃśunirmalaratir yogī bhavati tādṛśaḥ|| <4.2.24.3>
 
 pradahan pāpakān dharmān śuṣkendhanam ivānalaḥ|  
-vibhrājate tribhuvane muktapāpo jitavyathaḥ||
-
-<4.2.24.4>
+vibhrājate tribhuvane muktapāpo jitavyathaḥ|| <4.2.24.4>
 
 mokṣāya yasya tu mano na saṃsāre kathaṃ cana|  
-nāsau badhyati saṃsāre muktaḥ pakṣī yathāmbare||
-
-<4.2.24.5>
+nāsau badhyati saṃsāre muktaḥ pakṣī yathāmbare|| <4.2.24.5>
 
 vedanodayatattvajño vedanāphalaniścayaḥ|  
-sa "mukta" iti vijñeyas tattvavit tribhavasya saḥ||
-
-<4.2.24.6>
+sa "mukta" iti vijñeyas tattvavit tribhavasya saḥ|| <4.2.24.6>
 
 sukhaduḥkhe na bādhete dṛṣṭādṛṣṭair na lipyate|  
-dīptaṃ paśyati saṃsāraṃ yaḥ sa yogī satāṃ mataḥ||
-
-<4.2.24.7>
+dīptaṃ paśyati saṃsāraṃ yaḥ sa yogī satāṃ mataḥ|| <4.2.24.7>
 
 avyāmūḍhamatir nityaṃ nityaṃ dharmaparāyaṇaḥ|  
-bhikṣuvṛttāv abhirato bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.8>
+bhikṣuvṛttāv abhirato bhikṣur bhavati tādṛśaḥ|| <4.2.24.8>
 
 na jñātidarśanārāmaḥ sādhūnāṃ darśane rataḥ|  
-niḥkrāntagṛhakalmāṣo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.9>
+niḥkrāntagṛhakalmāṣo bhikṣur bhavati tādṛśaḥ|| <4.2.24.9>
 
 praśāntendriyasarvasvo viṣayeṣu na lolupaḥ|  
-yugamātrādarśanāvekṣī bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.10>
+yugamātrādarśanāvekṣī bhikṣur bhavati tādṛśaḥ|| <4.2.24.10>
 
 nākruṣṭagṛhasañcārī na paṇyakrayavikrayī|  
-na vīthīcatvararatir bhikṣur bhavati tādṛṣaḥ||
-
-<4.2.24.11>
+na vīthīcatvararatir bhikṣur bhavati tādṛṣaḥ|| <4.2.24.11>
 
 na gītanṛtyasandarśī saṃrambheṣu na rajyate|  
-saṃrajyate śmaśāne yo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.12>
+saṃrajyate śmaśāne yo bhikṣur bhavati tādṛśaḥ|| <4.2.24.12>
 
 ekāhaparamaṃ piṇḍam ādatte śvo na kāṅkṣate|  
-dvibhāgakukṣisantuṣṭo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.13>
+dvibhāgakukṣisantuṣṭo bhikṣur bhavati tādṛśaḥ||<4.2.24.13>
 
 vastrottamavivarjī yaḥ pāṃsukūleṣu rajyate|  
-yuktāhāravihāro yo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.14>
+yuktāhāravihāro yo bhikṣur bhavati tādṛśaḥ|| <4.2.24.14>
 
 yo nārabhati karmāṇi nirāśaḥ sarvakarmasu|  
-nirutsuko nāvarūḍho bhikṣur bhavati tādṛṣaḥ||
-
-<4.2.24.15>
+nirutsuko nāvarūḍho bhikṣur bhavati tādṛṣaḥ|| <4.2.24.15>
 
 kāmākrodhavinirmukto mohapaṅkavivarjitaḥ|  
-na liptaḥ pāpakair dharmair bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.16>
+na liptaḥ pāpakair dharmair bhikṣur bhavati tādṛśaḥ|| <4.2.24.16>
 
 sarvasaṃyojanātītaḥ sarvānuśayavarjitaḥ|  
-sarvāśayavinirmukto bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.17>
+sarvāśayavinirmukto bhikṣur bhavati tādṛśaḥ|| <4.2.24.17>
 
 āryāṣṭāṅgena mārgeṇa nirvāṇapurataḥ sthitaḥ|  
-sarvān vidhamate kleśān bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.18>
+sarvān vidhamate kleśān bhikṣur bhavati tādṛśaḥ|| <4.2.24.18>
 
 śāntendriyo dṛḍhamatiḥ kāmapaṅkavivarjitaḥ|  
 ekāgrasaṃsthitamanā bhikṣur bhavati tādṛśaḥ <4.2.24.19>
 
 bhūmisaṅkramaṇajño yo bhūmitattvavidarśakaḥ|  
-bhūmeḥ parāparajño yo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.20>
+bhūmeḥ parāparajño yo bhikṣur bhavati tādṛśaḥ|| <4.2.24.20>
 
 sāsravānāsravān dharmān hetupratyayasambhavān|  
-jānīte vidhivat sarvān bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.21>
+jānīte vidhivat sarvān bhikṣur bhavati tādṛśaḥ|| <4.2.24.21>
 
 brahmacārī ṛjuḥ śāntaḥ styānamiddhavivarjitaḥ|  
-kālotthāyī śucir dakṣo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.22>
+kālotthāyī śucir dakṣo bhikṣur bhavati tādṛśaḥ|| <4.2.24.22>
 
 śamathāvipaśyanaratiś caturdhyānaratiś ca yaḥ|  
-araṇyamuditārāmo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.23>
+araṇyamuditārāmo bhikṣur bhavati tādṛśaḥ|| <4.2.24.23>
 
 pakṣiṇo gaganasthasya chāyevānugatā sadā|  
-saddharme ca matir yasya bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.24>
+saddharme ca matir yasya bhikṣur bhavati tādṛśaḥ|| <4.2.24.24>
 
 kleśopakleśavadhakaḥ sa madarśī śubhāmatiḥ|  
-ānāpānavidhijño yo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.25>
+ānāpānavidhijño yo bhikṣur bhavati tādṛśaḥ|| <4.2.24.25>
 
 anukramavidhijño yo yogavit tattvadarśakaḥ|  
-mārgāmārgavidhijño yo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.26>
+mārgāmārgavidhijño yo bhikṣur bhavati tādṛśaḥ|| <4.2.24.26>
 
 yo na hṛṣyati harṣeṣu bhayeṣu na bibheti ca|  
-samaharṣabhayo vīro bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.27>
+samaharṣabhayo vīro bhikṣur bhavati tādṛśaḥ|| <4.2.24.27>
 
 jarāmaraṇatattvajñaḥ surāsuranamaskṛtaḥ|  
-parāparajñaḥ sattvānāṃ bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.28>
+parāparajñaḥ sattvānāṃ bhikṣur bhavati tādṛśaḥ|| <4.2.24.28>
 
 saṅghāṭīpātrasantuṣṭaḥ sañcayeṣu na rajyate|  
-alpeccho brahmacārī yo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.29>
+alpeccho brahmacārī yo bhikṣur bhavati tādṛśaḥ|| <4.2.24.29>
 
 ekāsanāśī vimalo rasagṛddhyā na muhyate|  
-lābhasatkāravirato bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.30>
+lābhasatkāravirato bhikṣur bhavati tādṛśaḥ|| <4.2.24.30>
 
 upekṣākaruṇārāmo mrakṣadoṣavivarjitaḥ|  
-nirdagdhadoṣasarvasvo bhikṣur bhavati tādṛśaḥ||
-
-<4.2.24.31>
+nirdagdhadoṣasarvasvo bhikṣur bhavati tādṛśaḥ|| <4.2.24.31>
 
 <4.2.25> sa ādhyātmike dharme dharmānupaśyī bhikṣus tām eva vedanāṃ yathāvad anupaśyamānaḥ, sa paśyati sūkṣmatareṇa jñānena cakṣuḥsaṃsparśajāṃ vedanām ālambanānucarām| paśyati dvitīyenālambanena saha nirudhyamānām, dhvastām: "cakṣuḥsparśajā vedanālambanā vyatītā, śabdālambanasahīyā me iṣṭā vā'niṣṭā vā vedanā sañjātā| tatsahīyam me cittaṃ mā vikṛtim āpadyate|" sa tac cittam ālambanastambhe kṛtvā, sandhārayati| tasyāṃ niruddhāyāṃ śabdālambanasahīyāyāṃ śrotravedanāyāṃ ghrāṇavedanā gandhālambanā sañjātā| sa tām api ghrā ṇavedanām avalokayati santarkayati:"utpannā me gandhasahīyā ghrāṇavedanā, kuśalā vā akuśalā vā vyākṛtā vā avyākṛtā vā|
 
@@ -502,101 +428,63 @@ punar api sa bhikṣuḥ kāyaspraṣṭavyasahīyāṃ spraṣṭavyavedanām, 
 || bhavanti cātra gāthāḥ||
 
 mandavīryakusīdānāṃ bhikṣūṇāṃ darśanāya yaḥ|  
-nodyogābhirato nityaṃ bhikṣur bhavati tādṛśaḥ||
-
-<5.1.21.1>
+nodyogābhirato nityaṃ bhikṣur bhavati tādṛśaḥ|| <5.1.21.1>
 
 na śayyāsanasambhojī bhikṣur buddhena bhāṣitaḥ|  
-kausīdyābhirato yas tu nāsau kalyāṇam arhati||
-
-<5.1.21.2>
+kausīdyābhirato yas tu nāsau kalyāṇam arhati|| <5.1.21.2>
 
 kleśāṇāṃ mūlam ekaṃ h i kausīdyaṃ yasya vidyate|
 
 kausīdyam ekaṃ yasyāsti tasya dharmo na vidyate|  
-kevalaṃ vastramātreṇa 'bhikṣuḥ sa' iti kathyate||
-
-<5.1.21.3>
+kevalaṃ vastramātreṇa 'bhikṣuḥ sa' iti kathyate|| <5.1.21.3>
 
 nādhyetavye matir yasya na dhyāne nāsravakṣaye|  
-kevalaṃ kuhamātreṇa bhikṣur bhavati sādṛśaḥ||
-
-<5.1.21.4>
+kevalaṃ kuhamātreṇa bhikṣur bhavati sādṛśaḥ|| <5.1.21.4>
 
 vihārārāmanirato na rato dharmagocare|  
-strīmadyalolupamatir na bhikṣus tādṛśo bhavet||
-
-<5.1.21.5>
+strīmadyalolupamatir na bhikṣus tādṛśo bhavet|| <5.1.21.5>
 
 yo mārabandhanacchettā cchettā pāpasya karmaṇaḥ|  
-sa bhikṣur deśito buddhair na bhoktā saṅghagocare||
-
-<5.1.21.6>
+sa bhikṣur deśito buddhair na bhoktā saṅghagocare|| <5.1.21.6>
 
 varam āśīviṣaviṣaṃ kvathitaṃ tāmram eva vā|  
-bhuktaṃ syān na tu duḥśīlaiḥ sāṅghikaṃ pānabhojanaṃ||
-
-<5.1.21.7>
+bhuktaṃ syān na tu duḥśīlaiḥ sāṅghikaṃ pānabhojanaṃ|| <5.1.21.7>
 
 yo hi nārhati piṇḍāya nāsau piṇḍāya kalpyate|  
-yasya piṇḍīkṛtāḥ kleśā nārakāya sa kalpyate||
-
-<5.1.21.8>
+yasya piṇḍīkṛtāḥ kleśā nārakāya sa kalpyate|| <5.1.21.8>
 
 yena vāntā hatāḥ kleśāḥ sarpā iva bileśayāḥ|  
-sa bhikṣuḥ piṇḍabhojī syān na strīdarśanatatparaḥ||
-
-<5.1.21.9>
+sa bhikṣuḥ piṇḍabhojī syān na strīdarśanatatparaḥ|| <5.1.21.9>
 
 bandhakaṃ yadi cātmānaṃ kṛtvā pāpeṣu rajyate|  
-kathaṃ sa bhikṣur vijñeyaḥ saṅgharatnapradūṣakaḥ||
-
-<5.1.21.10>
+kathaṃ sa bhikṣur vijñeyaḥ saṅgharatnapradūṣakaḥ|| <5.1.21.10>
 
 yasyeṣṭau lābhasatkārau viṣayā yasya saṃmatāḥ|  
-nārīdarśanatatkāṅkṣī na bhikṣur na gṛhī śaṭhaḥ||
-
-<5.1.21.11>
+nārīdarśanatatkāṅkṣī na bhikṣur na gṛhī śaṭhaḥ|| <5.1.21.11>
 
 dagdhaṃ kleśavanaṃ yair hi vanaṃ dagdhaṃ yathāgninā|  
-te dvijās te ca kalyāṇā na raktāḥ pānabhojane||
-
-<5.1.21.12>
+te dvijās te ca kalyāṇā na raktāḥ pānabhojane|| <5.1.21.12>
 
 nityaṃ grāmotsukā gantuṃ nityaṃ snānotsukāḥ śaṭhāḥ|  
-parātmavañcakā mūḍhā mūḍhāḥ saddharmavartmani||
-
-<5.1.21.13>
+parātmavañcakā mūḍhā mūḍhāḥ saddharmavartmani|| <5.1.21.13>
 
 araṇye śāntamanaso nityaṃ dhyānaparāyaṇāḥ|  
-te dvijās te ca kalyāṇāḥ kalyāṇapathagocarāḥ||
-
-<5.1.21.14>
+te dvijās te ca kalyāṇāḥ kalyāṇapathagocarāḥ|| <5.1.21.14>
 
 ramaṇīyāṇy araṇyāni na cātra ramate manaḥ|  
-vītarāgātra raṃsyante na tu kāmagaveṣiṇaḥ||
-
-<5.1.21.15>
+vītarāgātra raṃsyante na tu kāmagaveṣiṇaḥ|| <5.1.21.15>
 
 sāṅkathayābhirato yas tu rato viṣayatṛṣṇayā|  
-na yāsyati puraṃ śāntaṃ yatra mṛtyur na vidyate||
-
-<5.1.21.16>
+na yāsyati puraṃ śāntaṃ yatra mṛtyur na vidyate|| <5.1.21.16>
 
 rājasevī sumṛṣṭāśī madyapaḥ krodhanaḥ sadā|  
-bhikṣunāmnā vañcayate dāyakān ṛtacetasaḥ||
-
-<5.1.21.17>
+bhikṣunāmnā vañcayate dāyakān ṛtacetasaḥ|| <5.1.21.17>
 
 upāyam abhyupādāya rāja dvārāśritā hi ye|  
-saṃrabdhā gṛhibhiḥ sārdhaṃ yannāśād vanam āśritāḥ||
-
-<5.1.21.18>
+saṃrabdhā gṛhibhiḥ sārdhaṃ yannāśād vanam āśritāḥ|| <5.1.21.18>
 
 tatsvāsthyam eva puṣṇanti vāntāśais taiḥ samā matāḥ|  
-putradāraṃ parityajya ye śantaṃ vanam āśritāḥ||
-
-<5.1.21.19>
+putradāraṃ parityajya ye śantaṃ vanam āśritāḥ|| <5.1.21.19>
 
 <5.1.22> sa bhikṣur etān doṣān prahāya, tattvadarśanatatparo rūpādiskandhatattvadarśī mokṣāya ghaṭate carati, paripṛcchati gurum| mārgāmārgatattvajña āryāṣṭāṅgena mārgeṇa taṃ mokṣapuram anveṣamāṇaḥ, mārgārambhaśīlaḥ samadarśī nirmalacittaḥ śāntacittas tam eva mārgam āsevate bhāvayate bahulīkurute|
 
@@ -654,126 +542,79 @@ evam evānidarśanāpratighaṃ vijñānaṃ sanidarśanapratigham ālambanaṃ 
 || bhavanti cātra gāthāḥ||
 
 dharmāvabodhābhirato dhyānārāmavihāravān|  
-tattvalakṣaṇasambodhāt prāpnuyāt padam uttamam||
-
-<5.2.12.1>
+tattvalakṣaṇasambodhāt prāpnuyāt padam uttamam|| <5.2.12.1>
 
 maitrārāmo hi satatam udyukto dharmagocare|  
-kāyalakṣaṇatattvajño bhikṣur bhavati tattvataḥ||
-
-<5.2.12.2>
+kāyalakṣaṇatattvajño bhikṣur bhavati tattvataḥ|| <5.2.12.2>
 
 yoniśe tu matir yasya kāmakrodhair na hanyate|  
-sa "bhikṣur" iti vijñeyo viparītas tato'nyathā||
-
-<5.2.12.3>
+sa "bhikṣur" iti vijñeyo viparītas tato'nyathā|| <5.2.12.3>
 
 sarvabhūtadayāśāntaḥ sarvasaṅgavivarjitaḥ|  
-sarvabandhananirmukto bhikṣur bhavati tattvavit||
-
-<5.2.12.4>
+sarvabandhananirmukto bhikṣur bhavati tattvavit|| <5.2.12.4>
 
 karmaṇyaṃ yasya vijñānaṃ viṣayair yo na hanyate|  
-nirmalaḥ syāt kanakavat santuṣṭo bhikṣur ucyate||
-
-<5.2.12.5>
+nirmalaḥ syāt kanakavat santuṣṭo bhikṣur ucyate|| <5.2.12.5>
 
 priyāpriyair mano yasya na lepam anugacchati|  
-sa kalyāṇavidhir jñeyaḥ sarvadoṣavivarjitaḥ||
-
-<5.2.12.6>
+sa kalyāṇavidhir jñeyaḥ sarvadoṣavivarjitaḥ|| <5.2.12.6>
 
 anupākruṣṭacāritro dharmaśilo jitendriyaḥ|  
-ahīnastvo matimān bhikṣur bhavati tādṛśaḥ||
-
-<5.2.12.7>
+ahīnastvo matimān bhikṣur bhavati tādṛśaḥ|| <5.2.12.7>
 
 śāstre śāstrārthavijñāne matir yasya sadā ratā|  
-na pānabhojanarataḥ sa bhikṣuḥ śāntamānasaḥ||
-
-<5.2.12.8>
+na pānabhojanarataḥ sa bhikṣuḥ śāntamānasaḥ|| <5.2.12.8>
 
 vanāraṇyavihāreṣu śmaśānatṛṇasaṃstare|  
-ramate yasya tu mano bhikṣur bhavati tādṛśaḥ||
-
-<5.2.12.9>
+ramate yasya tu mano bhikṣur bhavati tādṛśaḥ|| <5.2.12.9>
 
 doṣāṇāṃ karmatattvajñaḥ phalavic ca viśeṣataḥ|  
-hetupratyayatattvajño bhikṣuḥ syād vītakilbiṣaḥ||
-
-<5.2.12.10>
+hetupratyayatattvajño bhikṣuḥ syād vītakilbiṣaḥ|| <5.2.12.10>
 
 hatakilbiṣakāntāro hatadoṣo jitendriyaḥ|  
-punarbhavavidhijño yaḥ sa bhikṣuḥ śāntamānasaḥ||
-
-<5.2.12.11>
+punarbhavavidhijño yaḥ sa bhikṣuḥ śāntamānasaḥ|| <5.2.12.11>
 
 notkarṣe hṛṣṭahṛdayo nindayā naiva kampyate|  
-samudratulyagāmbhīryo yogavid bhikṣur ucyate||
+samudratulyagāmbhīryo yogavid bhikṣur ucyate|| <5.2.12.12>
 
-<5.2.12.12>
-
-avikatthako dṛḍhamatiḥ śalakṣṇavādī na lolupaḥ| kālavādī samo dakṣaḥ sa bhikṣuḥ śānta ucyate|| <5.2.12.13>
+avikatthako dṛḍhamatiḥ śalakṣṇavādī na lolupaḥ|  
+kālavādī samo dakṣaḥ sa bhikṣuḥ śānta ucyate|| <5.2.12.13>
 
 kāmadhātūpagān hetūn rūpadhātau tathaiva ca|  
-ārūpyeṣu ca tattvajñaḥ śāstravid bhikṣur ucyate||
-
-<5.2.12.14>
+ārūpyeṣu ca tattvajñaḥ śāstravid bhikṣur ucyate|| <5.2.12.14>
 
 na laukikakathāsaktaḥ sakto doṣavadhe sadā|  
-viṣavad yasya viṣayāḥ sa bhikṣur deśito jinaiḥ||
-
-<5.2.12.15>
+viṣavad yasya viṣayāḥ sa bhikṣur deśito jinaiḥ|| <5.2.12.15>
 
 paṅkavad yasya kāmeṣu matir bhavati nityaśaḥ|  
-sa nirmuktamatir dhīmān muktaḥ saṃsārabandhanaiḥ||
-
-<5.2.12.16>
+sa nirmuktamatir dhīmān muktaḥ saṃsārabandhanaiḥ|| <5.2.12.16>
 
 dhyānādhyayanakarmaṇyaḥ kausīdyaṃ yasya dūrataḥ|  
-hitakāri ca sattvānām āraṇyo bhikṣur ucyate||
-
-<5.2.12.17>
+hitakāri ca sattvānām āraṇyo bhikṣur ucyate|| <5.2.12.17>
 
 praśnottaramatir yas tu pratibhāvañ jitendriyaḥ|  
-sa dhārmakathiko jñeyo viparītas tṛṇaiḥ samaḥ||
-
-<5.2.12.18>
+sa dhārmakathiko jñeyo viparītas tṛṇaiḥ samaḥ|| <5.2.12.18>
 
 kāyaklamair yasya matiḥ sarvathā naiva khidyate|  
-sarvakṛtyakaro jñeyaḥ saṅghopacayatatparaḥ||
-
-<5.2.12.19>
+sarvakṛtyakaro jñeyaḥ saṅghopacayatatparaḥ|| <5.2.12.19>
 
 na paṅyārthaṃ na bhogārthaṃ yaśorthaṃ kuta eva tu|  
-saṅghakārye matir yasya sa muktaḥ sarvabandhanaiḥ||
-
-<5.2.12.20>
+saṅghakārye matir yasya sa muktaḥ sarvabandhanaiḥ|| <5.2.12.20>
 
 na sarvagārthaṃ vrataṃ yasya na lābhārthaṃ yaśe na ca|  
-nirvāṇārthakriyāḥ sarvāḥ sa bhikṣuḥ śānta ucyate||
-
-<5.2.12.21>
+nirvāṇārthakriyāḥ sarvāḥ sa bhikṣuḥ śānta ucyate|| <5.2.12.21>
 
 pāpebhyo nityavirataḥ satkriyāsu rataḥ sadā|  
-na pāpamitrasaṃsargī bhikṣuḥ syād buddhaśāsane||
-
-<5.2.12.22>
+na pāpamitrasaṃsargī bhikṣuḥ syād buddhaśāsane|| <5.2.12.22>
 
 maitryā bhāvitacittasya dakṣasya ṛjucetasaḥ|  
-śikṣāpadeṣv akhaṇḍasya nirvāṇaṃ nātidūrataḥ||
-
-<5.2.12.23>
+śikṣāpadeṣv akhaṇḍasya nirvāṇaṃ nātidūrataḥ|| <5.2.12.23>
 
 jarāmaraṇabhītasya saṃsāravimukhasya ca|  
-dhyāyino hy apramattasya nirvāṇaṃ nātidūrataḥ||
-
-<5.2.12.24>
+dhyāyino hy apramattasya nirvāṇaṃ nātidūrataḥ|| <5.2.12.24>
 
 anityatāvidhijñasya śūyānātmakriyāsu ca|  
-dhyānotkarṣavidhijñasya nirvānaṃ nātidūrataḥ||
-
-<5.2.12.25>
+dhyānotkarṣavidhijñasya nirvānaṃ nātidūrataḥ|| <5.2.12.25>
 
 \<II-6>
 
@@ -966,103 +807,63 @@ vṛkṣo'pi tvaṅmūlaśākhāparṇavalīṣuvinirmukto'rthāntarabhūto na v
 || bhavanti cātra gāthāḥ||
 
 śubhānām aśubhānāṃ ca karmaṇāṃ phalaniścayaḥ|  
-bhujyate svakṛtaṃ sarvaṃ karmabaddhā hi dehinaḥ||
-
-<10.5.1>
+bhujyate svakṛtaṃ sarvaṃ karmabaddhā hi dehinaḥ|| <10.5.1>
 
 madhurādau vipāke tu kaṭukāḥ kleśabhūmayaḥ|  
-varjanīyā hi viṣavat sarvānarthakarā hi tāḥ||
-
-<10.5.2>
+varjanīyā hi viṣavat sarvānarthakarā hi tāḥ|| <10.5.2>
 
 na kleśānāṃ vaśaṃ gacched anjñānasya co gocaram|  
-jñānavān ihaloke ca pare ca sukham aśnute||
-
-<10.5.3>
+jñānavān ihaloke ca pare ca sukham aśnute|| <10.5.3>
 
 jñāna vadhyāḥ sadā kleśā agnivadhyaṃ yathā tṛṇam|  
-tasmāj jñānaṃ paraṃ brahma ratnatrayavidarśakam||
-
-<10.5.4>
+tasmāj jñānaṃ paraṃ brahma ratnatrayavidarśakam|| <10.5.4>
 
 ye jñānagocararatās te śānte vartmani sthitāḥ|  
-kleśoragais tu ye daṣṭās te sarve vilayaṃ gatāḥ||
-
-<10.5.5>
+kleśoragais tu ye daṣṭās te sarve vilayaṃ gatāḥ|| <10.5.5>
 
 parāparajñā ye dhīrāḥ sādhavas tattvadarśinaḥ|  
-te yānti paramaṃ sthānaṃ jarāmaraṇavarjitaṃ||
-
-<10.5.6>
+te yānti paramaṃ sthānaṃ jarāmaraṇavarjitaṃ|| <10.5.6>
 
 saṃsārābhiratā ye tu ramante kleśaśatrubhiḥ|  
-nityabandhanabaddhās te bhramanti bhavasaṅkaṭe||
-
-<10.5.7>
+nityabandhanabaddhās te bhramanti bhavasaṅkaṭe|| <10.5.7>
 
 yasya nairyāṇikī buddhir yasya caryā śivā sadā|  
-tasya devanikā yasya brahmaloko vidhīyate||
-
-<10.5.8>
+tasya devanikā yasya brahmaloko vidhīyate|| <10.5.8>
 
 yasya rāgādayo dveṣyāḥ pūjyā buddhādayaḥ sadā|  
-sa nāśayati saṃsāraṃ śuṣkendhanam ivānalaḥ||
-
-<10.5.9>
+sa nāśayati saṃsāraṃ śuṣkendhanam ivānalaḥ|| <10.5.9>
 
 yo na cittasya vaśagaś cittaṃ yasyānugaṃ sadā|  
-sa nirnāśayati kleśāṃs tamaḥ sūryodaye yathā||
-
-<10.5.10>
+sa nirnāśayati kleśāṃs tamaḥ sūryodaye yathā|| <10.5.10>
 
 cittaśatruḥ paraṃ śatrur na śatrur aparaḥ smṛtaḥ|  
-cittadagdhāḥ sadā sattvāh kāladagdhā yathā nagāḥ||
-
-<10.5.11>
+cittadagdhāḥ sadā sattvāh kāladagdhā yathā nagāḥ|| <10.5.11>
 
 yaś cittavaśam āpanno bālo mūḍho'jitendriyaḥ|  
-tasya duḥkhaśamo nāsti nirvāṇaṃ tasya dūrataḥ||
-
-<10.5.12>
+tasya duḥkhaśamo nāsti nirvāṇaṃ tasya dūrataḥ|| <10.5.12>
 
 duḥkhaṃ duḥkhavipākaṃ ca duḥkhahetuṃ vijānataḥ|  
-naśyanti bandhanāḥ sarve kleśavṛndāḥ samantataḥ||
-
-<10.5.13>
+naśyanti bandhanāḥ sarve kleśavṛndāḥ samantataḥ|| <10.5.13>
 
 ālokānāṃ paraṃ jñānaṃ tamasāṃ moha ucyate|  
-tasmād ālokanirato yaḥ sa paṇḍita ucyate||
-
-<10.5.14>
+tasmād ālokanirato yaḥ sa paṇḍita ucyate|| <10.5.14>
 
 mohaṃ vivarjayed dhīmān sarvānarthakaro hi yaḥ|  
-yo mohavaśam āpannas tasya śāntir na vidyate||
-
-<10.5.15>
+yo mohavaśam āpannas tasya śāntir na vidyate|| <10.5.15>
 
 saṃspṛśeta varaṃ vahniṃ saṃvāsed uragair varam|  
-na kleśaiḥ saha saṃyujyed yadīcchec chreyam ātmanaḥ||
-
-<10.5.16>
+na kleśaiḥ saha saṃyujyed yadīcchec chreyam ātmanaḥ|| <10.5.16>
 
 amṛtānāṃ paraṃ jñānaṃ śreya sāṃ nidhir uttamaḥ|  
-bandhūnāṃ ca paro bandhur dhanānāṃ dhanam uttamam||
-
-<10.5.17>
+bandhūnāṃ ca paro bandhur dhanānāṃ dhanam uttamam|| <10.5.17>
 
 tasmāj jñānāgninā nityaṃ nirdahet kleśaparvatān|  
-kleśaparvatadagdhasya sukhaṃ padam avasthitam||
-
-<10.5.18>
+kleśaparvatadagdhasya sukhaṃ padam avasthitam|| <10.5.18>
 
 andhās tamasi majjante puruṣā mandamedhasaḥ|  
-ye nodvijanti saṃsārād adharmaraṇapañjarāt||
-
-<10.5.19>
+ye nodvijanti saṃsārād adharmaraṇapañjarāt|| <10.5.19>
 
 teṣāṃ hi saphalaṃ janma yeṣāṃ buddhir avañcitā|  
-te ca pūjyāḥ sadā sadbhir yeṣāṃ dharme sadā matiḥ||
-
-<10.5.20>
+te ca pūjyāḥ sadā sadbhir yeṣāṃ dharme sadā matiḥ|| <10.5.20>
 
 <10.6> iti sa bhikṣur evaṃ dharmādharmavidhijñaḥ sadbhūtvā viharati| tasyaivaṃ sunirmalacetasaḥ: "anekāni janmaśatasahasrāṇi śikharāṇi saṃsāraparvatād viśīryante vāntībhavanti naśyanti, apunar bhavatīti|" naśyanti cāsya kleśaśatravaḥ, antike cāsya bhavati nirvāṇam|

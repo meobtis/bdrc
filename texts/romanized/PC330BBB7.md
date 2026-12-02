@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram"
 bdrc_id: PC330BBB7
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PC330BBB7"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/bodhisattvacaryā/Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram
 
 daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram
 

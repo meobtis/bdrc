@@ -9,11 +9,9 @@ source_url: "https://github.com/Openpecha-Data/P8CC4E1E4"
 ---
 # Gaṅgottaraparipṛcchā
 
-## Colophon
+## Title
 
-’phags pa dkon mchog brtsegs pa chen po’i chos kyi rnam graṅs le’u stoṅ phrag brgya pa las gaṅ gā’i mchog gis źus pa’i le’u źes bya ste sum cu rtsa gcig pa rdzogs so ||||
-
-rgya gar gyi mkhan po dzi na mi tra daṅ | dā na śī la daṅ | źu chen gyi lotstsha ba ban de ye śes sde la sogs pas bsgyur ciṅ źus te skad gsar chad kyis kyaṅ bcos nas gtan la phab pa ||||
+gaṅ gā’i mchog gis źus pa źes bya ba theg pa chen po'i mdo |
 
 ## Preface
 
@@ -140,6 +138,8 @@ bcom ldan ’das kyis bka’ stsal pa | lha’i bu dag de de bźin te | ’di ni
 
 bcom ldan ’das kyis de skad ces bka’ stsal nas | dge bsñen ma gaṅ gā’i mchog daṅ | lha daṅ | mi daṅ lha ma yin daṅ | dri zar bcas pa’i ’jig rten yi raṅs te | bcom ldan ’das kyis gsuṅs pa la mṅon par bstod do ||||
 
-## Title
+## Colophon
 
-gaṅ gā’i mchog gis źus pa źes bya ba theg pa chen po'i mdo |
+’phags pa dkon mchog brtsegs pa chen po’i chos kyi rnam graṅs le’u stoṅ phrag brgya pa las gaṅ gā’i mchog gis źus pa’i le’u źes bya ste sum cu rtsa gcig pa rdzogs so ||||
+
+rgya gar gyi mkhan po dzi na mi tra daṅ | dā na śī la daṅ | źu chen gyi lotstsha ba ban de ye śes sde la sogs pas bsgyur ciṅ źus te skad gsar chad kyis kyaṅ bcos nas gtan la phab pa ||||

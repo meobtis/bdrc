@@ -9,6 +9,10 @@ source_url: "https://github.com/Openpecha-Data/P9BCBBC8A"
 ---
 # Asaṅga: Abhidharmasamuccaya
 
+## Title
+
+.
+
 ## I. §62
 
 las gaṅ źe na | sems pa’i las daṅ | bsams1 pa’i las te2 | las kyi3 mtshan ñid mdor bsdus4 pa’o || yaṅ las rnam pa lṅa ste | dmigs pa’i las daṅ | byed pa’i las daṅ | rtsol ba’i las daṅ | bsgyur5 ba’i las daṅ | ’thob pa’i las so || skabs: ’dir ni6 phal cher rtsol ba’i las su ’dod do ||
@@ -108,7 +112,3 @@ de la1 | las bdag gir bya ba ji lta bu yin źe na2 | raṅ gis byas pa’i las k
 sems can rnams kyi las kyi rnam par smin pa bsam gyis mi khyab bo źes gaṅ gsuṅs pa de la las kyi rnam par smin pa bsam gyis khyab1 pa ni ji lta bu | bsam gyis mi khyab pa ni ji lta bu źe na | las dge ba’i2 rnam par smin pa lha daṅ mi rnams kyi naṅ du ’dod pa ni bsam gyis khyab3 pa’o || mi dge ba’i las kyi rnam par smin pa sems can dmyal ba daṅ dud ’gro daṅ | yi dags kyi4 ṅan soṅ ṅan ’gro log par ltuṅ ba rnams su mi ’dod pa źes bya ba ni bsam gyis khyab5 pa’o || las ’dis6 sems can rnams kyi lus sna tshogs su ’gyur źes bya ba ’di ni bsam gyis mi khyab pa’o7 || las dge ba daṅ mi dge ba de ñid gnas daṅ |
 
 dṅos po daṅ | rgyu daṅ rnam par smin pa daṅ | rab tu dbye bas ni bsam gyis mi khyab ste8 | phyi’i dṅos po sna tshogs mṅon par ’grub par byed pa’i las bsam gyis mi khyab pa’o9 || nor bu10 daṅ | sṅags daṅ sman daṅ | mkhyud dpyad11 daṅ ldan pa’i las bsam gyis12 mi khyab13rnal ’byor pa thams cad kyi mthu’i14 las bsam gyis mi khyab15 | byaṅ chub sems dpa’16 rnams kyi dbaṅ gi17 las bsam gyis mi khyab18 ste | ’di lta ste | tshe la dbaṅ ba daṅ | sems la dbaṅ ba daṅ | yo byad la dbaṅ ba daṅ | las la dbaṅ ba daṅ | skye19 ba la dbaṅ ba daṅ | mos pa la dbaṅ ba daṅ | smon lam la: dbaṅ ba daṅ | rdzu ’phrul la dbaṅ ba daṅ | ye śes la dbaṅ ba daṅ |20 chos la dbaṅ ba’i phyir ro || saṅs rgyas thams cad kyi21 saṅs rgyas kyi mdzad pa sgrub22 pa’i23 phrin las24 bsam gyis mi khyab bo ||
-
-## Title
-
-.

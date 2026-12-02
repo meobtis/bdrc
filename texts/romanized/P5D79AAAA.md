@@ -1,5 +1,5 @@
 ---
-title: "Gilgit Manuscripts"
+title: "Ārya Maitreya-vyākaraṇam"
 bdrc_id: P5D79AAAA
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P5D79AAAA"
 source_edition: "ed. Dutt, Nalinaksa. Sri Satguru Publications, 1984."
 rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/mahāyānasūtra/Ārya ṃaitreya-vyākaraṇaṃ.md"
 ---
-# Gilgit Manuscripts
+# Ārya Maitreya-vyākaraṇam
 
 ārya ṃaitreya-vyākaraṇaṃ  
 namaḥ āryamaitreyāya|  

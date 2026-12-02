@@ -1,5 +1,5 @@
 ---
-title: "Dhīh Journal"
+title: "Bhagavatstutiḥ"
 bdrc_id: PC2BD44F9
 language: sa
 script: iast
@@ -19,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/स्तोत्र/भगवत्स्तुतिः/भगवत्स्तुतिः.md"
 ---
-# Dhīh Journal
+# Bhagavatstutiḥ
 
 bhagavatstutiḥ
 

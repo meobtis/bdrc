@@ -1,5 +1,5 @@
 ---
-title: "bo:"
+title: "Untitled e-text PC81DFCF1"
 bdrc_id: PC81DFCF1
 language: sa
 script: tibt
@@ -11,7 +11,7 @@ source_repository: "https://github.com/Openpecha-Data/PC81DFCF1"
 source_url: "https://github.com/Openpecha-Data/PC81DFCF1"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# bo:
+# Untitled e-text PC81DFCF1
 
 ༥རདྐུ་་ ་ གེ༥——— ༷༠་ལོ་ སྟོ རྣཤཱཤཱ པ་ཊ་་་་་
 

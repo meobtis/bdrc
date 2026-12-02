@@ -4,6 +4,7 @@ bdrc_id: IFE5AF3B5
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I02FE3627"
 bdrc_work: MW3CN20393
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

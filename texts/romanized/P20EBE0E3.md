@@ -1,5 +1,5 @@
 ---
-title: "Pārājikā (Texts from Nepal)"
+title: "Śrīlokeśvarabhāṣitapārājikā"
 bdrc_id: P20EBE0E3
 language: sa
 script: iast
@@ -18,7 +18,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/श्रीलोकेश्वरभाषितपराजिका.md"
 ---
-# Pārājikā (Texts from Nepal)
+# Śrīlokeśvarabhāṣitapārājikā
 
 || śrīlokeśvarabhāṣitaparājikā||
 
@@ -155,8 +155,7 @@ tīrthe snātvā
 prabhātādau maṇḍalāni yathāvidhi||
 
 trimadhu triphalā  
-lohāḥ śirīṣasamidhena tu
-
+lohāḥ śirīṣasamidhena tu  
 homayetsaptavrīhyādi  
 saptaśākasya bījaṃ ca
 

@@ -1,5 +1,5 @@
 ---
-title: "Dhīh Journal"
+title: "Bhagavatstutiḥ"
 bdrc_id: P4F57CD1E
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P4F57CD1E"
 source_edition: "ed. Prof. Geshe Ngawang Samten. Central University of Tibetan Studies, 2013."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/Bhagavatstutiḥ/Bhagavatstutiḥ.md"
 ---
-# Dhīh Journal
+# Bhagavatstutiḥ
 
 Bhagavatstutiḥ
 
@@ -35,7 +35,7 @@ sādhitavrataḥ |
 balavāṁśca samādhiravyayastava nārāyaṇaśailarājavat  
 ||3||
 
-puruṣaṣabha nāsti te vyathā na viṣādo na bhayaṁ  
+puruṣarṣabha nāsti te vyathā na viṣādo na bhayaṁ  
 na ca klamaḥ |
 
 na ca te vyasanaṁ kutaḥ kalirna ca bhūteṣu  
@@ -70,14 +70,12 @@ viśāradaḥ |
 vividānumataṁ prabhāṣase triṣu lokeṣu ca te stṛtaṁ  
 yaśaḥ ||9||
 
-nṛsurāsurayakṣarākṣasā bahavastvāmiha lokapaṇḍitāḥ  
-\|
+nṛsurāsurayakṣarākṣasā bahavastvāmiha lokapaṇḍitāḥ |
 
 upagamya mune punaḥ punaḥ paripṛcchānti na  
 cābhiṣūyase ||10||
 
-svavacaḥ paritoṣitāstvayā naradevāḥ surayakṣarākṣasāḥ  
-\|
+svavacaḥ paritoṣitāstvayā naradevāḥ surayakṣarākṣasāḥ |
 
 pratiyānti vinītasaṁśayāścaraṇau vandya ca te  
 mahāmuni ||11||
@@ -111,8 +109,7 @@ srutalālārpitasannināditam |
 paridāhavidāhasaṁyutaṁ bhayarogajvaraśokakarṣitam  
 ||16||
 
-prasamīkṣya jagat samākulaṁ vividhairduḥkhaśatairupadrutam  
-\|
+prasamīkṣya jagat samākulaṁ vividhairduḥkhaśatairupadrutam |
 
 cirarātramanāthamutsukaṁ bhavatṛṣṇāprasṛtaṁ  
 tamovṛtam ||17||
@@ -123,8 +120,7 @@ prabhāvatām |
 svayameva hi śākyapuṅgava vyathitānmocayituṁ  
 tvayocyate ||19||
 
-ativīrya mahāvināyakapravarāṇāmanuvādināṁ vara  
-\|
+ativīrya mahāvināyakapravarāṇāmanuvādināṁ vara |
 
 na ca te sadṛśaḥ kuto'dhikastriṣu lokeṣvapi  
 naiva vidyate ||20||
@@ -158,8 +154,7 @@ nābhiṣūyase |
 samameva ca varttase mune paribhāṣāsu śubhāsu  
 vākṣu ca ||25||
 
-satataṁ ca varārha pūjyase naradevāsurayakṣarākṣasaiḥ  
-\|
+satataṁ ca varārha pūjyase naradevāsurayakṣarākṣasaiḥ |
 
 ṛṣibhiśca sadā mahātmabhirna ca te vikriyate  
 sthiraṁ manaḥ ||26||
@@ -170,8 +165,7 @@ manyase |
 sadṛśo'hamito na manyase trividhā mānavidhā na  
 santi te ||27||
 
-dhṛtimān samaloṣṭakāñcanaḥ samavaiḍuryakaṭhallaśarkaraḥ  
-\|
+dhṛtimān samaloṣṭakāñcanaḥ samavaiḍuryakaṭhallaśarkaraḥ |
 
 tṛṇakāṣthasamaṁ mahāmune carasīdaṁ hi sadevakaṁ  
 jagat ||28||

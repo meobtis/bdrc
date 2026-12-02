@@ -4,6 +4,7 @@ bdrc_id: IFD7E4A19
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "3c223f95a72446f989519e881d25f3b9"
 sanskrit_lines: 139
 total_lines: 8673
 source_repository: "https://github.com/Openpecha-Data/IFD7E4A19"

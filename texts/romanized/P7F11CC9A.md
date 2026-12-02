@@ -507,7 +507,7 @@ Ipv: sarvatrārthe vicitro 'vabhāsaḥ śūnyadehāder eva pramātuḥ kālakra
 deśakramo 'pi bhāveṣu bhāti mātur mitātmanaḥ  
 svātmeva svātmanā pūrṇā bhāvā bhānty amitasya tu //
 
-Ipv: parimitaṃ pramātaram apekṣya bhāvas tato 'nyonyaṃ ca bhinnā dūrādivyapadeśabhājaś ca, prakāśaikarūpatvena tv īśvarasya na kvāpy \\var{kvāpy\\lem \\em kvapy \\ed} aprakāśasaṃbhavāt paramāṇav api / prakāśaghanasya nātmano bhinnaṃ dūraṃ vānyānyato vā kiṃcid ābhāti //
+Ipv: parimitaṃ pramātaram apekṣya bhāvas tato 'nyonyaṃ ca bhinnā dūrādivyapadeśabhājaś ca, prakāśaikarūpatvena tv īśvarasya na kvāpy aprakāśasaṃbhavāt paramāṇav api / prakāśaghanasya nātmano bhinnaṃ dūraṃ vānyānyato vā kiṃcid ābhāti //[^1]
 
 kiṃ tu nirmāṇaśaktiḥ sāpy evaṃ viduṣa īśituḥ  
 tathā vijñātṛvijñeyabhedo yad avabhāsyate //
@@ -837,7 +837,7 @@ Ipv: vedyānuparaktabodhānām api pūrṇakartṛtvaśūnyatvāt svarūpānyatv
 bodhaikalakṣaṇaikye 'pi teṣām anyonyabhinnatā  
 tatheśvarecchābhedena te ca vijñānakevalāḥ //
 
-Ipv: śuddhabodhānāṃ bodhatvanityatvād\\var{#nityatvād\\lem \\corr; #nityatvādh# \\Ed} bhede 'py anyonyabhedas tathaiveśvareṇa nirmāṇān nānyathā / te ca sāṃkhyapuruṣaprāyā vijñānakevalā ity ucyate //
+Ipv: śuddhabodhānāṃ bodhatvanityatvād bhede 'py anyonyabhedas tathaiveśvareṇa nirmāṇān nānyathā / te ca sāṃkhyapuruṣaprāyā vijñānakevalā ity ucyate //[^2]
 
 śūnyādyabodharūpās tu kartāraḥ pralayākalāḥ  
 teṣāṃ kārmo malo 'py asti māyīyas tu vikalpitaḥ //
@@ -1001,3 +1001,6 @@ Ipv: sulabho 'yaṃ siddhimārgaḥ pradarśitaḥ //
 iti tattvasaṃgrahādhikāraḥ //
 
 //samāpteyam īśvarapratyabhijñāvṛttiḥ //
+
+[^1]: kvāpy] em. kvapy ed
+[^2]: #nityatvād] corr; #nityatvādh# Ed

@@ -4,12 +4,12 @@ bdrc_id: P648BFB4E
 language: sa
 script: iast
 original_collection: DSBC
-editor: "Śrī Maheśvara"
 year: "1911"
 buddhist: true
+author: Maheśvara
 source_repository: "https://github.com/Openpecha-Data/P648BFB4E"
 source_url: "https://github.com/Openpecha-Data/P648BFB4E"
-source_edition: "ed. Śrī Maheśvara. 1911."
+source_edition: "London, 1911."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Viśvaprakāśaḥ.md"
 ---
 # Viśvaprakāśaḥ
@@ -562,7 +562,7 @@ auṣadhau kañcukī cātha vañcakaḥ khaladhūrttayoḥ ||
 
 jambūke gṛhababhrau ca guhyakaśchekanidhnayoḥ ||127||
 
-bandhakaḥ syādvinimaye puścalyāṁ syācca bandhakī ||
+bandhakaḥ syādvinimaye pum̐ścalyāṁ syācca bandhakī ||
 
 gāndhikaṁ lekhake prāhuḥ sugandhivyavahāriṇi ||128||
 

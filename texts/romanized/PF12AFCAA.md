@@ -9,19 +9,13 @@ source_url: "https://github.com/Openpecha-Data/PF12AFCAA"
 ---
 # Asaṅga: Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ
 
-## Colophon
+## Title
 
-triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ samāptā || ||
-
-kṛtir iyam āryāsaṅgapādānām iti || ||
+Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ
 
 ## Preface
 
 Asaṅga
-
-## Title
-
-Triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ
 
 ## Verses 1-20
 
@@ -261,3 +255,9 @@ atītaṃ vartamānaṃ ca parīkṣyaṃ cāpy anāgatam ||
 
 lakṣaṇasyopabhogasya pravṛtteś ca parīkṣaṇāt |  
 nirmalāṃ teṣu vaśitāṃ saṃskāreṣu samāpnute ||
+
+## Colophon
+
+triśatikāyāḥ prajñāpāramitāyāḥ kārikāsaptatiḥ samāptā || ||
+
+kṛtir iyam āryāsaṅgapādānām iti || ||

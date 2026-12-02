@@ -1,5 +1,5 @@
 ---
-title: "Nyāyabindu Prakaraṇam-kārikā"
+title: "Kṣaṇabhaṅgasiddhiḥ vyatirekātmikā"
 bdrc_id: PB4FBD6C9
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PB4FBD6C9"
 source_edition: "ed. Shastri, Haraprasad. The Asiatic Society, 1989."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Kṣaṇabhaṅgasidviḥ vyatirekātmikā.md"
 ---
-# Nyāyabindu Prakaraṇam-kārikā
+# Kṣaṇabhaṅgasiddhiḥ vyatirekātmikā
 
 kṣaṇabhaṅgasidviḥ vyatirekātmikā|
 

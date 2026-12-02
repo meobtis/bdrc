@@ -1,13 +1,14 @@
 ---
-title: "MSV 6,07: Muktaka"
+title: "Muktaka"
 bdrc_id: PED4AE681
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 6,07"
 source_repository: "https://github.com/Openpecha-Data/PED4AE681"
 source_url: "https://github.com/Openpecha-Data/PED4AE681"
 ---
-# MSV 6,07: Muktaka
+# Muktaka
 
 [Muktaka] rkyaṅ pa’i sgo’i mdor na |  
 phyag ni thog mar bya ba daṅ ||
@@ -426,15 +427,16 @@ dge sloṅ gźan źig na par gyur nas de la sman pas zas ṅan pa byin cig ces b
 rkyaṅ ba’i sgo daṅ po’i tshigs su bcad pa bcu pa ste | sgo daṅ po rdzogs so ||
 
 mdor bsdus par na |  
-< br/>snod daṅ chos gos gñi gdaṅ ||
+snod daṅ chos gos gñi gdaṅ ||
 
-< br/>ko sa la daṅ sar pa de bźin te ||
+ko sa la daṅ sar pa de bźin te ||
 
-< br/>bsgrags daṅ chos gos sna tshogs daṅ ||
+bsgrags daṅ chos gos sna tshogs daṅ ||
 
-< br/>lhan cig pa yaṅ dge sloṅ ma rnams ni ||
+lhan cig pa yaṅ dge sloṅ ma rnams ni  
+\||
 
-< br/>tha mar byas te bsdus pa’i mdor gsuṅs so ||
+tha mar byas te bsdus pa’i mdor gsuṅs so ||
 
 mdor na |  
 snod daṅ yo byad gtsug lag khaṅ ||’gron pa maṅ bcom gos rnams daṅ ||
@@ -713,8 +715,9 @@ snod bged pa miṅ ’di źes bgyi ba ’di dge ’dun gyi snod bged par dad na 
 
 rkyaṅ pa’i sgo gñis kyi mdo’i tshigs su bcad pa drug pa’o ||
 
-mdo par ma ste |  
-< br/>rnam pa tha dad byas daṅ yon ||
+mdo par ma ste |
+
+rnam pa tha dad byas daṅ yon ||
 
 gaṅ gi chen gcig las lhag ||
 
@@ -787,7 +790,17 @@ khyim bdag mgon med zas sbyin pas dze ta’i tshal du dus ston chen po byas nas 
 
 rkyaṅ pa’i mdo’i tshigs su bcad pa bcu ba rdzogs sto ||
 
-mdor bsdus par na | < br/>yo byad bus ba blun pa daṅ || gaṅ gi ba daṅ de yi ste || de ltar khye’u las bslaṅ mi bya || mgon med zas sbyin de bźin te || spu gri daṅ ni ’khor rnams daṅ || chu daṅ bsdus par gsuṅs ba’o ||
+mdor bsdus par na |
+
+yo byad bus ba blun pa daṅ || gaṅ gi ba daṅ de yi ste || de ltar khye’u
+
+las bslaṅ mi bya ||
+
+mgon med zas sbyin de bźin te ||
+
+spu gri daṅ ni ’khor rnams daṅ ||
+
+chu daṅ bsdus par gsuṅs ba’o ||
 
 mdor na |  
 yo byad rnams daṅ gnaṅ ba daṅ ||
@@ -1017,15 +1030,17 @@ de la the tshom du ma byed cig | de ste rgyags med na ’bras bu raṅ lhuṅ ba
 rkyaṅ pa’i sgo gsum pa’i mdo’i tshigs su bcad pa bcu ste sgo gsum pa rdzogs sto |
 
 mdor bsdus pa ste |  
-< br/>sa bon bum pa rkun po rku ba daṅ ||
+sa bon bum pa rkun po rku ba daṅ ||
 
-< br/>lus kyis reg pa de bźin te ||
+lus kyis reg pa de bźin te  
+\||
 
-< br/>’bras can lan tshwa soṅ ba daṅ ||
+’bras can lan tshwa soṅ ba daṅ ||
 
-< br/>bu ram śiṅ daṅ rkun ’bru daṅ ||
+bu ram śiṅ daṅ rkun ’bru daṅ ||
 
-< br/>glo bur ’oṅs daṅ gnas pa’o ||
+glo  
+bur ’oṅs daṅ gnas pa’o ||
 
 mdor na |  
 sa bon dum pa śiṅ rta gru ||
@@ -1074,14 +1089,14 @@ rkyaṅ pa’i sgo’i mdo bźi pa’i tshigs su bcad pa daṅ po’o ||
 
 ’dul ba gźuṅ dam pa | bam po bźi bcu rtsa gsum pa |
 
-mdor na |  
-rkun po gnas daṅ za ma daṅ ||
+mdor na | rkun po gnas daṅ za ma daṅ ||
 
-< br/>sṅar ’khrugs pa la rnam pa bźi ||
+sṅar ’khrugs pa la rnam pa bźi ||
 
-< br/>bslab pa byin pas tshul śiṅ brims ||
+bslab pa  
+byin pas tshul śiṅ brims ||
 
-< br/>de dag dge ’dun dbyen mi ’gyur ||
+de dag dge ’dun dbyen mi ’gyur ||
 
 saṅs rgyas bcom ldan ’das mñan du yod pa’i dze ta’i tshal mgon med pa la zas sbyin gyi kun dga’ ra ba na bźugs so || saṅs rgyas bcom ldan ’das la tshe daṅ ldan pa u pā lis źus pa | btsun pa tshul śiṅ brims pa rkun gnas kyis tshul śiṅ brims na dge ’dun gyi dbyen du ’gyur ram | u pā li mi ’gyur ro || btsun pa ma niṅ daṅ zam daṅ | dge sloṅ ma sun phyuṅ ba daṅ | pha bsad pa daṅ | ma bsad pa daṅ | dgra bcom pa bsad pa daṅ | de bźin gśegs pa la ṅan sems kyis khrag phyuṅ ba daṅ | mu stegs can daṅ | mu stegs can du skor ba daṅ | tha dad du gnas pa daṅ | mi gnas pa dag gis tshul śiṅ brims na dge ’dun gyi dbyen du ’gyur ram | u pā li mi ’gyur ro || btsun pa sṅar ’khrugs pa bźis tshul śiṅ brims na dge ’dun gyi dbyen du ’gyur ram | u pā li mi ’gyur ro || btsun pa bslab pa byin pas tshul śiṅ brims na dge ’dun gyi dbyen du ’gyur ram | u pā li mi ’gyur ro ||
 

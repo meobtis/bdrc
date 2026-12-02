@@ -1,5 +1,5 @@
 ---
-title: "Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā"
+title: "Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā (subcommentary)"
 bdrc_id: PBB7FC687
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/PBB7FC687"
 source_url: "https://github.com/Openpecha-Data/PBB7FC687"
 ---
-# Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā
+# Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā (subcommentary)
 
 prathamādhyāye prathamaḥ pādaḥ /  
 (atra pāde spaṣṭabrahmaliṅgayuktānāṃ vākyānāṃ vicāraḥ)  

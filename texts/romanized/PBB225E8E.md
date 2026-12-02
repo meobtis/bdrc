@@ -1,13 +1,14 @@
 ---
-title: "MSV 6,09: Māṇavikā"
+title: "Māṇavikā"
 bdrc_id: PBB225E8E
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 6,09"
 source_repository: "https://github.com/Openpecha-Data/PBB225E8E"
 source_url: "https://github.com/Openpecha-Data/PBB225E8E"
 ---
-# MSV 6,09: Māṇavikā
+# Māṇavikā
 
 [Māṇavikā] ’dul ba gźuṅ dam pa | bam po bźi bcu rtsa drug pa |
 

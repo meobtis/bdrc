@@ -1,13 +1,14 @@
 ---
-title: "MSV 1,08: Kaṭhinavastu"
+title: "Kaṭhinavastu"
 bdrc_id: PBFE6909C
 language: bo
 script: iast
 buddhist: true
+series_code: "MSV 1,08"
 source_repository: "https://github.com/Openpecha-Data/PBFE6909C"
 source_url: "https://github.com/Openpecha-Data/PBFE6909C"
 ---
-# MSV 1,08: Kaṭhinavastu
+# Kaṭhinavastu
 
 [Kaṭhinavastu] sra brkyaṅ gi gźi’i sdom ni | gnas bcas pa daṅ kha cig daṅ || rdol pa daṅ ni blibs pa daṅ || ñi śu dag tu byas pa daṅ || dgos pa dag ni bcu gñis te || gnas bcas dbyar gnas dam bcas pa || ston pa lta bar ’dod pa na ||’dam rdab kyis ni ṅal gyur pa || de la der ni chos gos gnaṅ ||
 

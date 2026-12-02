@@ -1,5 +1,5 @@
 ---
-title: "The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu"
+title: "Śayanāsanavastu"
 bdrc_id: P29D8E3BB
 language: sa
 script: deva
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P29D8E3BB"
 source_edition: "ed. Raniero Gnoli. Istituto Italiano Per Il Medio Ed Estremo Oriente, 1978."
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/शयनासनवस्तु.md"
 ---
-# The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu
+# Śayanāsanavastu
 
 The शयनासनवस्तु \*उद्दानाम् \* शाक्या पंचनकाधाश्
 

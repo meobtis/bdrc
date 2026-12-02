@@ -9,25 +9,260 @@ source_url: "https://github.com/Openpecha-Data/PB1AED6A1"
 ---
 # Nāgārjuna: Ratnāvalī
 
-## III. Verses 1-20
+## Title
 
-Chapter Empty
+ratnāvalī
 
-## III. Verses 21-40
+## Preface
 
-Chapter Empty
+oṃ namo ratnatrayāya |
 
-## III. Verses 41-60
+## I. Verses 1-20
 
-Chapter Empty
+sarvadoṣavinirmuktaṃ guṇaiḥ sarvair alaṃkṛtam |  
+praṇamya sarvajñam ahaṃ sarvasattvaikabāndhavam ||1||
 
-## III. Verses 61-80
+dharmam ekāntakalyāṇaṃ rājan dharmodayāya te |  
+vakṣyāmi dharmaḥ siddhiṃ hi yāti saddharmabhājane ||2||
 
-Chapter Empty
+prāg dharmo ’bhyudayo yatra paścān naiḥśreyasodayaḥ |  
+saṃprāpyābhyudayaṃ yasmād eti naiḥśreyasaṃ kramāt ||3||
 
-## III. Verses 81-100
+sukham abhyudayas tatra mokṣo naiḥśreyaso mataḥ |  
+asya sādhanasaṃkṣepaḥ śraddhāprajñe samāsataḥ ||4||
 
-Chapter Empty
+śrāddhatvād bhajate dharmaṃ prājñatvād vetti tattvataḥ |  
+prajñā pradhānaṃ tv anayoḥ śraddhā pūrvaṃgamāsya tu ||5||
+
+chandād dveṣād bhayān mohād yo dharmaṃ nātivartate |  
+sa śrāddha iti vijñeyaḥ śreyaso bhājanaṃ param ||6||
+
+kāyavāṅmānasaṃ karma sarvaṃ samyak parīkṣya yaḥ |  
+parātmahitam ājñāya sadā kuryāt sa paṇḍitaḥ ||7||
+
+ahiṃsā cauryaviratiḥ paradāravivarjanam |  
+mithyāpaiśunyapāruṣyābaddhavādeṣu saṃyamaḥ ||8||
+
+lobhavyāpādanāstikyadṛṣṭīnāṃ parivarjanam |  
+ete karmapathāḥ śuklā daśa kṛṣṇā viparyayāt ||9||
+
+amadyapānaṃ svājīvo ’vihiṃsā dānam ādarāt |  
+pūjyapūjā ca maitrī ca dharma eṣa samāsataḥ ||10||
+
+śarīratāpanād dharmaḥ kevalān nāsti yat tataḥ |  
+na paradrohaviratir na pareṣām anugrahaḥ ||11||
+
+dānaśīlakṣamāspaṣṭaṃ yaḥ saddharmamahāpatham |  
+anādṛtya vrajet kāyakleśagodaṇḍakotpathaiḥ ||12||
+
+sa (saṃsārāṭavīṃ ghorām anantajana1 )pādapām |  
+kleśavyālāvalīḍhāṅgaḥ sudīrghaṃ pratipadyate ||13||
+
+hiṃsayā jāyate ’lpāyur bahvābādho vihiṃsayā |  
+cauryeṇa bhogavyasanī sa(śa[truḥ] paradārikaḥ) ||14||
+
+pratyākhyānaṃ mṛṣāvādāt paiśunyān mitrabhedanam |  
+apriyaśravaṇaṃ raukṣyād abaddhād durbhagaṃ vacaḥ ||15||
+
+manorathān hanty abhidhyā vyāpādo bhayadaḥ smṛtaḥ |  
+mithyādṛṣṭeḥ kudṛṣṭitvaṃ madyapānān matibhramaḥ ||16||
+
+apradānena dāridryaṃ mithyājīvena vañcanā |  
+stambhena duṣkulīnatvam alpaujaskatvam īrṣyayā ||17||
+
+krodhād durvarṇatā maurkhyam apraśnena vipaścitām |  
+phalam etan manuṣyatve sarvebhyaḥ prāk tu durgatiḥ ||18||
+
+eṣāṃ akuśalākhyānāṃ vipāko yaḥ prakīrtitaḥ |  
+kuśalānāṃ tu sarveṣāṃ viparītaḥ phalodayaḥ ||19||
+
+lobho dveṣaś ca mohaś ca tajjaṃ karmeti cāśubham |  
+alobhāmohādveṣāś ca tajjaṃ karma ca tac chubham ||20||
+
+## I. Verses 21-40
+
+aśubhāt sarvaduḥkhāni sarvā durgatayas tathā |  
+śubhāt sugatayaḥ sarvāḥ sarvajanmasukhāni ca ||21||
+
+nivṛttir aśubhāt kṛtsnāt pravṛttis tu śubhe sadā |  
+manasā karmaṇā vācā dharmo ’yaṃ dvividhaḥ smṛtaḥ ||22||
+
+narakapretatiryagbhyo dharmād asmād vimucyate |  
+nṛṣu deveṣv avāpnoti sukhaśrīrājyavistarān ||23||
+
+dhyānāpramāṇārūpyais tu brahmādyaṃ sukham aśnute |  
+ity abhyudayadharmo ’yaṃ phalaṃ cāsya samāsataḥ ||24||
+
+naiḥśreyasaḥ punar dharmaḥ sūkṣmo gambhīradarśanaḥ |  
+bālānāṃ aśru[tima]tām uktas trāsakaro jinaiḥ ||25||
+
+nāsmy ahaṃ na bhaviṣyāmi na me ’sti na bhaviṣyati |  
+iti bālasya santrāsaḥ paṇḍitasya bhayakṣayaḥ ||26||
+
+ahaṃkāraprasūteyaṃ mamakāropasaṃhitā |  
+prajā prajāhitaikāntavādinābhihitākhilā ||27||
+
+asty ahaṃ mama cāstīti mithyaitat paramārthataḥ |  
+yathābhūtaparijñānān na bhavaty ubhayam yataḥ ||28||
+
+ahaṃkārodbhavāḥ skandhāḥ so ’haṃkāro ’nṛto ’rthataḥ |  
+bījaṃ yasyānṛtaṃ tasya prarohaḥ satyataḥ kutaḥ ||29||
+
+skandhān asatyān dṛṣṭvaivam ahaṃkāraḥ prahīyate |  
+ahaṃkāraprahāṇāc ca na punaḥ skandhasaṃbhavaḥ ||30||
+
+yathādarśam upādāya svamukhapratibimbakam |  
+dṛśyate nāma tac caiva na kiṃ cid api tattvataḥ ||31||
+
+ahaṃkāras tathā skandhān upādāyopalabhyate |  
+na ca kaś cit sa tattvena svamukhapratibimbavat ||32||
+
+yathādarśam anādāya svamukhapratibimbakam |  
+na dṛśyate tathā skandhān anādāyāham ity api ||33||
+
+evaṃvidhārthaśravaṇād dharmacakṣur avāptavān |  
+āryānanandaḥ svayaṃ caiva bhikṣubhyo ’bhīkṣṇam uktavān ||34||
+
+skandhagrāho yāvad asti tāvad evāham ity api |  
+ahaṃkāre sati punaḥ karma janma tataḥ punaḥ ||35||
+
+trivartmaitad anādyantamadhyaṃ saṃsāramaṇḍalam |  
+alātamaṇḍalaprakhyaṃ bhramaty anyonyahetukam ||36||
+
+svaparobhayatas tasya traikālyato ’py aprāptitaḥ |  
+ahaṃkāraḥ kṣayaṃ yāti tataḥ karma ca janma ca ||37||
+
+evaṃ hetuphalotpādaṃ paśyaṃs tatkṣayaṃ eva ca |  
+nāstitām astitāṃ caiva naiti lokasya tattvataḥ ||38||
+
+sarvaduḥkhakṣayaṃ dharmaṃ śrutvaivam aparīkṣakaḥ |  
+saṃtrasyaty aparijñānād abhayasthānakātaraḥ ||39||
+
+na bhaviṣyati nirvāṇe sarvam etan na te bhayam |  
+ucyamāna ihābhāvas tasya te kiṃ bhayaṃkaraḥ ||40||
+
+## I. Verses 41-60
+
+mokṣe nātmā na ca skandhā mokṣaś ced īdṛśaḥ priyaḥ |  
+ātmaskandhāpanayanaṃ kim ihaiva na te priyam ||41||
+
+na cābhāvo ’pi nirvāṇaṃ kuta evāsya bhāvatā |  
+bhāvābhāvaparāmarśakṣayo nirvāṇam ucyate ||42||
+
+samāsān nāstitādṛṣṭiḥ phalaṃ nāstīti karmaṇām |  
+apuṇyāpāyikī caiṣā mithyādṛṣṭir iti smṛtā ||43||
+
+samāsād astitādṛṣtiḥ phalaṃ cāstīti karmaṇām |  
+puṇyā sugatiniṣyandā samyagdṛṣṭir iti smṛtā ||44||
+
+jñānān nāstyastitāśānteḥ pāpapuṇyavyatikramaḥ |  
+durgateḥ sugateś cāsmāt sa mokṣah sadbhir ucyate ||45||
+
+sahetum udayaṃ paśyan nāstitām ativartate |  
+astitām api nopaiti nirodhaṃ saha hetunā ||46||
+
+prāgjātaḥ sahajātaś ca hetur āhetuko ’rthataḥ |  
+prajñapter apratītatvād utpatteś caiva tattvataḥ ||47||
+
+asmin satīdaṃ bhavati dīrghe hrasvaṃ yathā sati |  
+asyotpādād udetīdaṃ dīpotpādād yathā prabhā ||48||
+
+hrasve ’sati punar dīrghaṃ na bhavaty asvabhāvataḥ |  
+pradīpasyāpy anutpādāt prabhāyā apy asaṃbhavaḥ ||49||
+
+evaṃ hetuphalotpādaṃ dṛṣtvā nopaiti nāstitam |  
+abhyupetyāsya lokasya yāthābhūtyaṃ prapañcajam ||50||
+
+nirodhaṃ ca prapañcotthaṃ yāthābhūtyād upāgataḥ |  
+nopayāty astitāṃ tasmān mucyate ’dvayaniśritaḥ ||51||
+
+durād ālokitaṃ rūpam āsannair dṛśyate sphuṭam |  
+marīcir yadi vāri syād āsannaiḥ kiṃ na dṛśyate ||52||
+
+dūrībhūtair yathābhūto loko ’yaṃ dṛśyate tathā |  
+na dṛśyate tadāsannair animitto marīcivat ||53||
+
+marīcis toyasadṛśī yathā nāmbho na cārthataḥ |  
+skandhās tathātmasadṛśā nātmāno nāpi te ’rthataḥ ||54||
+
+marīciṃ toyam ity etad iti matvā gato ’tra san |  
+yadi nāstīti tat toyaṃ gṛhṇīyān mūḍha eva saḥ ||55||
+
+marīcipratimaṃ lokam evam astīti gṛhṇataḥ |  
+nāstīti cāpi moho ’yaṃ sati mohe na mucyate ||56||
+
+nāstiko durgatiṃ yāti sugatiṃ yāti cāstikaḥ |  
+yathābhūtaparijñānān mokṣam advayaniśritaḥ ||57||
+
+anicchan nāstitāstitve yathābhūtaparijñayā |  
+nāstitāṃ labhate mohāt kasmān na labhate ’stitām ||58||
+
+syād astidūṣaṇād asya nāstitākṣipyate ’rthataḥ |  
+nāstitādūṣanād evaṃ kasmān nākṣipyate ’stitā ||59||
+
+na pratijñā na caritaṃ na cittaṃ bodhiniśrayāt |  
+nāstikatve ’rthato yeṣāṃ kathaṃ te nāstikāḥ smṛṭāḥ ||60||
+
+## I. Verses 61-80
+
+sasāṃkhyaulūkyanirgranthapudgalaskandhavādinam |  
+pṛccha lokaṃ yadi vadaty astina_stivyatikramam ||61||
+
+dharmayautakam ity asmān nāstyastitvavyatikramam |  
+viddhi gaṃbhīram ity uktaṃ buddhānāṃ śāsanāmṛtam ||62||
+
+vibhavaṃ naiti nāyāti na tiṣṭhaty api ca kṣaṇam |  
+traikālyavyativṛttātmā loka evaṃ kuto ’rthataḥ ||63||
+
+dvayor apy āgatigatī yat sthitiś ca na tattvataḥ |  
+lokanirvāṇayos tasmād viśeṣaḥ ka ivārthataḥ ||64||
+
+sthiter abhāvād udayo nirodhaś ca na tattvataḥ |  
+uditaś ca sthitaś ceti niruddhaś ca kuto ’rthataḥ ||65||
+
+katham aksaṇiko bhāvaḥ pariṇāmaḥ sadā yadi |  
+nāsti cet pariṇāmaḥ syād anyathātvaṃ kuto ’rthataḥ ||66||
+
+ekadeśe kṣayād vā syāt kṣaṇikaṃ sarvaśo ’pi vā |  
+vaiṣamyānupalabdheś ca dvidhāpy etad ayuktimat ||67||
+
+kṣaṇike sarvathābhāvāt kutaḥ kā cit purāṇatā |  
+sthairyād akṣaṇike cāpi kutaḥ kā cit purāṇatā ||68||
+
+yathānto ’sti kṣaṇasyaivam ādimadhyaṃ ca kalpyatām |  
+tryātmakatvāt kṣaṇasyaivaṃ na lokasya kṣaṇaṃ sthitiḥ ||69||
+
+ādimadhyāvasānāni cintyāni kṣaṇavat punaḥ |  
+ādimadhyāvasānatvaṃ na svataḥ parato ’pi vā ||70||
+
+naiko ’nekapradeśatvān nāpradeśaś ca kaś cana |  
+vinaikam api nāneko nāstitvam api cāstitām ||71||
+
+vināśāt pratipakṣād vā syād astitvasya nāstitā |  
+vināśaḥ pratipakṣo vā kathaṃ syād astyasaṃbhavāt ||72||
+
+nirvṛtes tena lokasya nopaity ūnatvam arthataḥ |  
+antavān iti lokaś ca pṛṣṭas tūṣṇīṃ jino ’bhavat ||73||
+
+sarvajña iti sarvajño budhais tenaiva gamyate |  
+yenaitad dharmagāmbhīryaṃ novācābhājane jane ||74||
+
+iti naiḥśreyaso dharmo gambhīro niṣparigrahaḥ |  
+anālaya iti proktaḥ saṃbuddhais tattvadarśibhiḥ ||75||
+
+tasmād anālayād dharmād ālayābhiratā janāḥ |  
+astina_styavyatikrāntā bhītā naśyanty amedhasaḥ ||76||
+
+te naṣṭā nāśayanty anyān abhayasthānabhīravaḥ |  
+tathā kuru yathā rājan (naṣṭair na vipranāśyase) ||77||
+
+## I. Verses 81-100
+
+ajñānakalpitaṃ pūrvaṃ paścāt tattvārthanirṇaye |  
+yadā na labhate bhāvam evābhāvas tadā kuha ||98||
+
+rūpasyābhāvamātratvād ākāśaṃ nāmamātrakam |  
+bhūtair vinā kuto rūpaṃ nāmamātrakam apy ataḥ ||99||
 
 ## II. Verses 1-20
 
@@ -178,14 +413,6 @@ amedhyarūpam ājānan rajyase ’tra kayecchayā ||55||
 
 amedhyapuñje pracchanne tatkledārdreṇa carmaṇā |  
 yaḥ śayīta sa nārīṇāṃ śayīta jaghanodare ||56||
-
-## II. Verses 61-80
-
-Chapter Empty
-
-## II. Verses 81-100
-
-Chapter Empty
 
 ## IV. Verses 1-20
 
@@ -499,253 +726,6 @@ tato dharmayaśo ’rthaṃ te pravrajyādhigamaḥ kṣamaḥ ||100||
 
 ratnāvalyāṃ rājavṛttopadeśo nāma caturthaḥ paricchedaḥ ||
 
-## I. Verses 1-20
-
-sarvadoṣavinirmuktaṃ guṇaiḥ sarvair alaṃkṛtam |  
-praṇamya sarvajñam ahaṃ sarvasattvaikabāndhavam ||1||
-
-dharmam ekāntakalyāṇaṃ rājan dharmodayāya te |  
-vakṣyāmi dharmaḥ siddhiṃ hi yāti saddharmabhājane ||2||
-
-prāg dharmo ’bhyudayo yatra paścān naiḥśreyasodayaḥ |  
-saṃprāpyābhyudayaṃ yasmād eti naiḥśreyasaṃ kramāt ||3||
-
-sukham abhyudayas tatra mokṣo naiḥśreyaso mataḥ |  
-asya sādhanasaṃkṣepaḥ śraddhāprajñe samāsataḥ ||4||
-
-śrāddhatvād bhajate dharmaṃ prājñatvād vetti tattvataḥ |  
-prajñā pradhānaṃ tv anayoḥ śraddhā pūrvaṃgamāsya tu ||5||
-
-chandād dveṣād bhayān mohād yo dharmaṃ nātivartate |  
-sa śrāddha iti vijñeyaḥ śreyaso bhājanaṃ param ||6||
-
-kāyavāṅmānasaṃ karma sarvaṃ samyak parīkṣya yaḥ |  
-parātmahitam ājñāya sadā kuryāt sa paṇḍitaḥ ||7||
-
-ahiṃsā cauryaviratiḥ paradāravivarjanam |  
-mithyāpaiśunyapāruṣyābaddhavādeṣu saṃyamaḥ ||8||
-
-lobhavyāpādanāstikyadṛṣṭīnāṃ parivarjanam |  
-ete karmapathāḥ śuklā daśa kṛṣṇā viparyayāt ||9||
-
-amadyapānaṃ svājīvo ’vihiṃsā dānam ādarāt |  
-pūjyapūjā ca maitrī ca dharma eṣa samāsataḥ ||10||
-
-śarīratāpanād dharmaḥ kevalān nāsti yat tataḥ |  
-na paradrohaviratir na pareṣām anugrahaḥ ||11||
-
-dānaśīlakṣamāspaṣṭaṃ yaḥ saddharmamahāpatham |  
-anādṛtya vrajet kāyakleśagodaṇḍakotpathaiḥ ||12||
-
-sa (saṃsārāṭavīṃ ghorām anantajana1 )pādapām |  
-kleśavyālāvalīḍhāṅgaḥ sudīrghaṃ pratipadyate ||13||
-
-hiṃsayā jāyate ’lpāyur bahvābādho vihiṃsayā |  
-cauryeṇa bhogavyasanī sa(śa[truḥ] paradārikaḥ) ||14||
-
-pratyākhyānaṃ mṛṣāvādāt paiśunyān mitrabhedanam |  
-apriyaśravaṇaṃ raukṣyād abaddhād durbhagaṃ vacaḥ ||15||
-
-manorathān hanty abhidhyā vyāpādo bhayadaḥ smṛtaḥ |  
-mithyādṛṣṭeḥ kudṛṣṭitvaṃ madyapānān matibhramaḥ ||16||
-
-apradānena dāridryaṃ mithyājīvena vañcanā |  
-stambhena duṣkulīnatvam alpaujaskatvam īrṣyayā ||17||
-
-krodhād durvarṇatā maurkhyam apraśnena vipaścitām |  
-phalam etan manuṣyatve sarvebhyaḥ prāk tu durgatiḥ ||18||
-
-eṣāṃ akuśalākhyānāṃ vipāko yaḥ prakīrtitaḥ |  
-kuśalānāṃ tu sarveṣāṃ viparītaḥ phalodayaḥ ||19||
-
-lobho dveṣaś ca mohaś ca tajjaṃ karmeti cāśubham |  
-alobhāmohādveṣāś ca tajjaṃ karma ca tac chubham ||20||
-
-## I. Verses 21-40
-
-aśubhāt sarvaduḥkhāni sarvā durgatayas tathā |  
-śubhāt sugatayaḥ sarvāḥ sarvajanmasukhāni ca ||21||
-
-nivṛttir aśubhāt kṛtsnāt pravṛttis tu śubhe sadā |  
-manasā karmaṇā vācā dharmo ’yaṃ dvividhaḥ smṛtaḥ ||22||
-
-narakapretatiryagbhyo dharmād asmād vimucyate |  
-nṛṣu deveṣv avāpnoti sukhaśrīrājyavistarān ||23||
-
-dhyānāpramāṇārūpyais tu brahmādyaṃ sukham aśnute |  
-ity abhyudayadharmo ’yaṃ phalaṃ cāsya samāsataḥ ||24||
-
-naiḥśreyasaḥ punar dharmaḥ sūkṣmo gambhīradarśanaḥ |  
-bālānāṃ aśru[tima]tām uktas trāsakaro jinaiḥ ||25||
-
-nāsmy ahaṃ na bhaviṣyāmi na me ’sti na bhaviṣyati |  
-iti bālasya santrāsaḥ paṇḍitasya bhayakṣayaḥ ||26||
-
-ahaṃkāraprasūteyaṃ mamakāropasaṃhitā |  
-prajā prajāhitaikāntavādinābhihitākhilā ||27||
-
-asty ahaṃ mama cāstīti mithyaitat paramārthataḥ |  
-yathābhūtaparijñānān na bhavaty ubhayam yataḥ ||28||
-
-ahaṃkārodbhavāḥ skandhāḥ so ’haṃkāro ’nṛto ’rthataḥ |  
-bījaṃ yasyānṛtaṃ tasya prarohaḥ satyataḥ kutaḥ ||29||
-
-skandhān asatyān dṛṣṭvaivam ahaṃkāraḥ prahīyate |  
-ahaṃkāraprahāṇāc ca na punaḥ skandhasaṃbhavaḥ ||30||
-
-yathādarśam upādāya svamukhapratibimbakam |  
-dṛśyate nāma tac caiva na kiṃ cid api tattvataḥ ||31||
-
-ahaṃkāras tathā skandhān upādāyopalabhyate |  
-na ca kaś cit sa tattvena svamukhapratibimbavat ||32||
-
-yathādarśam anādāya svamukhapratibimbakam |  
-na dṛśyate tathā skandhān anādāyāham ity api ||33||
-
-evaṃvidhārthaśravaṇād dharmacakṣur avāptavān |  
-āryānanandaḥ svayaṃ caiva bhikṣubhyo ’bhīkṣṇam uktavān ||34||
-
-skandhagrāho yāvad asti tāvad evāham ity api |  
-ahaṃkāre sati punaḥ karma janma tataḥ punaḥ ||35||
-
-trivartmaitad anādyantamadhyaṃ saṃsāramaṇḍalam |  
-alātamaṇḍalaprakhyaṃ bhramaty anyonyahetukam ||36||
-
-svaparobhayatas tasya traikālyato ’py aprāptitaḥ |  
-ahaṃkāraḥ kṣayaṃ yāti tataḥ karma ca janma ca ||37||
-
-evaṃ hetuphalotpādaṃ paśyaṃs tatkṣayaṃ eva ca |  
-nāstitām astitāṃ caiva naiti lokasya tattvataḥ ||38||
-
-sarvaduḥkhakṣayaṃ dharmaṃ śrutvaivam aparīkṣakaḥ |  
-saṃtrasyaty aparijñānād abhayasthānakātaraḥ ||39||
-
-na bhaviṣyati nirvāṇe sarvam etan na te bhayam |  
-ucyamāna ihābhāvas tasya te kiṃ bhayaṃkaraḥ ||40||
-
-## I. Verses 41-60
-
-mokṣe nātmā na ca skandhā mokṣaś ced īdṛśaḥ priyaḥ |  
-ātmaskandhāpanayanaṃ kim ihaiva na te priyam ||41||
-
-na cābhāvo ’pi nirvāṇaṃ kuta evāsya bhāvatā |  
-bhāvābhāvaparāmarśakṣayo nirvāṇam ucyate ||42||
-
-samāsān nāstitādṛṣṭiḥ phalaṃ nāstīti karmaṇām |  
-apuṇyāpāyikī caiṣā mithyādṛṣṭir iti smṛtā ||43||
-
-samāsād astitādṛṣtiḥ phalaṃ cāstīti karmaṇām |  
-puṇyā sugatiniṣyandā samyagdṛṣṭir iti smṛtā ||44||
-
-jñānān nāstyastitāśānteḥ pāpapuṇyavyatikramaḥ |  
-durgateḥ sugateś cāsmāt sa mokṣah sadbhir ucyate ||45||
-
-sahetum udayaṃ paśyan nāstitām ativartate |  
-astitām api nopaiti nirodhaṃ saha hetunā ||46||
-
-prāgjātaḥ sahajātaś ca hetur āhetuko ’rthataḥ |  
-prajñapter apratītatvād utpatteś caiva tattvataḥ ||47||
-
-asmin satīdaṃ bhavati dīrghe hrasvaṃ yathā sati |  
-asyotpādād udetīdaṃ dīpotpādād yathā prabhā ||48||
-
-hrasve ’sati punar dīrghaṃ na bhavaty asvabhāvataḥ |  
-pradīpasyāpy anutpādāt prabhāyā apy asaṃbhavaḥ ||49||
-
-evaṃ hetuphalotpādaṃ dṛṣtvā nopaiti nāstitam |  
-abhyupetyāsya lokasya yāthābhūtyaṃ prapañcajam ||50||
-
-nirodhaṃ ca prapañcotthaṃ yāthābhūtyād upāgataḥ |  
-nopayāty astitāṃ tasmān mucyate ’dvayaniśritaḥ ||51||
-
-durād ālokitaṃ rūpam āsannair dṛśyate sphuṭam |  
-marīcir yadi vāri syād āsannaiḥ kiṃ na dṛśyate ||52||
-
-dūrībhūtair yathābhūto loko ’yaṃ dṛśyate tathā |  
-na dṛśyate tadāsannair animitto marīcivat ||53||
-
-marīcis toyasadṛśī yathā nāmbho na cārthataḥ |  
-skandhās tathātmasadṛśā nātmāno nāpi te ’rthataḥ ||54||
-
-marīciṃ toyam ity etad iti matvā gato ’tra san |  
-yadi nāstīti tat toyaṃ gṛhṇīyān mūḍha eva saḥ ||55||
-
-marīcipratimaṃ lokam evam astīti gṛhṇataḥ |  
-nāstīti cāpi moho ’yaṃ sati mohe na mucyate ||56||
-
-nāstiko durgatiṃ yāti sugatiṃ yāti cāstikaḥ |  
-yathābhūtaparijñānān mokṣam advayaniśritaḥ ||57||
-
-anicchan nāstitāstitve yathābhūtaparijñayā |  
-nāstitāṃ labhate mohāt kasmān na labhate ’stitām ||58||
-
-syād astidūṣaṇād asya nāstitākṣipyate ’rthataḥ |  
-nāstitādūṣanād evaṃ kasmān nākṣipyate ’stitā ||59||
-
-na pratijñā na caritaṃ na cittaṃ bodhiniśrayāt |  
-nāstikatve ’rthato yeṣāṃ kathaṃ te nāstikāḥ smṛṭāḥ ||60||
-
-## I. Verses 61-80
-
-sasāṃkhyaulūkyanirgranthapudgalaskandhavādinam |  
-pṛccha lokaṃ yadi vadaty astina_stivyatikramam ||61||
-
-dharmayautakam ity asmān nāstyastitvavyatikramam |  
-viddhi gaṃbhīram ity uktaṃ buddhānāṃ śāsanāmṛtam ||62||
-
-vibhavaṃ naiti nāyāti na tiṣṭhaty api ca kṣaṇam |  
-traikālyavyativṛttātmā loka evaṃ kuto ’rthataḥ ||63||
-
-dvayor apy āgatigatī yat sthitiś ca na tattvataḥ |  
-lokanirvāṇayos tasmād viśeṣaḥ ka ivārthataḥ ||64||
-
-sthiter abhāvād udayo nirodhaś ca na tattvataḥ |  
-uditaś ca sthitaś ceti niruddhaś ca kuto ’rthataḥ ||65||
-
-katham aksaṇiko bhāvaḥ pariṇāmaḥ sadā yadi |  
-nāsti cet pariṇāmaḥ syād anyathātvaṃ kuto ’rthataḥ ||66||
-
-ekadeśe kṣayād vā syāt kṣaṇikaṃ sarvaśo ’pi vā |  
-vaiṣamyānupalabdheś ca dvidhāpy etad ayuktimat ||67||
-
-kṣaṇike sarvathābhāvāt kutaḥ kā cit purāṇatā |  
-sthairyād akṣaṇike cāpi kutaḥ kā cit purāṇatā ||68||
-
-yathānto ’sti kṣaṇasyaivam ādimadhyaṃ ca kalpyatām |  
-tryātmakatvāt kṣaṇasyaivaṃ na lokasya kṣaṇaṃ sthitiḥ ||69||
-
-ādimadhyāvasānāni cintyāni kṣaṇavat punaḥ |  
-ādimadhyāvasānatvaṃ na svataḥ parato ’pi vā ||70||
-
-naiko ’nekapradeśatvān nāpradeśaś ca kaś cana |  
-vinaikam api nāneko nāstitvam api cāstitām ||71||
-
-vināśāt pratipakṣād vā syād astitvasya nāstitā |  
-vināśaḥ pratipakṣo vā kathaṃ syād astyasaṃbhavāt ||72||
-
-nirvṛtes tena lokasya nopaity ūnatvam arthataḥ |  
-antavān iti lokaś ca pṛṣṭas tūṣṇīṃ jino ’bhavat ||73||
-
-sarvajña iti sarvajño budhais tenaiva gamyate |  
-yenaitad dharmagāmbhīryaṃ novācābhājane jane ||74||
-
-iti naiḥśreyaso dharmo gambhīro niṣparigrahaḥ |  
-anālaya iti proktaḥ saṃbuddhais tattvadarśibhiḥ ||75||
-
-tasmād anālayād dharmād ālayābhiratā janāḥ |  
-astina_styavyatikrāntā bhītā naśyanty amedhasaḥ ||76||
-
-te naṣṭā nāśayanty anyān abhayasthānabhīravaḥ |  
-tathā kuru yathā rājan (naṣṭair na vipranāśyase) ||77||
-
-## I. Verses 81-100
-
-ajñānakalpitaṃ pūrvaṃ paścāt tattvārthanirṇaye |  
-yadā na labhate bhāvam evābhāvas tadā kuha ||98||
-
-rūpasyābhāvamātratvād ākāśaṃ nāmamātrakam |  
-bhūtair vinā kuto rūpaṃ nāmamātrakam apy ataḥ ||99||
-
 ## V. Verses 1-20
 
 tataḥ pravrajitenādau kāryaḥ śikṣādaraḥ paraḥ |  
@@ -986,15 +966,3 @@ imāṃ parikathāṃ rājan pratyahaṃ rājan pratyahaṃ śrotum arhasi |
 ātmanaś ca pareṣāṃ ca saṃyaksaṃbodhisiddhaye ||99||
 
 śīlaṃ gauravam uttamaṃ gurujane kṣāntiṃ tathānīrṣyatāṃ mātsaryāpagamaṃ parārthadhanitāṃ kṛtvā ni[rākāṅkṣayā] |... ||100||
-
-## Colophon
-
-Chapter Empty
-
-## Preface
-
-oṃ namo ratnatrayāya |
-
-## Title
-
-ratnāvalī

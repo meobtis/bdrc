@@ -1,5 +1,5 @@
 ---
-title: "Tarkasaṃgraha with autoentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and"
+title: "Tarkasaṃgraha with autocommentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā"
 bdrc_id: P8FFDF854
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/P8FFDF854"
 source_url: "https://github.com/Openpecha-Data/P8FFDF854"
 ---
-# Tarkasaṃgraha with autoentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and
+# Tarkasaṃgraha with autocommentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā
 
 oṃ tarkasaṃgrahadīpikāprakāśikā nāvalpākkam śrīrāmānujatātācāryaviracitayā bālapriyākhyavyākhyayā tiruppukkuli śrīkṛṣṇatātācāryaviracitayā prasāraṇākhyavyākhyayā ca samullasitā śrīḥ prastāvanā tatra bhavatā annambhaṭṭena viracitaḥ tarkasaṃgrahaḥ tatkṛtadīpikākhyavyākhyānasahitaḥ nyāyaśāstramadhijigāṃsamānaiḥ sarvairapi ādau paṭhyata iti viśvaprasiddham/ tarkasaṃgrahasya dīpikāvyatiriktāni padakṛtyam, nyāyabodhinī, vākyavṛttiḥ, niruktiḥ, paṭṭābhirāmaṭippaṇī ityādīni bahūni vyākhyānāni mudritānyamudritāni ca upalabhyante/ tathā dīpikāyāḥ rāmarudrī, nīlakaṇṭhakṛtā prakāśikā, nṛsiṃhaśāstrikṛtā prakāśikā, paṭṭābhirāmakṛtā prakāśikā, ityādayaḥ anekā vyākhyāḥ mudritā amudritāśca vartante/
 

@@ -1,5 +1,5 @@
 ---
-title: "Bauddhalaghugrangtha-sangraha"
+title: "Gurupañcāśikā"
 bdrc_id: PDF994FFF
 language: sa
 script: iast
@@ -10,10 +10,10 @@ year: "1997"
 buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PDF994FFF"
 source_url: "https://github.com/Openpecha-Data/PDF994FFF"
-source_edition: "ed. Pandey, Janardan. Central Institute of Higher Tibetan Studies,, 1997."
+source_edition: "ed. Pandey, Janardan. Central Institute of Higher Tibetan Studies, 1997."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/darśana/Gurupañcāśikā.md"
 ---
-# Bauddhalaghugrangtha-sangraha
+# Gurupañcāśikā
 
 gurupañcāśikā  
 om namo buddhāya|  

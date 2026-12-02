@@ -1,5 +1,5 @@
 ---
-title: "Mahāyāna-sūtra-saṃgrahaḥ ( part 1)"
+title: "Śālistambasūtram"
 bdrc_id: PC9BF44FB
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PC9BF44FB"
 source_edition: "ed. Vaidya, P.L. The Mithila Institute of Post-Graduate Studies and Research in Sanskrit, 1961."
 rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/mahāyānasūtra/Śālistambasūtram.md"
 ---
-# Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
+# Śālistambasūtram
 
 śālistambasūtram |
 

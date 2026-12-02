@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Kamalākarasarvatathāgatastotram"
 bdrc_id: PDC5A256D
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PDC5A256D"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/sarvatathāgata/Kamalākarasarvatathāgatastotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Kamalākarasarvatathāgatastotram
 
 kamalākarasarvatathāgatastotram
 

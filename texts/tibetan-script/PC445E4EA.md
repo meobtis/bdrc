@@ -1,5 +1,5 @@
 ---
-title: "PC445E4EA"
+title: "Untitled e-text PC445E4EA"
 bdrc_id: PC445E4EA
 language: sa
 script: tibt
@@ -10,7 +10,7 @@ source_repository: "https://github.com/Openpecha-Data/PC445E4EA"
 source_url: "https://github.com/Openpecha-Data/PC445E4EA"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# PC445E4EA
+# Untitled e-text PC445E4EA
 
 ༨༣(3)༡ཾ ཞ སྣུ༦༦ ༦ནྟ---་རྞྞཁྲུ་(6)ཐུ(3) སྣེཾ 8་ ཁྲསྟ ཕ་ཚཨོ(3) ༔སྒྱུ8་ ཥྚ་དྷཱུགྦྷ ཏྥཨནྟམྺཱ་ ༅། མྺཱ སྟོ ལྷུ
 

@@ -1,5 +1,5 @@
 ---
-title: "Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha"
+title: "Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva"
 bdrc_id: PFF833FC9
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/PFF833FC9"
 source_url: "https://github.com/Openpecha-Data/PFF833FC9"
 ---
-# Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha
+# Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva
 
 BhG 1.1
 

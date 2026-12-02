@@ -1,5 +1,5 @@
 ---
-title: "Sanskrit Manuscripts in China"
+title: "Svapnādhyāya"
 bdrc_id: PCA14CD9F
 language: sa
 script: iast
@@ -19,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/चिकित्सविद्या/स्वप्नाध्याय.md"
 ---
-# Sanskrit Manuscripts in China
+# Svapnādhyāya
 
 svapnādhyāya
 

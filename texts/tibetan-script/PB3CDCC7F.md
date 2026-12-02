@@ -1,5 +1,5 @@
 ---
-title: "degetengyur"
+title: "Derge Tengyur (e-text PB3CDCC7F)"
 bdrc_id: PB3CDCC7F
 language: sa
 script: tibt
@@ -10,7 +10,7 @@ source_repository: "https://github.com/Openpecha-Data/PB3CDCC7F"
 source_url: "https://github.com/Openpecha-Data/PB3CDCC7F"
 note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-language e-text; the Tibetan text is omitted. OCR-derived, unproofread."
 ---
-# degetengyur
+# Derge Tengyur (e-text PB3CDCC7F)
 
 གྱུར་ཅིག །ཀོ་ཀཎྜི་རཱ་མ་ར་ཎ་ཧི་པྲ་ཏི་བྷ་ཡ་ཀུ་ཧ་རཾ་དརྤ་ཎ་ཎེ་ཌཾ་རཎྞ་ཌཾ། ཌོམྦ་ཎྜ་མྦ་ཎ་ཌུ་ཌིམྦ་ཎ་ཌ་ཧ་ཌྷུ་ཧ་ཀ་ཌྷུ་ཧཾ་སྟྲཻང་ཁ་ལ་སྟྲཻང་ཁ་ལ་སྟྲེེང་མ། ཛམ་བྲ་ཉ་ཛིམ་བྲ་ཉ་ཛ་ཛིམ་བྲང་ཁ་མུ་ཁ་མུ་ཁུ་ཁུ་མཱང་ཁུཿཁུ་མང་ཁུཿཁུ་མང་ཁུཿཁུ་མང་ཁུ་སོགས་རྣམས་ཀྱིས་མི་འཇིགས་ལྷ་དང་མི་
 

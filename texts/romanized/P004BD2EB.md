@@ -1,5 +1,5 @@
 ---
-title: "Mahāyāna-sūtra-saṃgrahaḥ ( part 1)"
+title: "Madhyamaka-śālistambasūtram"
 bdrc_id: P004BD2EB
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P004BD2EB"
 source_edition: "ed. Vaidya, P.L. The Mithila Institute of Post-Graduate Studies and Research in Sanskrit, 1961."
 rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/mahāyānasūtra/Madhyamaka-śālistambasūtram.md"
 ---
-# Mahāyāna-sūtra-saṃgrahaḥ ( part 1)
+# Madhyamaka-śālistambasūtram
 
 madhyamaka-śālistambasūtram |
 

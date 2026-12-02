@@ -1,5 +1,5 @@
 ---
-title: "Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras,"
+title: "Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras"
 bdrc_id: PEB3A60AB
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: false
 source_repository: "https://github.com/Openpecha-Data/PEB3A60AB"
 source_url: "https://github.com/Openpecha-Data/PEB3A60AB"
 ---
-# Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras,
+# Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras
 
 aṣṭau prakṛtayaḥ || 1 ||
 

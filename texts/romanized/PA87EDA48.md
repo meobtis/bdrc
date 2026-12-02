@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Avalokiteśvarastotram (carapatipādaviracitam)"
 bdrc_id: PA87EDA48
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PA87EDA48"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Avalokiteśvarastotram (carapatipādaviracitam).md"
 ---
-# Bauddha Stotra Saṃgraha
+# Avalokiteśvarastotram (carapatipādaviracitam)
 
 avalokiteśvarastotram  
 carapatipādaviracitam

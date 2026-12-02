@@ -1,0 +1,1777 @@
+{
+ "comment": "Corrections to the front matter of single files, applied by format_texts.py on every run (edit by hand). A 'title' also replaces the file's heading. What the dsbc repository records about a rebuilt text (language, buddhist and their notes) is taken from there and need not be listed. A null value removes the field. (Editors, years and titles corrected here are explained in dsbc/data/corrections.json.)",
+ "files": {
+  "texts/devanagari/I1187C7C4.md": {
+   "title": "Bodhicaryāvatāra"
+  },
+  "texts/devanagari/I4663C136.md": {
+   "language": "new",
+   "language_note": "Newar (Nepal Bhasa): the translator's note says the book was written in Nepal Bhasa."
+  },
+  "texts/devanagari/P04938C38.md": {
+   "title": "Saddharma-pārājikā"
+  },
+  "texts/devanagari/P142F85BA.md": {
+   "title": "Paribhāṣāvṛttiḥ"
+  },
+  "texts/devanagari/P15E29212.md": {
+   "title": "Mañjuśrīpārājikā"
+  },
+  "texts/devanagari/P1C0CDC98.md": {
+   "title": "Samāhitā Bhūmiḥ"
+  },
+  "texts/devanagari/P20EBE0E3.md": {
+   "title": "Śrīlokeśvarabhāṣitapārājikā"
+  },
+  "texts/devanagari/P2540A219.md": {
+   "title": "Ṣaḍgatikārikāḥ"
+  },
+  "texts/devanagari/P29D8E3BB.md": {
+   "title": "Śayanāsanavastu"
+  },
+  "texts/devanagari/P34DB0416.md": {
+   "title": "Bauddha pāribhāṣikāḥ śabdāḥ"
+  },
+  "texts/devanagari/P48254083.md": {
+   "title": "Anupalabdhirahasya"
+  },
+  "texts/devanagari/P4BD8ADCB.md": {
+   "title": "Sarvaśabdābhāvacarcā"
+  },
+  "texts/devanagari/P4CCCCB2A.md": {
+   "title": "Maitreyavyākaraṇa"
+  },
+  "texts/devanagari/P572281BB.md": {
+   "title": "Lupta bauddhavacana saṃgraha"
+  },
+  "texts/devanagari/P6A52575C.md": {
+   "title": "Paścāttāpaḥ"
+  },
+  "texts/devanagari/P78597666.md": {
+   "title": "Śrīcakrasaṃbarābhisamayavyākhyā"
+  },
+  "texts/devanagari/P828DE96D.md": {
+   "title": "Vāṅmaṇḍalanamaskāraślokāḥ"
+  },
+  "texts/devanagari/P853E7A5C.md": {
+   "title": "Mahāvastu Avadāna (Vol 1)"
+  },
+  "texts/devanagari/P8E0CC4AD.md": {
+   "title": "Vajrasattva-pārājikā"
+  },
+  "texts/devanagari/P9990394E.md": {
+   "title": "Śvānastavakāvya",
+   "editor": "Dragomir Dimitrov, Ulrike Roesler and Roland Steiner",
+   "source_edition": "ed. Dragomir Dimitrov, Ulrike Roesler and Roland Steiner. Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2002."
+  },
+  "texts/devanagari/PA0DB1B77.md": {
+   "title": "Adhikaraṇavastu"
+  },
+  "texts/devanagari/PC2B1A4D2.md": {
+   "title": "Kalpoktamārīcīsādhanam"
+  },
+  "texts/devanagari/PC2BD44F9.md": {
+   "title": "Bhagavatstutiḥ"
+  },
+  "texts/devanagari/PCA14CD9F.md": {
+   "title": "Svapnādhyāya"
+  },
+  "texts/devanagari/PD034A09E.md": {
+   "title": "Vimalaratnalekhaḥ"
+  },
+  "texts/devanagari/PD039A665.md": {
+   "title": "Lokeśvara-pārājikā"
+  },
+  "texts/devanagari/PDCF68FA8.md": {
+   "title": "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā"
+  },
+  "texts/devanagari/PF6C8885B.md": {
+   "title": "Mahāvastu Avadāna (Vol 2)",
+   "content_note": "The e-text breaks off in the middle of a word, well before the end of the volume; the Digital Sanskrit Buddhist Canon's text of volume 2 is much longer."
+  },
+  "texts/romanized/I1187C7C4.md": {
+   "title": "Bodhicaryāvatāra"
+  },
+  "texts/romanized/I4663C136.md": {
+   "language": "new",
+   "language_note": "Newar (Nepal Bhasa): the translator's note says the book was written in Nepal Bhasa."
+  },
+  "texts/romanized/P004BD2EB.md": {
+   "title": "Madhyamaka-śālistambasūtram"
+  },
+  "texts/romanized/P006821F7.md": {
+   "title": "Jñānasiddhiḥ"
+  },
+  "texts/romanized/P00AD0826.md": {
+   "title": "Tarkaśāstram"
+  },
+  "texts/romanized/P01011D30.md": {
+   "title": "Vādanyāyaṭīkā"
+  },
+  "texts/romanized/P0111781C.md": {
+   "title": "Saṃghabhedavastu",
+   "series_code": "MSV 1,17"
+  },
+  "texts/romanized/P01118D5D.md": {
+   "buddhist": false,
+   "buddhist_note": "Sāṃkhya, not Buddhist: Īśvarakṛṣṇa's Sāṃkhyakārikā with Māṭhara's commentary."
+  },
+  "texts/romanized/P040BF068.md": {
+   "title": "Mahāvastu Avadāna (Vol 2)"
+  },
+  "texts/romanized/P04938C38.md": {
+   "title": "Saddharma-pārājikā"
+  },
+  "texts/romanized/P06445FF2.md": {
+   "title": "Ratnāvalī"
+  },
+  "texts/romanized/P0653D4E8.md": {
+   "title": "Yuktiṣaṣṭikārikā"
+  },
+  "texts/romanized/P07DCCE3D.md": {
+   "title": "Pravrajyāvastu",
+   "series_code": "MSV 1,01"
+  },
+  "texts/romanized/P09079547.md": {
+   "title": "Dharmadhātuvāgīśvaramaṇḍalastotram"
+  },
+  "texts/romanized/P0AD0B42F.md": {
+   "title": "Nityakarmapūjāvidhiḥ"
+  },
+  "texts/romanized/P0BA8D19A.md": {
+   "title": "Daśabhūmikasūtra",
+   "series_code": "BA"
+  },
+  "texts/romanized/P0FC541F0.md": {
+   "title": "Parātriṃśikā with Abhinavagupta's Parātriṃśikāvivaraṇa (lacks the Apabhramsa passages)"
+  },
+  "texts/romanized/P11C3512C.md": {
+   "title": "Āgamaśāstra (= Gauḍapādakārikā, Gauḍapādīyakārikā, a verse commentary on the Māṇḍūkya-Upaniṣad)"
+  },
+  "texts/romanized/P142F85BA.md": {
+   "title": "Paribhāṣāvṛttiḥ"
+  },
+  "texts/romanized/P15E29212.md": {
+   "title": "Mañjuśrīpārājikā"
+  },
+  "texts/romanized/P16826675.md": {
+   "title": "Pāṇḍulohitakavastu",
+   "series_code": "MSV 1,11"
+  },
+  "texts/romanized/P16B42BAC.md": {
+   "title": "Vajrayāna darśana mīmāṃsā"
+  },
+  "texts/romanized/P1745E595.md": {
+   "title": "Advayaparamārthā nāmasaṅgītiḥ"
+  },
+  "texts/romanized/P19D13FC9.md": {
+   "buddhist": false,
+   "buddhist_note": "Sāṃkhya, not Buddhist: Īśvarakṛṣṇa's Sāṃkhyakārikā.",
+   "content_note": "Verse 66 is not in the e-text."
+  },
+  "texts/romanized/P1A3DB710.md": {
+   "title": "Kalyāṇapañcaviṃśatistotram"
+  },
+  "texts/romanized/P1B2A721C.md": {
+   "title": "Sarvatathāgatādhiṣṭhānavyūham sūtram"
+  },
+  "texts/romanized/P1B957B9E.md": {
+   "title": "(Ārya)tārāsragdharāstotram"
+  },
+  "texts/romanized/P1BBB8BE4.md": {
+   "title": "Carmavastu",
+   "series_code": "MSV 1,05"
+  },
+  "texts/romanized/P1C0CDC98.md": {
+   "title": "Samāhitā Bhūmiḥ"
+  },
+  "texts/romanized/P1D643E51.md": {
+   "title": "Mātṛkā",
+   "series_code": "MSV 6,10"
+  },
+  "texts/romanized/P1EEE0E27.md": {
+   "title": "Carmavastu",
+   "series_code": "MSV 1,05"
+  },
+  "texts/romanized/P20EBE0E3.md": {
+   "title": "Śrīlokeśvarabhāṣitapārājikā"
+  },
+  "texts/romanized/P221EF8EE.md": {
+   "title": "Āryānityatā sūtram"
+  },
+  "texts/romanized/P23336A07.md": {
+   "title": "Svapnādhyāya"
+  },
+  "texts/romanized/P235363F4.md": {
+   "title": "Jñānasiddhi"
+  },
+  "texts/romanized/P23D2E732.md": {
+   "title": "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā"
+  },
+  "texts/romanized/P245C1991.md": {
+   "title": "Sāṃkhyatattvapradīpikā a short exposition of Sāṃkhya philosophy following the system of Vijñānabhikṣu"
+  },
+  "texts/romanized/P24B2B44D.md": {
+   "title": "Aparimitāyuḥ nāma mahāyāna sūtram"
+  },
+  "texts/romanized/P2540A219.md": {
+   "title": "Ṣaḍgatikārikāḥ"
+  },
+  "texts/romanized/P27584B63.md": {
+   "title": "Cakrasaṃvarastutiḥ"
+  },
+  "texts/romanized/P27DAA76A.md": {
+   "title": "Gaṇḍavyūhasūtra",
+   "series_code": "BA"
+  },
+  "texts/romanized/P29D8E3BB.md": {
+   "title": "Śayanāsanavastu"
+  },
+  "texts/romanized/P2C4DE236.md": {
+   "title": "Abhidharmadīpa with autocommentary Vibhāṣāprabhāvṛtti"
+  },
+  "texts/romanized/P2D4FBF9D.md": {
+   "title": "Daśabhūmikasūtra",
+   "series_code": "BA"
+  },
+  "texts/romanized/P2DE1D2CF.md": {
+   "title": "Maṅgalāṣṭakam"
+  },
+  "texts/romanized/P2E32E332.md": {
+   "title": "Madhyamakaśāstram"
+  },
+  "texts/romanized/P2EB6F83F.md": {
+   "title": "Mahogratārāṣṭakastotram"
+  },
+  "texts/romanized/P2FFF2552.md": {
+   "title": "Akṣayamatinirdeśa (Sanskrit reconstruction)",
+   "language_note": "A modern reconstruction in Sanskrit, not a manuscript text (J. Braarvig, in the Oslo Bibliotheca Polyglotta); a few English sentences and editorial notes remain in it."
+  },
+  "texts/romanized/P313A41B3.md": {
+   "title": "Svalpākṣarā prajñāpāramitā"
+  },
+  "texts/romanized/P333EE6AA.md": {
+   "title": "Vajradevīstotram"
+  },
+  "texts/romanized/P339173BD.md": {
+   "title": "Adhikaraṇavastu",
+   "series_code": "MSV 1,16"
+  },
+  "texts/romanized/P33932363.md": {
+   "title": "Bhikṣukarmavākya"
+  },
+  "texts/romanized/P34DB0416.md": {
+   "title": "Bauddha pāribhāṣikāḥ śabdāḥ"
+  },
+  "texts/romanized/P38AB5775.md": {
+   "title": "Tattvajñānasaṃsiddhi-mahāsukharakāśikā-ṭīkā"
+  },
+  "texts/romanized/P38CD901E.md": {
+   "title": "Sāṃkhyasūtravivaraṇa a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras"
+  },
+  "texts/romanized/P3A11A079.md": {
+   "title": "Cittotpādasaṃvaravidhikramaḥ"
+  },
+  "texts/romanized/P3B3631B7.md": {
+   "title": "Hetubinduṭīkāloka (subcommentary on Arcaṭa's Hetubinduṭīkā on Dharmakīrti's Hetubindu)"
+  },
+  "texts/romanized/P3C8D7FF0.md": {
+   "title": "Brahmasūtra with Govindānanda's Ratnaprabhāvyākhyā, a subcommentary on Śaṃkara's Śārīrakamīmāṃsābhāṣya"
+  },
+  "texts/romanized/P3C9BB41E.md": {
+   "title": "Saptavidhānuttarastotram"
+  },
+  "texts/romanized/P3D84FAAC.md": {
+   "title": "Adhikaraṇavastu"
+  },
+  "texts/romanized/P4085FE01.md": {
+   "title": "Madhyamakāvatārakārikā"
+  },
+  "texts/romanized/P4118BA5B.md": {
+   "language": "en",
+   "language_note": "English translation with the Sanskrit terms in parentheses."
+  },
+  "texts/romanized/P4366D8A0.md": {
+   "title": "Māṇavikā",
+   "series_code": "MSV 6,09"
+  },
+  "texts/romanized/P43822424.md": {
+   "title": "Saptaśatikā prajñāpāramitā"
+  },
+  "texts/romanized/P4464A6F8.md": {
+   "title": "Vigrahavyāvartanī"
+  },
+  "texts/romanized/P4486C68C.md": {
+   "title": "Bodhisattvādikarmika-mārgāvatāra-deśanā"
+  },
+  "texts/romanized/P44E58B5B.md": {
+   "title": "Viśālāmalavatī pramāṇasamuccayaṭīkā"
+  },
+  "texts/romanized/P466DD49E.md": {
+   "title": "Mūlasarvāstivāda-vinayavastu"
+  },
+  "texts/romanized/P471849F4.md": {
+   "title": "Pañcakramaḥ"
+  },
+  "texts/romanized/P47223F7F.md": {
+   "title": "Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 2)",
+   "content_note": "BDRC labels this e-text volume 1; it holds chapter 4, the text of volume 2."
+  },
+  "texts/romanized/P48254083.md": {
+   "title": "Anupalabdhirahasya"
+  },
+  "texts/romanized/P48836D23.md": {
+   "title": "Kalpoktamārīcīsādhanam"
+  },
+  "texts/romanized/P4A366CDD.md": {
+   "title": "Piṇḍīkramaḥ"
+  },
+  "texts/romanized/P4AE4A484.md": {
+   "title": "Sarahapādasya dohākoṣaḥ",
+   "year": "1938",
+   "source_edition": "ed. P. C. Bagchi. Metropolitan Printing and Publishing House Limited, 1938."
+  },
+  "texts/romanized/P4BD8ADCB.md": {
+   "title": "Sarvaśabdābhāvacarcā"
+  },
+  "texts/romanized/P4C667BBD.md": {
+   "title": "Mahāvyutpatti"
+  },
+  "texts/romanized/P4CCCCB2A.md": {
+   "title": "Maitreyavyākaraṇa"
+  },
+  "texts/romanized/P4ECA41D8.md": {
+   "title": "Lokātītastavaḥ"
+  },
+  "texts/romanized/P4F212C76.md": {
+   "title": "Vajrayoginyāḥ stutipraṇidhānam"
+  },
+  "texts/romanized/P4F57CD1E.md": {
+   "title": "Bhagavatstutiḥ"
+  },
+  "texts/romanized/P4F817591.md": {
+   "title": "Caṇḍikādaṇḍakastotram"
+  },
+  "texts/romanized/P4F9408FE.md": {
+   "title": "Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā"
+  },
+  "texts/romanized/P51539269.md": {
+   "title": "Maitreyavyākaraṇa"
+  },
+  "texts/romanized/P52D417C7.md": {
+   "title": "Śayanāsanavastu"
+  },
+  "texts/romanized/P5335EF9C.md": {
+   "title": "Arthaviniścayasūtram"
+  },
+  "texts/romanized/P54C20C5E.md": {
+   "title": "Svabhāvavādaḥ"
+  },
+  "texts/romanized/P54E04B19.md": {
+   "title": "Vajrasattva-pārājikā"
+  },
+  "texts/romanized/P557F46A8.md": {
+   "title": "Pravāraṇāvastu",
+   "series_code": "MSV 1,03"
+  },
+  "texts/romanized/P55C7DD5F.md": {
+   "title": "Vinayaviniścaya-Upāliparipṛcchā"
+  },
+  "texts/romanized/P572281BB.md": {
+   "title": "Lupta bauddhavacana saṃgraha"
+  },
+  "texts/romanized/P57EC2ACB.md": {
+   "title": "Proto-BA (Buddhanāmanirdeśa)",
+   "series_code": "BA"
+  },
+  "texts/romanized/P58C3319C.md": {
+   "title": "Āryabuddhabalādhānaprātihāryavikurvaṇanirdeśa nāma mahāyānasūtram"
+  },
+  "texts/romanized/P599CC5E1.md": {
+   "title": "Anupalabdhirahasya"
+  },
+  "texts/romanized/P59B63B7F.md": {
+   "title": "Vajravilāsinīstotram"
+  },
+  "texts/romanized/P5B59B54A.md": {
+   "title": "Bhadracarīpraṇidhānastotram"
+  },
+  "texts/romanized/P5BE616F9.md": {
+   "title": "Poṣadhasthāpanavastu",
+   "series_code": "MSV 1,14"
+  },
+  "texts/romanized/P5C4B2B54.md": {
+   "title": "Lupta bauddhavacana saṃgraha"
+  },
+  "texts/romanized/P5D55E3DF.md": {
+   "title": "Candrakīrti: Prasannapadā"
+  },
+  "texts/romanized/P5D79AAAA.md": {
+   "title": "Ārya Maitreya-vyākaraṇam"
+  },
+  "texts/romanized/P5DDD01BB.md": {
+   "title": "Poṣadhasthāpanavastu",
+   "series_code": "MSV 1,14"
+  },
+  "texts/romanized/P5F4187BA.md": {
+   "title": "Avikalpapraveśadhāraṇī"
+  },
+  "texts/romanized/P6054AA51.md": {
+   "title": "Saddharmapuṇḍarīkasūtram"
+  },
+  "texts/romanized/P6157506C.md": {
+   "title": "Ekādaśamukham"
+  },
+  "texts/romanized/P61D24912.md": {
+   "title": "Conclusion",
+   "series_code": "MSV 7,00"
+  },
+  "texts/romanized/P624FCD40.md": {
+   "title": "Hāratīstotram"
+  },
+  "texts/romanized/P626AF4A6.md": {
+   "title": "Bauddha tantra kośa (1)"
+  },
+  "texts/romanized/P62C5C44A.md": {
+   "title": "Kalyāṇatriṃśatikāstotram"
+  },
+  "texts/romanized/P6352295A.md": {
+   "title": "Saptabuddhastotram"
+  },
+  "texts/romanized/P646E08BB.md": {
+   "title": "Śvānastavakāvya",
+   "editor": "Dragomir Dimitrov, Ulrike Roesler and Roland Steiner",
+   "source_edition": "ed. Dragomir Dimitrov, Ulrike Roesler and Roland Steiner. Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2002."
+  },
+  "texts/romanized/P649939EE.md": {
+   "title": "Prātimokṣasūtra",
+   "series_code": "MSV 2,0"
+  },
+  "texts/romanized/P64DDF66D.md": {
+   "title": "Ṣoḍaśaka",
+   "series_code": "MSV 6,05"
+  },
+  "texts/romanized/P6557BD6F.md": {
+   "title": "Daśabhūmikasūtra",
+   "series_code": "BA",
+   "duplicate_of": "P0BA8D19A"
+  },
+  "texts/romanized/P655F0010.md": {
+   "title": "Sekoddeśaḥ"
+  },
+  "texts/romanized/P66117260.md": {
+   "title": "Śrīlokeśvarabhāṣitapārājikā"
+  },
+  "texts/romanized/P669EA080.md": {
+   "title": "Ārya advayaśatikā prajñāpāramitā sūtra"
+  },
+  "texts/romanized/P6A52575C.md": {
+   "title": "Paścāttāpaḥ"
+  },
+  "texts/romanized/P6C0EBE08.md": {
+   "duplicate_of": "P564BEFB5"
+  },
+  "texts/romanized/P6C666651.md": {
+   "title": "Pratītyasamutpādādivibhaṅganirdeśasūtram"
+  },
+  "texts/romanized/P6C779CF6.md": {
+   "title": "Lokeśvara-pārājikā"
+  },
+  "texts/romanized/P6CD3C484.md": {
+   "title": "Antarvyāptisamarthanam"
+  },
+  "texts/romanized/P6CDA9446.md": {
+   "title": "Rūpastavaḥ"
+  },
+  "texts/romanized/P740FDF74.md": {
+   "title": "Ekottara",
+   "series_code": "MSV 6,03"
+  },
+  "texts/romanized/P747F20FD.md": {
+   "title": "Saddharma-pārājikā"
+  },
+  "texts/romanized/P78597666.md": {
+   "title": "Śrīcakrasaṃbarābhisamayavyākhyā"
+  },
+  "texts/romanized/P785EFEE8.md": {
+   "title": "Vinītakā",
+   "series_code": "MSV 6,02"
+  },
+  "texts/romanized/P79A1EA21.md": {
+   "title": "Cīvaravastu",
+   "series_code": "MSV 1,07"
+  },
+  "texts/romanized/P7AD3904D.md": {
+   "title": "Poṣadhavastu",
+   "series_code": "MSV 1,02"
+  },
+  "texts/romanized/P7DB27B29.md": {
+   "title": "Madhyamakāvatāra-kārikā"
+  },
+  "texts/romanized/P7FB88E57.md": {
+   "title": "Vasudhārānāmadhāraṇīstotram"
+  },
+  "texts/romanized/P7FE00277.md": {
+   "title": "Prātimokṣasūtra",
+   "series_code": "MSV 2,0"
+  },
+  "texts/romanized/P80484769.md": {
+   "title": "Māṇavikā",
+   "series_code": "MSV 6,09"
+  },
+  "texts/romanized/P818FF122.md": {
+   "title": "Gaṇḍavyūhasūtra",
+   "series_code": "BA",
+   "duplicate_of": "P27DAA76A"
+  },
+  "texts/romanized/P81AEF959.md": {
+   "title": "Daśabhūmikasūtra",
+   "series_code": "BA"
+  },
+  "texts/romanized/P81B615D1.md": {
+   "title": "Śayanāsanavastu",
+   "series_code": "MSV 1,15"
+  },
+  "texts/romanized/P828DE96D.md": {
+   "title": "Vāṅmaṇḍalanamaskāraślokāḥ"
+  },
+  "texts/romanized/P83B64254.md": {
+   "title": "Śākyasiṃhastotram (surapatikṛtam)"
+  },
+  "texts/romanized/P84D363D6.md": {
+   "title": "Upāyahṛdayam"
+  },
+  "texts/romanized/P853E7A5C.md": {
+   "title": "Mahāvastu Avadāna (Vol 1)"
+  },
+  "texts/romanized/P888FF653.md": {
+   "title": "Buddhagaṇḍīstavaḥ"
+  },
+  "texts/romanized/P8894696E.md": {
+   "title": "Cīvaravastu",
+   "series_code": "MSV 1,07"
+  },
+  "texts/romanized/P8943C89F.md": {
+   "title": "Kośāmbakavastu",
+   "series_code": "MSV 1,09"
+  },
+  "texts/romanized/P8BC71691.md": {
+   "title": "Samājasādhanavyavastholi"
+  },
+  "texts/romanized/P8C759FF6.md": {
+   "title": "Samāhitā Bhūmiḥ"
+  },
+  "texts/romanized/P8CF98C65.md": {
+   "title": "Ṣaḍgatikārikāḥ"
+  },
+  "texts/romanized/P8D2703DA.md": {
+   "title": "Bhaiṣajyaguruvaidūryaprabharājasūtram"
+  },
+  "texts/romanized/P8E0CC4AD.md": {
+   "title": "Vajrasattva-pārājikā"
+  },
+  "texts/romanized/P8FFDF854.md": {
+   "title": "Tarkasaṃgraha with autocommentary (Dīpikā), Nīlakaṇṭha's Dīpikāprakāśikā and Bālapriyā"
+  },
+  "texts/romanized/P9010C003.md": {
+   "title": "Satyadvayāvatāranāma"
+  },
+  "texts/romanized/P90D2383B.md": {
+   "title": "Daśākuśalakarmapathadeśanā"
+  },
+  "texts/romanized/P920D209A.md": {
+   "title": "Svastyayanagāthā"
+  },
+  "texts/romanized/P921E7742.md": {
+   "title": "Āryaśrīmahādevīvyākaraṇam"
+  },
+  "texts/romanized/P92244E46.md": {
+   "duplicate_of": "P8AD2334F"
+  },
+  "texts/romanized/P93533EDF.md": {
+   "title": "Pañcarakṣādevīstotrāṇi"
+  },
+  "texts/romanized/P94323521.md": {
+   "title": "Hayagrīvavidyā"
+  },
+  "texts/romanized/P946E4CC8.md": {
+   "title": "Viṃśatikā vijñaptimātratāsiddhiḥ"
+  },
+  "texts/romanized/P9495C957.md": {
+   "title": "Prajñāpāramitāhṛdayasūtram [vistaramātṛkā]"
+  },
+  "texts/romanized/P94B6BE96.md": {
+   "title": "Mañjuśrīpārājikā"
+  },
+  "texts/romanized/P95E38782.md": {
+   "title": "Tattvayāthārthyadīpana a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras"
+  },
+  "texts/romanized/P978A26FD.md": {
+   "title": "Pīṭhastavaḥ"
+  },
+  "texts/romanized/P9840D8D8.md": {
+   "title": "Vāṅmaṇḍalanamaskāraślokāḥ"
+  },
+  "texts/romanized/P9876C343.md": {
+   "title": "Nairātmyaparipṛcchā nāma mahāyānasūtram"
+  },
+  "texts/romanized/P98A15D11.md": {
+   "title": "Sāṃkhyatattvavivecana a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras"
+  },
+  "texts/romanized/P9990394E.md": {
+   "title": "Śvānastavakāvya",
+   "editor": "Dragomir Dimitrov, Ulrike Roesler and Roland Steiner",
+   "source_edition": "ed. Dragomir Dimitrov, Ulrike Roesler and Roland Steiner. Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2002."
+  },
+  "texts/romanized/P9A49B482.md": {
+   "title": "Prātimokṣasūtra",
+   "series_code": "MSV 2,0"
+  },
+  "texts/romanized/P9B5E37C4.md": {
+   "title": "Tarkabhāṣāṭīkā",
+   "editor": "Embar Krishnamacharya",
+   "source_edition": "ed. Embar Krishnamacharya. The Oriental Institute, 1942."
+  },
+  "texts/romanized/P9BC3499B.md": {
+   "title": "Sarvopakāriṇī a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in 22 (-25) sūtras"
+  },
+  "texts/romanized/P9D034ADB.md": {
+   "title": "Apohasiddhiḥ"
+  },
+  "texts/romanized/P9FF05422.md": {
+   "title": "Āryatriskandha sūtram"
+  },
+  "texts/romanized/P9FF403FA.md": {
+   "title": "Poṣadhavastu",
+   "series_code": "MSV 1,02"
+  },
+  "texts/romanized/PA05B1ACA.md": {
+   "title": "Pāṇḍulohitakavastu",
+   "series_code": "MSV 1,11"
+  },
+  "texts/romanized/PA081D191.md": {
+   "title": "Megha sūtram"
+  },
+  "texts/romanized/PA0CB5F15.md": {
+   "title": "Bhikṣuṇīprātimokṣa",
+   "series_code": "MSV 3,0"
+  },
+  "texts/romanized/PA0DB1B77.md": {
+   "title": "Adhikaraṇavastu"
+  },
+  "texts/romanized/PA0E646F6.md": {
+   "title": "Kṣudrakavastu",
+   "series_code": "MSV 4,00"
+  },
+  "texts/romanized/PA10ED161.md": {
+   "title": "Āryadharmadhātugarbhavivaraṇam"
+  },
+  "texts/romanized/PA43F7113.md": {
+   "title": "Madhyamakaśāstrastutiḥ"
+  },
+  "texts/romanized/PA4E64485.md": {
+   "title": "Gaṇḍīstavaḥ"
+  },
+  "texts/romanized/PA5BDA4CE.md": {
+   "title": "Śrīcakrasaṃbarābhisamayavyākhyā"
+  },
+  "texts/romanized/PA87EDA48.md": {
+   "title": "Avalokiteśvarastotram (carapatipādaviracitam)"
+  },
+  "texts/romanized/PA88CBBEA.md": {
+   "title": "Kṣaṇabhaṅgasiddhiḥ"
+  },
+  "texts/romanized/PA8A7DE7A.md": {
+   "title": "Karmavibhaṅgopadeśaḥ"
+  },
+  "texts/romanized/PA8ABFAA0.md": {
+   "title": "Sitātapatrā dhāraṇī"
+  },
+  "texts/romanized/PA98FCA1A.md": {
+   "title": "Uttaragrantha 1",
+   "series_code": "MSV 5,00"
+  },
+  "texts/romanized/PAAE0ECE5.md": {
+   "title": "Nidāna",
+   "series_code": "MSV 6,06"
+  },
+  "texts/romanized/PACCFC1EF.md": {
+   "title": "Dharmasaṃgrahaḥ"
+  },
+  "texts/romanized/PAE4D8494.md": {
+   "title": "Vajramahākālastotram"
+  },
+  "texts/romanized/PAF111408.md": {
+   "title": "Sukhāvatīvyūhaḥ (vistaramātṛkā)"
+  },
+  "texts/romanized/PAFA211D9.md": {
+   "title": "Nyāyasudhā a subcommentary on Mādhva's Anuvyākhāna, a commentary on Bādarāyaṇa's Brahmasūtra, integrated version"
+  },
+  "texts/romanized/PB0DC5D35.md": {
+   "duplicate_of": "P4AA5D000"
+  },
+  "texts/romanized/PB2AAF555.md": {
+   "title": "Ajitasenavyākaraṇam"
+  },
+  "texts/romanized/PB40BA377.md": {
+   "title": "Mahāsannipātaratnaketudhāraṇī sūtraṃ"
+  },
+  "texts/romanized/PB44D1DA1.md": {
+   "title": "Suprabhātastotram"
+  },
+  "texts/romanized/PB44EE59C.md": {
+   "title": "Mahāpratisarāstotram"
+  },
+  "texts/romanized/PB4A49AD3.md": {
+   "title": "Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha"
+  },
+  "texts/romanized/PB4FBD6C9.md": {
+   "title": "Kṣaṇabhaṅgasiddhiḥ vyatirekātmikā"
+  },
+  "texts/romanized/PB519CD94.md": {
+   "title": "Caryāsaṅgrahapradīpaḥ"
+  },
+  "texts/romanized/PB52CB2CB.md": {
+   "title": "Bauddha pāribhāṣikāḥ śabdāḥ"
+  },
+  "texts/romanized/PB5BF2B4F.md": {
+   "title": "Catuḥṣaṣṭisaṃvarastotram"
+  },
+  "texts/romanized/PB683998F.md": {
+   "title": "Dvādaśakāranayastotram"
+  },
+  "texts/romanized/PB7EBD2BC.md": {
+   "title": "Adhyardhaśatakaṃ nāma stotram"
+  },
+  "texts/romanized/PB8C2D4C4.md": {
+   "title": "Proto-BA (Buddhanāmanirdeśa)",
+   "series_code": "BA",
+   "duplicate_of": "P57EC2ACB"
+  },
+  "texts/romanized/PBB225E8E.md": {
+   "title": "Māṇavikā",
+   "series_code": "MSV 6,09"
+  },
+  "texts/romanized/PBB7FC687.md": {
+   "title": "Brahmasūtra2 with Śaṃkara's Śārīrakamīmāṃsābhāṣya and Govindānanda's Ratnaprabhāvyākhyā (subcommentary)"
+  },
+  "texts/romanized/PBD202F4D.md": {
+   "title": "Triṃśikāvijñaptikārikāḥ"
+  },
+  "texts/romanized/PBFE6909C.md": {
+   "title": "Kaṭhinavastu",
+   "series_code": "MSV 1,08"
+  },
+  "texts/romanized/PC029348E.md": {
+   "title": "Sāmānyadūṣaṇadikprasāritā"
+  },
+  "texts/romanized/PC13CD916.md": {
+   "title": "Sukhāvatīvyūhaḥ (saṃkṣiptamātṛkā)"
+  },
+  "texts/romanized/PC1884667.md": {
+   "title": "Mahāyānasaṃgraha"
+  },
+  "texts/romanized/PC216F458.md": {
+   "title": "Pratītyasamutpādahṛdayavyākhyānam"
+  },
+  "texts/romanized/PC2B1A4D2.md": {
+   "title": "Kalpoktamārīcīsādhanam"
+  },
+  "texts/romanized/PC2BD44F9.md": {
+   "title": "Bhagavatstutiḥ"
+  },
+  "texts/romanized/PC330BBB7.md": {
+   "title": "Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram"
+  },
+  "texts/romanized/PC7061990.md": {
+   "title": "Śaraṇagamanadeśanā"
+  },
+  "texts/romanized/PC8DEAD65.md": {
+   "title": "Upāliparipṛcchā",
+   "series_code": "MSV 6,01"
+  },
+  "texts/romanized/PC922EF6A.md": {
+   "title": "Abhisamayālaṃkārāloka",
+   "content_note": "The e-text lacks chapters 22 and 24, which the Digital Sanskrit Buddhist Canon's book 276 has."
+  },
+  "texts/romanized/PC9BF44FB.md": {
+   "title": "Śālistambasūtram"
+  },
+  "texts/romanized/PCA14CD9F.md": {
+   "title": "Svapnādhyāya"
+  },
+  "texts/romanized/PCAE050CC.md": {
+   "title": "Vinayavibhaṅga",
+   "series_code": "MSV 2,01"
+  },
+  "texts/romanized/PCAFBA14D.md": {
+   "title": "Varṣāvastu",
+   "series_code": "MSV 1,04"
+  },
+  "texts/romanized/PCF523200.md": {
+   "title": "Pañcaka",
+   "series_code": "MSV 6,04"
+  },
+  "texts/romanized/PD034A09E.md": {
+   "title": "Vimalaratnalekhaḥ"
+  },
+  "texts/romanized/PD039A665.md": {
+   "title": "Lokeśvara-pārājikā"
+  },
+  "texts/romanized/PD362233D.md": {
+   "title": "Kauśikaprajñāpāramitāsūtram"
+  },
+  "texts/romanized/PD3853117.md": {
+   "title": "Lokeśvaraśatakam"
+  },
+  "texts/romanized/PD4D5BEED.md": {
+   "title": "Ṣaṭtriṃśatsaṃvarastutiḥ"
+  },
+  "texts/romanized/PD52692C3.md": {
+   "title": "Kāraṇḍavyūhaḥ"
+  },
+  "texts/romanized/PD57C715C.md": {
+   "title": "(Ārya)tārāṣṭottaraśatanāmastotram"
+  },
+  "texts/romanized/PD593D9D9.md": {
+   "title": "Jaiminīyanyāyamālāvistara a metrical exposition of Jaimini's Mīmāṃsāsūtra, with Mādhava's prose commentary"
+  },
+  "texts/romanized/PD5CC0CEE.md": {
+   "title": "Pratisarāstotram"
+  },
+  "texts/romanized/PD64F151D.md": {
+   "title": "Ratnaguṇasaṃcayagāthā"
+  },
+  "texts/romanized/PD6ECDD50.md": {
+   "title": "Sāṃkhyasūtra including the Tattvasamāsa, an abstract of Sāṃkhya philosophy (appended at the end)"
+  },
+  "texts/romanized/PD70799DF.md": {
+   "title": "Samantabhadra nāma sādhana ṭīkā"
+  },
+  "texts/romanized/PD73539D4.md": {
+   "title": "Bhikṣuṇīvibhaṅga",
+   "series_code": "MSV 3,01"
+  },
+  "texts/romanized/PD75D724D.md": {
+   "title": "Mahāvastu Avadāna (Vol 1)"
+  },
+  "texts/romanized/PDB53E8BB.md": {
+   "title": "Ratnamālāstotram"
+  },
+  "texts/romanized/PDC5A256D.md": {
+   "title": "Kamalākarasarvatathāgatastotram"
+  },
+  "texts/romanized/PDCEE288D.md": {
+   "title": "Bauddha manīṣā- bauddheṣu pramāṇamīmāṃsā"
+  },
+  "texts/romanized/PDCF68FA8.md": {
+   "title": "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā"
+  },
+  "texts/romanized/PDD469540.md": {
+   "title": "Sūtrārthasamuccayopadeśaḥ"
+  },
+  "texts/romanized/PDF0D19BE.md": {
+   "title": "Varṣāvastu",
+   "series_code": "MSV 1,04"
+  },
+  "texts/romanized/PDF28083A.md": {
+   "title": "Cakrasaṃvaratantram [Vol.1]"
+  },
+  "texts/romanized/PDF994FFF.md": {
+   "title": "Gurupañcāśikā"
+  },
+  "texts/romanized/PE1CC7030.md": {
+   "title": "Vajrayoginyāḥ piṇḍārthastutiḥ"
+  },
+  "texts/romanized/PE363468A.md": {
+   "title": "Vimalaratnalekhaḥ"
+  },
+  "texts/romanized/PE43394E0.md": {
+   "title": "Daśabhūmikasūtra",
+   "series_code": "BA",
+   "duplicate_of": "P81AEF959"
+  },
+  "texts/romanized/PE5149640.md": {
+   "title": "Cakrasaṃvaratantram [Vol.2]"
+  },
+  "texts/romanized/PE55079DD.md": {
+   "title": "Madhyāntavibhāgaśāstra"
+  },
+  "texts/romanized/PE5FCCD8C.md": {
+   "title": "Āryaśrī grahamātṛkā nāma dhāraṇī"
+  },
+  "texts/romanized/PE6C8C44B.md": {
+   "title": "Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā"
+  },
+  "texts/romanized/PE8547E02.md": {
+   "title": "Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's Nyāyabindu"
+  },
+  "texts/romanized/PEB3A60AB.md": {
+   "title": "Tattvasamāsa-4versions an abstract of Sāṃkhya philosophy in (23-) 25 sūtras"
+  },
+  "texts/romanized/PECCCC4BA.md": {
+   "title": "Paribhāṣāvṛttiḥ"
+  },
+  "texts/romanized/PED4AE681.md": {
+   "title": "Muktaka",
+   "series_code": "MSV 6,07"
+  },
+  "texts/romanized/PEF2AD849.md": {
+   "title": "Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam"
+  },
+  "texts/romanized/PEF5454B3.md": {
+   "title": "Niraupamyastavaḥ"
+  },
+  "texts/romanized/PEF90D5CA.md": {
+   "title": "(Ārya) tārānamaskāraikaviṃśatistotram"
+  },
+  "texts/romanized/PF1983FD9.md": {
+   "title": "Bhaktiśatakam"
+  },
+  "texts/romanized/PF1C00644.md": {
+   "title": "Pravrajyāvastu",
+   "series_code": "MSV 1,01"
+  },
+  "texts/romanized/PF314F7D4.md": {
+   "title": "Pravāraṇāvastu",
+   "series_code": "MSV 1,03"
+  },
+  "texts/romanized/PF350C398.md": {
+   "title": "Tattvasamāsasūtravṛtti or Kramadīpikā (cf. final verse), a commentary on the Tattvasamāsa, an abstract of Sāṃkhya philosophy in (23-) 25 sūtras"
+  },
+  "texts/romanized/PF37F967F.md": {
+   "title": "Mahāsattvamaṇicūḍamahārājabodhisattvāvadānam"
+  },
+  "texts/romanized/PF580D20D.md": {
+   "title": "Daśabhūmikasūtra",
+   "series_code": "BA",
+   "duplicate_of": "P2D4FBF9D"
+  },
+  "texts/romanized/PF64EB86F.md": {
+   "title": "Buddhabhaṭṭārakastotram"
+  },
+  "texts/romanized/PF6C8885B.md": {
+   "title": "Mahāvastu Avadāna (Vol 2)",
+   "content_note": "The e-text breaks off in the middle of a word, well before the end of the volume; the Digital Sanskrit Buddhist Canon's text of volume 2 is much longer."
+  },
+  "texts/romanized/PF7071344.md": {
+   "title": "Kālacakrāvatāraḥ"
+  },
+  "texts/romanized/PF9B3FB11.md": {
+   "title": "Āryarāṣṭrapālaparipṛcchā nāma mahāyānasūtram"
+  },
+  "texts/romanized/PFBCCE3DE.md": {
+   "title": "Mahāmāyātantram [guṇavatiṭikāsahitam]"
+  },
+  "texts/romanized/PFD96B95C.md": {
+   "title": "Tattvajñānasaṃsiddhiṭīkā"
+  },
+  "texts/romanized/PFF833FC9.md": {
+   "title": "Bhagavadgītā-4comm with the commentaries of Śrīdhara, Madhusūdana, Viśvanātha and Baladeva"
+  },
+  "texts/romanized/PFF8C7BE6.md": {
+   "title": "Sarvaśabdābhāvacarcā"
+  },
+  "texts/tibetan-script/1c2cb9fcf0a940b3966d2f9ed17e045d.md": {
+   "title": "Untitled e-text 1c2cb9fcf0a940b3966d2f9ed17e045d"
+  },
+  "texts/tibetan-script/5dc2e24415eb41a3838297b6d9be572e.md": {
+   "title": "Untitled e-text 5dc2e24415eb41a3838297b6d9be572e"
+  },
+  "texts/tibetan-script/D40D2E8CE.md": {
+   "duplicate_of": "D370470D3"
+  },
+  "texts/tibetan-script/D4109B1A7.md": {
+   "title": "Untitled e-text D4109B1A7"
+  },
+  "texts/tibetan-script/D61E10341.md": {
+   "title": "Untitled e-text D61E10341"
+  },
+  "texts/tibetan-script/I0B0A8298.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I0D8A70FD.md": {
+   "duplicate_of": "I0901D71A"
+  },
+  "texts/tibetan-script/I0FAA1C40.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I15D3AACE.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I1A991779.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I229815A9.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I2433A392.md": {
+   "title": "Poṣadhasthāpanavastu",
+   "series_code": "MSV 1,14"
+  },
+  "texts/tibetan-script/I2A24D734.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I2A302903.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I2C3BE546.md": {
+   "duplicate_of": "I0D24F54F"
+  },
+  "texts/tibetan-script/I2C46800A.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/I2CFCCE35.md": {
+   "duplicate_of": "I0D24F54F"
+  },
+  "texts/tibetan-script/I307547D9.md": {
+   "duplicate_of": "I00000328"
+  },
+  "texts/tibetan-script/I334E44F5.md": {
+   "duplicate_of": "I1BDD87EF"
+  },
+  "texts/tibetan-script/I343338A4.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I3515DA20.md": {
+   "duplicate_of": "I0DB0E74C"
+  },
+  "texts/tibetan-script/I3833335E.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I3D542227.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I4011A49F.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I4047577B.md": {
+   "duplicate_of": "I3A46E6D5"
+  },
+  "texts/tibetan-script/I4144EA3A.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I43C7296C.md": {
+   "duplicate_of": "I242D4C42"
+  },
+  "texts/tibetan-script/I440CCF40.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I44294848.md": {
+   "duplicate_of": "I0D24F54F"
+  },
+  "texts/tibetan-script/I4498C33C.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/I44AF0AC0.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/I44E506E8.md": {
+   "duplicate_of": "I2A8063A4"
+  },
+  "texts/tibetan-script/I460444AB.md": {
+   "duplicate_of": "I26D3C245"
+  },
+  "texts/tibetan-script/I46435EB9.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I46C2630C.md": {
+   "duplicate_of": "I355C36C9"
+  },
+  "texts/tibetan-script/I48F24C87.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/I49ADD4CA.md": {
+   "duplicate_of": "I0D24F54F"
+  },
+  "texts/tibetan-script/I49FFFE01.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I4A59A6F9.md": {
+   "duplicate_of": "I00AC40A0"
+  },
+  "texts/tibetan-script/I4B4E51D1.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I4D479E9B.md": {
+   "duplicate_of": "I37506F4E"
+  },
+  "texts/tibetan-script/I4E222883.md": {
+   "duplicate_of": "I3D4F1804"
+  },
+  "texts/tibetan-script/I4EC47321.md": {
+   "duplicate_of": "I0022B425"
+  },
+  "texts/tibetan-script/I4F944ECC.md": {
+   "duplicate_of": "I143419C1"
+  },
+  "texts/tibetan-script/I53B66B45.md": {
+   "duplicate_of": "I48B18A22"
+  },
+  "texts/tibetan-script/I5421D08B.md": {
+   "duplicate_of": "I185B2129"
+  },
+  "texts/tibetan-script/I566E95E1.md": {
+   "title": "Mātṛkā",
+   "series_code": "MSV 6,10"
+  },
+  "texts/tibetan-script/I5802A177.md": {
+   "duplicate_of": "I26D3C245"
+  },
+  "texts/tibetan-script/I58526818.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/I58A05FEB.md": {
+   "duplicate_of": "I1BDD87EF"
+  },
+  "texts/tibetan-script/I597A44E4.md": {
+   "duplicate_of": "I499D494A"
+  },
+  "texts/tibetan-script/I59B5EE08.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I5A3E81FD.md": {
+   "title": "Derge Tengyur (e-text I5A3E81FD)"
+  },
+  "texts/tibetan-script/I5AB73EA8.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I5ED2EE85.md": {
+   "duplicate_of": "I499D494A"
+  },
+  "texts/tibetan-script/I5F034BE6.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/I5FA12577.md": {
+   "duplicate_of": "I14BE0DD9"
+  },
+  "texts/tibetan-script/I621F4AC9.md": {
+   "duplicate_of": "I1BDD87EF"
+  },
+  "texts/tibetan-script/I6441CA1C.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I64B7F4F7.md": {
+   "duplicate_of": "I1BDD87EF"
+  },
+  "texts/tibetan-script/I64FF99A9.md": {
+   "duplicate_of": "I0D24F54F"
+  },
+  "texts/tibetan-script/I668AFFB3.md": {
+   "duplicate_of": "I00000328"
+  },
+  "texts/tibetan-script/I682B22AB.md": {
+   "duplicate_of": "I1BDD87EF"
+  },
+  "texts/tibetan-script/I6A022893.md": {
+   "duplicate_of": "I143419C1"
+  },
+  "texts/tibetan-script/I6BD0F553.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I6CCAAA0A.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I6DCC1D6D.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/I70087027.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I73B818DA.md": {
+   "duplicate_of": "I6D3B1A44"
+  },
+  "texts/tibetan-script/I73EF7F7B.md": {
+   "duplicate_of": "I499D494A"
+  },
+  "texts/tibetan-script/I768483E7.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I77C49534.md": {
+   "duplicate_of": "I1774A96A"
+  },
+  "texts/tibetan-script/I77CDFDB5.md": {
+   "duplicate_of": "I48B18A22"
+  },
+  "texts/tibetan-script/I7881150B.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I78CFA6A8.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I7B206AA4.md": {
+   "duplicate_of": "I452ADABB"
+  },
+  "texts/tibetan-script/I7C8272C1.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/I818C1FAC.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I821F73DF.md": {
+   "duplicate_of": "I355C36C9"
+  },
+  "texts/tibetan-script/I82BB3F4E.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I8408C004.md": {
+   "duplicate_of": "I242D4C42"
+  },
+  "texts/tibetan-script/I84648422.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/I84B5FA9B.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/I85516448.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I85A9BE6C.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/I86C0F2DF.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I88228772.md": {
+   "duplicate_of": "I4F2ECCCC"
+  },
+  "texts/tibetan-script/I888989D8.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I89845880.md": {
+   "duplicate_of": "I355C36C9"
+  },
+  "texts/tibetan-script/I8B00B264.md": {
+   "duplicate_of": "I143419C1"
+  },
+  "texts/tibetan-script/I8B787C88.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/I8C8E8CE8.md": {
+   "duplicate_of": "I7EEEE577"
+  },
+  "texts/tibetan-script/I8C9F74B8.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/I8D225C6E.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/I8E4829D2.md": {
+   "duplicate_of": "I4F2ECCCC"
+  },
+  "texts/tibetan-script/I8E5FEE8D.md": {
+   "title": "Lokesh Chandra, batch 1 (e-text I8E5FEE8D)"
+  },
+  "texts/tibetan-script/I8EFD9653.md": {
+   "duplicate_of": "I499D494A"
+  },
+  "texts/tibetan-script/I8F8B94AB.md": {
+   "duplicate_of": "I4E1D2BE6"
+  },
+  "texts/tibetan-script/I9062FB00.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I931C4DA4.md": {
+   "duplicate_of": "I143419C1"
+  },
+  "texts/tibetan-script/I93C4B344.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/I955864F7.md": {
+   "duplicate_of": "I00000328"
+  },
+  "texts/tibetan-script/I96DD5A85.md": {
+   "duplicate_of": "I4F2ECCCC"
+  },
+  "texts/tibetan-script/I99E262EA.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/I9B2646BE.md": {
+   "title": "Untitled e-text I9B2646BE"
+  },
+  "texts/tibetan-script/I9E51BA20.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/I9FF54F4B.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/IA18F4611.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/IA1CBC78E.md": {
+   "duplicate_of": "I499D494A"
+  },
+  "texts/tibetan-script/IA5433133.md": {
+   "duplicate_of": "I344D12D4"
+  },
+  "texts/tibetan-script/IA798DDDB.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/IA8A1820E.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/IA9B2B7B9.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/IA9F926A2.md": {
+   "duplicate_of": "IA4DEFFBF"
+  },
+  "texts/tibetan-script/IAA6C9257.md": {
+   "duplicate_of": "I26D3C245"
+  },
+  "texts/tibetan-script/IAD4B4B91.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/IAE380FE7.md": {
+   "duplicate_of": "I3C4DA044"
+  },
+  "texts/tibetan-script/IAE9A3154.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/IAF8E48B3.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/IAFF3E87F.md": {
+   "duplicate_of": "I185B2129"
+  },
+  "texts/tibetan-script/IB366776F.md": {
+   "duplicate_of": "IAD45DB35"
+  },
+  "texts/tibetan-script/IB406B6A3.md": {
+   "duplicate_of": "I03DE8098"
+  },
+  "texts/tibetan-script/IB40EFE0E.md": {
+   "duplicate_of": "I80E0AA90"
+  },
+  "texts/tibetan-script/IB41D4AE7.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/IB434A4E2.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/IB445DB7E.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/IB6FD8C4D.md": {
+   "duplicate_of": "I301A8356"
+  },
+  "texts/tibetan-script/IB84D94F5.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/IBA9A09AD.md": {
+   "duplicate_of": "I0022B425"
+  },
+  "texts/tibetan-script/IBB548130.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/IBB88F977.md": {
+   "duplicate_of": "IBAAEB9BB"
+  },
+  "texts/tibetan-script/IBF8FB6BB.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/IC1512E75.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/IC3196E49.md": {
+   "duplicate_of": "I1CC8D55C"
+  },
+  "texts/tibetan-script/IC42F59C8.md": {
+   "duplicate_of": "IB05514C1"
+  },
+  "texts/tibetan-script/IC50B3C44.md": {
+   "duplicate_of": "I00000328"
+  },
+  "texts/tibetan-script/IC5704926.md": {
+   "duplicate_of": "I64D8D9D1"
+  },
+  "texts/tibetan-script/IC6C1CBBA.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/IC71A489E.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/IC8689791.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/IC9A7644B.md": {
+   "duplicate_of": "I8A92B498"
+  },
+  "texts/tibetan-script/ICA4AD49F.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/ICAEAE947.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/ICB878225.md": {
+   "duplicate_of": "I9B69BF3A"
+  },
+  "texts/tibetan-script/ICBCC2F9B.md": {
+   "duplicate_of": "I3FE700FE"
+  },
+  "texts/tibetan-script/ICCC499DA.md": {
+   "duplicate_of": "I9B69BF3A"
+  },
+  "texts/tibetan-script/ID204DAD9.md": {
+   "duplicate_of": "IBC46ED68"
+  },
+  "texts/tibetan-script/ID45B5E54.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/ID646633A.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/ID748272D.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/ID86870B8.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/ID8D2952F.md": {
+   "duplicate_of": "I7411B7BB"
+  },
+  "texts/tibetan-script/ID9AAF99D.md": {
+   "duplicate_of": "I185B2129"
+  },
+  "texts/tibetan-script/IDAC2D06A.md": {
+   "duplicate_of": "I8CD064FA"
+  },
+  "texts/tibetan-script/IDD4D464A.md": {
+   "duplicate_of": "I741C0C9E"
+  },
+  "texts/tibetan-script/IDE737199.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/IDEBF8C12.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/IE1DBCEE3.md": {
+   "duplicate_of": "I641A30CC"
+  },
+  "texts/tibetan-script/IE1E32D1A.md": {
+   "duplicate_of": "I9B69BF3A"
+  },
+  "texts/tibetan-script/IE39E57C8.md": {
+   "duplicate_of": "I26D3C245"
+  },
+  "texts/tibetan-script/IE3C777BB.md": {
+   "duplicate_of": "I17A8E25A"
+  },
+  "texts/tibetan-script/IE4365FC0.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/IE4901C5F.md": {
+   "duplicate_of": "I48B18A22"
+  },
+  "texts/tibetan-script/IE4B6CFF9.md": {
+   "duplicate_of": "I98E41110"
+  },
+  "texts/tibetan-script/IE58583B7.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/IE5DCEE5E.md": {
+   "duplicate_of": "I27725F69"
+  },
+  "texts/tibetan-script/IE89946D4.md": {
+   "duplicate_of": "I202E4792"
+  },
+  "texts/tibetan-script/IE99898E1.md": {
+   "duplicate_of": "I355C36C9"
+  },
+  "texts/tibetan-script/IEA164279.md": {
+   "duplicate_of": "I08740424"
+  },
+  "texts/tibetan-script/IEAE9BA01.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/IEC8A8BA7.md": {
+   "duplicate_of": "I493E4E96"
+  },
+  "texts/tibetan-script/IEE84AE35.md": {
+   "duplicate_of": "I2ACD4D80"
+  },
+  "texts/tibetan-script/IEF7674A2.md": {
+   "duplicate_of": "ICA098ADD"
+  },
+  "texts/tibetan-script/IEF84160F.md": {
+   "duplicate_of": "I0AA73A69"
+  },
+  "texts/tibetan-script/IF0F170FC.md": {
+   "duplicate_of": "I8D412823"
+  },
+  "texts/tibetan-script/IF20BCCB2.md": {
+   "duplicate_of": "I143419C1"
+  },
+  "texts/tibetan-script/IF2B67B60.md": {
+   "duplicate_of": "I0031B989"
+  },
+  "texts/tibetan-script/IF3774F35.md": {
+   "duplicate_of": "I0DB0E74C"
+  },
+  "texts/tibetan-script/IF3968329.md": {
+   "duplicate_of": "I431F1CA3"
+  },
+  "texts/tibetan-script/IF3E4538C.md": {
+   "duplicate_of": "I3A46E6D5"
+  },
+  "texts/tibetan-script/IF4C36329.md": {
+   "duplicate_of": "I143419C1"
+  },
+  "texts/tibetan-script/IF51F9FA1.md": {
+   "duplicate_of": "I48B18A22"
+  },
+  "texts/tibetan-script/IF85BB939.md": {
+   "duplicate_of": "ID9A4B27E"
+  },
+  "texts/tibetan-script/IF8624E7C.md": {
+   "duplicate_of": "3b8d935ad3db47de9c34975d8bc04926"
+  },
+  "texts/tibetan-script/IFA9FBFAF.md": {
+   "duplicate_of": "I32A93121"
+  },
+  "texts/tibetan-script/IFB29F947.md": {
+   "duplicate_of": "I023E1345"
+  },
+  "texts/tibetan-script/IFB5E5DBD.md": {
+   "duplicate_of": "I33884490"
+  },
+  "texts/tibetan-script/IFB91751E.md": {
+   "duplicate_of": "I71C34A4C"
+  },
+  "texts/tibetan-script/IFB92BEFB.md": {
+   "duplicate_of": "I499D494A"
+  },
+  "texts/tibetan-script/IFC9C9F7D.md": {
+   "duplicate_of": "I11B94692"
+  },
+  "texts/tibetan-script/IFD7E4A19.md": {
+   "duplicate_of": "3c223f95a72446f989519e881d25f3b9"
+  },
+  "texts/tibetan-script/IFE5AF3B5.md": {
+   "duplicate_of": "I02FE3627"
+  },
+  "texts/tibetan-script/IFFC5F483.md": {
+   "duplicate_of": "I0DB0E74C"
+  },
+  "texts/tibetan-script/P000002.md": {
+   "title": "Untitled e-text P000002"
+  },
+  "texts/tibetan-script/P000316.md": {
+   "duplicate_of": "I47A1E1E7"
+  },
+  "texts/tibetan-script/P000778.md": {
+   "title": "Untitled e-text P000778"
+  },
+  "texts/tibetan-script/P000788.md": {
+   "title": "Untitled e-text P000788"
+  },
+  "texts/tibetan-script/P000792.md": {
+   "title": "Untitled e-text P000792"
+  },
+  "texts/tibetan-script/P000793.md": {
+   "title": "Untitled e-text P000793"
+  },
+  "texts/tibetan-script/P000796.md": {
+   "title": "Untitled e-text P000796"
+  },
+  "texts/tibetan-script/P000797.md": {
+   "title": "Untitled e-text P000797"
+  },
+  "texts/tibetan-script/P000824.md": {
+   "title": "Untitled e-text P000824"
+  },
+  "texts/tibetan-script/P01F21F5A.md": {
+   "title": "Untitled e-text P01F21F5A"
+  },
+  "texts/tibetan-script/P11D8E214.md": {
+   "title": "Untitled e-text P11D8E214"
+  },
+  "texts/tibetan-script/P1E4C99CE.md": {
+   "title": "Jiang Kangyur (e-text P1E4C99CE)"
+  },
+  "texts/tibetan-script/P254DAAC1.md": {
+   "title": "Untitled e-text P254DAAC1"
+  },
+  "texts/tibetan-script/P44A597FA.md": {
+   "title": "Lhasa Kangyur (e-text P44A597FA)"
+  },
+  "texts/tibetan-script/P46CDF234.md": {
+   "title": "Untitled e-text P46CDF234"
+  },
+  "texts/tibetan-script/P53348338.md": {
+   "title": "Untitled e-text P53348338"
+  },
+  "texts/tibetan-script/P662822D8.md": {
+   "title": "Tengyur in Tibetan letters (e-text P662822D8)"
+  },
+  "texts/tibetan-script/P88ECB59C.md": {
+   "title": "Untitled e-text P88ECB59C"
+  },
+  "texts/tibetan-script/P941F3339.md": {
+   "title": "Untitled e-text P941F3339",
+   "duplicate_of": "P4FCF222F"
+  },
+  "texts/tibetan-script/P989E91F1.md": {
+   "title": "Untitled e-text P989E91F1"
+  },
+  "texts/tibetan-script/P9D08A46B.md": {
+   "title": "Derge Kangyur (e-text P9D08A46B)"
+  },
+  "texts/tibetan-script/P9EDD7408.md": {
+   "title": "Kangyur in Tibetan letters (e-text P9EDD7408)"
+  },
+  "texts/tibetan-script/PAD60DB5D.md": {
+   "duplicate_of": "P69E2A9E2"
+  },
+  "texts/tibetan-script/PB3CDCC7F.md": {
+   "title": "Derge Tengyur (e-text PB3CDCC7F)"
+  },
+  "texts/tibetan-script/PB9CB43AE.md": {
+   "duplicate_of": "PAE63A38C"
+  },
+  "texts/tibetan-script/PBE4E3113.md": {
+   "title": "Untitled e-text PBE4E3113"
+  },
+  "texts/tibetan-script/PC445E4EA.md": {
+   "title": "Untitled e-text PC445E4EA"
+  },
+  "texts/tibetan-script/PC81DFCF1.md": {
+   "title": "Untitled e-text PC81DFCF1"
+  },
+  "texts/tibetan-script/PD9CFA424.md": {
+   "title": "Untitled e-text PD9CFA424"
+  },
+  "texts/tibetan-script/PE8E41E91.md": {
+   "title": "Untitled e-text PE8E41E91"
+  },
+  "texts/tibetan-script/PF0979E5D.md": {
+   "title": "Untitled e-text PF0979E5D",
+   "duplicate_of": "P9EDD7408"
+  },
+  "texts/tibetan-script/c8791c816ca5482e95ccbebaae738d0a.md": {
+   "title": "Untitled e-text c8791c816ca5482e95ccbebaae738d0a"
+  },
+  "texts/tibetan-script/fadf26615a5643f28391c002b17b8a04.md": {
+   "duplicate_of": "I55A4584A"
+  },
+  "texts/devanagari/PE4758287.md": {
+   "editor": "Ryugen Tanemura",
+   "source_edition": "ed. Ryugen Tanemura. Egbert Forsten, 2004."
+  },
+  "texts/romanized/PE4758287.md": {
+   "editor": "Ryugen Tanemura",
+   "source_edition": "ed. Ryugen Tanemura. Egbert Forsten, 2004."
+  },
+  "texts/romanized/PE9E89C89.md": {
+   "editor": "Ryugen Tanemura",
+   "source_edition": "ed. Ryugen Tanemura. Egbert Forsten, 2004."
+  },
+  "texts/devanagari/P9B5E37C4.md": {
+   "editor": "Embar Krishnamacharya",
+   "source_edition": "ed. Embar Krishnamacharya. The Oriental Institute, 1942."
+  },
+  "texts/romanized/PDC5A0726.md": {
+   "editor": "Embar Krishnamacharya",
+   "source_edition": "ed. Embar Krishnamacharya. The Oriental Institute, 1942."
+  },
+  "texts/romanized/P8A802645.md": {
+   "editor": "Ernst Waldschmidt",
+   "source_edition": "ed. Ernst Waldschmidt. Academie Verlag, 1950."
+  },
+  "texts/romanized/P824E4280.md": {
+   "editor": "B. Jinananda",
+   "source_edition": "ed. B. Jinananda. K.P. Jayaswal Research Institute, 1961."
+  },
+  "texts/romanized/P63091D94.md": {
+   "editor": "Jatindra Bimal Chaudhuri",
+   "source_edition": "ed. Jatindra Bimal Chaudhuri. 1960."
+  },
+  "texts/romanized/P78497257.md": {
+   "editor": "N. Aiyaswami Sastri",
+   "source_edition": "ed. N. Aiyaswami Sastri. Oriental Institute, 1975."
+  },
+  "texts/romanized/P4DDA9859.md": {
+   "year": "1938",
+   "source_edition": "ed. P. C. Bagchi. Metropolitan Printing and Publishing House Limited, 1938."
+  },
+  "texts/devanagari/P4AE4A484.md": {
+   "year": "1938",
+   "source_edition": "ed. P. C. Bagchi. Metropolitan Printing and Publishing House Limited, 1938."
+  },
+  "texts/devanagari/PD4DACE6C.md": {
+   "editor": null,
+   "source_edition": null
+  },
+  "texts/romanized/PD4DACE6C.md": {
+   "editor": null,
+   "source_edition": null
+  },
+  "texts/romanized/PE542AF4D.md": {
+   "editor": null,
+   "source_edition": null
+  },
+  "texts/romanized/P663F02E5.md": {
+   "title": "Karuṇāpuṇḍarīka"
+  },
+  "texts/romanized/P54856EDB.md": {
+   "title": "Marmakalikā",
+   "editor": "Janardan Shastri Pandey",
+   "publisher": "Central Institute of Higher Tibetan Studies",
+   "source_edition": "ed. Janardan Shastri Pandey. Central Institute of Higher Tibetan Studies, 2000."
+  },
+  "texts/devanagari/P303FF3DF.md": {
+   "title": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
+  },
+  "texts/romanized/P303FF3DF.md": {
+   "title": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
+  },
+  "texts/romanized/P0C464944.md": {
+   "title": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
+  },
+  "texts/romanized/P046BC64C.md": {
+   "title": "Abhidharmakośakārikā"
+  },
+  "texts/romanized/P01DBCE0C.md": {
+   "content_note": "The e-text lacks section 11 (Tattvaprakāśa), which the Digital Sanskrit Buddhist Canon's romanised book 82 has."
+  },
+  "texts/romanized/PEA241C92.md": {
+   "content_note": "The e-text has no eleventh bindu (the tenth is followed by the twelfth), and the seventh ends without a colophon."
+  },
+  "texts/romanized/P135698C4.md": {
+   "content_note": "The e-text lacks verses 1.1–1.20: the first chapter begins at verse 21."
+  },
+  "texts/romanized/P45A99B96.md": {
+   "content_note": "Only the earlier part of the Saṅghabhedavastu: the e-text ends within the story told at Upāli's ordination."
+  },
+  "texts/devanagari/PE4382737.md": {
+   "content_note": "A short passage on the two truths, not the whole work."
+  },
+  "texts/romanized/PE4382737.md": {
+   "content_note": "A short passage on the two truths, not the whole work."
+  },
+  "texts/romanized/P76FD704F.md": {
+   "content_note": "The text opens with five introductory verses in which a commentator announces his work; the same verses open the commentaries."
+  },
+  "texts/romanized/P1FA47438.md": {
+   "content_note": "Not the running verse text: a grammatical analysis by Tim Cahill and Elliot Stern, which gives the words of each verse, in random order, with their grammatical description."
+  },
+  "texts/romanized/P1E93F3ED.md": {
+   "content_note": "In chapters 20 and 21 the e-text lacks the letter j (inatyakta for jinatyakta), as the GRETIL file it copies does."
+  },
+  "texts/romanized/P7D46A341.md": {
+   "content_note": "The e-text begins with chapter 2; the first chapter is not in it."
+  },
+  "texts/devanagari/P7F657FA1.md": {
+   "editor": null,
+   "source_edition": "London, 1911."
+  },
+  "texts/romanized/P648BFB4E.md": {
+   "editor": null,
+   "source_edition": "London, 1911."
+  },
+  "texts/romanized/P7F657FA1.md": {
+   "editor": null,
+   "source_edition": "London, 1911."
+  }
+ }
+}

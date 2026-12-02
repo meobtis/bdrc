@@ -1,5 +1,5 @@
 ---
-title: "Seven Works of Vasubandhu"
+title: "Triṃśikāvijñaptikārikāḥ"
 bdrc_id: PBD202F4D
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PBD202F4D"
 source_edition: "ed. Anacker, Stephan. Motilal Banarsidass, 1984."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogācāra/Triṃśikāvijñaptikārikāḥ.md"
 ---
-# Seven Works of Vasubandhu
+# Triṃśikāvijñaptikārikāḥ
 
 triṃśikāvijñaptikārikāḥ  
 |ṃamaḥ sarvabuddhabodhisattvebhyaḥ||

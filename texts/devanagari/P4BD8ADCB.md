@@ -1,5 +1,5 @@
 ---
-title: "Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā"
+title: "Sarvaśabdābhāvacarcā"
 bdrc_id: P4BD8ADCB
 language: sa
 script: deva
@@ -12,7 +12,7 @@ source_url: "https://github.com/Openpecha-Data/P4BD8ADCB"
 source_edition: "Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2007."
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/प्रमाण/सर्वशब्दभावचर्चा.md"
 ---
-# Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā
+# Sarvaśabdābhāvacarcā
 
 सर्वशब्दभावचर्चा
 

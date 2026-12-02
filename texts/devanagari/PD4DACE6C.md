@@ -4,11 +4,10 @@ bdrc_id: PD4DACE6C
 language: sa
 script: deva
 original_collection: DSBC
-editor: "Sriman Mahesvara"
 buddhist: true
+author: Maheśvara
 source_repository: "https://github.com/Openpecha-Data/PD4DACE6C"
 source_url: "https://github.com/Openpecha-Data/PD4DACE6C"
-source_edition: "ed. Sriman Mahesvara."
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/कोश/शब्दभेदप्रकाशः.md"
 ---
 # Śabdabhedaprakāśaḥ

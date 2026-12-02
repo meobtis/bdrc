@@ -15,6 +15,40 @@ source_url: "https://github.com/Openpecha-Data/P6DCC6AB4"
 
 bodhisattvasaṃghena | tad yathā avi(ka)lpena ca bodhisattvena mahāsattvena | avikalpaprabhāsena ca bodhisattvena mahāsattvena | avikalpaca(ndreṇa ca bodhisattvena mahāsattvena | nirvikalpasūre)ṇa ca | nirvikalpadharmanirdeśakuśalena ca | nirvikalpasvabhāvena ca | nirvikalpamatinā ca | nirvikalpanādena ca | nirvikalpaspharaṇena ca | nirvikalpasvareṇa ca | maheśvareṇa ca | nirvikalpamahāmaitrīsvareṇa ca | avalokiteśvareṇa (ca) bodhisattvena sārdhan (|)
 
+## §2
+
+§2 tatra khalu bhagavā(n anekaśatasahasrayā parṣadā parivṛtaḥ puraskṛto) dharmaṃ deśayati sma | yad uta dharmāṇāṃ nirvikalpatām ārabhya | atha khalu bhagavān samantāṃ sarvāvatīṃ bodhisattvaparṣadam avalokya bodhisattvān āmantrayate sma | dhārayata yūyaṃ kulaputrā avikalpapraveśāṃ nāma dhāraṇīṃ yām avikalpapraveśāṃ dhāraṇīṃ dhārayan bodhisattvo ma(hāsattvo buddhadharmān laghulaghu saṃpādayati ya)thākālaṃ ca viśeṣāya paraiti |
+
+## §3
+
+§3 atha tasyām eva parṣady avikalpaprabhāso nāma bodhisattvo mahāsattvaḥ | sa utthāyāsanād ekāṃsam uttarāsaṅgaṃ kṛtvā dakṣiṇañ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃs tenāñjaliṃ praṇamya bhagavantam etad avocat | ni(rvikalpapraveśāṃ nāma dhāraṇīṃ deśayatu bhagavan 1 |) yāṃ śrutvā bodhisattvā mahāsattvā dhārayiṣyanti | vācayiṣyanti | yoniśaś ca manasikariṣyanti | parebhyaś ca vistareṇa saṃprakāśayiṣyanti | evam ukte bhagavān āha | tena hi kulaputrāḥ 2 śṛṇu sādhu ca suṣṭhu ca manasikuru (|)bhāṣiṣye 'haṃ a(vikalpapraveśāṃ dhāraṇīṃ | sādhu bhagavann iti te bo)dhisattvā bhagavataḥ pratyaśrauṣuḥ |
+
+## §4
+
+§4 bhagavāṃs teṣām etad avocat | iha kulaputrā bodhisattvo mahāsattvo ’vikalpādhipateyaṃ dharmaṃ śrutvā avikalpam āśayaṃ sanniveśya sarvavikalpanimittāni parivarjayati | sa tatprathamataḥ prakṛtivikalpanimittāni pariva(rjayati sarvani | yad uta grāhyaṃ vā grāhakam vā | tatredaṃ) prakṛtivikalpanimittaṃ yat sāsrave vastuni nimittaṃ | sāsravaṃ punar vastu pañcopādānaskandhaḥ 1 | yad uta rūpopādānaskandhaḥ | vedanopādānaskandhaḥ | saṃjñopādānaskandhaḥ | saṃskāropādānaskandhaḥ | vijñānopādānaskandhaś ca | kathaṃ punas tāni vikalpanimittā(ni parivarjayati | ābhāsagamanayogenāmukhībhūtāny ama) nasikārataḥ |
+
+## §5
+
+§5 tasya tāni kramaśo vikalpanimittāni parivarjayataḥ | tadanyāni pratipakṣanirūpaṇavikalpanimittāni samudācaranty āmukhībhavanty ābhāsakaraṇayogena (|)yad uta dānanirūpaṇavikalpanimittaṃ | śīlanirūpaṇavikalpanimi(ttaṃ | kṣāntinirūpaṇavikalpanimittaṃ | vīryanirū)paṇavikalpanimittaṃ | dhyānanirūpaṇavikalpanimittaṃ | prajñānirūpaṇavikalpanimittaṃ | yad uta svabhāvanirūpaṇato vā | guṇanirūpaṇato vā | sāranirūpaṇato vā | sa tāny api pratipakṣanirūpaṇavikalpanimittāni amanasikārataḥ parivarjayati |
+
+## §6
+
+§6 tasya tāni pari(varjayataḥ tadanyāni tattvanirūpaṇavikalpani)mittāni samudācaranty āmukhībhavanty ābhāsagamanayogena | yad uta śūnyatānirūpaṇavikalpanimittaṃ | tathatānirūpaṇavikalpanimittaṃ | bhūtakoṭinirūpaṇavikalpanimittaṃ (|)(animitta)paramārthadharmadhātunirūpaṇavikalpanimittaṃ | yad uta svalakṣaṇanirūpaṇato vā | guṇanirū(pa)ṇato vā (sāranirūpaṇato vā | sa tāny api tattvanirūpaṇa)vikalpanimittāni amanasikārataḥ parivarjayati |
+
+## §7
+
+§7 tasya tāny api parivarjayato ’parāṇi prāptinirūpaṇavikalpanimittāni samudācaranty āmukhībhavanty ābhāsagamanayogena | tad yathā prathamabhūmiprāptinirūpaṇavikalpanimittaṃ | yāvad deśa(ma)bhūmiprāptinirūpaṇavika(lpanimittam | anutpattikadharmakṣāntiprāptinirū)paṇavikalpanimittaṃ
+
+| vyākaraṇaprāptinirūpaṇavikalpanimittaṃ | buddhakṣetrapariśuddhiprāptinirūpaṇavikalpanimittaṃ | sattvaparipākaprāptinirupaṇavikalpanimittaṃ | abhiṣekaprāptinirūpaṇavikalpanimittaṃ | yāvat sarvākārajñāprāptinirūpaṇavikalpanimittaṃ (| yad uta svalakṣaṇanirūpaṇato vā guṇanirūpaṇato v)ā sāranirūpaṇato vā | sa tāny api prāptinirūpaṇavikalpanimittāny amanasikārataḥ parivarjayati |
+
+## §8
+
+§8 evaṃ sa bodhisattvo mahāsattva etāni sarvākāravikalpanimittāny amanasikārataḥ parivarjayan suprayukto bhavaty avikalpena | na ca tāvad avikalpaṃ dhātuṃ spṛśati (| asti tv eṣa yoniśaḥsamādhir avikalpadhātuṃ) sparśanāyai (|)sa tasya samyakprayogasya bhāvanānvayād bahulīkaraṇānvayāt samyaṅmanasikārānvayād anabhisaṃskārād anābhogato vāvikalpaṃ dhātuṃ spṛśati | krameṇa ca pariśodhayati |
+
+## §9
+
+§9 kena kāraṇena kulaputrā avikalpadhātur avikalpa ity ucyate | sa(rvavikalpanirūpaṇasamatikrāntatām upādāya | de)śanādarśanāvikalpasamatikrāntatām upādāya | sarvavikalpanimittasamatikrāntatām upādāya | sarvendriyavikalpasamatikrāntatām upādāya | sarvaviṣayavikalpasamatikrāntatām upādāya | sarvavijñaptivikalpasamatikrāntatām upādāya | sarvakleśopakle(śajñeyāvaraṇanirālayatāṃ copādāya | tenocya)te ’vikalpo dhatur avikalpa iti |
+
 ## §10
 
 §10 katarat tad avikalpaṃ (| avikalpo) ’rūpo ’nidarśano ’pratiṣṭhito ’nābhāso ’vijñapty aniketana iti | avikalpadhātupratiṣṭhito hi bodhisattvo mahāsattvo jñeyanirviśiṣṭena nirvikalpena jñānenākāśasamatalān 1 sarvadharmān paśyati | (tatpṛṣṭhalabdhena jñānena māyāmarīcisvapnapratibhā)sapratiśrutkāpratibimbodakacandranirmitasamān sarvadharmān paśyati | tato mahāsukhavihāravibhutvavaipulyatāñ
@@ -70,37 +104,3 @@ avikalpasukhaṃ tasmād bodhisattvo ’dhigacchati || 2 ||
 ## §18
 
 §18
-
-## §2
-
-§2 tatra khalu bhagavā(n anekaśatasahasrayā parṣadā parivṛtaḥ puraskṛto) dharmaṃ deśayati sma | yad uta dharmāṇāṃ nirvikalpatām ārabhya | atha khalu bhagavān samantāṃ sarvāvatīṃ bodhisattvaparṣadam avalokya bodhisattvān āmantrayate sma | dhārayata yūyaṃ kulaputrā avikalpapraveśāṃ nāma dhāraṇīṃ yām avikalpapraveśāṃ dhāraṇīṃ dhārayan bodhisattvo ma(hāsattvo buddhadharmān laghulaghu saṃpādayati ya)thākālaṃ ca viśeṣāya paraiti |
-
-## §3
-
-§3 atha tasyām eva parṣady avikalpaprabhāso nāma bodhisattvo mahāsattvaḥ | sa utthāyāsanād ekāṃsam uttarāsaṅgaṃ kṛtvā dakṣiṇañ jānumaṇḍalaṃ pṛthivyāṃ pratiṣṭhāpya yena bhagavāṃs tenāñjaliṃ praṇamya bhagavantam etad avocat | ni(rvikalpapraveśāṃ nāma dhāraṇīṃ deśayatu bhagavan 1 |) yāṃ śrutvā bodhisattvā mahāsattvā dhārayiṣyanti | vācayiṣyanti | yoniśaś ca manasikariṣyanti | parebhyaś ca vistareṇa saṃprakāśayiṣyanti | evam ukte bhagavān āha | tena hi kulaputrāḥ 2 śṛṇu sādhu ca suṣṭhu ca manasikuru (|)bhāṣiṣye 'haṃ a(vikalpapraveśāṃ dhāraṇīṃ | sādhu bhagavann iti te bo)dhisattvā bhagavataḥ pratyaśrauṣuḥ |
-
-## §4
-
-§4 bhagavāṃs teṣām etad avocat | iha kulaputrā bodhisattvo mahāsattvo ’vikalpādhipateyaṃ dharmaṃ śrutvā avikalpam āśayaṃ sanniveśya sarvavikalpanimittāni parivarjayati | sa tatprathamataḥ prakṛtivikalpanimittāni pariva(rjayati sarvani | yad uta grāhyaṃ vā grāhakam vā | tatredaṃ) prakṛtivikalpanimittaṃ yat sāsrave vastuni nimittaṃ | sāsravaṃ punar vastu pañcopādānaskandhaḥ 1 | yad uta rūpopādānaskandhaḥ | vedanopādānaskandhaḥ | saṃjñopādānaskandhaḥ | saṃskāropādānaskandhaḥ | vijñānopādānaskandhaś ca | kathaṃ punas tāni vikalpanimittā(ni parivarjayati | ābhāsagamanayogenāmukhībhūtāny ama) nasikārataḥ |
-
-## §5
-
-§5 tasya tāni kramaśo vikalpanimittāni parivarjayataḥ | tadanyāni pratipakṣanirūpaṇavikalpanimittāni samudācaranty āmukhībhavanty ābhāsakaraṇayogena (|)yad uta dānanirūpaṇavikalpanimittaṃ | śīlanirūpaṇavikalpanimi(ttaṃ | kṣāntinirūpaṇavikalpanimittaṃ | vīryanirū)paṇavikalpanimittaṃ | dhyānanirūpaṇavikalpanimittaṃ | prajñānirūpaṇavikalpanimittaṃ | yad uta svabhāvanirūpaṇato vā | guṇanirūpaṇato vā | sāranirūpaṇato vā | sa tāny api pratipakṣanirūpaṇavikalpanimittāni amanasikārataḥ parivarjayati |
-
-## §6
-
-§6 tasya tāni pari(varjayataḥ tadanyāni tattvanirūpaṇavikalpani)mittāni samudācaranty āmukhībhavanty ābhāsagamanayogena | yad uta śūnyatānirūpaṇavikalpanimittaṃ | tathatānirūpaṇavikalpanimittaṃ | bhūtakoṭinirūpaṇavikalpanimittaṃ (|)(animitta)paramārthadharmadhātunirūpaṇavikalpanimittaṃ | yad uta svalakṣaṇanirūpaṇato vā | guṇanirū(pa)ṇato vā (sāranirūpaṇato vā | sa tāny api tattvanirūpaṇa)vikalpanimittāni amanasikārataḥ parivarjayati |
-
-## §7
-
-§7 tasya tāny api parivarjayato ’parāṇi prāptinirūpaṇavikalpanimittāni samudācaranty āmukhībhavanty ābhāsagamanayogena | tad yathā prathamabhūmiprāptinirūpaṇavikalpanimittaṃ | yāvad deśa(ma)bhūmiprāptinirūpaṇavika(lpanimittam | anutpattikadharmakṣāntiprāptinirū)paṇavikalpanimittaṃ
-
-| vyākaraṇaprāptinirūpaṇavikalpanimittaṃ | buddhakṣetrapariśuddhiprāptinirūpaṇavikalpanimittaṃ | sattvaparipākaprāptinirupaṇavikalpanimittaṃ | abhiṣekaprāptinirūpaṇavikalpanimittaṃ | yāvat sarvākārajñāprāptinirūpaṇavikalpanimittaṃ (| yad uta svalakṣaṇanirūpaṇato vā guṇanirūpaṇato v)ā sāranirūpaṇato vā | sa tāny api prāptinirūpaṇavikalpanimittāny amanasikārataḥ parivarjayati |
-
-## §8
-
-§8 evaṃ sa bodhisattvo mahāsattva etāni sarvākāravikalpanimittāny amanasikārataḥ parivarjayan suprayukto bhavaty avikalpena | na ca tāvad avikalpaṃ dhātuṃ spṛśati (| asti tv eṣa yoniśaḥsamādhir avikalpadhātuṃ) sparśanāyai (|)sa tasya samyakprayogasya bhāvanānvayād bahulīkaraṇānvayāt samyaṅmanasikārānvayād anabhisaṃskārād anābhogato vāvikalpaṃ dhātuṃ spṛśati | krameṇa ca pariśodhayati |
-
-## §9
-
-§9 kena kāraṇena kulaputrā avikalpadhātur avikalpa ity ucyate | sa(rvavikalpanirūpaṇasamatikrāntatām upādāya | de)śanādarśanāvikalpasamatikrāntatām upādāya | sarvavikalpanimittasamatikrāntatām upādāya | sarvendriyavikalpasamatikrāntatām upādāya | sarvaviṣayavikalpasamatikrāntatām upādāya | sarvavijñaptivikalpasamatikrāntatām upādāya | sarvakleśopakle(śajñeyāvaraṇanirālayatāṃ copādāya | tenocya)te ’vikalpo dhatur avikalpa iti |

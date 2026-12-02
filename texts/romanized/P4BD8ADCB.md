@@ -1,5 +1,5 @@
 ---
-title: "Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā"
+title: "Sarvaśabdābhāvacarcā"
 bdrc_id: P4BD8ADCB
 language: sa
 script: iast
@@ -18,7 +18,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/प्रमाण/सर्वशब्दभावचर्चा.md"
 ---
-# Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā
+# Sarvaśabdābhāvacarcā
 
 sarvaśabdabhāvacarcā
 

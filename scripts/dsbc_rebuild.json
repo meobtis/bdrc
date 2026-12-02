@@ -1,6 +1,8 @@
 {
  "comment": "DSBC-origin BDRC e-texts whose text is rebuilt from the dsbc repository (sibling directory ../dsbc): BDRC file -> DSBC file. A file is listed only where at least 94% of each text is found in the other (letters only, in overlapping runs of 24). Files holding only part of a DSBC book, or with no confident match, are not listed.",
  "files": {
+  "texts/romanized/P4017BDA1.md": "texts/romanized/sūtrapiṭaka/tantra/yogottara tantra/Advayasiddhiḥ.md",
+  "texts/romanized/P499E311E.md": "texts/romanized/śāstrapiṭaka/śilpaśāstra/Ātreyatilakam.md",
   "texts/devanagari/P006821F7.md": "texts/devanagari/शास्त्रपिटक/महायोगतन्त्रटिका/ज्ञानसिद्धिः.md",
   "texts/devanagari/P01011D30.md": "texts/devanagari/शास्त्रपिटक/प्रमाण/वादन्यायटीका.md",
   "texts/devanagari/P04938C38.md": "texts/devanagari/विनयपिटक/सद्धर्म-पाराजिका.md",

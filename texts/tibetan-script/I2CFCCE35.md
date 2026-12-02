@@ -4,6 +4,7 @@ bdrc_id: I2CFCCE35
 language: sa
 script: tibt
 buddhist: true
+duplicate_of: "I0D24F54F"
 bdrc_work: MW30541
 copyright_status: CopyrightPublicDomain
 access: AccessOpen

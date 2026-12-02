@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Vajradevīstotram"
 bdrc_id: P333EE6AA
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P333EE6AA"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/vajrayoginī/Vajradevīstotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Vajradevīstotram
 
 vajradevīstotram  
 ācāryanāgārjunaviracitam

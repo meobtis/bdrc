@@ -9,10 +9,6 @@ source_url: "https://github.com/Openpecha-Data/PFB7A4F47"
 ---
 # Maitreyavyākaraṇa
 
-## colophon
-
-maitreyavyākaraṇaṃ samāptam ||
-
 ## nidāna
 
 ...
@@ -326,3 +322,7 @@ ko vidvān na prasīdeta api kṛṣṇāsu jātiṣu || 107 ||
 
 tasmād ihātmakāmena māhātmyam abhikāṅkṣatāḥ |  
 saddharmo gurukartavyaḥ smaratā buddhaśāsanam || 108 ||
+
+## colophon
+
+maitreyavyākaraṇaṃ samāptam ||

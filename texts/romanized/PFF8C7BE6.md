@@ -1,5 +1,5 @@
 ---
-title: "Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā"
+title: "Sarvaśabdābhāvacarcā"
 bdrc_id: PFF8C7BE6
 language: sa
 script: iast
@@ -12,7 +12,7 @@ source_url: "https://github.com/Openpecha-Data/PFF8C7BE6"
 source_edition: "Arbeitskreis Fur Tibetische Und Buddhistische Studien, Universitat Wien, 2007."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Sarvaśabdabhāvacarcā.md"
 ---
-# Jñānaśrimitra’s Anupalabdhirahasya and Sarvaśabdābhāvacarcā
+# Sarvaśabdābhāvacarcā
 
 Sarvaśabdabhāvacarcā
 
@@ -115,7 +115,7 @@ bhaṭṭas tu paryudāsapakṣe'pi yathoktaṃ pratiyoginam anapekṣyānyamāt
 
 tasmād upalambhayogyatāprāptasyānupalambha ity eva dṛśyānupa labdher lakṣaṇam| sa ca yathoktapratiyogyupalambharūpatayā siddhasyābhāvasya vyavahārikasyaivāvatiṣṭhata iti na nyāyaśāstrayor uparodhaḥ| ekendriyagrāhyopanyāsas tu ghaṭādyudāharaṇāpekṣa eva mantavya iti sthitam|
 
-tatra, yadā tāvat timirālokasañjñite ākāśapradeśe dśyamāne devakulādau vā bheryādiravābhāvaṃ pratipadyate, tadā tad eva tadekākāroparaktajñānaviṣayībhavajjñānaṃ va tādṛśaṃ niyataprāptikapratyakṣodayasya niṣedhyasya tajjñānasya vā paryudāso'nupalabdhiḥ|
+tatra, yadā tāvat timirālokasañjñite ākāśapradeśe dṛśyamāne devakulādau vā bheryādiravābhāvaṃ pratipadyate, tadā tad eva tadekākāroparaktajñānaviṣayībhavajjñānaṃ va tādṛśaṃ niyataprāptikapratyakṣodayasya niṣedhyasya tajjñānasya vā paryudāso'nupalabdhiḥ|
 
 avyāpṛtacakṣus tu rasādis tajjñānaṃ vā'ntato manaskārākāro jñeyaparyudāsaḥ| tatsaṃvedanaṃ ca paryudāsaḥ|
 

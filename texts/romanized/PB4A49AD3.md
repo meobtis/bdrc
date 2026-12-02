@@ -1,5 +1,5 @@
 ---
-title: "Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās"
+title: "Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha"
 bdrc_id: PB4A49AD3
 language: sa
 script: iast
@@ -9,7 +9,7 @@ buddhist: true
 source_repository: "https://github.com/Openpecha-Data/PB4A49AD3"
 source_url: "https://github.com/Openpecha-Data/PB4A49AD3"
 ---
-# Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās
+# Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha
 
 namo buddhāya |  
 [abhyarcana]  
@@ -667,7 +667,6 @@ aviparyāsānāṃ piṇḍārthaḥ / vyañjanāviparyāsena śamathanimittaṃ
 
 ānuttaryaparicchedaḥ pañcamaḥ //
 
-Mvbh 77  
 // samāpto madhyāntavibhāgaḥ //
 
 // vyākhyām imām upanibadhya yad asti puṇyaṃ

@@ -1,5 +1,5 @@
 ---
-title: "Bodhisattva-prātimokṣa-sūtram"
+title: "Vinayaviniścaya-Upāliparipṛcchā"
 bdrc_id: P55C7DD5F
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P55C7DD5F"
 source_edition: "ed. Dutt, Nalinaksa. Calcutta Oriental Press, 1931."
 rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/mahāyānasūtra/Vinayaviniścaya upāliparipṛcchā.md"
 ---
-# Bodhisattva-prātimokṣa-sūtram
+# Vinayaviniścaya-Upāliparipṛcchā
 
 vinayaviniścaya upāliparipṛcchā
 

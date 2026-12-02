@@ -1,5 +1,5 @@
 ---
-title: "Aririab"
+title: "Maitreyavyākaraṇa"
 bdrc_id: P4CCCCB2A
 language: sa
 script: iast
@@ -18,7 +18,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/महायानसूत्र/मैत्रेयव्याकरण.md"
 ---
-# Aririab
+# Maitreyavyākaraṇa
 
 maitreyavyākaraṇa
 
@@ -34,11 +34,7 @@ trilokasyānukampārthaṃ śāstāraṃ paripṛcchati|| (1)
 
 yo (')sāv anāgato buddho nirddiṣṭo lokanāyakaḥ
 
-maitreya iti nāmnā[sau] sūtre pūrvvāparāntake||
-
-(2)
-
-(1)
+maitreya iti nāmnā[sau] sūtre pūrvvāparāntake|| (2)
 
 tasyāhaṃ visataraṃ sarvvaṃ śrotum icchāmi nāyaka
 
@@ -78,8 +74,6 @@ nirāmayāś ca te satvā vītaśokā mahotsavāḥ|
 varṇṇavanto maheśākhyā mahānagnabalānvitāḥ|| (11)
 
 trayo rogā bhaviṣyanti icchā anasanaṃ jarā|
-
-(2)
 
 pañcavarṣaśatā kanyā svāmino varayiṣyati|| (12)
 
@@ -123,8 +117,6 @@ prasādayiṣyati dharmmeṇa samena sa narādhipaḥ|
 
 mahānidhayaś catvāro niyutāḥ śatalakṣitāḥ|| (22)
 
-(3)
-
 bhaviṣyanti tadā tasya rājñaḥ saṃkhasya bhūpateḥ|
 
 piṅgalaś ca kaliṅgeṣva mithilāyāñ ca pāṇḍukaḥ|| (23)
@@ -135,7 +127,7 @@ caturbhir ebhir nnidhibhiḥ sa rājā susamanvitaḥ|| (24)
 
 bhaviṣyati mahāvīraḥ śatapuṇyavaloditaḥ|
 
-brahmaṇas tasya rājñasya subrahmā nāma purohitaḥ|| (25)
+brahmaṇas tasya rājñasya subrahmā nāma purohitaḥ||(25)
 
 bahuśrutaś caturvveda upādhyāyo bhaviṣyati|
 
@@ -156,8 +148,6 @@ daśamāsāṃś ca nikhilāṃ dhārayitvā mahādyutim|| (29)
 supuṣpite ca udyāne gatvā maitreyamātaraḥ|
 
 mahatyā rāja-ṛddhyā ca nānāpakṣini nādite|| (30)
-
-(4)
 
 na niṣaṇṇā nipannā vā sthitā sā dharmmacāriṇī|
 
@@ -193,8 +183,6 @@ na punar āgamiṣyāmi nirvvāṣyāmi nirāsravaḥ|| (38)
 
 śītoṣṇa vāridhārābhiḥ snāpayiṣyanti pannagāḥ|
 
-(5)
-
 divyāsvarāṇi puṣpāṇi prakṣepsyanti divaukasaḥ|| (39)
 
 svetañ cāsya mahacchattraṃ hemadaṇḍaṃ manoramaṃ|
@@ -227,8 +215,6 @@ narādhipaś cakravarttī buddho vā dvipadottamaḥ|| (46)
 
 sa ca yauvanasaṃprāpto maitreyaḥ puruṣottamaḥ|
 
-(6)
-
 cintayiṣyati dharmmātmā duḥkhitā khalv iyaṃ prajā|| (47)
 
 brahmasvaro mahāghoṣo hemavarṇṇo mahādyutiḥ|
@@ -256,8 +242,6 @@ brāhmaṇānāṃ sahasrāṇi vikariṣyanti tatkṣaṇaṃ|
 tasya yūpasya maitreyo dṛṣṭvā cainām anityatām|| (53)
 
 kṛtsnaṃ vicintya saṃsāraṃ pravra[jyā]ṃ rocayiṣyati|
-
-(7)
 
 yatv ahaṃ pravrajitveha spṛśeyam amṛtaṃ padam|| (54)
 
@@ -292,8 +276,6 @@ taṃ cāsya dharmmaṃ saṃśrutya pratipadyanti śāsane|| (61)
 
 supuṣpite tā ca udyāne sannipāto bhaviṣyati|
 
-(8)
-
 paripūrṇṇaṃ yojanaśataṃ paryantasya bhaviṣyati|| (62)
 
 tataḥ śrutvā narapatiḥ saṃkho rājā mahāyaśāḥ|
@@ -325,8 +307,6 @@ pravrajyām upayāsyanti maitreyasyānuśāsane|
 tataḥ kāruṇikaḥ śāstā maitreyo dvipadottamaḥ|| (69)
 
 samitiṃ vyavalokyātha idam arthaṃ pravakṣyati|
-
-(9)
 
 sarvve te śākyasiṃhena muniśreṣṭhe\<na> tāyinā|| (70)
 
@@ -361,15 +341,13 @@ prātihārakapa<\<kṣa>>ñ ca aṣṭāṅgaṃ susamāhitāḥ|
 
 upavāsam upoṣitvā āgatā mama śāsane|| (77)
 
-(10)
-
 tenaiva preritāḥ sarvve mamāpy ete pratīcchitāḥ|
 
 gaṇaśreṣṭhena muninā parīttā bhūrimedhasā|| (78)
 
 prasannāṃ janatāṃ dṛṣṭvā satyāni kathayiṣyati|
 
-śrutvā ca te tadā dharmmaṃ prāpsyanti padam uttamaṃ|| (79)
+śrutvā ca te tadā dharmmaṃ prāpsyanti padam uttamaṃ||(79)
 
 prātihāryatrayeṇāsau śrāvakān vinayiṣyati|
 
@@ -396,8 +374,6 @@ tataḥ praviśatas tasya ramyāṃ ketumatīṃ purīṃ|
 māndāravāṇi puṣpāṇi prakṣepsyanti divaukasaḥ|| (85)
 
 catvāraś ca mahārājāḥ śakraś ca tridaśādhipaḥ|
-
-(11)
 
 brahmā devagaṇaiḥ sārddhaṃ pūjān tasya kariṣyati|| (86)
 
@@ -426,8 +402,6 @@ prahṛṣṭaḥ prāñjaliṃ kṛtvā stoṣyate lokanāyakaṃ|
 namas te puruṣājanya namas te puruṣottama|| (92)
 
 anukampasva janatāṃ bhagavān agrapudgala|
-
-(12)
 
 śuddhāvāsasahasraiś ca bahubhiḥ parivāritaḥ|| (93)
 
@@ -471,8 +445,6 @@ deśayiṣyati saddharmmaṃ sarvvabhūtānukampakaḥ|
 
 śataṃ lakṣasahasrāṇi prāṇināṃ sa vināyakaḥ|| (102)
 
-(13)
-
 vinayitvā ca saddharmme tato nirvvāṇam eṣyati|
 
 tasmiṃś ca nirvvṛte dhīre maitreye dvipadottame|| (103)
@@ -501,6 +473,4 @@ yo hy asmin dharmmavinaye apramattaś ca bhaviṣyati|
 prahāya jātisaṃsāraṃ  
 duḥkhasyāntaṃ kariṣyati||
 
-|| maitreyavyakāraṇaṃ samāptaṃ|| ||
-
-(14)
+|| maitreyavyakāraṇaṃ samāptaṃ||||

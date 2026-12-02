@@ -1,5 +1,5 @@
 ---
-title: "Buddhist Himalaya Vol.1, No.2."
+title: "Āryānityatā sūtram"
 bdrc_id: P221EF8EE
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/P221EF8EE"
 source_edition: "ed. Shakya, M. B. Nagarjuna Institute of Exact Methods, 1988."
 rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/mahāyānasūtra/Āryānityatā sūtram.md"
 ---
-# Buddhist Himalaya Vol.1, No.2.
+# Āryānityatā sūtram
 
 āryānityatā sūtram
 

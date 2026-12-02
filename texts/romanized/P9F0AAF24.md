@@ -81,10 +81,7 @@ evaṃ vedanā saṃjñā saṃskārā vijñānaṃ subhūte utpadyate ca vyayat
 evaṃ vaded rūpam ātmā vātmīyaṃ veti tam ahaṃ bāhyaṃ pṛthagjanapakṣāvasthitaṃ mithyādṛṣṭikaṃ  
 vadāmi||
 
-yaḥ kaścit subhūte evaṃ vaded vedanā saṃjñā saṃskārā vijñānam ātmā vātmīyaṃ veti tam apy ahaṃ bāhyaṃ pṛthagjana-
-
-pakṣāvasthitaṃ mithyādṛṣṭikaṃ  
-vadāmi||
+yaḥ kaścit subhūte evaṃ vaded vedanā saṃjñā saṃskārā vijñānam ātmā vātmīyaṃ veti tam apy ahaṃ bāhyaṃ pṛthagjanapakṣāvasthitaṃ mithyādṛṣṭikaṃ vadāmi||
 
 2 yo'pi subhūte
 
@@ -93,10 +90,7 @@ bāhyaṃ pṛthagjanapakṣāvasthitaṃ mithyādṛṣṭikaṃ vadāmi||
 
 yaḥ kaścit subhū te evaṃ vaded vedanā saṃjñā saṃskārā
 
-vijñānaṃ pūrvakṛtahetukaṃ
-
-veśvaranirmāṇahetukaṃ vāhetupratyayaṃ vā tam apy ahaṃ bāhyaṃ pṛthagjanapakṣāvasthitaṃ mithyādṛṣṭikaṃ  
-vadāmi||
+vijñānaṃ pūrvakṛtahetukaṃ veśvaranirmāṇahetukaṃ vāhetupratyayaṃ vā tam apy ahaṃ bāhyaṃ pṛthagjanapakṣāvasthitaṃ mithyādṛṣṭikaṃ vadāmi||
 
 3 yo'pi subhūte evaṃ vaded rūpaṇālakṣaṇaṃ rūpam anubhavalakṣaṇā vedanā saṃjānanālakṣaṇā saṃjñā abhisaṃskāralakṣaṇāḥ saṃskārā vijā nanālakṣaṇaṃ vijñānaṃ
 
@@ -191,9 +185,7 @@ upalabhate sa rūpe rūpadṛṣṭim upalabhate| yo rūpe rūpadṛṣṭim
 
 upalabhate sa rūpe sarvam upalabhate| yo rūpe sarvam upalabhate sa rūpe sarvaṃ nopalabhate| yo rūpe sarvam upalabhamānaḥ sarvaṃ nopalabhate sa tasya bhavaty upalambhaḥ pariniṣpannaḥ| sa tam upalambhaṃ niśritya śrāvakayānena pratyekabuddhayānena vā tāvan na niryāti| kaḥ punar vādo mahāyānena||
 
-yaḥ kaścit subhūte vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne
-
-'bhūtaparikalpamātraṃ bhrāntimātraṃ na samanupaśyati sa
+yaḥ kaścit subhūte vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne 'bhūtaparikalpamātraṃ bhrāntimātraṃ na samanupaśyati sa
 
 vijñāne vijñānam upalabhate| yo vijñāne vijñānam upalabhate
 
@@ -242,8 +234,8 @@ evaṃ vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte
 
 bodhisattvasya yathārutābhiniveśavyāhārāsamudācāraḥ
 
-satkāyadṛṣṭyasamudācāraḥ| punarbhavatṛṣṇāsamudācāro
-
+satkāyadṛṣṭyasamudācāraḥ|  
+punarbhavatṛṣṇāsamudācāro  
 vibhavaparyeṣṭyasamudācāro  
 vijñāne parijñātaliṅgam||
 
@@ -276,10 +268,7 @@ bodhisattvo'sti tayā tathāstitayā nāstitayā vā samanupaśyaty
 atattvajño bodhisattva  
 iti veditavyaḥ||
 
-rūpaṃ sacet subhūte bodhisattvo'nastitayātathāstitayānasti-
-
-nāstitayā samanupaśyati  
-tattvajño bodhisattva iti veditavyaḥ||
+rūpaṃ sacet subhūte bodhisattvo'nastitayātathāstitayānastināstitayā samanupaśyati tattvajño bodhisattva iti veditavyaḥ||
 
 vedanāṃ saṃjñāṃ saṃskārān vijñānaṃ sacet subhūte bodhisattvo'nastitayātathāstitayānastinā stitayā samanupaśyati
 
@@ -345,10 +334,7 @@ rūpe subhūte rūpaṃ
 parimārgamāṇo bodhisattvaḥ tac cānupalabhamāno rūpam anābhāsīkṛtya rūpadharmasamatāṃ ca prati  
 vidhya kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbudhyate||
 
-vedanāyāṃ saṃjñāyāṃ
-
-saṃskāreṣu vijñāne subhūte vijñānaṃ parimārgamāṇo bodhisattvaḥ tac cānupalabhamāno vijñānam  
-anābhāsīkṛtya vijñānadharmasamatāṃ ca pratividhya kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbudhyate||
+vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte vijñānaṃ parimārgamāṇo bodhisattvaḥ tac cānupalabhamāno vijñānam anābhāsīkṛtya vijñānadharmasamatāṃ ca pratividhya kṣipram anuttarāṃ samyaksaṃbodhim abhisaṃbudhyate||
 
 pragṛhyālabhya dharmāgryaṃ
 
@@ -376,8 +362,7 @@ niścalo dharmadhātoś ca
 
 sarvajñatvaṃ nigacchati||4||
 
-rūpe subhūte nirartham  
-apārthaṃ mahārthaṃ yathābhūtaṃ prajānan bodhisattvaḥ kṣipram anuttarāṃ samyaksaṃbodhiṃ abhisaṃbudhyate||
+rūpe subhūte nirartham apārthaṃ mahārthaṃ yathābhūtaṃ prajānan bodhisattvaḥ kṣipram anuttarāṃ samyaksaṃbodhiṃ abhisaṃbudhyate||
 
 vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte nirartham
 
@@ -466,9 +451,7 @@ rūpe subhūte bodhisattva imān pañca mānān parivarjayitvā
 
 rūpasvabhāvaṃ nopalabhate| rūpasvabhāvam anupalabhamāno
 
-rūpe rūpaṃ nopalabhate| rūpe rūpam anupalabhamāno
-
-rūpe rūpam upalabhate| yo rūpe rūpopalambhaḥ sa eva
+rūpe rūpaṃ nopalabhate| rūpe rūpam anupalabhamāno rūpe rūpam upalabhate| yo rūpe rūpopalambhaḥ sa eva
 
 rūpe rūpānupalambhaḥ| sa tena rūpopalambhānupalambhena
 
@@ -510,9 +493,7 @@ pañca vimatīḥ parijñāya parivarjayitavyāḥ| dharmavimatir gatiduḥkhavi
 
 rūpe subhūte bodhisattva imāḥ pañca vimatīḥ parivarjayitvā rūpasvabhāvaṃ nopalabhate| rūpasvabhāvam anupalabhamāno rūpe rūpaṃ nopalabhate| rūpe rūpam anupalabhamāno rūpe rūpam upalabhate| yo rūpe rūpopalambhaḥ sa eva rūpe rūpānupalambhaḥ| sa tena rūpopalambhānupalambhena sarvaprakāraṃ rūpam abhibhūya niryāti yad utānuttarāyai samyaksaṃbodhaye||
 
-vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte bodhisattva imāḥ pañca vimatīḥ parivarjayitvā vijñānasvabhāvaṃ nopalabhate| vijñānasvabhāvam anupalabhamāno vijñāne
-
-vijñānaṃ nopalabhate| vijñāne vijñānam anupalabhamāno vijñāne vijñānam upalabhate| yo vijñāne vijñānopalambhaḥ sa eva vijñāne vijñānānupalambhaḥ| sa tena vijñānopalambhānupalambhena sarvaprakāraṃ vijñānam abhibhūya niryāti yad utānuttarāyai samyaksaṃbodhaye||
+vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte bodhisattva imāḥ pañca vimatīḥ parivarjayitvā vijñānasvabhāvaṃ nopalabhate| vijñānasvabhāvam anupalabhamāno vijñāne vijñānaṃ nopalabhate| vijñāne vijñānam anupalabhamāno vijñāne vijñānam upalabhate| yo vijñāne vijñānopalambhaḥ sa eva vijñāne vijñānānupalambhaḥ| sa tena vijñānopalambhānupalambhena sarvaprakāraṃ vijñānam abhibhūya niryāti yad utānuttarāyai samyaksaṃbodhaye||
 
 rūpe subhūte bodhisattvaḥ paryeṣan rūpaṃ dharmaṃ deśayan rūpe kāyavāṅmanaskarma pariśodhayaṃs tad rūpaṃ yathārutaṃ yathādṛṣṭi yathākhyātaṃ paryeṣate dharmaṃ deśayati| tasmiṃś ca kāyavāṅmanaskarma pariśodhayati| rūpe'paryeṣako bodhisattvo'samyagvākkarmakathitā veditavyaḥ| tasmiṃś ca rūpe'pariśuddhakāyavāṅmanaskarmā bodhisattvo veditavyaḥ||
 
@@ -549,9 +530,7 @@ abhisaṃbudhyate| evaṃ rūpe'vavadamāno bodhisattvo mahāsattvaḥ samyagava
 
 vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte bodhisattvaś cittaṃ samādhātukāmaḥ tac ca vijñānam adhyātmam adhimucyamāno dvaye dvayam upalabhate| adhimokṣyavijñānam adhimokṣavijñānaṃ ca| tatra yo bodhisattvo vijñāne yathādhimokṣyam adhimokṣam avavadate yathādhimokṣaṃ vādhimokṣyam avavadate vijñāne'samyagavavaditā bodhisattvo veditavyaḥ||
 
-tat kasya hetoḥ| na hi subhūte adhimokṣyavijñānam adhimokṣavijñānāt pṛthaglakṣaṇaṃ vidyate| sacet subhūte adhimokṣyavijñānam adhimokṣavijñānāt pṛthaglakṣaṇaṃ vidyate nānādhimuktānāṃ sattvānāṃ samādhimokṣye'bhinnāni darśanāny upalabhyeran| na ca svapnādiṣv anālambanādhimokṣa upalabhyeta| bālapṛthagjanāś ca vijñāne
-
-tattvadarśino bhaveyuḥ| na ca siddhe yukte nirvikalpādhimokṣe cādhimokṣyavijñānam anuvarteta| yasmāt tarhi subhūte nānādhimuktānāṃ sattvānāṃ samādhimokṣye bhinnāni darśanāni pravartante| svapnādiṣu cānālambanādhimokṣa upalabhyate| na ca bālapṛthagjanā vijñāne tattvadarśino bhavanti| siddhe yukte nirvikalpādhimokṣe cādhimokṣyavijñānam anuvartate| tasmād adhimokṣyavijñānam apṛthaglakṣaṇam adhimokṣavijñānād bodhisattvena
+tat kasya hetoḥ| na hi subhūte adhimokṣyavijñānam adhimokṣavijñānāt pṛthaglakṣaṇaṃ vidyate| sacet subhūte adhimokṣyavijñānam adhimokṣavijñānāt pṛthaglakṣaṇaṃ vidyate nānādhimuktānāṃ sattvānāṃ samādhimokṣye'bhinnāni darśanāny upalabhyeran| na ca svapnādiṣv anālambanādhimokṣa upalabhyeta| bālapṛthagjanāś ca vijñāne tattvadarśino bhaveyuḥ| na ca siddhe yukte nirvikalpādhimokṣe cādhimokṣyavijñānam anuvarteta| yasmāt tarhi subhūte nānādhimuktānāṃ sattvānāṃ samādhimokṣye bhinnāni darśanāni pravartante| svapnādiṣu cānālambanādhimokṣa upalabhyate| na ca bālapṛthagjanā vijñāne tattvadarśino bhavanti| siddhe yukte nirvikalpādhimokṣe cādhimokṣyavijñānam anuvartate| tasmād adhimokṣyavijñānam apṛthaglakṣaṇam adhimokṣavijñānād bodhisattvena
 
 draṣṭavyam| nānyatra sanimittadṛṣṭiko vijñānādhimokṣas tathā yathā samutpannaṃ tad adhimokṣyavijñānam| tasmād artho'nyaḥ khyāti||
 
@@ -589,10 +568,7 @@ vedānāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte bodhisattvena
 
 mahāsattvena pañcākāropekṣā bhāvayitavyā| asaddṛṣṭyasaṃkleśopasaṃhāropekṣā sarvadoṣaparivarjanāsaṃkleśopasaṃhāropekṣā sarvaguṇaparigrahāsaṃkleśopasaṃhāropekṣopekṣā mahopekṣā ca||
 
-rūpe subhūte dānapāramitāyāṃ
-
-prayuktena bodhisattvena mahāsattvena pañcākāraṃ dānaṃ bhāvayitavyam pratijñādānam āmiṣābhayapratipattidānaṃ  
-dharmapratipattidānaṃ dānaṃ mahādānaṃ ca||
+rūpe subhūte dānapāramitāyāṃ prayuktena bodhisattvena mahāsattvena pañcākāraṃ dānaṃ bhāvayitavyam pratijñādānam āmiṣābhayapratipattidānaṃ dharmapratipattidānaṃ dānaṃ mahādānaṃ ca||
 
 vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte dānapāramitāyāṃ prayuktena bodhisattvena mahāsattvena pañcākāraṃ dānaṃ bhāvayitavyam| pratijñādānaṃ āmiṣābhayapratipattidānaṃ
 
@@ -611,9 +587,7 @@ vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte kṣāntipāra
 
 rūpe subhūte vīryapāramitāyāṃ prayuktena bodhisattvena mahāsattvena pañcākāraṃ vīryaṃ bhāvayitavyam| uddeśasvādhyāyacittavīryaṃ sarvadoṣaparivarjanavīryaṃ sarvaguṇaparigrahavīryaṃ vīryaṃ mahāvīryaṃ ca||
 
-vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte
-
-vīryapāramitāyāṃ prayuktena bodhisattvena mahāsattvena pañcākāraṃ vīryaṃ bhāvayitavyam| uddeśasvādhyāyacittavīryaṃ sarvadoṣaparivarjanavīryaṃ sarvaguṇaparigrahavīryaṃ vīryaṃ mahāvīryaṃ ca||
+vedanāyāṃ saṃjñāyāṃ saṃskāreṣu vijñāne subhūte vīryapāramitāyāṃ prayuktena bodhisattvena mahāsattvena pañcākāraṃ vīryaṃ bhāvayitavyam| uddeśasvādhyāyacittavīryaṃ sarvadoṣaparivarjanavīryaṃ sarvaguṇaparigrahavīryaṃ vīryaṃ mahāvīryaṃ ca||
 
 rūpe subhūte dhyānapāramitāyāṃ prayuktena bodhisattvena mahāsattvena pañcākāraṃ dhyānaṃ bhāvayitavyam| vyañjanasāpekṣakuśaladhyānaṃ vyañjananirapekṣādiviśuddhalaukikakuśaladhyānaṃ lokottarakuśaladhyānaṃ dhyānaṃ mahādhyānaṃ ca||
 

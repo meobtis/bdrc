@@ -1,13 +1,19 @@
 ---
-title: "BA: Proto-BA (Buddhanāmanirdeśa)"
+title: "Proto-BA (Buddhanāmanirdeśa)"
 bdrc_id: PB8C2D4C4
 language: bo
 script: iast
 buddhist: true
+duplicate_of: "P57EC2ACB"
+series_code: "BA"
 source_repository: "https://github.com/Openpecha-Data/PB8C2D4C4"
 source_url: "https://github.com/Openpecha-Data/PB8C2D4C4"
 ---
-# BA: Proto-BA (Buddhanāmanirdeśa)
+# Proto-BA (Buddhanāmanirdeśa)
+
+## Title
+
+saṅs rgyas rmad ga cad ces bya ba śin tu rgyas pa chen po'i mdo | bam po bco lṅa pa |
 
 ## Chapter I: Nidāna
 
@@ -184,7 +190,3 @@ lha ma yin gyi dbaṅ pos yoṅs su bzuṅ ba yin | nam mkha’ ldiṅ gi dbaṅ
 sems can thams cad kyi gnas su gyur pa yin | skyabs su gyur pa yin | dpuṅ gñen du gyur pa yin | mgon du gyur pa yin | sgron mar gyur pa yin | snaṅ bar gyur pa yin | ’od du gyur pa yin | ’dren par gyur pa yin | rnam par ’dren par gyur pa yin | yoṅs su ’dren par gyur pa yin | sems can thams cad kyi mchog tu gyur pa yin | gtso bor gyur pa yin | thu bor gyur pa yin | rab tu gyur pa yin | dam par gyur pa yin | phul du gyur pa yin | bla na med par gyur pa yin | kye rgyal ba’i sras ji ltar na byaṅ chub sems dpa’ rnams mñam pa med pa yin | de skad ces smras pa daṅ | byaṅ chub sems dpa’ ’jam dpal gyis |
 
 byaṅ chub sems dpa’ ye śes dpal la ’di skad ces smras so || kye rgyal ba’i sras de ltar khyod skye bo maṅ po la phan pa daṅ | skye bo maṅ po la bde ba daṅ ’jig rten la sñiṅ brtse ba daṅ | lha daṅ mi rnams kyi don daṅ phan pa daṅ | bde ba daṅ bde bar rnam par gzud pa’i phyir źugs shiṅ | de ltar khyod rnam pa ’di lta bu’i gnas dag yoṅs su ’dri bar sems pa ni | kye rgyal ba’i sras legs so legs so ||’khar ba len pa’i tshe byaṅ chub sems dpas sems can thams cad mchod sbyin byas śiṅ lam ston par gyur cig ces sems bskyed do || lhuṅ bzed len pa’i tshe | byaṅ chub sems dpas sems can thams cad ’gro ba thams cad kyis mchod par ’os śiṅ snod du gyur cig ces sems bskyed do ||
-
-## Title
-
-saṅs rgyas rmad ga cad ces bya ba śin tu rgyas pa chen po'i mdo | bam po bco lṅa pa |

@@ -21,7 +21,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kāvya/Saundaranandam Mah�
 
 saundaranandaṃ mahākāvyam
 
-### prathamaḥ sargaḥ
+prathamaḥ sargaḥ
 
 kapilavastu varṇana
 
@@ -219,7 +219,7 @@ saundarananda mahākāvya meṃ 'kapilavastu varṇana' nāmaka prathama sarga s
 
 ## Dvitīyaḥ sargaḥ
 
-### dvitīyaḥ sargaḥ
+dvitīyaḥ sargaḥ
 
 rājā śuddhodana
 
@@ -422,7 +422,7 @@ saundarananda mahākāvye "rāja-varṇana" nāma dvitīyaḥ sarga samāpta|
 
 ## Tṛtīyaḥ sargaḥ
 
-### tṛtīyaḥ sargaḥ
+tṛtīyaḥ sargaḥ
 
 tathāgata varṇana
 
@@ -556,7 +556,7 @@ saundaranande mahākāvye 'tathāgata-varṇana' nāma tṛtīya sarga samāpta|
 
 ## Caturthaḥ sargaḥ
 
-### caturthaḥ sargaḥ
+caturthaḥ sargaḥ
 
 bhāryā-yācitaka
 
@@ -702,7 +702,7 @@ saundarananda mahākāvye "bhāryā-yācitaka" nāma caturtha sarga samāpta|
 
 ## Pañcamaḥ sargaḥ
 
-### pañcamaḥ sargaḥ
+pañcamaḥ sargaḥ
 
 nanda-dīkṣā
 
@@ -869,7 +869,7 @@ saundarananda kāvye "nanda-dīkṣā" nāma pañcama sarga samāpta|
 
 ## Ṣaṣṭhaḥ sargaḥ
 
-### ṣaṣṭhaḥ sargaḥ
+ṣaṣṭhaḥ sargaḥ
 
 bhāryā-vilāpa
 
@@ -1024,7 +1024,7 @@ saundarananda mahākāvye "bhāryā-vilāpa" nāma ṣaṣṭha sarga samāpta|
 
 ## Saptamaḥ sargaḥ
 
-### saptamaḥ sargaḥ
+saptamaḥ sargaḥ
 
 nanda-vilāpa
 
@@ -1190,7 +1190,7 @@ saundarananda mahākāvye "nanda-vilāpa" nāma saptama sarga samāpta|
 
 ## Aṣṭamaḥ sargaḥ
 
-### aṣṭamaḥ sargaḥ
+aṣṭamaḥ sargaḥ
 
 strī-vighna
 
@@ -1390,7 +1390,7 @@ saundarananda mahākāvye "strī-vighna" nāma aṣṭama sarga samāpta|
 
 ## Navamaḥ sargaḥ
 
-### navamaḥ sargaḥ
+navamaḥ sargaḥ
 
 abhimāna-nindā
 
@@ -1553,7 +1553,7 @@ saundarananda mahākāvye "abhimāna-nindā" nāma navama sarga samāpta|
 
 ## Daśamaḥ sargaḥ
 
-### daśamaḥ sargaḥ
+daśamaḥ sargaḥ
 
 svarga-darśana
 
@@ -1753,7 +1753,7 @@ saundarananda mahākāvye "svarga-darśana" nāma daśama sarga samāpta|
 
 ## Ekādaśaḥ sargaḥ
 
-### ekādaśaḥ sargaḥ
+ekādaśaḥ sargaḥ
 
 svarga kī hīnatā
 
@@ -1953,7 +1953,7 @@ saundarananda mahākāvye "svarga kī hīnatā" nāma ekādaśa sarga samāpta||
 
 ## Dvādaśaḥ sargaḥ
 
-### dvādaśaḥ sargaḥ
+dvādaśaḥ sargaḥ
 
 viveka
 
@@ -2092,7 +2092,7 @@ saundarananda mahākāvya meṃ "viveka" nāmaka dvādaśa sarga samāpta|
 
 ## Trayodaśaḥ sargaḥ
 
-### trayodaśaḥ sargaḥ
+trayodaśaḥ sargaḥ
 
 śīla evaṃ indriya-saṃyama
 
@@ -2264,7 +2264,8 @@ indriyoragairmanobilaśrayaiḥ spṛhāviṣaiḥ śamāgadādṛte na dṛṣ�
 tasmādeṣāmakuśalakarāṇāmarīṇāṃ cakṣurghrāṇaśravaṇarasanasparśanānām|  
 sarvāvasthaṃ bhava viniyamādapramatto māsminnarthe kṣaṇamapi kṛthāstvaṃ pramādam||56||
 
-saundarananda mahākāvye "śīla evaṃ indriya-saṃyama" nāma trayodaśa sarga samāpta|  
+saundarananda mahākāvye "śīla evaṃ indriya-saṃyama" nāma trayodaśa sarga samāpta|
+
 trayodaśaḥ sargaḥ
 
 śīla evaṃ indriya-saṃyama
@@ -2441,7 +2442,7 @@ saundarananda mahākāvye "śīla evaṃ indriya-saṃyama" nāma trayodaśa sar
 
 ## Caturdaśaḥ sargaḥ
 
-### caturdaśaḥ sargaḥ
+caturdaśaḥ sargaḥ
 
 ādi-prasthāna
 
@@ -2830,7 +2831,7 @@ saundarananda mahākāvye "vitarka-prahāṇa" nāma pañcadaśa sarga samāpta|
 
 ## Ṣoḍaśaḥ sargaḥ
 
-### ṣoḍaśaḥ sargaḥ
+ṣoḍaśaḥ sargaḥ
 
 āryasatya
 
@@ -3140,7 +3141,7 @@ saundarananda mahākāvye "āryasatya" nāma ṣoḍaśa sarga samāpta|
 
 ## Saptadaśaḥ sargaḥ
 
-### saptadaśaḥ sargaḥ
+saptadaśaḥ sargaḥ
 
 amṛta-prāpti
 
@@ -3367,7 +3368,7 @@ saundarananda mahākāvya meṃ "amṛta-prāpti" nāmaka saptadaśa sarga samā
 
 ## Aṣṭādaśaḥ sargaḥ
 
-### aṣṭādaśaḥ sargaḥ
+aṣṭādaśaḥ sargaḥ
 
 ājñā-vyākaraṇa
 

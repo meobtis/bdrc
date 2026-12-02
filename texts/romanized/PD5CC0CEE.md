@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Pratisarāstotram"
 bdrc_id: PD5CC0CEE
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PD5CC0CEE"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/pañcarakṣādevī/Pratisarāstotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Pratisarāstotram
 
 pratisarāstotram
 

@@ -1,5 +1,5 @@
 ---
-title: "Bauddha Stotra Saṃgraha"
+title: "Adhyardhaśatakaṃ nāma stotram"
 bdrc_id: PB7EBD2BC
 language: sa
 script: iast
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PB7EBD2BC"
 source_edition: "ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994."
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/śākyamuni/Adhyardhaśatakaṃ nāma stotram.md"
 ---
-# Bauddha Stotra Saṃgraha
+# Adhyardhaśatakaṃ nāma stotram
 
 Adhyardhaśatakaṃ nāma stotram  
 ācāryamātṛceṭaviracitam  

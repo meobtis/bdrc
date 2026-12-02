@@ -1,5 +1,5 @@
 ---
-title: "The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu"
+title: "Adhikaraṇavastu"
 bdrc_id: PA0DB1B77
 language: sa
 script: deva
@@ -13,7 +13,7 @@ source_url: "https://github.com/Openpecha-Data/PA0DB1B77"
 source_edition: "ed. Raniero Gnoli. Istituto Italiano Per Il Medio Ed Estremo Oriente, 1978."
 rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/अधिकरणवस्तु.md"
 ---
-# The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu
+# Adhikaraṇavastu
 
 The अधिकरणवस्तु
 

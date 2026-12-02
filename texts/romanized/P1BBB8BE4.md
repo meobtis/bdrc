@@ -1,13 +1,14 @@
 ---
-title: "MSV 1,05: Carmavastu"
+title: "Carmavastu"
 bdrc_id: P1BBB8BE4
 language: sa
 script: iast
 buddhist: true
+series_code: "MSV 1,05"
 source_repository: "https://github.com/Openpecha-Data/P1BBB8BE4"
 source_url: "https://github.com/Openpecha-Data/P1BBB8BE4"
 ---
-# MSV 1,05: Carmavastu
+# Carmavastu
 
 ## Carmavastūddāna
 
@@ -441,6 +442,118 @@ bhikṣur bhikṣoś cīvarakāṇi preṣayati itaś cyutāni tatrāsaṃprāpt
 
 bhikṣavaḥ saṃśayajātāḥ sarvasaṃśayacchettāraṃ buddhaṃ bhagavantaṃ pṛcchanti | kiṃ bhadanta āyuṣmatā śroṇena koṭīkarṇena karma kṛtaṃ tasya karmaṇo vipākenāḍhye mahādhane mahābhoge kule jāto ratnapratyuptikayā karṇe āmuktikayā bhagavataḥ śāsane pravrajya sarvakleśaprahāṇād arhatvaṃ sākṣātkṛtam\* |
 
+## Why Koṭikarṇa was born with a golden ear-ring
+
+bhagavān āha | bhūtapūrvaṃ bhikṣavo vārāṇasyāṃ nagaryāṃ kāśyapo nāma tathāgato ’rhan samyaksaṃbuddho bhagavāñ chāstā loka utpannaḥ |
+
+tena khalu samayena vārāṇasyāṃ dvau jāyāpatikau | tābhyāṃ ' kāśyapasya samyaksaṃbuddhasyāntike śaraṇagamanaśikṣāpadāny ' udgṛhītāni |
+
+yadā kāśyapaḥ samyaksaṃbuddhaḥ sakalaṃ buddhakāryaṃ kṛtvā nirupadhiśeṣe nirvāṇadhātau parinirvṛtas tasya rājñā kṛkiṇā catūratnamayaṃ caityaṃ kāritaṃ samantād yojanam ardhayojanam uccatvena | tena tatra khaṇḍasphuṭapratisaṃskaraṇāya ye pūrvanagaradvāre karapratyāyā uttiṣṭhante te tasmin stūpe ’nupradattāḥ |
+
+yadā kṛkī rājā kālagatas tasya putraḥ sujāto nāmnā svarājye pratiṣṭhāpitaḥ | tasyāmātyaiḥ stokāḥ karapratyāyā upanāmitāḥ | rājā pṛcchati | kiṃ kāraṇam asmākaṃ bhavadbhiḥ stokāḥ karapratyāyā upanāmitāḥ | kim asmākaṃ vijite karapratyāyā uttiṣṭhante |
+
+te kathayanti | deva kutaḥ karapratyāyā uttiṣṭhante | ye deva pūrvadvāre karapratyāyās te vṛddharājñā stūpe khaṇḍasphuṭapratisaṃskaraṇāya prajñaptāḥ |
+
+yadi devo ’nujānīte vayaṃ tān karapratyāyān samucchindāmaḥ |
+
+sa kathayati | bhavanto yan mama pitrā kṛtaṃ tad eva brahmakṛtam\* |
+
+te saṃlakṣayanti | yadi devo ’nujānīte vayaṃ tathā kariṣyāmo yathā svayam eva te karapratyāyā notthāsyanti | taiḥ sa dvāro baddhvā sthāpitaḥ | na bhūyaḥ karapratyāyā uttiṣṭhante |
+
+tasmin stūpe ca sphuṭitakāni prādurbhūtāni | tau jāyāpatī vṛddhībhūtau tatraiva stūpe parikarma kurvāṇau tiṣṭhataḥ |
+
+uttarāpathāc ca sārthavāhaḥ ' paṇyam ādāya vārāṇasīm anuprāptaḥ | tenāsau dṛṣṭaḥ stūpaś caṭitasphuṭitakaiḥ prādurbhūtaiḥ |
+
+sa dṛṣṭvā pṛcchati | amba tāta kasyaiṣa stūpa iti |
+
+tau kathayataḥ | kāśyapasya samyaksaṃbuddhasya | kena kāritaḥ | kṛkiṇā rājñā |
+
+na tena rājñā asmin stūpe khaṇḍasphuṭapratisaṃskaraṇāya kiñcit prajñaptam\* |
+
+tau kathayataḥ | prajñaptaṃ ye pūrvanagaradvāre karapratyāyās te ’smin stūpe khaṇḍasphuṭapratisaṃskaraṇāya niryātitāḥ |
+
+kṛkī rājā kālagataḥ | tasya putraḥ sujāto nāmnā svarājye pratiṣṭhitaḥ | tena te karapratyāyāḥ samucchinnāḥ | tenāsmin stūpe caṭitasphuṭitakāni prādurbhūtāni |
+
+tasya ratnakarṇikā karṇe āmuktikā | tena sāvatārya tayor dattā | amba tātānayā ratnakarṇikayā asmin stūpe khaṇḍasphuṭapratisaṃskāraṃ kurutam iti yāvad ahaṃ paṇyaṃ visarjayitvāgacchāmi |
+
+tataḥ paścād bhūyo ’pi dāsyāmi | tais tāṃ vikrīya tasmin stūpe khaṇḍasphuṭapratisaṃskāraḥ kṛtaḥ | aparam utsarpitam\* |
+
+athāpareṇa samayena sa sārthavāhaḥ paṇyaṃ visarjayitvāgataḥ |
+
+tena sa dṛṣṭaḥ stūpe ’secanakadarśanaḥ |
+
+dṛṣṭvā sa ca bhūyasyāpi mātrayābhiprasannaḥ | sa prasādajātaḥ pṛcchati | amba tāta mā yuṣmābhiḥ kiñcid uddhārīkṛtam\* |' tau kathayataḥ | putra nāsmābhiḥ kiñcid uddhārīkṛtaṃ kin tv aparam utsarpitaṃ tiṣṭhati |
+
+tena prasādajātena yat tatrāvaśiṣṭam aparaṃ ca datvā mahatīṃ pūjāṃ kṛtvā praṇidhānaṃ ca kṛtam\* | anenāhaṃ kuśalamūlenāḍhye mahādhane mahābhoge kule jāyeyam\* | evaṃvidhānāṃ ca dharmāṇāṃ lābhī syām\* | evaṃvidham eva śāstāram ārāgayeyaṃ mā virāgayeyam iti |
+
+kiṃ manyadhve bhikṣavaḥ | yo ’sau sārthavāha eṣa evāsau śroṇaḥ koṭīkarṇaḥ | ' yad anena kāśyapasya samyaksaṃbuddhasya stūpe kārāṃ kṛtvā praṇidhānaṃ kṛtaṃ tasya karmaṇo vipākenāḍhye mahādhane mahābhoge kule jātaḥ | mama śāsane pravrajya sarvakleśaprahāṇād arhatvaṃ sākṣātkṛtam\* | aham anena kāśyapena samyaksaṃbuddhena samabalaḥ samajavaḥ samadhūraḥ samasāmānyaprāptaḥ śāstā ārāgito na virāgita iti hi bhikṣava ekāntakṛṣṇānāṃ karmaṇām ekāntakṛṣṇo vipākaḥ ekāntaśuklānāṃ karmaṇām ekāntaśuklo vipākaḥ vyatimiśrāṇāṃ vyatimiśraḥ |
+
+tasmāt tarhi bhikṣava ekāntakṛṣṇāni karmāṇy apāsya vyatimiśrāṇi caikāntaśukleṣv eva karmasv ābhogaḥ karaṇīyaḥ | ity evaṃ vo bhikṣavaḥ śikṣitavyam\* |
+
+## Why Koṭikarṇa visits Hell
+
+bhikṣava ūcūḥ | kiṃ bhadantāyuṣmatā śroṇakoṭīkarṇena karma kṛtaṃ yasya karmaṇo vipākena dṛṣṭa eva dharme apāyā dṛṣṭāḥ | bhagavān āha | yad anena mātur antike kharavāk karma niścāritaṃ tasya karmaṇo vipākena dṛṣṭa eva dharma apāyā dṛṣṭāḥ |
+
+## Various rules
+
+' buddho bhagavān śrāvastyāṃ viharati jetavane ’nāthapiṇḍadasyārāme |
+
+āyuṣmān upanandaḥ saṃghanavakaḥ | tasya paṃktyā kaṭakaṭāyamaṃcakaḥ prāptaḥ | sa bhayena parivartate | mā bhetsyatīti
+
+saṃlakṣayati | aham upanando maṃcakasyāpi spṛhayāmi | nopananda iti nāmadheyaṃ dhārayāmi yadi śayyāṃ maṃcakaṃ vā nopāvartayāmi | sa kālyam evotthāya rājñaḥ prasenajitaḥ kosalasya sakāśam upasaṃkrāntaḥ | sa tenoktaḥ | svāgataṃ bhadantopanandasya | kaścid bhadantopanandaḥ sukhaṃ śayitaḥ |
+
+sa kathayati | gillapeṭha kiṃ tvaṃ na jānīṣe yathāham aṣṭapuṭīṃ śayyāṃ kalpayāmy upanando ’pi tathaiveti | ahaṃ saṃghanavako mama paṃktyā kaṭakaṭāyamaṃcakaḥ prāptaḥ | so ’haṃ bhayena parivartāmi | mā bhetsyatīti kalpate |
+
+bhadantopanandasyedṛśī aṣṭapuṭī śayyā sādhu kalpate suṣṭhu kalpate | kutra pratikṣiptaṃ kena vā pratikṣiptam\* | yadi te kalpate gṛhīto bhavatu |
+
+upanandaḥ kathayati | kiṃ mama kosalo janapado vartate | vihāraṃ nāmayitvānuprayaccha |
+
+tena tasyāṣṭau manuṣyā anupradattāḥ | tatra caturbhiḥ śayanāsanaṃ gṛhītaṃ caturbhiḥ khaṭṭā | te gṛhītvā vīthyā madhyena saṃprasthitāḥ | te brāhmaṇagṛhapatibhir ' dṛṣṭāḥ |
+
+dṛṣṭvā ca pṛcchanti | kutra bhavanto ’sya devaśayyāṃ kalpayiṣyanti | upanandaḥ kathayati | svagṛhe | kasyaiṣā śayyā nīyate | upanandaḥ kathayati | mayaiṣā labdhā |
+
+te ’vadhyāyanti kṣipanti vivācayanti | kiṃ bhadantopanandasya śrāmaṇakasya kāmaguṇā bādhante |
+
+tena vihāraṃ gatvā vihāraṃ siktaṃ saṃmṛṣṭaṃ sukumārī gomayakārṣy anupradattā | śayyāṃ prajñapya niṣetsyāmīti | bhagavān ca taṃ pradeśam anuprāptaḥ | saudvilyajāto bhagavantam idam avocat\* |
+
+paśya mama bhadanta kīdṛśī śayyā | tatra bhagavān bhikṣūn āmantrayate sma | ādita eva bhikṣavaḥ upanando mohapuruṣaḥ pratigopako veditavyaḥ |
+
+bhagavān saṃlakṣayati | yaḥ kaścid ādīnavo bhikṣavo uccaśayanamahāśayane śayyā kalpayanti | tasmān na bhikṣuṇoccaśayanamahāśayane niṣettavyam\* | niṣīdati sātisāro bhavati |
+
+uktaṃ bhagavatā na bhikṣuṇoccaśayanamahāśayane ' niṣettavyam iti |
+
+anyatamena gṛhapatinā buddhapramukhā bhikṣusaṃghā antargṛhe nimaṃtritāḥ | sa uccāny āsanāni prajñapayitum ārabdhaḥ |
+
+āyuṣmān ānandaḥ anukālaṃ praviṣṭaḥ | tena dṛṣṭaḥ ya uccāny āsanāni prajñapayan\* | sa tenoktaḥ | naitāni gṛhapate bhikṣupratirūpāṇy āsanāni | apanaya | sa tāny apanayitum ārabdhaḥ | bhagavāṃś ca tatrāgataḥ |
+
+jānakāḥ pṛcchakā buddhā bhagavantaḥ | pṛcchati buddho bhagavān āyuṣmantam ānandam\* | kim idam ānanda kariṣyasi | bahagavann ayaṃ gṛhapatir mahārhāṇi śayanāsanāni prajñapayati ' naitāni gṛhapate bhikṣupratirūpāṇi śayanāsanāni | apanayaitāni | saiṣo ’panayati | mānanda gṛhapatiṃ vāraya | prajñapayantu na sarvatrānanda riddhiṣyati |
+
+tasmād anujānāmy antargṛhe uccāsane niṣettavyam\* | nābhinipatitavyam\* | vihāre naiva niṣettavyam\* | niṣadyābhinipatati sātisāro bhavati |
+
+anyatamo bhikṣus tricīvarako dakṣiṇāpathāt śrāvastīm anuprāpto bhagavataḥ pādābhivandakaḥ | tasya carmakāstarikā śobhanā | sa tatropanandena dṛṣṭaḥ | sa tenoktaḥ | piṇḍapātika prayaccha mamaitat carma caityābhivandako {following text restored according Tib: ahaṃ bhagavataḥ pādābhivandakaḥ gacchāmi |
+
+sa kathayati | bhadantopananda yuktam etan na yuktam\* | aham api bhagavataḥ pādābhivandako ’trāgataḥ | piṇḍapātikas tvam iti manye | bhadantopananda evaṃrūpacarmagrahaṇe tvaṃ samartho vāsamarthaḥ | paśya bhadantopananda yena tvam asamarthas tenāhaṃ tava nānuprayacchāmi |)] gacchāmi | sa kathayati | bhadantopananda gacha tvam āvāsam\* | ahaṃ caityābhivandaka evāgataḥ pādābhivandakaḥ | kiṃ tvaṃ jānīṣe asamarthopananda īdṛśaṃ carma samudānetum\* | paśya bhadantopananda yena tvam asamarthas tenāhaṃ tava nānuprayacchāmi |
+
+rājñaḥ prasenajitaḥ kosalasya baḍro nāma gavādhyakṣaḥ āyuṣmata upanandasya sapremakaḥ | sa tasya sakāśam upasaṃkrāntaḥ |
+
+yāvad vasantakāle citropacitrako vatso jātaḥ | saikasya vatsasya pṛṣṭhaṃ parāmṛśati | baḍreṇoktaḥ | kiṃ bhadantopananda ' kāṅkṣase tvam asya mātuḥ kṣīram\* | nedam\* | sa kathayati | etac ca bhavatu | api tu yasya bhikṣor īdṛśaṃ carmasu alpotsukaḥ kuśalapakṣaṃ kuryāt\* |
+
+sa kathayati | bhadantopananda gaccha | vijñātam\* | sa prakrāntaḥ | tena gopālasyājñā dattā etad vatsakaṃ praghātya carma gṛhītvā bhadantopanandasya nītvānuprayacchasva | sa taṃ vatsakaṃ praghātya carma gṛhītvā saṃprasthitaḥ | sā gauḥ putrasnehena haṃbhāravaṃ kurvatī pṛṣṭhataḥ pṛṣṭhataḥ samanusasāra | jetavane praviṣṭā sā gauḥ jetavanadvāre haṃbhāravaṃ ravamānā tiṣṭhati |
+
+jānakāḥ pṛcchakā buddhā bhagavantaḥ | pṛcchati buddho bhagavān āyuṣmantam ānandam\* | kasmād ānanda iyaṃ gauḥ jetavanadvāre tiṣṭhati | āyuṣmān ānandaḥ kathayati | bhagavan tasyā vatsakaḥ carmakārthāya bhadantopanandena praghātāpitaḥ | teneyaṃ gauḥ jetavanadvāre haṃbhāravaṃ ravamānā tiṣṭhati |
+
+bhagavān āha | yaḥ kaścid ādīnavo bhikṣavaś carma dhārayanti | tasmān na bhikṣuṇā carma dhārayitavyam\* | dhārayanti sātisārā bhavanti |
+
+uktaṃ bhagavatā | na carma dhārayitavyam\* |
+
+anyatamena gṛhapatinā buddhapramukho bhikṣusaṃgho nimantritaḥ | sa carmakāny āsanāni prajñapayitum ārabdhaḥ |
+
+pūrvavat tu na sarvatra saṃpatsyate |
+
+tasmād antargṛhe carmāsane niṣettavyaṃ na nipatitavyam\* |
+
+vihāre na niṣettavyaṃ ' ' na nipatitavyam\* | niṣīdati nipatati sātisāro bhavati |
+
 ## Rājagṛhanidāna
 
 rājagṛhanidānam\* |
@@ -511,12 +624,6 @@ bhagavān āha | antargṛhe bhikṣuṇā kāṣṭhapādukā dhārayitavyā |
 
 te kathayanti | ārya yadā bahagavāṃl loke notpannas tadā tīrthyā dakṣiṇīyā āsan\* | yāvad bhagavān āha | pratigrahītavyā | pratigṛhya sāṃghikāyāṃ varcaskuṭyāṃ vā prasrāvakuṭyāṃ prakṣepayitavyā |
 
-## Uddāna
-
-uddānam\* |  
-nālāmbujā muṇḍapūlā pūlā haimavateṣu ca |  
-ṛkṣacarmam anujñātam ārā śastrī ca baddhikā ||
-
 ## Vaiśālyānidāna
 
 vaiśālyāṃ nidānam\* | tena khalu samayena vaiśālyāṃ evaṃrūpā upānahāḥ kriyante | tadyathā hinihināyamānāḥ kiṇikiṇāyamānā meṇḍaviṣāṇikā bodhipaṭapatrakāḥ citropacitrāḥ paṃcakārṣāpaṇamūlyāḥ |
@@ -533,117 +640,11 @@ atha bhagavata etad abhavat\* | yaḥ kaścid ādīnava iha bhikṣava evaṃrū
 
 ' tasmān na bhikṣuṇā evaṃrūpā upānahā dhārayitavyā hinihinikā iti vistaraḥ | bhikṣur imām evaṃrūpām upānahāṃ dhārayati sātisāro bhavati |
 
-## Various rules
+## Uddāna
 
-' buddho bhagavān śrāvastyāṃ viharati jetavane ’nāthapiṇḍadasyārāme |
-
-āyuṣmān upanandaḥ saṃghanavakaḥ | tasya paṃktyā kaṭakaṭāyamaṃcakaḥ prāptaḥ | sa bhayena parivartate | mā bhetsyatīti
-
-saṃlakṣayati | aham upanando maṃcakasyāpi spṛhayāmi | nopananda iti nāmadheyaṃ dhārayāmi yadi śayyāṃ maṃcakaṃ vā nopāvartayāmi | sa kālyam evotthāya rājñaḥ prasenajitaḥ kosalasya sakāśam upasaṃkrāntaḥ | sa tenoktaḥ | svāgataṃ bhadantopanandasya | kaścid bhadantopanandaḥ sukhaṃ śayitaḥ |
-
-sa kathayati | gillapeṭha kiṃ tvaṃ na jānīṣe yathāham aṣṭapuṭīṃ śayyāṃ kalpayāmy upanando ’pi tathaiveti | ahaṃ saṃghanavako mama paṃktyā kaṭakaṭāyamaṃcakaḥ prāptaḥ | so ’haṃ bhayena parivartāmi | mā bhetsyatīti kalpate |
-
-bhadantopanandasyedṛśī aṣṭapuṭī śayyā sādhu kalpate suṣṭhu kalpate | kutra pratikṣiptaṃ kena vā pratikṣiptam\* | yadi te kalpate gṛhīto bhavatu |
-
-upanandaḥ kathayati | kiṃ mama kosalo janapado vartate | vihāraṃ nāmayitvānuprayaccha |
-
-tena tasyāṣṭau manuṣyā anupradattāḥ | tatra caturbhiḥ śayanāsanaṃ gṛhītaṃ caturbhiḥ khaṭṭā | te gṛhītvā vīthyā madhyena saṃprasthitāḥ | te brāhmaṇagṛhapatibhir ' dṛṣṭāḥ |
-
-dṛṣṭvā ca pṛcchanti | kutra bhavanto ’sya devaśayyāṃ kalpayiṣyanti | upanandaḥ kathayati | svagṛhe | kasyaiṣā śayyā nīyate | upanandaḥ kathayati | mayaiṣā labdhā |
-
-te ’vadhyāyanti kṣipanti vivācayanti | kiṃ bhadantopanandasya śrāmaṇakasya kāmaguṇā bādhante |
-
-tena vihāraṃ gatvā vihāraṃ siktaṃ saṃmṛṣṭaṃ sukumārī gomayakārṣy anupradattā | śayyāṃ prajñapya niṣetsyāmīti | bhagavān ca taṃ pradeśam anuprāptaḥ | saudvilyajāto bhagavantam idam avocat\* |
-
-paśya mama bhadanta kīdṛśī śayyā | tatra bhagavān bhikṣūn āmantrayate sma | ādita eva bhikṣavaḥ upanando mohapuruṣaḥ pratigopako veditavyaḥ |
-
-bhagavān saṃlakṣayati | yaḥ kaścid ādīnavo bhikṣavo uccaśayanamahāśayane śayyā kalpayanti | tasmān na bhikṣuṇoccaśayanamahāśayane niṣettavyam\* | niṣīdati sātisāro bhavati |
-
-uktaṃ bhagavatā na bhikṣuṇoccaśayanamahāśayane ' niṣettavyam iti |
-
-anyatamena gṛhapatinā buddhapramukhā bhikṣusaṃghā antargṛhe nimaṃtritāḥ | sa uccāny āsanāni prajñapayitum ārabdhaḥ |
-
-āyuṣmān ānandaḥ anukālaṃ praviṣṭaḥ | tena dṛṣṭaḥ ya uccāny āsanāni prajñapayan\* | sa tenoktaḥ | naitāni gṛhapate bhikṣupratirūpāṇy āsanāni | apanaya | sa tāny apanayitum ārabdhaḥ | bhagavāṃś ca tatrāgataḥ |
-
-jānakāḥ pṛcchakā buddhā bhagavantaḥ | pṛcchati buddho bhagavān āyuṣmantam ānandam\* | kim idam ānanda kariṣyasi | bahagavann ayaṃ gṛhapatir mahārhāṇi śayanāsanāni prajñapayati ' naitāni gṛhapate bhikṣupratirūpāṇi śayanāsanāni | apanayaitāni | saiṣo ’panayati | mānanda gṛhapatiṃ vāraya | prajñapayantu na sarvatrānanda riddhiṣyati |
-
-tasmād anujānāmy antargṛhe uccāsane niṣettavyam\* | nābhinipatitavyam\* | vihāre naiva niṣettavyam\* | niṣadyābhinipatati sātisāro bhavati |
-
-anyatamo bhikṣus tricīvarako dakṣiṇāpathāt śrāvastīm anuprāpto bhagavataḥ pādābhivandakaḥ | tasya carmakāstarikā śobhanā | sa tatropanandena dṛṣṭaḥ | sa tenoktaḥ | piṇḍapātika prayaccha mamaitat carma caityābhivandako {following text restored according Tib: ahaṃ bhagavataḥ pādābhivandakaḥ gacchāmi |
-
-sa kathayati | bhadantopananda yuktam etan na yuktam\* | aham api bhagavataḥ pādābhivandako ’trāgataḥ | piṇḍapātikas tvam iti manye | bhadantopananda evaṃrūpacarmagrahaṇe tvaṃ samartho vāsamarthaḥ | paśya bhadantopananda yena tvam asamarthas tenāhaṃ tava nānuprayacchāmi |)] gacchāmi | sa kathayati | bhadantopananda gacha tvam āvāsam\* | ahaṃ caityābhivandaka evāgataḥ pādābhivandakaḥ | kiṃ tvaṃ jānīṣe asamarthopananda īdṛśaṃ carma samudānetum\* | paśya bhadantopananda yena tvam asamarthas tenāhaṃ tava nānuprayacchāmi |
-
-rājñaḥ prasenajitaḥ kosalasya baḍro nāma gavādhyakṣaḥ āyuṣmata upanandasya sapremakaḥ | sa tasya sakāśam upasaṃkrāntaḥ |
-
-yāvad vasantakāle citropacitrako vatso jātaḥ | saikasya vatsasya pṛṣṭhaṃ parāmṛśati | baḍreṇoktaḥ | kiṃ bhadantopananda ' kāṅkṣase tvam asya mātuḥ kṣīram\* | nedam\* | sa kathayati | etac ca bhavatu | api tu yasya bhikṣor īdṛśaṃ carmasu alpotsukaḥ kuśalapakṣaṃ kuryāt\* |
-
-sa kathayati | bhadantopananda gaccha | vijñātam\* | sa prakrāntaḥ | tena gopālasyājñā dattā etad vatsakaṃ praghātya carma gṛhītvā bhadantopanandasya nītvānuprayacchasva | sa taṃ vatsakaṃ praghātya carma gṛhītvā saṃprasthitaḥ | sā gauḥ putrasnehena haṃbhāravaṃ kurvatī pṛṣṭhataḥ pṛṣṭhataḥ samanusasāra | jetavane praviṣṭā sā gauḥ jetavanadvāre haṃbhāravaṃ ravamānā tiṣṭhati |
-
-jānakāḥ pṛcchakā buddhā bhagavantaḥ | pṛcchati buddho bhagavān āyuṣmantam ānandam\* | kasmād ānanda iyaṃ gauḥ jetavanadvāre tiṣṭhati | āyuṣmān ānandaḥ kathayati | bhagavan tasyā vatsakaḥ carmakārthāya bhadantopanandena praghātāpitaḥ | teneyaṃ gauḥ jetavanadvāre haṃbhāravaṃ ravamānā tiṣṭhati |
-
-bhagavān āha | yaḥ kaścid ādīnavo bhikṣavaś carma dhārayanti | tasmān na bhikṣuṇā carma dhārayitavyam\* | dhārayanti sātisārā bhavanti |
-
-uktaṃ bhagavatā | na carma dhārayitavyam\* |
-
-anyatamena gṛhapatinā buddhapramukho bhikṣusaṃgho nimantritaḥ | sa carmakāny āsanāni prajñapayitum ārabdhaḥ |
-
-pūrvavat tu na sarvatra saṃpatsyate |
-
-tasmād antargṛhe carmāsane niṣettavyaṃ na nipatitavyam\* |
-
-vihāre na niṣettavyaṃ ' ' na nipatitavyam\* | niṣīdati nipatati sātisāro bhavati |
-
-## Why Koṭikarṇa visits Hell
-
-bhikṣava ūcūḥ | kiṃ bhadantāyuṣmatā śroṇakoṭīkarṇena karma kṛtaṃ yasya karmaṇo vipākena dṛṣṭa eva dharme apāyā dṛṣṭāḥ | bhagavān āha | yad anena mātur antike kharavāk karma niścāritaṃ tasya karmaṇo vipākena dṛṣṭa eva dharma apāyā dṛṣṭāḥ |
-
-## Why Koṭikarṇa was born with a golden ear-ring
-
-bhagavān āha | bhūtapūrvaṃ bhikṣavo vārāṇasyāṃ nagaryāṃ kāśyapo nāma tathāgato ’rhan samyaksaṃbuddho bhagavāñ chāstā loka utpannaḥ |
-
-tena khalu samayena vārāṇasyāṃ dvau jāyāpatikau | tābhyāṃ ' kāśyapasya samyaksaṃbuddhasyāntike śaraṇagamanaśikṣāpadāny ' udgṛhītāni |
-
-yadā kāśyapaḥ samyaksaṃbuddhaḥ sakalaṃ buddhakāryaṃ kṛtvā nirupadhiśeṣe nirvāṇadhātau parinirvṛtas tasya rājñā kṛkiṇā catūratnamayaṃ caityaṃ kāritaṃ samantād yojanam ardhayojanam uccatvena | tena tatra khaṇḍasphuṭapratisaṃskaraṇāya ye pūrvanagaradvāre karapratyāyā uttiṣṭhante te tasmin stūpe ’nupradattāḥ |
-
-yadā kṛkī rājā kālagatas tasya putraḥ sujāto nāmnā svarājye pratiṣṭhāpitaḥ | tasyāmātyaiḥ stokāḥ karapratyāyā upanāmitāḥ | rājā pṛcchati | kiṃ kāraṇam asmākaṃ bhavadbhiḥ stokāḥ karapratyāyā upanāmitāḥ | kim asmākaṃ vijite karapratyāyā uttiṣṭhante |
-
-te kathayanti | deva kutaḥ karapratyāyā uttiṣṭhante | ye deva pūrvadvāre karapratyāyās te vṛddharājñā stūpe khaṇḍasphuṭapratisaṃskaraṇāya prajñaptāḥ |
-
-yadi devo ’nujānīte vayaṃ tān karapratyāyān samucchindāmaḥ |
-
-sa kathayati | bhavanto yan mama pitrā kṛtaṃ tad eva brahmakṛtam\* |
-
-te saṃlakṣayanti | yadi devo ’nujānīte vayaṃ tathā kariṣyāmo yathā svayam eva te karapratyāyā notthāsyanti | taiḥ sa dvāro baddhvā sthāpitaḥ | na bhūyaḥ karapratyāyā uttiṣṭhante |
-
-tasmin stūpe ca sphuṭitakāni prādurbhūtāni | tau jāyāpatī vṛddhībhūtau tatraiva stūpe parikarma kurvāṇau tiṣṭhataḥ |
-
-uttarāpathāc ca sārthavāhaḥ ' paṇyam ādāya vārāṇasīm anuprāptaḥ | tenāsau dṛṣṭaḥ stūpaś caṭitasphuṭitakaiḥ prādurbhūtaiḥ |
-
-sa dṛṣṭvā pṛcchati | amba tāta kasyaiṣa stūpa iti |
-
-tau kathayataḥ | kāśyapasya samyaksaṃbuddhasya | kena kāritaḥ | kṛkiṇā rājñā |
-
-na tena rājñā asmin stūpe khaṇḍasphuṭapratisaṃskaraṇāya kiñcit prajñaptam\* |
-
-tau kathayataḥ | prajñaptaṃ ye pūrvanagaradvāre karapratyāyās te ’smin stūpe khaṇḍasphuṭapratisaṃskaraṇāya niryātitāḥ |
-
-kṛkī rājā kālagataḥ | tasya putraḥ sujāto nāmnā svarājye pratiṣṭhitaḥ | tena te karapratyāyāḥ samucchinnāḥ | tenāsmin stūpe caṭitasphuṭitakāni prādurbhūtāni |
-
-tasya ratnakarṇikā karṇe āmuktikā | tena sāvatārya tayor dattā | amba tātānayā ratnakarṇikayā asmin stūpe khaṇḍasphuṭapratisaṃskāraṃ kurutam iti yāvad ahaṃ paṇyaṃ visarjayitvāgacchāmi |
-
-tataḥ paścād bhūyo ’pi dāsyāmi | tais tāṃ vikrīya tasmin stūpe khaṇḍasphuṭapratisaṃskāraḥ kṛtaḥ | aparam utsarpitam\* |
-
-athāpareṇa samayena sa sārthavāhaḥ paṇyaṃ visarjayitvāgataḥ |
-
-tena sa dṛṣṭaḥ stūpe ’secanakadarśanaḥ |
-
-dṛṣṭvā sa ca bhūyasyāpi mātrayābhiprasannaḥ | sa prasādajātaḥ pṛcchati | amba tāta mā yuṣmābhiḥ kiñcid uddhārīkṛtam\* |' tau kathayataḥ | putra nāsmābhiḥ kiñcid uddhārīkṛtaṃ kin tv aparam utsarpitaṃ tiṣṭhati |
-
-tena prasādajātena yat tatrāvaśiṣṭam aparaṃ ca datvā mahatīṃ pūjāṃ kṛtvā praṇidhānaṃ ca kṛtam\* | anenāhaṃ kuśalamūlenāḍhye mahādhane mahābhoge kule jāyeyam\* | evaṃvidhānāṃ ca dharmāṇāṃ lābhī syām\* | evaṃvidham eva śāstāram ārāgayeyaṃ mā virāgayeyam iti |
-
-kiṃ manyadhve bhikṣavaḥ | yo ’sau sārthavāha eṣa evāsau śroṇaḥ koṭīkarṇaḥ | ' yad anena kāśyapasya samyaksaṃbuddhasya stūpe kārāṃ kṛtvā praṇidhānaṃ kṛtaṃ tasya karmaṇo vipākenāḍhye mahādhane mahābhoge kule jātaḥ | mama śāsane pravrajya sarvakleśaprahāṇād arhatvaṃ sākṣātkṛtam\* | aham anena kāśyapena samyaksaṃbuddhena samabalaḥ samajavaḥ samadhūraḥ samasāmānyaprāptaḥ śāstā ārāgito na virāgita iti hi bhikṣava ekāntakṛṣṇānāṃ karmaṇām ekāntakṛṣṇo vipākaḥ ekāntaśuklānāṃ karmaṇām ekāntaśuklo vipākaḥ vyatimiśrāṇāṃ vyatimiśraḥ |
-
-tasmāt tarhi bhikṣava ekāntakṛṣṇāni karmāṇy apāsya vyatimiśrāṇi caikāntaśukleṣv eva karmasv ābhogaḥ karaṇīyaḥ | ity evaṃ vo bhikṣavaḥ śikṣitavyam\* |
+uddānam\* |  
+nālāmbujā muṇḍapūlā pūlā haimavateṣu ca |  
+ṛkṣacarmam anujñātam ārā śastrī ca baddhikā ||
 
 ## Śrāvastyānidāna
 
