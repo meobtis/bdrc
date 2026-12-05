@@ -142,7 +142,9 @@ Commentary on CS 1
 
 idānīṃ tantrokto neyārtho nītārtho| vitanyate 'thāto rahasya vakṣya ityādinā|
 
-athāto vajrabhairavasamādher anantaraṃ ḍākinīcakrasaṃvarasamādhisamāpanno lakṣābhidhānāc chrīheruko bhagavān vajravārāhīm āmantrayati smahe vajravārāhi śṛṇu yogaṃ caiva vidhijñānaṃ tantre nigaditam yal lakṣābhidhāne herukākhyaṃ tad eva rahasyam ahaṃ vakṣye tava samāsān na tu vistarād iti|
+athāto vajrabhairavasamādher anantaraṃ ḍākinīcakrasaṃvarasamādhisamāpanno lakṣābhidhānāc chrīheruko bhagavān vajravārāhīm āmantrayati sma-
+
+he vajravārāhi śṛṇu yogaṃ caiva vidhijñānaṃ tantre nigaditam yal lakṣābhidhāne herukākhyaṃ tad eva rahasyam ahaṃ vakṣye tava samāsān na tu vistarād iti|
 
 tat kasya hetor bhagavann alpatantraṃ mūlatantrād deśeyasi| bhagavān āha| iha pañcakaṣāyakāle jāmbūdvīpakā manuṣyā viśeṣeṇāryaviṣaye 'lpāyuṣo 'lpaprajñā bhaviṣyanti| ye vajrācāryās te mūlāpattigāmino bhaviṣyanti| bhikṣavo daśākuśalakārino bhaviṣyanti| gṛhasthā ratnatrayadravyopabhogino bhaviṣyanti| paṇḍitā aśrutatantravyākhyātāro bhaviṣyanti| paṇḍitābhimānena tantre pañjikāṭīkākārā bhaviṣyanti| tantrārthaṃ viparītaṃ deśayitvā narakagāmino bhaviṣyanti| ye mūrkhabauddhās te śraddhājaḍatvena gṛhasthācāryeṣu paryupāsanāṃ kariṣyanti| sarvajñadhvajadhārakān dūṣayiṣyanti| ye śiṣyās te sadguruchidrānveṣakā bhaviṣyanti| asadgurubhyo bhakṣādvaitebhyaḥ stutipūjāṃ kariṣyanti| gurvārādhanoktaṃ buddhavacanaṃ na kariṣyanti|
 
@@ -774,9 +776,12 @@ iti|
 
 atra saṃdhyābhāṣāntareṇoṣṇīṣabimbaṃ buddhabimbaṃ tra- idhātukam aśeṣataḥ| ākāśe dharmodaye cittavajraṃ pratiṣthāpya sevākāle prathamakāle pratyāhāreṇa bhāvayed dhyānāṅgena sthirīkuryād ity atra bhagavataḥ pratijñāsarvacintāṃ parityajya dinam ekaṃ parīkṣayet| yadi na syāt pratyayas tatra tadā me tanmṛṣā vacaḥ|| iti|
 
-atra pratyayo dhūmādikaṃ nimittaṃ nānyan mantrādikaṃ dinenaikena sādhyate yena pratyayo bhaviṣyati mantriṇām| ato 'stināstibuddhiṃ parityajya nirāśrayāṃ kṛtvā śūnye gambhīro nirālambaḥ pratyayo bhavati| sa ca pratyayārtho dhūmādiko bhāvyate yogineti tathāgataniyamaḥ| tathākaraṇair bandhasaṃyogaiḥ sādhayed bhuvanatrayam| iti| buddhabimbaṃ bhuvanatrayaṃ sādhayet karaṇaiś cakṣurādibhiḥ| sa evopadeśo guruvaktreṇāvagantavyaḥ| tatra gurūpadeśenākāśe prathamaṃ yogī dhūmaṃ paśyati na marīcikām iti svānubhavato jñeyam| tato marīcikā paścāt tad eva dhūmādikaṃ kalpanārahitaṃ pratisenāvad iti| evaṃ prathamaṃ dhūmanimittam| dvitīyaṃ marīcikānimittam| tṛtīyaṃ khadyotanimittam|
+atra pratyayo dhūmādikaṃ nimittaṃ nānyan mantrādikaṃ dinenaikena sādhyate yena pratyayo bhaviṣyati mantriṇām| ato 'stināstibuddhiṃ parityajya nirāśrayāṃ kṛtvā śūnye gambhīro nirālambaḥ pratyayo bhavati| sa ca pratyayārtho dhūmādiko bhāvyate yogineti tathāgataniyamaḥ| tathākaraṇair bandhasaṃyogaiḥ sādhayed bhuvanatrayam| iti| buddhabimbaṃ bhuvanatrayaṃ sādhayet karaṇaiś cakṣurādibhiḥ| sa evopadeśo guruvaktreṇāvagantavyaḥ| tatra gurūpadeśenākāśe prathamaṃ yogī dhūmaṃ paśyati na marīcikām iti svānubhavato jñeyam| tato marīcikā paścāt tad eva dhūmādikaṃ kalpanārahitaṃ pratisenāvad iti| evaṃ prathamaṃ dhūmanimittam| dvitīyaṃ marīcikānimittam| tṛtīyaṃ khadyotanimittam| caturtham dīpanimittam| pañcamaṃ nirabhragaganasaṃnibhaṃ nimittam iti samājottare| ḍākinīvajrapañjare 'pi bhagavatoktam| tadupari bhagavān āha ḍākinīvajrapañjare-
 
-caturtham dīpanimittam| pañcamaṃ nirabhragaganasaṃnibhaṃ nimittam iti samājottare| ḍākinīvajrapañjare 'pi bhagavatoktam| tadupari bhagavān āha ḍākinīvajrapañjaresarvajñahetukaṃ tad dhi siddhinikaṭe nivartakam| paścān māyopamākāraṃ svapnākāraṃ kṣaṇāt kṣaṇaṃ|| ityādi| ato bhagavato vacanād ādau dhūmādinimittabhāvanāpratyayo bhavati| kecit siddhikāle vadiṣyanti te sarve bhagavataḥ pratijñābhaṅgakāriṇaḥ| sarvacintāṃ parityajya dinam ekaṃ parīkṣayet pratyayam iti bhagavato vacanaviheṭhakāḥ| yat siddhikāle laukikaṃ dhūmādikaṃ tan nimittaṃ māyāsvapnopamaṃ na bhavati| sākṣād dhūmajvālādidahanakriyāsāmarthyāt tathā kuñkumapuṣparatnasuvarṇādivṛṣṭir api| ataḥ ṣaḍaṅgayogād dhūmādikaṃ nimittaṃ bhavatīti | tathā ḍākinīvajrapañjare bhagavān āha- ṣaḍaṅgaṃ bhāvayet tasmāt svādhiṣṭhānasamaṃ punaḥ| paścāt saṃlakṣayec cihnam anulomavidhikramaiḥ|| iti|
+sarvajñahetukaṃ tad dhi siddhinikaṭe nivartakam|  
+paścān māyopamākāraṃ svapnākāraṃ kṣaṇāt kṣaṇaṃ||
+
+ityādi| ato bhagavato vacanād ādau dhūmādinimittabhāvanāpratyayo bhavati| kecit siddhikāle vadiṣyanti te sarve bhagavataḥ pratijñābhaṅgakāriṇaḥ| sarvacintāṃ parityajya dinam ekaṃ parīkṣayet pratyayam iti bhagavato vacanaviheṭhakāḥ| yat siddhikāle laukikaṃ dhūmādikaṃ tan nimittaṃ māyāsvapnopamaṃ na bhavati| sākṣād dhūmajvālādidahanakriyāsāmarthyāt tathā kuñkumapuṣparatnasuvarṇādivṛṣṭir api| ataḥ ṣaḍaṅgayogād dhūmādikaṃ nimittaṃ bhavatīti | tathā ḍākinīvajrapañjare bhagavān āha- ṣaḍaṅgaṃ bhāvayet tasmāt svādhiṣṭhānasamaṃ punaḥ| paścāt saṃlakṣayec cihnam anulomavidhikramaiḥ|| iti|
 
 atra svādhiṣṭhānaṃ nāma saṃvṛteḥ satyadarśanaṃ śūnye darśanaṃ pratyāhāreṇa| cihnaṃ nāma meghadhūmādivat pratibhāsaḥ| sa ca prathamaṃ dṛśyate pradīpaparyantam|tata ākāśaṃ nirabhraṃ nirmalam iti| tantreṣv aparaṃ jvālādibinduparyantaṃ ṣaḍdhā nimittaṃ māyājāle samādhipaṭale proktaṃ bhagavatā| tadyathā|
 
