@@ -32,7 +32,9 @@ def _legacy_r(m: re.Match) -> str:
 
 def characters(text: str) -> str:
     text = text.replace("â€¦", "…")  # an ellipsis saved as UTF-8 read as Windows-1252
-    text = re.sub("(?<=m)\uf141", "\u0310", text).replace("\uf141", "m\u0310")
+    text = re.sub("(?<=[\u0900-\u097f])\uf141", "\u0901", text)
+    # After m, or a nasalised semivowel ("vidvāl̐"), only the mark; elsewhere the m is part of the sign.
+    text = re.sub("(?<=[mMlyvLYV])\uf141", "\u0310", text).replace("\uf141", "m\u0310")
     text = re.sub("\uf157+", _legacy_r, text).replace("\uf148", "k")
     return text.replace("\ue83a", "˚")
 

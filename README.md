@@ -60,12 +60,16 @@ Everything a person decides is in files to edit by hand:
 | [`scripts/section_order.json`](scripts/section_order.json) | the order of each e-text's sections, and the evidence | `--redo` the IDs |
 | [`scripts/repairs.json`](scripts/repairs.json) | single strings repaired in single e-texts | `--redo` the IDs |
 | [`scripts/dsbc_rebuild.json`](scripts/dsbc_rebuild.json) | which files are rebuilt from `dsbc` | run the script (`--redo` after removing one) |
+| [`scripts/layout_from.json`](scripts/layout_from.json) | which files take their spacing from a `dsbc` file | run the script (`--redo` after removing one) |
 
 - **DSBC-origin e-texts.** BDRC's copies had lost line breaks and verse numbers. For the 367 files listed in
   [`scripts/dsbc_rebuild.json`](scripts/dsbc_rebuild.json) the text is rebuilt from the corresponding file of `dsbc`,
   under BDRC's file name and front matter; `rebuilt_from` names the file. What `dsbc` records about the text
   (`language`, `buddhist`, their notes, `author`, `content_note`, `script_note`) is copied with it. A file is listed only where the two
   texts match; those holding only part of a DSBC book, or with no clear match, keep BDRC's text.
+- **Run-together e-texts.** Where BDRC's copy lost the spaces and line breaks of a text that `dsbc` has in the other
+  script ([`scripts/layout_from.json`](scripts/layout_from.json)), they are restored from there
+  ([`scripts/relayout.py`](scripts/relayout.py)); the letters stay BDRC's.
 - **Transliterations** are made again from the formatted Devanāgarī files, with the transliterator of `dsbc` (keeping
   the nukta).
 - **All other e-texts** are formatted in place, once: a file as converted from BDRC has `plain: true` in its front

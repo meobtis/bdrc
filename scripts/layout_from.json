@@ -1,0 +1,6 @@
+{
+ "comment": "BDRC e-texts whose spaces and line breaks are restored from an e-text of the same edition in the dsbc repository (see relayout.py): BDRC file -> DSBC file (IAST).",
+ "files": {
+  "texts/devanagari/PABFB6474.md": "texts/romanized/śāstrapiṭaka/sveṣṭadevatā/Ādikarmapradīpa.md"
+ }
+}

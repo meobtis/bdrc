@@ -33,12 +33,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corrections  # noqa: E402
 import readable  # noqa: E402
+import relayout  # noqa: E402
 import repairs  # noqa: E402
 import sections  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DSBC = ROOT.parent / "dsbc"
 REBUILD = Path(__file__).resolve().parent / "dsbc_rebuild.json"
+LAYOUT_FROM = Path(__file__).resolve().parent / "layout_from.json"
 PLAIN = "88ffbf5"  # the commit that holds every e-text as first converted
 
 STATS: Counter = Counter()
@@ -835,6 +837,30 @@ def transliterate(paths: list[Path], rebuilt: dict[str, str]) -> None:
         STATS["transliterations made again"] += 1
 
 
+DEVANAGARI = """
+import json, sys
+from aksharamukha import transliterate
+text = json.load(sys.stdin)
+json.dump(transliterate.process("IAST", "Devanagari", text, nativize=False).replace("..", "॥"), sys.stdout)
+"""
+
+
+def restore_layout(files: dict[str, str]) -> None:
+    """Give the e-texts of layout_from.json the spacing of the dsbc file named for each (relayout.py)."""
+    for name, source in files.items():
+        path = ROOT / name
+        head, body = read(path)
+        other = read(DSBC / source)[1].replace("\\", "")
+        done = subprocess.run(
+            ["uv", "run", "--quiet", "--project", str(DSBC), "python", "-W", "ignore", "-c", DEVANAGARI],
+            input=json.dumps(other), capture_output=True, text=True, check=True,
+        )
+        new = relayout.relayout(body, json.loads(done.stdout))
+        if new != body:
+            write(path, front(head) + new)
+            STATS["files given the spacing of a dsbc file"] += 1
+
+
 def restore(ident: str) -> None:
     """The plain files of an e-text, as first converted from BDRC, back from git."""
     names = [f"texts/{folder}/{ident}.md" for folder in ("devanagari", "romanized", "tibetan-script")]
@@ -888,6 +914,8 @@ def main() -> None:
             STATS["files formatted in place"] += 1
         else:
             STATS["files already formatted"] += 1
+    if sibling:
+        restore_layout(json.loads(LAYOUT_FROM.read_text(encoding="utf-8"))["files"])
     if translations:
         transliterate(translations, rebuilt)
     corrections.apply(ROOT, read, write)
