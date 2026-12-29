@@ -73,7 +73,7 @@ note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-lang
 
 པའྀ་པ་གལ་བའྀ་
 
-༢༠༨༢༢ ཎྞཾ ཏབྦཔ ེཅཏེ་པི་ཚེ་ལྷག་༢༢༩<
+༢༠༨༢༢ ཎྞཾ ཏབྦཔ ེཅཏེ་པི་ཚེ་ལྷག་༢༢༩⟨
 
 ན སཨནསེ ཨཡུཾ ཨཚོར་142aོམ་་༥-ཧམ་་ཀ་ལ་ཌཧཱུྃ་སྦོ་ོགཤ་ོ "
 

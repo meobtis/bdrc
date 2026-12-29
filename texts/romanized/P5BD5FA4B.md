@@ -213,7 +213,7 @@ pṛthag eva ca nāsti,tasmān niḥsvabhāvam, niḥsvabhāvatvāc chūnyam | n
 
 ## Verse 22
 
-kiṃ cānyat | yaś ca pratītyabhāvo bhāvānāṃ śūnyateti sā proktā | br / >yaś ca pratītyabhāvo bhavati hi tasyāsvabhāvatvam ||22||
+kiṃ cānyat | yaś ca pratītyabhāvo bhāvānāṃ śūnyateti sā proktā | br / ⟩yaś ca pratītyabhāvo bhavati hi tasyāsvabhāvatvam ||22||
 
 śūnyatārthaṃ ca bhavān bhāvānām anavasāya pravṛtta upālambhaṃ vaktuṃ tvadvacanasya niḥsvabhāvatvād bhāvānāṃ svabhāvapratiṣedho nopapadyata iti | iha hi yaḥ pratītyabhāvo bhāvānāṃ sā śūnyatā | kasmāt | niḥsvabhāvatvāt | ye hi pratītyasamutpannā bhāvās te na sasvabhāvā bhavanti svabhāvābhāvāt | kasmāt | hetupratyayasāpekṣatvāt | yadi hi svabhāvato bhāvā bhaveyuḥ, pratyākhyāpi hetupratyayaṃ ca bhaveyuḥ | na caivaṃ bhavanti | tasmān niḥsvabhāvā niḥsvabhāvatvāc chūnyā ity abhidhīyante | evaṃ madīyam api vacanaṃ pratītyasamutpannatvān niḥsvabhāvaṃ niḥsvabhāvatvāc chūnyam ity upapannam | yathā ca pratītyasamutpannatvāt svabhāvaśūnyā api rathapaṭaghaṭādayaḥ sveṣu sveṣu kāryeṣu kāṣṭhatṛṇamṛttikāharaṇe madhūdakapayasāṃ dhāraṇe śītavātātapaparitrāṇaprabhṛtiṣu vartanteevam idaṃ madīyavacanaṃ pratītyasamutpannavān niḥsvabhāvam
 

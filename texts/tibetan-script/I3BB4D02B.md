@@ -27,7 +27,7 @@ note: "Sanskrit in Tibetan-script transliteration, extracted from a Tibetan-lang
 
 \# རྒྱ འ( ་ ། ཀ་བྱཱ་ཀཱ་། ་་ འཚོ་གདབ་པ་ཡy ས ་ཊོ»} 7 ཀ་ཀ་ཋའི་
 
-jrཏཱ་ཡ ངཥྛ་ཏཛད་།>> ཚོ་དང … ? ?༽
+jrཏཱ་ཡ ངཥྛ་ཏཛད་།⟩⟩ ཚོ་དང … ? ?༽
 
 ཥ ཋ ཌཎ་ ཇ༢ སྐུ་དང་ཡེ་ཤེས་མངོན་དུ་གྱུར་པ་གང་
 

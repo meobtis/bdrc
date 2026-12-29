@@ -348,7 +348,7 @@ ya sarūpaṇamiti sautrāntikapakṣo'ṅgīkriyate| itthaṃ sannikrṣatrikas
 
 sthiratva - kṣaṇikatve eva prayojake| jñāne pratimāsamāna ākāra eva vastunaḥ arthakriyā, eṣa eva ca vastunaḥ
 
-sattvam < etadadhigamenaiva dhiyaḥ saṃvāditvam, saṃvāditvācca
+sattvam ⟨ etadadhigamenaiva dhiyaḥ saṃvāditvam, saṃvāditvācca
 
 pramāṇyaṃ svīkṛtam| evaṃ ca pratyakṣānumānayoḥ
 

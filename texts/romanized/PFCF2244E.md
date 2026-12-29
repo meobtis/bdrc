@@ -254,7 +254,7 @@ anekavidhāḥ pāpakā akuśalā dharmāḥ prādurbhavanti |
 
 ebhir gṛhapate daśabhis tṛṣṇāmūlakair dharmmaiḥ pratiṣṭhitaṃ lokasanniveśaṃ dṛṣṭvā
 
-’mūlām apratiṣṭhām anuttar<āṃ >samyaksaṃbodhim anuprāpsyāmīti
+’mūlām apratiṣṭhām anuttar⟨āṃ ⟩samyaksaṃbodhim anuprāpsyāmīti
 
 śraddhayā ’gārād anagārikāṃ pravrajitaḥ ||
 
@@ -310,7 +310,7 @@ ye mithyādṛṣṭipālīnā mithyāsaṃkalpagocarāḥ 'mithyāvācaṃ prab
 
 mithyājīvā mithyāvyāyāmā mithyāsmṛtisamāhitāḥ 'mithyāvimuktisaṃpannā mithyājñānaparāyaṇāḥ ||
 
-mithyātvaniyato rāśir yatra bālāḥ pratiṣṭhitāḥ <'>samyaktvatāyāṃ sthāpiṣye tasmāt pravrajito hy ahaṃ ||
+mithyātvaniyato rāśir yatra bālāḥ pratiṣṭhitāḥ ⟨'⟩samyaktvatāyāṃ sthāpiṣye tasmāt pravrajito hy ahaṃ ||
 
 punar aparaṃ gṛhapate kumārgāvarūḍhaṃ batemaṃ lokasanniveśaṃ dṛṣṭvā yadbhūyasā ’pāyanimnam apāyapravaṇam(MS. śravaṇa; tib. bab pa) apāyaprāgbhāraṃ daśabhir akuśalaiḥ karmapathair
 
@@ -380,8 +380,8 @@ dṛṣṭvāna lokapradyotaṃ buddhe kāṃkṣanti durmatī ||
 pratikṣipanti saddharmaṃ gambhīraṃ jinabhāṣitam\* |  
 tamaskandhena onaddhā āryaskandhe agauravāḥ ||
 
-imān saṃkleśaṃ paśyitvā na ratiḥ saṃskṛte kvacit\* <|  
-\>asaṃskṛtām asaṃkliṣṭāṃ prāpuṇiṣyāmi nirvṛtiṃ ||
+imān saṃkleśaṃ paśyitvā na ratiḥ saṃskṛte kvacit\* ⟨|  
+⟩asaṃskṛtām asaṃkliṣṭāṃ prāpuṇiṣyāmi nirvṛtiṃ ||
 
 punar aparaṃ gṛhapate saṃyuktaṃ batemaṃ lokasanniveśaṃ jñātvā yad idaṃ mithyāmātsaryasaṃyojanena paryavanaddham imaṃ gṛhapate lokasanniveśaṃ dṛṣṭvā yad idam avidyāpaṭalena | praskannaṃ batemaṃ gṛhapate lokasanniveśaṃ dṛṣṭvā yad idaṃ mohaparikhayā 'uhyamānaṃ batemaṃ gṛhapate lokasanniveśāṃ dṛṣṭvā yad idaṃ kāmaughena 'marmaviddhaṃ batemaṃ gṛhapate lokasanniveśaṃ dṛṣṭvā yad idaṃ icchāśalyena 'saṃdhukṣitaṃ batemaṃ gṛhapate lokasanniveśaṃ dṛṣṭvā yad idaṃ krodhopanāhadhūmena | ādīptaṃ batemaṃ gṛhapate lokasanniveśaṃ dṛśṭvā yad idaṃ rāgāgninā | saṃcchannaṃ batemaṃ gṛhapate loka sanniveśaṃ dṛṣṭvā yad idaṃ doṣaviṣeṇa | āvṛtaṃ batemaṃ gṛhapate lokasanniveśaṃ dṛṣṭvā yad idaṃ nivaraṇakaṇṭakena | vīryāvasannam imaṃ gṛhapate lokasanniveśaṃ dṛṣṭvā yad idaṃ sansārāṭavīkāntāreṇa | ebhir gṛhapate daśabhiḥ (img. 3, fol. 5; 5b1 ; D 262a2)paryavanāhaiḥ paryavanaddhaṃ lokasanniveśaṃ dṛṣṭvā śraddhayā ’gārād anagārikāṃ pravrajitaḥ ||
 
@@ -397,7 +397,7 @@ otrāpya hirī ca na asti paśyami kāmipramūrcchitasatvān\* ' jananībhaginī
 
 atha khalu 1 paṃcamātrāṇi gṛhapatiśatāny āścaryaprāptāny abhūvan\* | buddho batāyaṃ bhaviṣyati te buddho [cn :: MS buddhā, but cf. Tib.)] buddha iti viditvā ekakaṇṭharutaghoṣeṇa bhagavantaṃ gāthābhir adhyabhāṣanta{ḥ} ||
 
-śreṣṭhiśatavaku ca paṃcamātrā jarabhayabhīta upāgatā jinasya | teṣa vara udāradharmaśreṣṭhaṃ jaramaraṇāntarakaṃ prakāśayāhi || bhavagatipariśuddha bhāvaśuddhā bhavavigatā bhagavan bhayā{va(deleted by scribe)}d vimukta <| >(One akṣara too many for the metre.) bhavavibhavaka {|| } bhavāhi trāṇo bhavagṛharuddhajagaṃ vimocayāhi || vīra vigatarāga vipramuktā vigatarajā ' vimalā viśuddhacittā <| > vinayakuśala ' sārathīta agrā ' vivara varā amṛtasya dharmadhārām\* || varapuruṣa varāgrarūpadhārin na ca kvaci bhuvi divi asti sādṛśo te | asamasama viśiṣṭalokajyeṣṭhā varapravara sugatā bharaṇāhi dharmaṃ ||
+śreṣṭhiśatavaku ca paṃcamātrā jarabhayabhīta upāgatā jinasya | teṣa vara udāradharmaśreṣṭhaṃ jaramaraṇāntarakaṃ prakāśayāhi || bhavagatipariśuddha bhāvaśuddhā bhavavigatā bhagavan bhayā{va(deleted by scribe)}d vimukta ⟨| ⟩(One akṣara too many for the metre.) bhavavibhavaka {|| } bhavāhi trāṇo bhavagṛharuddhajagaṃ vimocayāhi || vīra vigatarāga vipramuktā vigatarajā ' vimalā viśuddhacittā ⟨| ⟩ vinayakuśala ' sārathīta agrā ' vivara varā amṛtasya dharmadhārām\* || varapuruṣa varāgrarūpadhārin na ca kvaci bhuvi divi asti sādṛśo te | asamasama viśiṣṭalokajyeṣṭhā varapravara sugatā bharaṇāhi dharmaṃ ||
 
 trimalamalaprahīṇavānta doṣātamatimirāpagatā viśuddhanetrā | vigatatama vidhūtamohajālā dhutaraja apratimā bhaṇāhi dharmaṃ || sarvajagad anāthakṛcchraprāptaṃ bhavasarasī patitam\* atrāṇabhūtaṃ | kṛpa[ka]ruṇa janitva maitracittā laghu jina uddhari(nE) [pāmi sthāpayā]hi || bhavanadi ' madamānamohadurgaṃ bahutararogavivāda ūrmivegam\* | patita jagati vahyate atrāṇā kṛpajaniya bhavasrota(img. 5, fol. 1; 6b1; D 263a7)si uddharāhi || kanakagiri viśuddhakāyā dinakarakoṭiśatātirekateja | madhuravaraviśiṣṭabrahmaghoṣa salaḍakathāṃ kathayāhi agradharmān\* || prakṛti imi viśuddhasarvadharmāḥ prakṛtiprabhāsvara ādimūlaśuddhāḥ | akṛtakāraka vedakā vihīnā parata aśrutva viśuddha sarvadarśin\* || sucaritacaraṇā anantakīrtte daśabaladhāriviśāradā svayambhūḥ | {| } khagasamamanasā anantajñānī śramaṇavarā varadātṛ deśa dharmaṃ ||
 
@@ -505,7 +505,7 @@ tatra katamo dharmaḥ katamaḥ pudgalaḥ yaḥ pudgaladṛṣṭiṃ samadhi�
 
 ## Colophon
 
-punar aparaṃ pudgalaḥ | pṛthagjanapudgalaḥ pṛthagjanakalyāṇaḥ pudgalaḥ śraddhānusārī pudgalaḥ dharmānusārī pudgalaḥ aṣṭamakaḥ pudgalaḥ srota-āpannaḥ pudgalaḥ sakṛdāgāmī pudgalaḥ anāgāmī pudgalaḥ {+++(numerals??)} arhan pudgalaḥ pratyekabuddhaḥ pudgalaḥ bodhisatvapudgalaḥ ekapudgalo loka utpadyamānaḥ utpadyate bahujanahitāya bahujanasukhāya lokānukaṃpāyai mahato janakāyasyārthāya hitāya sukhāya devānāṃ ca manuṣyāṇāṃ ca yad idaṃ tathāgato rhan samyaksaṃbuddhaḥsarva ete pudgalaśabdā tathāgatena saṃvṛtiprasthānena satvāvatāraṇārthena nirdiṣṭāḥ | (visarga and daṇḍa added in margin) tatra ye bhiviṣṭās te ’pratisaraṇā ity ucyante teṣāṃ pratisaraṇaniyojanārthaṃ bhagavān āha dharmatāṃ pratisaraṇa<ṃ na> pudgalaṃ(Tib: chos ñid la rton par bya’i gaṅ zag la ma yin no)tatra katarā dharmatā yad idam avikārāsamāropā akaraṇā avikaraṇā asthitā apratiṣṭhānamūlā(Tib: gnas med pa |
+punar aparaṃ pudgalaḥ | pṛthagjanapudgalaḥ pṛthagjanakalyāṇaḥ pudgalaḥ śraddhānusārī pudgalaḥ dharmānusārī pudgalaḥ aṣṭamakaḥ pudgalaḥ srota-āpannaḥ pudgalaḥ sakṛdāgāmī pudgalaḥ anāgāmī pudgalaḥ {+++(numerals??)} arhan pudgalaḥ pratyekabuddhaḥ pudgalaḥ bodhisatvapudgalaḥ ekapudgalo loka utpadyamānaḥ utpadyate bahujanahitāya bahujanasukhāya lokānukaṃpāyai mahato janakāyasyārthāya hitāya sukhāya devānāṃ ca manuṣyāṇāṃ ca yad idaṃ tathāgato rhan samyaksaṃbuddhaḥsarva ete pudgalaśabdā tathāgatena saṃvṛtiprasthānena satvāvatāraṇārthena nirdiṣṭāḥ | (visarga and daṇḍa added in margin) tatra ye bhiviṣṭās te ’pratisaraṇā ity ucyante teṣāṃ pratisaraṇaniyojanārthaṃ bhagavān āha dharmatāṃ pratisaraṇa⟨ṃ na⟩ pudgalaṃ(Tib: chos ñid la rton par bya’i gaṅ zag la ma yin no)tatra katarā dharmatā yad idam avikārāsamāropā akaraṇā avikaraṇā asthitā apratiṣṭhānamūlā(Tib: gnas med pa |
 
 rtsa ba med pa) sarvatra samā sameṣu samā viṣameṣu sāmā samaviṣameṣu samā ' avikalpā anāraṃbhā(Img.52.4; MS124b1; D173a7; scribe#2)niyām(D. adds: ṅes par gyur pa; Q: skyon med pa) aprāptā sarvadharmeṣv atyantam asvabhāvalakṣaṇā iyam ucyate dharmatā | tatradharmatāṃ pratisaraṃti na te kvacid dhātau pratisaraṃti tasmād anena dharmanayamukhapraveśena sarvadharmā evaṃ dharmatā bhavanti sarvadharmapratisaraṇāny upādāya imāny ucyaṃte bodhisatvānāṃ catvāri pratisaraṇāni idam ucyate bodhisatvasya pratisaraṇakauśalaṃ iti hi pratisaraṇakuśalo bodhisatvaś carati prajñāpāramitāyāṃ || tatra ka{ma(del.)}tamad bodhisatvasya saṃbhārakauśalaṃ dvāv imau bodhisatvānāṃ sambhārau katamau dvau yad idaṃ puṇyasaṃbhāro jñānasaṃbhāraś ca |
 

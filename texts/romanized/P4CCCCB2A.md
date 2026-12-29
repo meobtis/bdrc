@@ -262,11 +262,11 @@ brahmasvaro mahāghoṣo hemavarṇṇo mahādyutiḥ|
 
 viśālacakṣuḥ pīnāṃsaḥ padmapatranibhekṣaṇaḥ|| (48)
 
-aśī<\<ta>>hastam ucchrayas tasya kāyo bhaviṣyati|
+aśī⟨⟨ta⟩⟩hastam ucchrayas tasya kāyo bhaviṣyati|
 
 vistaraṃ viṅśahastāni tato (')rddham mukhaṃ maṇḍalaṃ|| (49)
 
-aśītibhiś catu\<r>bhiś ca sahasraiḥ saṃpuraskṛtaḥ|
+aśītibhiś catu⟨r⟩bhiś ca sahasraiḥ saṃpuraskṛtaḥ|
 
 māṇavānāṃ sa maitreyo mantrān adhyāpayiṣyati|| (50)
 
@@ -295,7 +295,7 @@ niḥkramiṣyati maitreyaḥ pravrajyām agrapudgalaḥ|
 
 nāgavṛkṣas tadā tasya bodhivṛkṣo bhaviṣyati|| (56)
 
-pañcāśadyojanās tasya ūrddhva[ṃ] śākhāḥ samudgatāḥ <|>
+pañcāśadyojanās tasya ūrddhva[ṃ] śākhāḥ samudgatāḥ ⟨|⟩
 
 ṣaṭkrośaviṭapānyāni vivṛtāni samantataḥ|| (57)
 
@@ -339,7 +339,7 @@ strīratnam atha saṃkhasya viśākhā nāma viśrutā|
 
 aśītyā ca caturbhiś ca sahasraiḥ saṃpuraskṛtā|| (67)
 
-nārī ma bhi<<ḥ saha>> niṣkramya pravrajyām upayāsyati|
+nārī ma bhi⟨⟨ḥ saha⟩⟩ niṣkramya pravrajyām upayāsyati|
 
 prāṇināṃ tatra samaye sahasrāṇi śatāni ca|| (68)
 
@@ -349,7 +349,7 @@ tataḥ kāruṇikaḥ śāstā maitreyo dvipadottamaḥ|| (69)
 
 samitiṃ vyavalokyātha idam arthaṃ pravakṣyati|
 
-sarvve te śākyasiṃhena muniśreṣṭhe\<na> tāyinā|| (70)
+sarvve te śākyasiṃhena muniśreṣṭhe⟨na⟩ tāyinā|| (70)
 
 arthato lokanāthena spṛṣṭāḥ saddharmmadhātunā|
 
@@ -363,7 +363,7 @@ kuṃkumodakasekena candanena vilepanam|
 
 kṛtvā śākyamuneḥ stūpe āgatā mama śāsane|| (73)
 
-datvā saṃghāya dānāni cīvaraṃ pānabhojanaṃ <|>
+datvā saṃghāya dānāni cīvaraṃ pānabhojanaṃ ⟨|⟩
 
 vicitraṃ glānabhaiṣajyam āgatā mama śāsane|| (74)
 
@@ -372,13 +372,13 @@ buddhaṃ dharmmañ ca saṃghañ ca gatvā tu śaraṇatrayaṃ sadā|
 kṛtvā kuśalaṃ karmma āgatā mama śāsane|| (75)
 
 śikṣāpadāṃ samādāya  
-śākyasiṃha<\<sya>> śāsane||
+śākyasiṃha⟨⟨sya⟩⟩ śāsane||
 
-pratipālya yathābhūtam āgatā mama śāsane <|| > (76)
+pratipālya yathābhūtam āgatā mama śāsane ⟨|| ⟩ (76)
 
 caturddaśīṃ pañcadaśīṃ pakṣasyehāṣṭamīn tathā|
 
-prātihārakapa<\<kṣa>>ñ ca aṣṭāṅgaṃ susamāhitāḥ|
+prātihārakapa⟨⟨kṣa⟩⟩ñ ca aṣṭāṅgaṃ susamāhitāḥ|
 
 upavāsam upoṣitvā āgatā mama śāsane|| (77)
 
@@ -446,7 +446,7 @@ anukampasva janatāṃ bhagavān agrapudgala|
 
 śuddhāvāsasahasraiś ca bahubhiḥ parivāritaḥ|| (93)
 
-pravekṣate ketumatī<ṃ> maitreyo lokanandanaḥ|
+pravekṣate ketumatī⟨ṃ⟩ maitreyo lokanandanaḥ|
 
 brāhme ṇe naparivāreṇa brahmāś caiva puraskṛtaḥ|| (94)
 

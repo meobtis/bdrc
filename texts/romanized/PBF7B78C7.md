@@ -772,7 +772,7 @@ nīcaiḥ kariṣyan hitakāmyayaiva || 15 ||
 
 loko'yamātmābhiniveśasamūḍhaḥ  
 śeṣān parānityabhimanyamānaḥ|  
-tadviprakārairabhibhūtacetā<ḥ>  
+tadviprakārairabhibhūtacetā⟨ḥ⟩  
 kṣamāviyogāt parikhedameti || 16 ||
 
 kṛpāsanāthāni satāṃ manāṃsi  
@@ -888,7 +888,7 @@ sa jāyate dhāraṇakāraṇaṃ vibhuḥ || 38 ||
 tasmāt parārthamahatīṃ dhuramudvahadbhiḥ  
 kṣānterupāyavidhireṣa sadānugamyaḥ|  
 atra sthitasya hi bhavanti parārthacittāḥ  
-sarvā<ḥ> kriyā guṇaphalābharaṇābhirāmāḥ || 39 ||
+sarvā⟨ḥ⟩ kriyā guṇaphalābharaṇābhirāmāḥ || 39 ||
 
 asyāṃ hi bhaktirapi yā pravirūḍhamūlā  
 tāmabhyasanti munayo munirājabhāve|  
@@ -1640,7 +1640,7 @@ na śokabhārālasatāṃ gatā ca || 44 ||
 
 anuddhātatvaṃ mudite'pi citte  
 tamonirārambhamupekṣitaṃ ca|  
-te te guṇā<ś>cābhyadhikaṃ vibhānti  
+te te guṇā⟨ś⟩cābhyadhikaṃ vibhānti  
 prajñāniruddhapratipakṣamārgāḥ || 45 ||
 
 ko nāma lokasya parārthasādhurduḥkhai-  
@@ -1683,7 +1683,7 @@ vidvajjanābhigamanādarakātaratvam|
 mithyāvikalpapaṭutā vitathā ca dṛṣṭirmohāya  
 tatpraśamanāya tu tadvipakṣāḥ || 53 ||
 
-skandheṣu sāyatanadhātuṣu satyayuktyo\<r>  
+skandheṣu sāyatanadhātuṣu satyayuktyo⟨r⟩  
 hetudbhaveṣu śucayānavinirṇaye ca|  
 dharmeṣu kauśalamaśeṣata eva yacca  
 prajñāprayogaviṣayo'ṣṭavikalpa eṣaḥ || 54 ||

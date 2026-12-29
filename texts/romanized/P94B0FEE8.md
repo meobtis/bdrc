@@ -16,7 +16,7 @@ Spandakārikā, prathamo niḥṣyandaḥ
 yasyonmeṣanimeṣābhyāṃ jagataḥ pralayodayau /  
 taṃ śakticakravibhavaprabhavaṃ śaṃkaraṃ stumaḥ // 1.1 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* śam upaśāntāśeṣopatāpaparamānandādvayamayasvacaitanyasphārapratyabhijñāpanasvarūpam anugrahaṃ karoti yas tam imaṃ svasvabhāvaṃ śaṃkaraṃ stumas taṃ viśvotkarṣitvena parāmṛśantas tatkḷptakalpitapramātṛpadanimajjanena samāviśāmaḥ tatsamāveśa eva hi jīvanmuktiphala iha prakaraṇa upadeśyaḥ || 1.1:1
 
@@ -140,7 +140,7 @@ taṃ śakticakravibhavaprabhavaṃ śaṃkaraṃ stumaḥ // 1.1 //
 yatra sthitamidaṃ sarvaṃ kāryaṃ yasmāc ca nirgatam /  
 tasyānāvṛtarūpatvān na nirodho'sti kutracit // 1.2 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* tasyāsya śaṃkarātmanaḥ prakāśānandaghanasya svasvabhāvasya na kutraciddeśe kāla ākāre vā nirodhaḥ prasaravyāghāto 'sti anāvṛtarūpatvād asthagitasvabhāvatvāt || 1.2:1
 
 \* ayaṃ bhāvaḥ iha yatkiṃcitprāṇapuryaṣṭakasukhanīlādikaṃ citprakāśasyāvarakaṃ saṃbhāvyate tadyadi na prakāśate na kiṃcit prakāśamānaṃ tu prakāśātmakaśaṃkarasvarūpameveti kiṃ kasya nirodhakaṃ ko vā nirodhārthaḥ || 1.2:2
@@ -261,7 +261,7 @@ tasyānāvṛtarūpatvān na nirodho'sti kutracit // 1.2 //
 jāgradādivibhede'pi tadabhinne prasarpati /  
 nivartate nijān naiva svabhāvādupalabdhṛtaḥ // 1.3 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* jāgarāparaparyāyo jāgracchabdaḥ śiṣṭaprayuktatvāt || 1.3:1
 
 \* lokaprasiddhe jāgratsvapnasuṣuptānāṃ bhede yogiprasiddhe 'pi vā dhāraṇādhyānasamādhirūpe prasarpati anyānyarūpe pravahati sati arthāt tattattvaṃ nijādanapāyinaḥ sarvasyātmabhūtāc cānubhavitṛrūpāt svabhāvān naiva nivartate || 1.3:2
@@ -304,7 +304,7 @@ nivartate nijān naiva svabhāvādupalabdhṛtaḥ // 1.3 //
 ahaṃ sukhī ca duḥkhī ca raktaścetyādisaṃvidaḥ /  
 sukhādyavasthānusyūte vartante 'nyatra tāḥ sphuṭam // 1.4 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* ya evāhaṃ sukhī sa eva duḥkhī sukhānuśāyinā rāgeṇa yuktatvād rakto duḥkhānuśāyinā dveṣeṇa sambandhād dviṣṭetyādayaḥ saṃvido jñānāni tā anyatreti avasthātary ātmatattve vartante tatraivāntarmukhe viśrāmyanti sphuṭaṃ svasākṣikaṃ kṛtvā || 1.4:1
 
@@ -333,7 +333,7 @@ sukhādyavasthānusyūte vartante 'nyatra tāḥ sphuṭam // 1.4 //
 na duḥkhaṃ na sukhaṃ yatra na grāhyaṃ grāhakaṃ na ca /  
 na cāsti mūḍhabhāvo'pi tadasti paramārthataḥ // 1.5 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* iha yatkiṃcidduḥkhasukhādyāntaraṃ nīlapītādikaṃ bāhyaṃ grāhyaṃ yac caitad grāhakaṃ puryaṣṭakaśarīrendriyādi tattāvatsauṣuptavad asaṃcetyamānaṃ sphuṭameva nāstīti vaktuṃ śakyam || 1.5:1
 
 \* yadāpi tu saṃcetyate tadā saṃcetyamānasyāpy asya caitanyamayatvāc caitanyam evāstīty āyātam || 1.5:2
@@ -407,7 +407,7 @@ sahāntareṇa cakreṇa pravṛttisthitisaṃhṛtīḥ // 1.6 //
 labhate tatprayatnena parīkṣyaṃ tattvamādarāt /  
 yataḥ svatantratā tasya sarvatreyam akṛtrimā // 1.7 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* tannirṇītaṃ tattvam ādarāt śraddhayā prayatnena ca /  
 \* udyamo bhairavaḥ /  
 \* iti śivasūtrapratipāditena sarvabhedopasaṃhārātmanā nijaujovṛttisphāraṇarūpeṇa paripūrṇāntarmukhasvarūpasevanātmanā bhairavarūpeṇodyamena parīkṣyam || 1.6-7:1
@@ -448,7 +448,7 @@ yataḥ svatantratā tasya sarvatreyam akṛtrimā // 1.7 //
 na hīcchānodanasyāyaṃ prerakatvena vartate /  
 api tv ātmabalasparśāt puruṣas tatsamo bhavet // 1.8 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* ayaṃ laukikaḥ puruṣa icchaiva nodanaṃ pratodastasya prerakatvena karaṇapravartanārthavyāpāraṇāya yasmān na pravartate api tu ātmanaś cidrūpasya yad balaṃ spandatattvātmakaṃ tatsparśāt tatkṛtāt kiyanmātrād āveśāt tatsamo bhavet ahaṃtārasavipruḍabhiṣekādacetano 'pi cetanatām āsādayatyeva || 1.8:1
 
@@ -469,7 +469,7 @@ api tv ātmabalasparśāt puruṣas tatsamo bhavet // 1.8 //
 nijāśuddhyāsamarthasya kartavyeṣvabhilāṣiṇaḥ /  
 yadā kṣobhaḥ pralīyeta tadā syātparamaṃ padam // 1.9 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* nijā svātmīyā svasvātantryollāsitā yeyaṃ svarūpāvimarśasvabhāvā icchāśaktiḥ saṃkucitā satyapūrṇaṃmanyatārūpā aśuddhir āṇavaṃ malaṃ tanmalotthitakañcukapañcakāvilatvāt jñānaśaktiḥ krameṇa bhedasarvajñatvakiṃcijjñatvāntaḥkaraṇabuddhīndriyatāpattipūrvam atyantaṃ saṃkocagrahaṇena bhinnavedyaprathārūpaṃ māyīyaṃ malamaśuddhir eva kriyāśaktiḥ krameṇa bhedasarvakartṛtvakiṃcitkartṛtvakarmendriyarūpasaṃkocagrahaṇapūrvam atyantaṃ parimitatāṃ prāptā śubhāśubhānuṣṭhānamayaṃ kārmaṃ malam apyaśuddhiḥ tayāsamarthasya pūryajñatvakartṛtvavikalpasya tata eva kartavyeṣu laukikaśāstrīyānuṣṭhāneṣv abhilāṣiṇo 'bhīṣṭānavāpter nityam abhilāṣavyākulasya tata eva kṣaṇam apy alabdhasvarūpaviśrānteḥ yadā uktavakṣyamāṇopapattyanubhavāvaṣṭambhato 'bhilāṣavivaśagrāhakābhimānātmā kṣobhaḥ pralīyeta anātmany ātmābhimānanivṛttipuraḥsaram ātmany anātmābhimānopaśāntiparyantena prakarṣeṇa līyeta tadā paramaṃ spandatattvātmakaṃ padaṃ syād asya pratyabhijñāviṣayatāṃ yāyād ityarthaḥ || 1.9:1
 
@@ -488,7 +488,7 @@ yadā kṣobhaḥ pralīyeta tadā syātparamaṃ padam // 1.9 //
 tadāsyākṛtrimo dharmo jñatvakartṛtvalakṣaṇaḥ /  
 yatas tadepsitaṃ sarvaṃ jānāti ca karoti ca // 1.10 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* tadetyupadeśyāpekṣayā akṛtrimaḥ sahajo dharmaḥ prāṅ nirdiṣṭasvatantratārūpaḥ parameśvarasvabhāvo jñatvakartṛtve sāmarasyāvasthitaprakāśānandātmanī jñānakriye lakṣaṇamavyabhicāri svarūpaṃ yasya tādṛk tadā kṣobhopaśame 'sya puruṣasya syād abhivyajyata ityarthaḥ || 1.10:1
 
@@ -501,7 +501,7 @@ yatas tadepsitaṃ sarvaṃ jānāti ca karoti ca // 1.10 //
 tamadhiṣṭhātṛbhāvena svabhāvamavalokayan /  
 smayamāna ivāste yas tasyeyaṃ kusṛtiḥ kutaḥ // 1.11 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* uktopapattyupalabdhyanuśīlanapratyabhijñātaṃ taṃ spandatattvātmakaṃ svabhāvam ātmīyam adhiṣṭhātṛbhāvena vyutthānadaśāyām api vyāpnuvantam avalokayaṃś cinvānaḥ /  
 \* na vrajen na viśecchaktir marudrūpā vikāsite /  
 \* nirvikalpatayā madhye tayā bhairavarūpadhṛk || 1.11:1
@@ -534,7 +534,7 @@ yato 'bhiyogasaṃsparśāt tadāsīd iti niścayaḥ // 1.12 //
 atas tat kṛtrimaṃ jñeyaṃ sauṣuptapadavat sadā /  
 na tv evaṃ smaryamāṇatvaṃ tat tattvaṃ pratipadyate // 1.13 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* asad evedam agra āsīt || 1.12-13:1
 
 \* ityādyuktyā śrutyantavidādyabhimato 'bhāvo bhāvyatāṃ naiti bhāvanāyā bhāvyavastuviṣayatvād abhāvasya na kiṃcittvād bhāvyamānatāyāṃ vā kiṃcittve satyabhāvatvābhāvāt kiṃca bhāvakasyāpi yatrābhāvaḥ sa viśvocchedaḥ kathaṃ bhāvanīyaḥ bhāvakābhyupagame tu na viśvocchedo bhāvakasyāvaśiṣyamāṇatvād iti na viśvābhāva eva tattvam || 1.12-13:2
@@ -638,7 +638,7 @@ tasmiṃl lupte vilupto 'smītyabudhaḥ pratipadyate // 1.15 //
 na tu yo 'ntarmukho bhāvaḥ sarvajñatvaguṇāspadam /  
 tasya lopaḥ kadācitsyād anyasyānupalambhanāt // 1.16 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* atra spandatattve kāryatvaṃ kartṛtvamiti ca śabditaṃ śabdavyavahāramātreṇa bheditamavasthāyugalamasti vastuto hi tadekameva svatantraprakāśaghanaśaṃkararūpaṃ tattvaṃ kartṛsattvāvyatiriktayā prakāśātmanā kriyayā vyāptaṃ tadabhedena prakāśamānaṃ tattvabhuvanaśarīratadabhāvādirūpatvaṃ svīkurvatkāryam ityucyate tadanyasya kasyāpi kāraṇatvāyogāt || 1.14-16:1
 
@@ -680,7 +680,7 @@ tasya lopaḥ kadācitsyād anyasyānupalambhanāt // 1.16 //
 tasyopalabdhiḥ satataṃ tripadāvyabhicāriṇī /  
 nityaṃ syātsuprabuddhasya tadādyante parasya tu // 1.17 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* tasya prākaraṇikasvabhāvasya yopalabdhiḥ anavacchinnaḥ prakāśaḥ sā kathitayuktyavaṣṭambhāt suṣṭhu prabuddhasyāprabuddhatāsaṃskāreṇāpi śūnyasya satataṃ triṣvapi jāgarasvapnasauṣuptapadeṣu nityamiti ādau madhye'nte cāvyabhicāriṇī anapāyinī syādbhavatyeva sadāsau śaṃkarātmakasvasvabhāvatayā sphuratīty arthaḥ || 1.17:1
 
@@ -724,7 +724,7 @@ nityaṃ syātsuprabuddhasya tadādyante parasya tu // 1.17 //
 jñānajñeyasvarūpiṇyā śaktyā paramayā yutaḥ /  
 padadvaye vibhurbhāti tadanyatra tu cinmayaḥ // 1.18 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* suprabuddhasya bhūmnā jñānajñeyasvarūpayā madhyame pade jñānāgraparyantayos tu svasvarūpayaiva spandatattvātmanā parāśaktyā yukto vibhuḥ śaṃkarātmā svabhāvo jāgarāsvapnarūpe padadvaye bhāti || 1.18:1
 
@@ -737,7 +737,7 @@ padadvaye vibhurbhāti tadanyatra tu cinmayaḥ // 1.18 //
 guṇādispandaniḥṣyandāḥ sāmānyaspandasaṃśrayāt /  
 labdhātmalābhāḥ satataṃ syur jñasyāparipanthinaḥ // 1.19 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* guṇāḥ sattvarajastamāṃsi yeṣāṃ prakṛtitattvaṃ vibhavabhūte māyātattvāvasthitā ihābhipretāḥ || 1.19:1
 
 \* yathoktaṃ śrīsvacchande māyāmasūrakavinyāse /  
@@ -759,7 +759,7 @@ labdhātmalābhāḥ satataṃ syur jñasyāparipanthinaḥ // 1.19 //
 aprabuddhadhiyas tv ete svasthitisthaganodyatāḥ /  
 pātayanti duruttāre ghore saṃsāravartmani // 1.20 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* aprabuddhadhiyaḥ prāyaḥ sarvān apratyabhijñātapārameśvarīśaktyātmakanijaspandatattvān dehātmamānino laukikān prāṇādyātmābhimāninaś ca mitayoginas tv ete pūrvoktā guṇādispandaniḥṣyandāḥ svasyāḥ spandatattvātmanaḥ sthiteḥ sthaganāyodyatā nityaṃ tadudyamaikasārāḥ duḥkhenottāryante 'smād daiśikair jantucakramiti duruttāre laṅghayitum aśakye ghore duḥkhamaye saṃsaraṇamārge pātayanti || 1.20:1
 
@@ -784,7 +784,7 @@ pātayanti duruttāre ghore saṃsāravartmani // 1.20 //
 ataḥ satatamudyuktaḥ spandatattvaviviktaye /  
 jāgradeva nijaṃ bhāvam acireṇādhigacchati // 1.21 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* uktavakṣyamāṇarūpasya spandatattvasya viviktaye vimarśanāya satatam udyuktaḥ /  
 \* mayyāveśya mano ye māṃ nityayuktā upāsate || 1.21:1
 
@@ -795,7 +795,7 @@ jāgradeva nijaṃ bhāvam acireṇādhigacchati // 1.21 //
 atikruddhaḥ prahṛṣṭo vā kiṃ karomīti vā mṛśan /  
 dhāvanvā yatpadaṃ gacchet tatra spandaḥ pratiṣṭhitaḥ // 1.22 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* sarvatra tāvad upāyamārge samastetaravṛttipraśamapūrvam ekāgrībhavanti yoginaḥ etāsvatikrodhādyavasthāsu svarasata eva samastāparavṛttikṣayamayīṣu yadi spandatattvaviviktaye satatam udyukto jhaṭity antarmukhībhavanti yoginas tatsamīhitam acireṇaiva labhante || 1.22:1
 
@@ -829,7 +829,7 @@ sauṣumne'dhvany astamito hitvā brahmāṇḍagocaram // 1.24 //
 tadā tasminmahāvyomni pralīnaśaśibhāskare /  
 sauṣuptapadavan mūḍhaḥ prabuddhaḥ syād anāvṛtaḥ // 1.25 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* ayaṃ śaṃkarātmā svabhāvo yan mama vakṣyati abhivyaktaṃ sat yac cidānandaghanam anubhūtapūrvaṃ svarūpaṃ māṃ vimarśayiṣyati tadavaśyamahaṃ kariṣye bahirmukhatāṃ hitvā tatpravaṇa eva bhaviṣyāmi iti saṃkalpya niścitya yām atikrodhādyavasthāsv anubhūtacarīṃ cidānandaghanāṃ spandātmikām avasthām avalambya prāpyatvenābhisaṃdhāya tiṣṭhati śamitavikalpagatim avikalpām avasthām avicalatvena bhajate yo yogī tadīyāṃ tāmavasthāṃ samāśritya candrasūryau apānaḥ prāṇaś cobhāv api hṛdayabhūmau militvā yugapadeva sauṣumne'dhvani brahmanāḍyām ūrdhvamārgeṇodānapathenāstamitaḥ śāmyataḥ kathaṃ brahmāṇḍalakṣaṇaṃ gocaraṃ hitvā brahmabilādhiṣṭhātṛbrahmādhiṣṭhitamaṇḍaṃ muktvā ūrdhvakavāṭāntāṃ dehavyāptiṃ tyaktvā tadā collaṅghitadehavyāptike 'ta eva prakarṣeṇa līnāv uktarūpau śaśibhāskarau yatra tasmin mahāvyomni niḥśeṣavedyopaśamarūpe paramākāśe prāpte 'pi yaḥ śithilaprayatnatayā khecaryādyātmanā guṇādispandaniḥṣyandena vyāmohitatvāt sauṣuptapadavad bhavati sauṣuptena ca suptamapy upalakṣitaṃ tena ca svapnasuṣuptavat yaḥ śūnyādibhūmim evādhitiṣṭhati sa yogī samyaganabhivyaktasvasvabhāvo mūḍha ity ucyate || 1.23-35:1
 
@@ -851,7 +851,7 @@ pravartante'dhikārāya karaṇānīva dehinām // 2.1 //
 tatraiva sampralīyante śāntarūpā nirañjanāḥ /  
 sahārādhakacittena tenaite śivadharmiṇaḥ // 2.2 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* tat spandatattvātmakaṃ balaṃ prāṇarūpaṃ vīryamākramya abhedena āśrayatayāvaṣṭabhya bhagavanto 'nantavyomavyāpyādayo mantrāḥ sarvajñabalena sarvajñatvādisāmarthyena ślāghamānā jṛmbhamāṇā adhikārāya dehināṃ pravartante sṛṣṭisaṃhāratirodhānānugrahādi kurvantītyarthaḥ || 2.1:1
 
@@ -902,7 +902,7 @@ tatsaṃvedanarūpeṇa tādātmyapratipattitaḥ // 2.3 //
 tasmācchabdārthacintāsu na sāvasthā na yā śivaḥ /  
 bhoktaiva bhogyabhāvena sadā sarvatra saṃsthitaḥ // 2.4 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* yato jīvo grāhakaḥ sarvamayaḥ śivavad viśvarūpaḥ tena hetunā śabdeṣu vācakeṣu artheṣu vācyeṣu cintāsu vikalpajñānādirūpāsu ādimadhyāntarūpā sāvasthā nāsti yā śivo na bhavati sarvameva śivasvarūpam ityarthaḥ || 2.3-4:1
 
@@ -938,7 +938,7 @@ bhoktaiva bhogyabhāvena sadā sarvatra saṃsthitaḥ // 2.4 //
 iti vā yasya saṃvittiḥ krīḍātvenākhilaṃ jagat /  
 sa paśyansatataṃ yukto jīvanmukto na saṃśayaḥ // 2.5 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* vāśabdaḥ prathamaniḥṣyandoktanimīlanasamādhiprakāraṃ vikalpayan asyāḥ samāpatter durlabhatāṃ dhvanayati || 2.5:1
 
 \* tenāyamarthaḥ īdṛśī tāvatsaṃvittiḥ durlabhā yasya kasyacid evāpaścimajanmano bhavati so 'khilaṃ jagatkrīḍātvena paśyan nijasaṃvidunmeṣanimeṣābhyāṃ sṛjan saṃharaṃś ca /  
@@ -956,7 +956,7 @@ tadātmatāsamāpattir icchataḥ sādhakasya yā // 2.6 //
 yamevāmṛtaprāptir ayam evātmano grahaḥ /  
 iyaṃ nirvāṇadīkṣā ca śivasadbhāvadāyinī // 2.7 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* iha śivo bhūtvā śivaṃ yajet iti yad udghoṣyate tatra dhyāyinaś cetasi saṃvedane tasyeti na sāvasthā na yā śivaḥ iti pratipāditaśivasvabhāvasya dhyeyasya anyasya vā kasyacit tattatsiddhihetor mantradevatāviśeṣasya ayam evodayaḥ prakaṭībhāvaḥ yā sādhakasya dhyāturācāryādeḥ /
 
@@ -1021,7 +1021,7 @@ somasūryodayaṃ kṛtvā sampādayati dehinaḥ // 3.1 //
 tathā svapne'pyabhīṣṭārthān praṇayasyānatikramāt /  
 nityaṃ sphuṭataraṃ madhye sthito'vaśyaṃ prakāśayet // 3.2 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* dhatte sarvamātmanīti dhātā śaṃkarātmā svabhāvaḥ sa yathā jāgrataḥ jāgarāyāmabhivyaktasvasvātantryasya dehino dehabhūmikāmeva prakaṭībhūtapiṇḍasthajñānasya yoginaḥ sambandhinyecchayābhyarthito 'ntarmukhasvarūpavimarśabalena prasādito hṛdi cetasi sthitānarthāniti bindunādādijñānapuraḥ kṣobhapratibhācālanabodhastobhajñānasaṃcārādiprayojanāni sampādayati || 3.1-2:1
 
@@ -1051,7 +1051,7 @@ nityaṃ sphuṭataraṃ madhye sthito'vaśyaṃ prakāśayet // 3.2 //
 anyathā tu svatantrā syāt sṛṣṭis taddharmakatvataḥ /  
 satataṃ laukikasyeva jāgratsvapnapadadvaye // 3.3 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* yadyuktayuktyā nityaṃ nārādhyate dhātā tadā svasvarūpasthityabhāve satataṃ pratyahaṃ laukikasyeva cāsya yogino 'pi jāgarāyāṃ svapne ca sādhāraṇāsādhāraṇārthaprakāśanatanniścayanādisvabhāvā pārameśvarī sṛṣṭiḥ svatantrā syāllaukikavadyoginam api saṃsārāvaṭa evāsau pātayed ityarthaḥ || 3.3:1
 
@@ -1069,7 +1069,7 @@ bhūyaḥ sphuṭataro bhāti svabalodyogabhāvitaḥ // 3.4 //
 tathā yatparamārthena yena yatra yathā sthitam /  
 tattathā balamākramya na cirāt sampravartate // 3.5 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* hiśabdaḥ kilaśabdārthe || 3.4-5:1
 
 \* sāvadhāne'pi cetasi dūratvādidoṣair yathā kilārtho 'sphuṭo dṛṣṭo bhūyo 'dhyakṣanirīkṣaṇātmanā svabalodyogena bhāvito bhṛśam ālokito na kevalaṃ sphuṭo yāvat sphuṭataro'pi bhāti tathā yatspandatattvātmakaṃ balaṃ yenānandaghanatātmanā paramārthena yatreti śaṃkarātmani svasvabhāve yatheti abhedavyāptyā sthitaṃ tatkartṛ tatheti svabalodyogena antarmukhatadekātmatāpariśīlanaprayatnena saṃbhāvitaṃ śīghrameva sphuṭataratvena pravartate abhivyajyate || 3.4-5:2
@@ -1081,7 +1081,7 @@ tattathā balamākramya na cirāt sampravartate // 3.5 //
 durbalo'pi tadākramya yataḥ kārye pravartate /  
 ācchādayedbubhukṣāṃ ca tathā yo 'tibubhukṣitaḥ // 3.6 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* yathā kṣīṇadhātur ṛṣiprāyaḥ so 'pi spandātmakaṃ balam ākramya spandasamāveśabalena prāṇapramātṛbhūmim asakṛd uttejya kārye 'vaśyakartavye karmaṇi pravartate aśakyam api vastu tadbalākramaṇenaiva karotītyarthaḥ || 3.6:1
 
@@ -1094,7 +1094,7 @@ durbalo'pi tadākramya yataḥ kārye pravartate /
 anenādhiṣṭhite dehe yathā sarvajñatādayaḥ /  
 tathā svātmanyadhiṣṭhānāt sarvatraivaṃ bhaviṣyati // 3.7 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* anena svasvabhāvātmanā spandatattvenādhiṣṭhite vyāpte dehe sati yathā tadavasthocitārthānubhavakaraṇādirūpāḥ sarvajñatāsarvakartṛtādayo dharmā āvirbhavanti dehinaḥ tathā yadyayaṃ kūrmāṅgasaṃkocavat sarvopasaṃhāreṇa mahāvikāsayuktyā vā svasminnanapāyinyātmani cidrūpe adhiṣṭhānaṃ karoti uktābhijñānapratyabhijñāte tatraiva samāveśasthitiṃ badhnāti tadā sarvatreti śivādau kṣityante evam iti śaṃkarataducitasarvajñatāsarvakartṛtādirūpo bhaviṣyati || 3.7:1
 
@@ -1103,7 +1103,7 @@ tathā svātmanyadhiṣṭhānāt sarvatraivaṃ bhaviṣyati // 3.7 //
 glānir viluṇṭhikā dehe tasyāścājñānataḥ sṛtiḥ /  
 tadunmeṣaviluptaṃ cet kutaḥ sā syādahetukā // 3.8 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* mnā sarvakeśānāmāspadaṃ tataśca dehe yā glāniḥ arthāddehābhimāninaḥ puṃso yo harṣakṣayo'sau viluṇṭhikā parasaṃviddraviṇāpahāreṇa pārimityadaurgatyapradā tasyāśca glāner ajñānataś cidānandaghanasvasvarūpāpratyabhijñānāt sṛtir udbhavo 'vasthitiśca || 3.8:1
 
@@ -1124,7 +1124,7 @@ tadunmeṣaviluptaṃ cet kutaḥ sā syādahetukā // 3.8 //
 ekacintāprasaktasya yataḥ syād aparodayaḥ /  
 unmeṣaḥ sa tu vijñeyaḥ svayaṃ tamupalakṣayet // 3.9 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* bhāve tyakte niruddhā cinnaiva bhāvāntaraṃ vrajet /  
 \* tadā tanmadhyabhāvena vikasatyatibhāvanā || 3.9:1
 
@@ -1137,7 +1137,7 @@ unmeṣaḥ sa tu vijñeyaḥ svayaṃ tamupalakṣayet // 3.9 //
 ato bindur ato nādo rūpam asmād ato rasaḥ /  
 pravartante 'cireṇaiva kṣobhakatvena dehinaḥ // 3.10 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* ata unmeṣād upalakṣyamāṇād apralīyamānasthūlasūkṣmādidehāhambhāvasya yogino 'cireṇaiva bhrūmadhyādau tārakāprakāśarūpo bindur aśeṣavedyasāmānyaprakāśātmā nādaḥ sakalavācakāvibhediśabdanarūpo 'nāhatadhvanirūpo rūpamandhakāre 'pi prakāśanaṃ tejaḥ rasaśca rasanāgre lokottara āsvādaḥ kṣobhakatvena spandatattvasamāsādanavighnabhūtatāvatsaṃtoṣapradatvena vartante || 3.10:1
 
@@ -1152,7 +1152,7 @@ pravartante 'cireṇaiva kṣobhakatvena dehinaḥ // 3.10 //
 didṛkṣayeva sarvārthān yadā vyāpyāvatiṣṭhate /  
 tadā kiṃ bahunoktena svayam evāvabhotsyate // 3.11 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* yathā paśyantīrūpāvikalpakadidṛkṣāvasare didṛkṣito 'rtho 'ntarabhedena sphurati tathaiva svacchandādyadhvaprakriyoktān dharādiśivāntāntarbhāvino 'śeṣānarthān vyāpyeti sarvam aham iti sadāśivavat svavikalpānusaṃdhānapūrvakam avikalpāntam abhedavimarśāntaḥkroḍīkāreṇācchādya yadāvatiṣṭhate asyāḥ samāpatterna vicalati tāvad aśeṣavedyaikīkāreṇonmiṣattāvadvedyagrāsīkārimahāpramātṛtāsamāveśacamatkārarūpaṃ yat phalaṃ tat svayam evāvabhotsyate svasaṃvidevānubhaviṣyati kim atra bahunā pratipāditena || 3.11:1
 
@@ -1161,7 +1161,7 @@ tadā kiṃ bahunoktena svayam evāvabhotsyate // 3.11 //
 prabuddhaḥ sarvadā tiṣṭhejjñānenālokya gocaram /  
 ekatrāropayetsarvaṃ tato 'nyena na pīḍyate // 3.12 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* sarvadā jāgarāsvapnasuṣuptasaṃvidādimadhyāntapadeṣu prabuddhas tiṣṭhet unmīlitaspandatattvāvaṣṭambhadivyadṛṣṭiḥ suprabuddhatām eva bhajeta || 3.12:1
 
 \* kathaṃ jñānena bahirmukhenāvabhāsena sarvaṃ gocaraṃ nīlasukhādirūpaṃ viṣayam ālokya /  
@@ -1181,7 +1181,7 @@ ekatrāropayetsarvaṃ tato 'nyena na pīḍyate // 3.12 //
 śabdarāśisamutthasya śaktivargasya bhogyatām /  
 kalāviluptavibhavo gataḥ sansa paśuḥ smṛtaḥ // 3.13 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* iha yo 'yaṃ prakāśātmā svasvabhāvaḥ śāṃkara uktaḥ asau /  
 \* vyavasthitaḥ karotyeṣa viśvakāraṇam īśvaraḥ /  
 \* sṛṣṭiṃ sthitiṃ ca saṃhāraṃ tirodhānamanugraham || 3.13:1
@@ -1263,7 +1263,7 @@ kalāviluptavibhavo gataḥ sansa paśuḥ smṛtaḥ // 3.13 //
 parāmṛtarasāpāyas tasya yaḥ pratyayodbhavaḥ /  
 tenāsvatantratāmeti sa ca tanmātragocaraḥ // 3.14 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* tasya paśoryaḥ pratyayānāṃ laukikaśāstrīyavikalpānāṃ tadadhivāsitānāṃ bhinnārthajñānānāṃ vikalpānām apyudbhavaḥ vināśāghrāta utpādaḥ sa parasyāmṛtarasasya cidghanasyānandaprasarasyāpāyo nimajjanam || 3.14:1
 
@@ -1295,7 +1295,7 @@ tenāsvatantratāmeti sa ca tanmātragocaraḥ // 3.14 //
 svarūpāvaraṇe cāsya śaktayaḥ satatotthitāḥ /  
 yataḥ śabdānuvedhena na vinā pratyayodbhavaḥ // 3.15 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* caḥ śaṅkāṃ dyotayan tatparihārarūpaṃ prameyāntaraṃ samuccinoti || 3.15:1
 
 \* asya paśoḥ svasya śivātmano rūpasyāvaraṇe bhittibhūtatvena prathamānasyāpi samyagaparāmarśane tannimittaṃ vyākhyātarūpāḥ śaktayaḥ satatam utthitāḥ yāvaddhi parāmṛtarasātmakasvasvarūpapratyabhijñānam asya na vṛttaṃ tāvad etāḥ svasvarūpāvaraṇāyodyacchantyeva || 3.15:2
@@ -1309,7 +1309,7 @@ yataḥ śabdānuvedhena na vinā pratyayodbhavaḥ // 3.15 //
 seyaṃ kriyātmikā śaktiḥ śivasya paśuvartinī /  
 bandhayitrī svamārgasthā jñātā siddhyupapādikā // 3.16 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* seti ślokatrayanirṇītatvāt iyamiti prameyaparyantena rūpeṇa sphurantī svasvabhāvarūpasya cidātmanaḥ śivasya sambandhinī spandatattvātmikā parābhaṭṭārikaiva viśvavaicitryāvasthitikāritvāt kriyāśaktiḥ prāṅnirṇītadṛśā śiva eva gṛhītapaśubhūmike vartamānā prāṇapuryaṣṭakarūpam amuṃ kartṛtātmanāhaṃtāvipruṣā prokṣitaṃ kurvāṇā tathārūpeṇāpratyabhijñāya svarūpāvārakatvād dhānādānādiparikleśahetutvācca bandhayitrī bhavati || 3.16:1
 
@@ -1325,7 +1325,7 @@ puryaṣṭakena saṃruddhas tadutthaṃ pratyayodbhavam // 3.17 //
 bhuṅkte paravaśo bhogaṃ tadbhāvātsaṃsaredataḥ /  
 saṃsṛtipralayasyāsya kāraṇaṃ sampracakṣmahe // 3.18 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* puryaṣṭakotthitaṃ bhogaṃ bhuṅkte || 3.17-18:1
 
 \* yata eva pratyayeṣu sukhādipratyayodbhavaḥ ata evāsau pratyayodbhavāt paśuḥ paravaśaḥ śabdānuvedhakrameṇa pade pade brāhmyādidevībhir ākṣipyamāṇaḥ na tu suprabuddhavat svatantraḥ tasya puryaṣṭakasya bhāvādeva punaḥpunarudbodhitavicitravāsanaḥ saṃsaret tattadbhogocitabhogāyatanāni śarīrāṇyarjayitvā gṛhṇāti cotsṛjati ca || 3.17-18:2
@@ -1341,7 +1341,7 @@ saṃsṛtipralayasyāsya kāraṇaṃ sampracakṣmahe // 3.18 //
 yadā tv ekatra saṃrūḍhas tadā tasya layodayau /  
 niyacchan bhoktṛtām eti tataś cakreśvaro bhavet // 3.19 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* yadā punarayamuktāḥ paratattvasamāveśopadeśayuktīḥ pariśīlayan ekatra pūrṇāhaṃtātmani spandatattve samyagavicalatvena rūḍhaḥ samāviṣṭas tanmayo bhavati tadā tasyeti pūrvasūtranirdiṣṭasya puryaṣṭakasya taddvāreṇaiva viśvasya nimīlanonmīlanasamāveśābhyāṃ layodayau niyacchan prathamasūtranirṇītadṛśā ekasmād eva śaṃkarātmanaḥ svabhāvāt saṃhāraṃ sargaṃ ca kurvan bhoktṛtām eti dharādiśivāntasamagrabhogyakavalanena paramapramātṛtāṃ satīm eva pratyabhijñānakrameṇāvalambeta || 3.19:1
 
@@ -1356,7 +1356,7 @@ spandakārikā, caturtho niḥṣyandaḥ
 agādhasaṃśayāmbhodhisamuttaraṇatāriṇīm /  
 vande vicitrārthapadāṃ citrāṃ tāṃ gurubhāratīm // 4.1 //
 
-\* [\<Spandakārikānirṇaya>  
+\* [⟨Spandakārikānirṇaya⟩  
 \* tāmasāmānyāṃ bhagavatīṃ guruṃ śaivī mukham ihocyate iti sthityā śivadhāmaprāptihetutvād ācāryarūpām || 4.1:1
 
 \* atha ca guruṃ paśyantyādikroḍīkārāt mahatīṃ bhāratīṃ parāṃ vācam tathā guror ācāryasya sambandhinīm upadeṣṭrīṃ giraṃ citrāṃ lokottaracamatkārarūpāṃ vande sarvotkṛṣṭatvena samāviśāmi || 4.1:2
@@ -1371,7 +1371,7 @@ vande vicitrārthapadāṃ citrāṃ tāṃ gurubhāratīm // 4.1 //
 labdhvāpyalabhyam etajjñānadhanaṃ hṛdguhāntakṛtanihiteḥ /  
 vasuguptavacchivāya hi bhavati sadā sarvalokasya // 4.2 //
 
-\* [\<Spandakārikānirṇaya>
+\* [⟨Spandakārikānirṇaya⟩
 
 \* etacchāstroktam etajjñānam eva puruṣārthaprāptihetutvād dhanam alabhyam api duṣprāpam api labdhvā śaṃkarasvapnopadeśasāraṃ śilātalād avāpya prakāśavimarśātmakaṃ hṛdayam eva viśvāntaḥpraveśāvakāśapradatvād guhā tasyām antena niścayena kṛtā nihitiḥ sthāpanā yena arthāttasyaiva jñānadhanasya tasya svāminaḥ śrīvasuguptābhidhānasya guroryathaiva tacchivāya jātaṃ tadvadadhikāriniyamasaṃkocābhāvāt sarvalokasyāpi hṛdguhāntakṛtanihiter yatnād asāmayikāt gopayataḥ dṛḍhapratipattyā ca svātmīkurvataḥ sadā śivāya bhavati nityaśaṃkarātmakasvasvabhāvasamāveśalābhāya sampadyata iti śivam || 4.2:1
 

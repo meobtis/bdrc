@@ -203,19 +203,19 @@ kam.prapadye.tam.prapadye.yat.te.prajāpate.śaraṇam.chandas.tat.prapadye.yāv
 
 trir.him.kṛtya / // 1.4.6 //
 
-<.pra.vo.vājā>ity.upasaṃdhāya.madhyamayā.vācā / // 1.4.7 //
+⟨.pra.vo.vājā⟩ity.upasaṃdhāya.madhyamayā.vācā / // 1.4.7 //
 
-<.agna.ā.yāhi.vītaya>.<.īḷenya>.iti.tṛcau / // 1.4.8 //
+⟨.agna.ā.yāhi.vītaya⟩.⟨.īḷenya⟩.iti.tṛcau / // 1.4.8 //
 
-<.agnim.dūtam.vṛṇīmaha>.ity.ekā / // 1.4.9 //
+⟨.agnim.dūtam.vṛṇīmaha⟩.ity.ekā / // 1.4.9 //
 
-<.samidhyamāno.adhvara>.ity.ekā / // 1.4.10 //
+⟨.samidhyamāno.adhvara⟩.ity.ekā / // 1.4.10 //
 
 tisraḥ.sāptadaśye / // 1.4.11 //
 
 tad.anyatra.sāyanābhyām.darśa.pūrṇa.māsābhyām / // 1.4.12 //
 
-<.samiddho.agna.āhuta>.iti.dve / // 1.4.13 //
+⟨.samiddho.agna.āhuta⟩.iti.dve / // 1.4.13 //
 
 agne.mahān.asi.brāhmaṇa.bhārata.iti.praṇavena.saṃdhāya / // 1.4.14 //
 

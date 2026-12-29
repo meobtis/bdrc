@@ -1366,7 +1366,7 @@ yaṅ dag pa’i lta ba daṅ rtog pa daṅ rtsol ba rnams śes rab kyi phuṅ p
 
 sa maṅ po ni sa maṅ ba yin no ||’di dag la ñon moṅs pa’i sa maṅ po yod pas | ’di dag ni ñon moṅs pa’i sa maṅ po pa dag yin te | chos gaṅ dag ñon moṅs pa can gyi sems la rtag tu ’byuṅ ba yin no || ñon moṅs pa can gyi sems la rtag tu ’byuṅ ba de dag kyaṅ gaṅ źe na |
 
-rmoṅs daṅ bag med le lo daṅ || ma dad pa daṅ rmugs daṅ rgod || br / >ñon moṅs can la rtag tu ’byuṅ ||
+rmoṅs daṅ bag med le lo daṅ || ma dad pa daṅ rmugs daṅ rgod || br / ⟩ñon moṅs can la rtag tu ’byuṅ ||
 
 de la rmoṅs pa źes bya ba ni ma rig pa ste | mi śes pa daṅ mi gsal ba’o || bag med pa ni dge pa’i chos rnams mi bsgom pa ste | bsgom pa’i mi mthun ba’i phyogs kyi chos so || le lo ni sems mṅon par mi spro ba ste | brtson ’grus kyi mi mthun pa’i phyogs so || ma dad pa ni sems ma dad pa ste | dad pa’i mi mthun pa’i phyogs so || rmugs pa gaṅ źe na | lus lci ba ñid daṅ || sems lci ba ñid daṅ | lus las su mi ruṅ ba ñid daṅ | sems las su mi ruṅ ba ñid gaṅ yin pa’o || chos mṅon pa las lus kyi rmugs pa daṅ | sems kyi rmugs pa źes bśad paji ltar na sems las byuṅ ba’i chos lus kyi źes bya źe na | lus kyi tshor ba ji ltab bźin no ||
 

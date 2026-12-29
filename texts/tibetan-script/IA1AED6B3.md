@@ -345,9 +345,9 @@ ti , # # [g # ཊྛིkཙྪE : \* ## ཙྪ
 
 j # # #} # “ Rjཚོ \_ tཟློB %ཎྜིཙྪཚོ ” J。 [ 23
 
-iཊྛི > = g gg| • fk l th 3Em །རྒྱུ་
+iཊྛི ⟩ = g gg| • fk l th 3Em །རྒྱུ་
 
-jg#LPGfE % 8 ན E > #kg ཝུནaཕྱིཥྛ
+jg#LPGfE % 8 ན E ⟩ #kg ཝུནaཕྱིཥྛ
 
 j rinཙཏི “ EXEEཎྜིft# [ ] ; chXཊྚཾg # titf
 
@@ -381,7 +381,7 @@ E MII4+ E \*# # # \* # # ཙཱརཾEETH$ ཟློ + L + /# #/ g # \*#
 
 f #lJA བཀྲ་ཤིས་ལྷུན་པོ། ( PH3gt HPཎྞཾ JJ1J +L + fe /j ） ་
 
-\# % ཎྞཾE /7 i/Eg> :#F T#g {ju?c # ཙྪིཥྛ
+\# % ཎྞཾE /7 i/Eg⟩ :#F T#g {ju?c # ཙྪིཥྛ
 
 f Wi] ︽ བཀྲ་ཤིས་ལྷུན་པོ། （ PH & Haཎྞཾ J#Lf1fe/[j #)
 
@@ -437,7 +437,7 @@ j d iki % “ R.krug #5ཎྜིམྨོ” #1 。
 
 e དྲི་བ་དྲིས་ལན། ( [i] ཎྞཾ ) དང་བརྒྱུད
 
-f # # - 1] ཡ # རོ, FRནོནཾ # # /fཎྜི = 7 &ft /Fi \_ fi# f B u > # བf# #
+f # # - 1] ཡ # རོ, FRནོནཾ # # /fཎྜི = 7 &ft /Fi \_ fi# f B u ⟩ # བf# #
 
 j FF [ffifཊཱ “ ཛ Kuཎྜི fཎྜི ” EI
 
