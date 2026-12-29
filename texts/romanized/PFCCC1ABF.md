@@ -1,15 +1,53 @@
 ---
-title: "Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ"
+title: Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ
 bdrc_id: PFCCC1ABF
 language: sa
 script: iast
 original_collection: DSBC
 buddhist: true
-source_repository: "https://github.com/Openpecha-Data/PFCCC1ABF"
-source_url: "https://github.com/Openpecha-Data/PFCCC1ABF"
+source_repository: https://github.com/Openpecha-Data/PFCCC1ABF
+source_url: https://github.com/Openpecha-Data/PFCCC1ABF
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/adhunātana/Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ.md"
+english_title: Compendium of Accomplished Medicines Taught in the Buddhist Tantras
+summary: A short Sanskrit compilation, mostly in verse with prose instructions, of medicinal recipes, elixirs, and ritual remedies attributed to the Caṇḍamahāroṣaṇatantra, Sādhanamālā, Vajravārāhīkalpa, Pañcarakṣā, Saṃvarodaya, and Saṃpuṭodbhava.
+intro_updated: 2026-12-30
 ---
+
 # Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ
+
+## Introduction
+
+### Background
+
+The *Bauddhatantrokta Siddhauṣadhisaṅgraha* ("Compendium of Accomplished Medicines Taught in the Buddhist Tantras") is a practical compilation of herbal, mineral, and mantra-consecrated recipes drawn from Vajrayāna ritual texts and preserved in Nepalese Sanskrit tradition. Its combination of everyday therapeutics with tantric consecration reflects a long-standing relationship between Buddhism and healing in South Asia.
+
+Kenneth G. Zysk traced how early Buddhist monastic communities absorbed empirical medical lore from wandering healers and integrated it into disciplined therapeutic care, helping shape classical Indian medical literature.[^zysk1991] As Vajrayāna traditions developed in early medieval India and the Himalayas, tantric scriptures expanded these practical concerns to include protective spells, longevity elixirs, and ritual remedies (*siddhi*). Among the source texts named in this compilation, the *Caṇḍamahāroṣaṇa Tantra*, edited and translated by Christopher S. George, belongs to the Yoginītantra stream that remained central among Newar Vajrācāryas,[^george1974] while the *Saṃvarodaya-tantra*, studied by Shinichi Tsuda, forms part of the Cakrasaṃvara literature detailing ritual and yogic procedures.[^tsuda1974]
+
+In the Kathmandu Valley, Newar Buddhist priests continued to apply these Sanskrit manuals in community life. Todd T. Lewis has documented how householder Vajrācāryas deploy protective texts such as the *Pañcarakṣā* alongside ritual healing for laypeople,[^lewis2000] while Dagmar Wujastyk's studies of Indian medical ethics and alchemy (*rasāyana*) show how *siddhauṣadhi* preparations join botanical and mineral compounds with ritual rules to restore health, prolong life, and transform the body.[^wujastyk2012][^wujastyk2026]
+
+### Summary
+
+The text is a short compilation written mostly in verse with interspersed prose recipes, in irregular Sanskrit that frequently departs from standard grammar and orthography. It names no compiler, date, or place, and arranges its prescriptions under five named tantric headings.
+
+- **Caṇḍamahāroṣaṇa Tantra:** Opens by instructing the practitioner to purify the body before beginning work, then collects recipes using decoctions, juices, pastes, buffalo butter, oils, and pills for worms, indigestion, lice, bile and phlegm disorders, ear and eye ailments, jaundice, nosebleeds, asthma, cough, fever, and skin diseases. It includes a mantra addressed to Caṇḍamahāroṣaṇa for consecrating preparations, formulas for sexual stamina, fertility, hair dyeing and regrowth, mercury-sulphur fixation, and longevity elixirs promising lifespans of three hundred or five hundred years.
+- **Sādhanamālā:** Prescribes mantra-consecrated compounds (recited over seven, twenty-five, or eight hundred times) for sharpening memory and speech (promising a sweet cuckoo-like voice and mastery of treatises), treating snakebite and poison, easing difficult childbirth, extracting embedded arrows or splinters, curing dysentery and fever, and obtaining unsolicited food.
+- **Vajravārāhī Kalpa:** Gives an incense formula to make merchandise sell quickly, musk and *triphalā* preparations for longevity, a twenty-five-ingredient pill consecrated with eight thousand repetitions of one's chosen deity's mantra on the eighth day of the dark fortnight for protection, victory in debate, safe childbirth, and skin complaints, as well as fever-binding and potency remedies.
+- **Pañcarakṣā Āryamahāsahasrapramardanī:** Details a mantra-empowered compound for eye ointments and for anointing trees, caityas, drums, birds, and ponds to drive away harmful spirits (*bhūta*), ward off weapons, cure goitre and poison, resolve disputes, and bring offspring and wealth.
+- **Saṃvarodaya and Saṃpuṭodbhava:** The *Saṃvarodaya* section gives rejuvenating compounds of musk, *triphalā*, and sandalwood. The closing tenth section of the *Saṃpuṭodbhava* (*saṃpuṭodbhavasarvatantranidāna mahākalparāja daśamaḥ*) gives a mercury-sulphur preparation followed by detailed instructions for cooking medicinal oils (*tailavidhi* and *udvartanatailavidhi*) for head massage, nasal drops, drinking, and rubbing to remove grey hair, wrinkles, skin complaints, and poison.
+
+### About this edition
+
+A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record names no printed edition. The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pfccc1abf]
+
+[^zysk1991]: Zysk, K. G. (1991). *Asceticism and healing in ancient India: Medicine in the Buddhist monastery*. Oxford University Press.
+[^george1974]: George, C. S. (Ed. & Trans.). (1974). *The Caṇḍamahāroṣaṇa Tantra, chapters I–VIII: A critical edition and English translation* (*American Oriental Series*, Vol. 56). American Oriental Society.
+[^tsuda1974]: Tsuda, S. (Ed. & Trans.). (1974). *The Saṃvarodaya-tantra: Selected chapters*. Hokuseido Press.
+[^lewis2000]: Lewis, T. T. (2000). *Popular Buddhist texts from Nepal: Narratives and rituals of Newar Buddhism*. State University of New York Press.
+[^wujastyk2012]: Wujastyk, D. (2012). *Well-mannered medicine: Medical ethics and etiquette in classical Ayurveda*. Oxford University Press.
+[^wujastyk2026]: Wujastyk, D. (Ed.). (2026). *Indian alchemy: Sources and contexts*. Oxford University Press.
+[^bdrc-pfccc1abf]: Buddhist Digital Resource Center. (n.d.). *Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ* (PFCCC1ABF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PFCCC1ABF.md
+
+## Text
 
 Boudhatantrokta ṣiddhauadhi ṣagraha
 
