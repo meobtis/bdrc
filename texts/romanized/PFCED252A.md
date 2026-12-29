@@ -19,7 +19,7 @@ transliteration:
   note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
 rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/महायानसूत्र/वज्रसत्त्वनिष्पादन सूत्रम्.md"
 english_title: Summary on Accomplishing Vajrasattva
-summary: A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the meditation and thirty-two-deity maṇḍala of Vajrasattva.
+summary: A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the visualisation and thirty-two-deity maṇḍala of Vajrasattva.
 intro_updated: 2026-12-30
 ---
 
