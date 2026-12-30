@@ -15,7 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/abhidharma/Abhidharmasamuc
 english_title: Commentary on the Compendium of Abhidharma
 summary: A five-chapter Yogācāra commentary explaining Asaṅga's Abhidharmasamuccaya phrase by phrase across characteristics, truths, Dharma, attainment, and analytical discussion.
 intro_updated: 2026-12-30
-category: sastra/abhidharma
+category: sastra/yogacara
+source_category: sastra/abhidharma
 ---
 
 # Abhidharmasamuccayabhāṣyam

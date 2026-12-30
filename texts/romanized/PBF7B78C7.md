@@ -15,7 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/prajñāpāramitā/Pārami
 english_title: Compendium of the Perfections
 summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's progress through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
 intro_updated: 2026-12-30
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
+source_category: sastra/madhyamaka-yogacara
 ---
 
 # Pāramitāsamāsaḥ

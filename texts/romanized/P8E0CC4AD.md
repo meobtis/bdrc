@@ -20,7 +20,8 @@ rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/वज्रस�
 english_title: Pārājikā of Vajrasattva
 summary: A Sanskrit manual from the Newar Buddhist tradition setting out rules of expiation for killing, forbidden relations, and forbidden food, alongside purification after birth or death, ancestral offerings, and the preparation of pañcagavya.
 intro_updated: 2026-12-30
-category: vinaya/vinaya-other
+category: vinaya/bodhisattva-vajra
+source_category: vinaya/vinaya-other
 ---
 
 # Vajrasattva-pārājikā

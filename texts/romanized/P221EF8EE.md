@@ -24,7 +24,8 @@ parallels:
     title: Mi rtag pa nyid kyi mdo
     url: https://84000.co/translation/toh310
 intro_updated: 2026-12-30
-category: sutra/early-discourses
+category: sutra/core-discourses
+source_category: sutra/early-discourses
 ---
 
 # Āryānityatā sūtram

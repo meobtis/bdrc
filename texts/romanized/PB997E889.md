@@ -16,7 +16,8 @@ parallels:
     title: 菩提行經 (Putixing jing)
     url: https://cbetaonline.dila.edu.tw/en/T1662_001
 intro_updated: 2026-12-30
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
+source_category: sastra/madhyamaka-yogacara
 ---
 
 # Bodhicaryāvatāra

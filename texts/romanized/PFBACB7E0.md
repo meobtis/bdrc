@@ -11,7 +11,8 @@ source_url: https://github.com/Openpecha-Data/PFBACB7E0
 english_title: A Lamp for the Path to Awakening
 summary: A verse treatise of sixty-nine stanzas attributed to Atiśa that classifies practitioners into three scopes and outlines the Mahāyāna path from refuge and bodhisattva vows through calm abiding, wisdom, and tantric initiation.
 intro_updated: 2026-12-30
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
+source_category: sastra/madhyamaka-yogacara
 ---
 
 # Bodhipathapradīpa

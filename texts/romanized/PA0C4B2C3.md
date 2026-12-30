@@ -16,7 +16,8 @@ parallels:
     title: 大乘集菩薩學論 (Dasheng ji pusa xue lun)
     url: https://cbetaonline.dila.edu.tw/en/T1636_001
 intro_updated: 2026-12-30
-category: sastra/madhyamaka-yogacara
+category: sastra/bodhisattva-path
+source_category: sastra/madhyamaka-yogacara
 ---
 
 # Śikṣāsamuccaya

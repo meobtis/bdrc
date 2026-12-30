@@ -31,7 +31,8 @@ parallels:
     title: Sangs rgyas phal po che (chapter 45, ’Phags pa sdong po bkod pa)
     url: https://84000.co/translation/toh44-45
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
+source_category: sutra/mahayana-sutra
 ---
 
 # Gaṇḍavyūhasūtra

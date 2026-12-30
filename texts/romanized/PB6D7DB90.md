@@ -32,7 +32,8 @@ parallels:
     title: འཕགས་པ་སངས་རྒྱས་ཐམས་ཅད་ཀྱི་ཡུལ་ལ་འཇུག་པའི་ཡེ་ཤེས་སྣང་བའི་རྒྱན་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh100
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/yogacara
+source_category: sutra/mahayana-sutra
 ---
 
 # Jñānālokālaṃkāra

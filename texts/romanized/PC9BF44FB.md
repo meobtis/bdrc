@@ -40,7 +40,8 @@ parallels:
     title: འཕགས་པ་སཱ་ལུའི་ལྗང་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh210
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/bodhisattva
+source_category: sutra/mahayana-sutra
 ---
 
 # Śālistambasūtram

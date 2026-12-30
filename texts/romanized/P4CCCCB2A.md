@@ -25,7 +25,8 @@ parallels:
     title: 佛說彌勒下生成佛經 (Foshuo Mile xiasheng chengfo jing)
     url: https://cbetaonline.dila.edu.tw/en/T0455_001
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/pure-land
+source_category: sutra/mahayana-sutra
 ---
 
 # Maitreyavyākaraṇa
