@@ -22,6 +22,7 @@ parallels:
     title: བྱང་ཆུབ་སེམས་དཔའི་སྡེ་སྣོད (Byang chub sems dpa'i sde snod)
     url: https://84000.co/translation/toh56
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Bodhisatvapiṭaka

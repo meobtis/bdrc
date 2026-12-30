@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PC5DEE364
 english_title: Brief Explanation of the Topics Included in the Ornament of Clear Realisation
 summary: A concise Sanskrit prose handbook that sets out the eight subjects and seventy topics of the Abhisamayālaṅkāra, giving each topic's definition, divisions, and scope along with the corresponding root verses.
 intro_updated: 2026-12-30
+category: sastra/prajnaparamita-sastra
 ---
 
 # Abhisamayālaṃkāravivaraṇa

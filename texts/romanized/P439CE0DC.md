@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/P439CE0DC
 english_title: The Refutation of Udayana (The Secret of Debate)
 summary: A three-chapter Sanskrit treatise of Buddhist epistemology and logic, attributed in colophons to Ratnakīrti, defending momentariness and the exclusion theory of meaning against Nyāya arguments associated with Udayana.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Vādarahasya also known as Udayananirākaraṇa

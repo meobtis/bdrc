@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogācāra/Bhavasaṅkrān
 english_title: Commentary on the Passage Through Existences
 summary: A five-chapter commentary attributed to Maitreyanātha, restored into Sanskrit from Tibetan, on the nineteen-verse Bhavasaṅkrānti ascribed to Nāgārjuna, explaining how action and appearing again operate conventionally when nothing has intrinsic nature.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Bhavasaṅkrānti Śāstra

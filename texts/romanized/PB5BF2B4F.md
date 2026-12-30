@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/cakrasaṁvara/Catu
 english_title: Hymn to the Sixty-Four Saṃvaras
 summary: A Sanskrit hymn of seventy-five verses praising Heruka and Cakrasaṃvara followed by sixty-four distinct forms of Saṃvara—most named after animal faces—and closing with benefits of recitation.
 intro_updated: 2026-12-30
+category: verse/stotra-deity
+section: Cakrasaṃvara
 ---
 
 # Catuḥṣaṣṭisaṃvarastotram

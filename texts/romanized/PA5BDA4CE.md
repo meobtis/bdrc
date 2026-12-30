@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yoginītantraṭīkā/Śr�
 english_title: Explanation of the Realisation of Śrī Cakrasaṃvara
 summary: A Sanskrit prose commentary ascribed to Śāśvatavajra on an abhisamaya practice manual of Śrī Cakrasaṃvara, explaining deity generation, the body maṇḍala, mantra recitation, daily conduct, and dying into clear light.
 intro_updated: 2026-12-30
+category: tantra/tantra-commentary
+section: Yoginī tantra
 ---
 
 # Śrīcakrasaṃbarābhisamayavyākhyā

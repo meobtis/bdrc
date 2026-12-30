@@ -18,6 +18,7 @@ parallels:
     title: ’Phags pa rnam par mi rtog par ’jug pa zhes bya ba’i gzungs
     url: https://84000.co/translation/toh142
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Nirvikalpapraveśadhāraṇī

@@ -11,6 +11,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/jyotiḥśāstra/Kālacakr
 english_title: Introduction to the Wheel of Time
 summary: A Sanskrit astronomical manual attributed to Abhayākaragupta that simplifies Kālacakra calendrical calculations for weekdays, lunar days, lunar mansions, planetary positions, eclipses, and gnomon observations.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Kālacakrāvatāraḥ

@@ -14,6 +14,7 @@ source_edition: ed. Giuseppe Tucci. Oriental Institute, 1932.
 english_title: Illumination of the Ornament of Clear Realisation
 summary: Haribhadra's thirty-two-chapter Sanskrit commentary on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra word by word through the eight subjects and seventy topics of Maitreya's Abhisamayālaṃkāra and closing with a colophon from Dharmapāla's reign.
 intro_updated: 2026-12-30
+category: sastra/prajnaparamita-sastra
 ---
 
 # Abhisamayālaṃkārāloka

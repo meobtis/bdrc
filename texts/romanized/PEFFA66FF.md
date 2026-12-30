@@ -17,6 +17,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/अध�
 english_title: Compendium of Accomplished Medicines Taught in the Buddhist Tantras
 summary: A short Sanskrit compilation, mostly in verse with prose instructions, of medicinal recipes, elixirs, and ritual remedies attributed to the Caṇḍamahāroṣaṇatantra, Sādhanamālā, Vajravārāhīkalpa, Pañcarakṣā, Saṃvarodaya, and Saṃpuṭodbhava.
 intro_updated: 2026-12-30
+category: other/modern
 ---
 
 # Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ

@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/तन्त�
 english_title: Sādhana of Mārīcī as Taught in the Kalpa
 summary: A tantric ritual manual (sādhana) attributed in its colophon to Garbhapāda, setting out the purification, mantras, mudrās, deity yoga, and visualisations of Vairocana, eight-armed three-faced Mārīcī, and her four attendants.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Kalpoktamārīcīsādhanam

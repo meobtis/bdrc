@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Vādanyāyaṭ�
 english_title: Commentary on the Vādanyāya
 summary: Śāntarakṣita's detailed Sanskrit commentary, titled Vipañcitārthā, explaining Dharmakīrti's Vādanyāya phrase by phrase across two parts on the definition of defeat-grounds and the refutation of Nyāya debate theory.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Vādanyāyaṭīkā

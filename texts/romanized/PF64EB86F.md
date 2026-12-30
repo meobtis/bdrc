@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/śākyamuni/Buddhab
 english_title: Hymn of Praise to the Buddha
 summary: A nineteen-verse Sanskrit hymn of praise to Śākyamuni Buddha, saluting him with strings of epithets in fifteen verses and concluding with four verses on the worldly and liberating benefits of daily morning recitation.
 intro_updated: 2026-12-30
+category: verse/stotra-buddha
+section: Śākyamuni
 ---
 
 # Buddhabhaṭṭārakastotram

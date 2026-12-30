@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Mahāvyutpatti.md"
 english_title: Great Volume of Precise Understanding
 summary: A topical Sanskrit lexicon of Buddhist terminology, compiled in imperial Tibet around the early ninth century to standardise scripture translation, listing epithets, doctrines, cosmology, philosophical schools, everyday words, and monastic rules across numbered sections.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Mahāvyutpatti

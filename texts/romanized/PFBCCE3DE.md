@@ -26,6 +26,8 @@ parallels:
     title: dpal sgyu 'phrul chen mo'i rgyud kyi rgyal po
     url: https://84000.co/translation/toh425
 intro_updated: 2026-12-30
+category: tantra/tantras
+section: Yoginī tantra
 ---
 
 # Mahāmāyātantram [guṇavatiṭikāsahitam]

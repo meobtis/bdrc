@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/pañcarakṣādevī
 english_title: Hymn of Praise to Mahāpratisarā
 summary: A thirty-nine-verse hymn praising the protective goddess and spell Mahāpratisarā, recalling episodes of rescue from her sūtra, listing the dangers and illnesses she wards off, and naming the Buddhas, bodhisattvas, and deities who guard anyone reciting or wearing her.
 intro_updated: 2026-12-30
+category: verse/stotra-deity
+section: Pañcarakṣādevī
 ---
 
 # Mahāpratisarāstotram

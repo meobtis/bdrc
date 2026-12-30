@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Rat
 english_title: Garland of Jewels Hymn
 summary: A twenty-five-verse Sanskrit hymn to Lokeśvara (Avalokiteśvara), attributed in its heading and final verse to Vanaratna, praising his compassionate manifestations and emanation of cosmic deities.
 intro_updated: 2026-12-30
+category: verse/stotra-bodhisattva
+section: Avalokiteśvara
 ---
 
 # Ratnamālāstotram

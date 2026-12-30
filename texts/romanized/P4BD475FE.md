@@ -21,6 +21,8 @@ rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/तन्त�
 english_title: The Tantra of the Buddha's Skull-Bowl
 summary: Chapters 9 to 14 of the Buddhakapālatantra, a Sanskrit yoginītantra presenting dialogues with the yoginī Citrasenā and Vajrapāṇi on wandering conduct, internal alchemy, snakebite cures, magic rites, mind purification, and mantra recitation.
 intro_updated: 2026-12-30
+category: tantra/tantras
+section: Yoginī tantra
 ---
 
 # The Buddhakapālatantra Chapters 9 to 14

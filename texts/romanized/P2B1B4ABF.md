@@ -21,6 +21,8 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/अद�
 english_title: Commentary on the Short Tantra
 summary: Vajrapāṇi's commentary in twenty-one chapters on the first ten and a half stanzas of the Cakrasaṃvara tantra, explaining their surface and deep meanings, subtle-body yoga, and tantric pledges.
 intro_updated: 2026-12-30
+category: tantra/tantra-commentary
+section: Advaya tantra
 ---
 
 # The Laghutantraṭīkā by Vajrapāṇi

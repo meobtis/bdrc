@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PBB50F23D
 english_title: Proof of Momentariness
 summary: Ratnakīrti's eleventh-century philosophical treatise in two companion parts—one arguing by positive concomitance and the other by negative concomitance—defending the Buddhist inference that whatever exists is momentary.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Kṣaṇabhaṅgasiddhi vyatirekātmikā

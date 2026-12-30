@@ -11,6 +11,8 @@ source_url: https://github.com/Openpecha-Data/PB9EBF55B
 english_title: The Five Stages
 summary: A Sanskrit tantric treatise in five chapters (krama) on the completion process of the Guhyasamāja tradition, attributed to Nāgārjuna with its second chapter ascribed to Śākyamitra.
 intro_updated: 2026-12-30
+category: tantra/tantra-commentary
+section: Yogottara tantra
 ---
 
 # Pañcakrama

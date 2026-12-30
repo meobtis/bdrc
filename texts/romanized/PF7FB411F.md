@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/śilpaśāstra/Citralakṣ
 english_title: Characteristics of Painting
 summary: A three-chapter Sanskrit verse treatise on painting, associated with Nagnajit, setting out the mythic origin of painting, the beginning of image worship, and the proportional measurements of human and divine figures.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Citralakṣaṇam: an old text of Indian Art

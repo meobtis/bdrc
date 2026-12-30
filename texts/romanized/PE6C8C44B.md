@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PE6C8C44B
 english_title: Commentary on the Drop of Reasoning
 summary: Dharmakīrti's three-chapter Nyāyabindu accompanied sentence by sentence by Vinītadeva's commentary (Śiṣyahitā, reconstructed into Sanskrit from Tibetan), Dharmottara's Nyāyabinduṭīkā, and an anonymous sub-commentary (ṭippaṇī) on Dharmottara.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā

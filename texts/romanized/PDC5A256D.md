@@ -28,6 +28,8 @@ parallels:
     title: འཕགས་པ་གསེར་འོད་དམ་པའི་མདོ།
     url: https://84000.co/translation/toh556
 intro_updated: 2026-12-30
+category: verse/stotra-buddha
+section: Sarvatathāgata
 ---
 
 # Kamalākarasarvatathāgatastotram

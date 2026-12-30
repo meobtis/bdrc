@@ -18,6 +18,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/वि�
 english_title: An Investigation of the Philosophy of the Vajrayāna
 summary: A modern Sanskrit prose treatise in six chapters by Wangchuk Dorjee Negi surveying Vajrayāna philosophy, the four classes of tantra, and the Tibetan Pacification and Nyingma lineages.
 intro_updated: 2026-12-30
+category: other/modern
 ---
 
 # Vajrayāna darśana mīmāṃsā

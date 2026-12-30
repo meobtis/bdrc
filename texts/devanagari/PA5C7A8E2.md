@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/ले�
 english_title: The Tale of Daṇḍin
 summary: A short Sanskrit prose tale in which a poor brahmin named Daṇḍin is hauled before a king by four complainants over unintended mishaps and walks away acquitted after the king passes paradoxical penalties on accuser and accused alike.
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Daṇḍikathā

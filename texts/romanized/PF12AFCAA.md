@@ -14,6 +14,7 @@ parallels:
     title: 能斷金剛般若波羅蜜多經論頌 (Nengduan jin'gang bore boluomiduo jing lun song)
     url: https://cbetaonline.dila.edu.tw/en/T1514_001
 intro_updated: 2026-12-30
+category: sastra/prajnaparamita-sastra
 ---
 
 # Asaṅga: Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ

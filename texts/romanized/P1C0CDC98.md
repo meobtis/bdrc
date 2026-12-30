@@ -25,6 +25,7 @@ parallels:
     title: 瑜伽師地論・本地分中三摩呬多地第六
     url: https://cbetaonline.dila.edu.tw/en/T1579_011
 intro_updated: 2026-12-30
+category: sastra/yogacara
 ---
 
 # Samāhitā Bhūmiḥ

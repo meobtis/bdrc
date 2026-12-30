@@ -18,6 +18,7 @@ parallels:
     title: 阿毘達磨俱舍釋論 (Apidamo jushe shi lun)
     url: https://cbetaonline.dila.edu.tw/en/T1559_001
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Vasubandhu: Abhidharmakośabhāṣya

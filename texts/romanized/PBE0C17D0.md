@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PBE0C17D0
 english_title: Commentary on the Essence of the Dharmadhātu
 summary: A short Sanskrit prose commentary attributed to Nāgārjuna that explains the "ye dharmā hetuprabhavāḥ" stanza through the seven resultant phenomena, five causes, forward and reverse contingent coarising, and glosses on Tathāgata and mahāśramaṇa.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Dharmadhātugarbhavivaraṇa

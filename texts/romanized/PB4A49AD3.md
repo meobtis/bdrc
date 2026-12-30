@@ -20,6 +20,7 @@ parallels:
     title: 辯中邊論 (Bian zhongbian lun)
     url: https://cbetaonline.dila.edu.tw/en/T1600_001
 intro_updated: 2026-12-30
+category: sastra/yogacara
 ---
 
 # Madhyāntavibhāgakārikābhāṣya a commentary on the Madhyāntavibhāgakārikās attributed to Maitreyanātha

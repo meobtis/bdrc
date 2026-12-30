@@ -19,6 +19,7 @@ parallels:
     title: གསོ་སྦྱོང་གི་གཞི།
     url: https://84000.co/translation/toh1-2
 intro_updated: 2026-12-30
+category: vinaya/vinayavastu
 ---
 
 # Poṣadhavastu

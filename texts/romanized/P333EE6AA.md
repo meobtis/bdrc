@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/vajrayoginī/Vajrad
 english_title: Hymn to the Vajra Goddess
 summary: A twenty-verse Sanskrit hymn of praise to Vajrayoginī, also addressed as Vajravārāhī and Vajradevī, describing her appearance, ornaments, and spiritual gifts, and attributed in its colophon to Ācārya Nāgārjuna.
 intro_updated: 2026-12-30
+category: verse/stotra-deity
+section: Vajrayoginī
 ---
 
 # Vajradevīstotram

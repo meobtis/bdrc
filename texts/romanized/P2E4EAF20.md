@@ -28,6 +28,8 @@ parallels:
     title: 佛說一切如來真實攝大乘現證三昧大教王經 (Foshuo yiqie rulai zhenshi she dasheng xianzheng sanmei dajiaowang jing)
     url: https://cbetaonline.dila.edu.tw/en/T0882_001
 intro_updated: 2026-12-30
+category: tantra/tantras
+section: Yoga tantra
 ---
 
 # Sarva Tathāgata Tattva Saṅgraha

@@ -16,6 +16,7 @@ parallels:
     title: 因緣心論釋 (Yinyuan xin lun shi)
     url: https://cbetaonline.dila.edu.tw/en/T1654_001
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Pratītyasamutpādahṛdayavyākhyāna

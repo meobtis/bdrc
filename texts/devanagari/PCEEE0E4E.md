@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/अल�
 english_title: Praise in the Form of a Garland of Metres
 summary: A 154-verse hymn to Mañjuśrī by Jñānaśrīmitra that illustrates 150 Sanskrit metres by weaving each metre's name into the praise, accompanied by Śākyarakṣita's commentary.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Vṛttamālāstuti of Jñānaśrīmitra with Śākyarakṣita’s Vṛttamālā(stuti)vivṛti

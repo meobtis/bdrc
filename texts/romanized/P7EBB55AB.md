@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/jātaka/Jātakamālā.md"
 english_title: Garland of Birth Stories
 summary: A collection of thirty-four stories in alternating Sanskrit prose and verse, attributed to Āryaśūra, recounting former lives of the Buddha as a bodhisattva across human and animal births to illustrate generosity, virtue, patience, compassion, and truthfulness.
 intro_updated: 2026-12-30
+category: narratives/jataka
 ---
 
 # Jātakamālā

@@ -19,6 +19,7 @@ parallels:
     title: 大乘二十頌論 (Dacheng ershi song lun)
     url: https://cbetaonline.dila.edu.tw/en/T1576_001
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Mahāyānaviṁśikā

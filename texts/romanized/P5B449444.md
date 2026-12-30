@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/sūtrapiṭaka/tantra/yoginītantra/Cakrasa
 english_title: The Cakrasaṃvara Tantra
 summary: The fifty-one-chapter root tantra of Śrī Heruka (Cakrasaṃvaratantra) interleaved with Bhavabhaṭṭa's Vivṛti commentary, setting out maṇḍala construction, consecrations, yoginī classifications, mantra extraction, code language, and ritual procedures.
 intro_updated: 2026-12-30
+category: tantra/tantras
+section: Yoginī tantra
 ---
 
 # Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa

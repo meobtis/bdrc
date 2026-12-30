@@ -19,6 +19,7 @@ transliteration:
 english_title: Garland of Bali Offerings
 summary: A tantric ritual manual attributed to Sumatisiṃha containing introductory homage and invocation verses followed by sixty-three numbered sections of bali food-offering formulas and mantras for deities, protectors, directional guardians, planets, nāgas, and pretas.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Balimālikā

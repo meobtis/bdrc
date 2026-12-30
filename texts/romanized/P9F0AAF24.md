@@ -26,6 +26,7 @@ parallels:
     title: 佛說開覺自性般若波羅蜜多經
     url: https://cbetaonline.dila.edu.tw/en/T0260_001
 intro_updated: 2026-12-30
+category: sutra/prajnaparamita
 ---
 
 # Pañcaśatikā prajñāpāramitā

@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/avalokiteśvara/Sap
 english_title: Hymn of the Sevenfold Supreme Worship
 summary: A twelve-verse Sanskrit hymn in praise of Avalokiteśvara as Lokanātha, describing his appearance, protective forms, and saving qualities, and dedicating the merit of this sevenfold worship towards Sukhāvatī.
 intro_updated: 2026-12-30
+category: verse/stotra-bodhisattva
+section: Avalokiteśvara
 ---
 
 # Saptavidhānuttarastotram

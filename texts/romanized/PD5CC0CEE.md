@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/pañcarakṣādevī
 english_title: Hymn to Pratisarā
 summary: A fifteen-verse Sanskrit hymn to the protective goddess Pratisarā, attributed by its colophon to the Bhadrakalpāvadāna and spoken by the unborn child in Yaśodharā's womb for protection from fire, poison, and enemies.
 intro_updated: 2026-12-30
+category: verse/stotra-deity
+section: Pañcarakṣādevī
 ---
 
 # Pratisarāstotram

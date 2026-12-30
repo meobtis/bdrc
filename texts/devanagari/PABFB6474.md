@@ -14,6 +14,7 @@ source_edition: ed. Louis De La Vallee Poussin. Luzac & Co, 1898.
 english_title: Lamp on the Initial Rites
 summary: A ritual manual attributed to Anupamavajra consisting of fifteen root verses and an extensive prose commentary that set out the daily observances, refuge and lay vows, offerings, and deity yoga of a beginner bodhisattva.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Ādikarmapradīpa Bodhicaryāvatāraṭīkā

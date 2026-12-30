@@ -13,6 +13,7 @@ source_edition: ed. Christian Lindtner. The Adyar Library and Research Center, 2
 english_title: The Heart of the Middle Way
 summary: Bhāviveka's eleven-chapter verse treatise setting out the Madhyamaka path to knowledge of reality and examining the doctrines of Śrāvaka, Yogācāra, Sāṃkhya, Vaiśeṣika, Vedānta, and Mīmāṃsā schools.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Madhyamakahṛdayaḥ

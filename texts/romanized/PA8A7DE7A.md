@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogācāra/Karmavibhaṅgo
 english_title: Instruction on the Analysis of Actions
 summary: A prose-and-verse commentary accompanying the Karmavibhaṅga that defends offerings at a Tathāgata's stūpa on the grounds that the Buddha's true body is the Dharma, and critiques worship of non-Buddhist deities and Brahmanical creation accounts.
 intro_updated: 2026-12-30
+category: sastra/lekha
 ---
 
 # Karmavibhaṅgopadeśaḥ

@@ -20,6 +20,7 @@ rebuilt_from: "dsbc: texts/devanagari/विनयपिटक/श्रील�
 english_title: The Pārājikā Spoken by Glorious Lokeśvara
 summary: A Sanskrit verse manual from Nepal in which Tārā asks Lokeśvara how to judge portents and pacify their harm, setting out numbered and unnumbered omens with their foretold calamities and the rites, offerings, and donations prescribed to avert them.
 intro_updated: 2026-12-30
+category: vinaya/vinaya-other
 ---
 
 # Śrīlokeśvarabhāṣitapārājikā

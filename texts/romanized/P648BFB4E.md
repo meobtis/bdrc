@@ -13,6 +13,7 @@ source_edition: London, 1911.
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Viśvaprakāśaḥ.md"
 summary: Maheśvara's Sanskrit verse lexicon of homonymous nouns and indeclinables, dated to Śaka 1033 (1111 CE) and arranged in two chapters by final consonant and syllable count.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Viśvaprakāśaḥ

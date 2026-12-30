@@ -14,6 +14,7 @@ source_edition: ed. Horst Lasic, Helmut Krasser, Ernst Steinkellner. China Tibet
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Viśālāmalavatī Pramāṇasamuccayaṭīkā.md"
 summary: The second chapter of Jinendrabuddhi's Sanskrit commentary on Dignāga's Pramāṇasamuccaya and its autocommentary, examining inference for oneself and critiquing rival Indian philosophical accounts of inference.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Viśālāmalavatī Pramāṇasamuccayaṭīkā

@@ -21,6 +21,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/अभ�
 english_title: "Clear Meaning: Commentary on the Abhidharmakośabhāṣya"
 summary: Yaśomitra's Sanskrit sub-commentary on Vasubandhu's Abhidharmakośabhāṣya, glossing the eight chapters of Abhidharma together with the refutation of a real person (pudgala) appended to the eighth chapter.
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Sphuṭārthā Abhidharmakośa Vyākhyā (Vol 2)

@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PEEE067C3
 english_title: Teaching on Going for Refuge
 summary: A short prose treatise with embedded verses attributed to Dīpaṃkaraśrījñāna (Atīśa) that sets out taking refuge in the Buddha, Dharma, and Saṃgha under fifteen headings, contrasting Mahāyāna and Hīnayāna approaches and closing with the benefits of refuge.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Śaraṇagamanadeśanā

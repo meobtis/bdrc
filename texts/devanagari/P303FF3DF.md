@@ -10,6 +10,8 @@ source_url: https://github.com/Openpecha-Data/P303FF3DF
 rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/अद्वयतन्त्रटीका/आर्यमायाजालमहातन्त्रोद्धृतमण्दलगाथाटिप्पणी.md"
 summary: A short tantric commentary attributed to Nāgārjunapāda that glosses a verse from the Māyājālamahātantra equating the physical preparation of a maṇḍala with the six perfections, then reinterprets each term inwardly in terms of subtle-body yoga.
 intro_updated: 2026-12-30
+category: tantra/tantra-commentary
+section: Advaya tantra
 ---
 
 # Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī

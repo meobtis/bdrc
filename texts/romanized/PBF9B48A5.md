@@ -28,6 +28,7 @@ parallels:
     title: "摩訶僧祇律 · 比丘尼戒法 (Mohe sengqi lü: Biqiuni jiefa)"
     url: https://cbetaonline.dila.edu.tw/en/T1425_036
 intro_updated: 2026-12-30
+category: vinaya/vinaya-other
 ---
 
 # Bhikṣuṇī Vinaya

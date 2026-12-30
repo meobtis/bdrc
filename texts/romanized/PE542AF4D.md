@@ -12,6 +12,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/kośa/Śabdabhedaprakāśa
 english_title: Illumination of the Varieties of Words
 summary: A Sanskrit verse dictionary by Maheśvara in four sections, listing words that occur with variant spellings, alternating b and v, differing sibilants, or multiple grammatical genders.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Śabdabhedaprakāśaḥ

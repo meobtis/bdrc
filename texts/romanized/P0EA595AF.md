@@ -20,6 +20,7 @@ rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/धारण�
 english_title: Collection of Dhāraṇīs
 summary: A large Sanskrit compilation of dhāraṇīs, hymns, and short sūtras addressed to buddhas, bodhisattvas, goddesses, and protective deities, arranged across more than a hundred separately closed pieces.
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Dhāraṇī Saṃgraha

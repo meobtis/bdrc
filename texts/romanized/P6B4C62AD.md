@@ -13,6 +13,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yoginītantraṭīkā/Mant
 english_title: Extraction of the Mantras
 summary: A short Sanskrit tantric manual for drawing out and placing the mantras of a generation-stage sādhana of the Guhyasamāja Tantra, attributed in its colophon to Candrakīrti.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Mantroddhāra

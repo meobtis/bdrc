@@ -40,6 +40,7 @@ parallels:
     title: "'Phags pa sā lu ljang pa zhes bya ba theg pa chen po'i mdo"
     url: https://84000.co/translation/toh210
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Madhyamaka-śālistambasūtram

@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/P2EE03CD4
 english_title: Ornament of Clear Realisation
 summary: A verse treatise of eight chapters attributed to Maitreya that organises the Prajñāpāramitā sūtras into eight clear realisations—three knowledges, four applications, and the dharmakāya—and seventy subtopics.
 intro_updated: 2026-12-30
+category: sastra/prajnaparamita-sastra
 ---
 
 # Abhisamayālaṃkāra

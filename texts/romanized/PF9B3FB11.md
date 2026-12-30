@@ -32,6 +32,7 @@ parallels:
     title: འཕགས་པ་ཡུལ་འཁོར་སྐྱོང་གིས་ཞུས་པ་ཞེས་བྱ་བ་ཐེག་པ་ཆེན་པོའི་མདོ།
     url: https://84000.co/translation/toh62
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Āryarāṣṭrapālaparipṛcchā nāma mahāyānasūtram

@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/P8FAE6C0C
 english_title: A Lamp Summarising Conduct
 summary: A twenty-two-verse Sanskrit manual attributed to Dīpaṃkaraśrījñāna (Atiśa) setting out the daily conduct, ethical restraint, mental cultivation, meals, offerings, and sleep of a bodhisattva practising the perfection path.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka-yogacara
 ---
 
 # Caryāsaṃgrahapradīpa

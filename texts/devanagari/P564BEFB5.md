@@ -24,6 +24,8 @@ parallels:
     title: 讚法界頌 (Zan fajie song)
     url: https://cbetaonline.dila.edu.tw/en/T1675_001
 intro_updated: 2026-12-30
+category: verse/stotra-buddha
+section: Dharmadhātu
 ---
 
 # Dharmadhātustava

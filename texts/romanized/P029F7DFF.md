@@ -13,6 +13,7 @@ source_edition: ed. Theodore Tserbatsky. Academie Imperial des Sciences, 1909.
 english_title: Notes on the Commentary on the Drop of Reasoning
 summary: An incomplete Sanskrit sub-commentary (ṭippaṇī) by an unnamed author on the first chapter of Dharmottara's Nyāyabinduṭīkā, glossing its opening invocation and discussion of valid cognition and perception.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Nyāyabinduṭīkāṭippaṇī

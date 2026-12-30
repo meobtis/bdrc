@@ -25,6 +25,7 @@ parallels:
     title: 攝大乘論本 (She dasheng lun ben)
     url: https://cbetaonline.dila.edu.tw/en/T1594_001
 intro_updated: 2026-12-30
+category: sastra/yogacara
 ---
 
 # Mahāyānasaṃgraha

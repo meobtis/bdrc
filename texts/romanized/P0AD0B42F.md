@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yoginītantraṭīkā/Nity
 english_title: Procedure for the Daily Rite of Worship
 summary: A Vajrayāna liturgical manual setting out a daily rite of worship in two parts, the gurumaṇḍala offering to the teacher and the Three Jewels followed by self-generation, mirror-bathing, and offerings to Vajrasattva and Śrīsaṃvara.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Nityakarmapūjāvidhiḥ

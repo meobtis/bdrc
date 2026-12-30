@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PCF2F5F50
 english_title: Commentary on the Entry into the Middle Way
 summary: Candrakīrti's prose auto-commentary on his own Madhyamakāvatāra; the text here covers the first five chapters on the bodhisattva grounds from Pramuditā to Sudurjayā.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Madhyamakāvatāra 1-5

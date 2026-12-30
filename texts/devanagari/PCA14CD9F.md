@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/चि�
 english_title: Chapter on Dreams
 summary: A short Sanskrit verse treatise on dream omens, opening with homage to the Buddha and attributed to Bṛhaspati, which matches dream times and images to future outcomes.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Svapnādhyāya

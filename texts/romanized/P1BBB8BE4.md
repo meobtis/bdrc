@@ -23,6 +23,7 @@ parallels:
     title: Ko lpags kyi gzhi
     url: https://84000.co/translation/toh1-5
 intro_updated: 2026-12-30
+category: vinaya/vinayavastu
 ---
 
 # Carmavastu

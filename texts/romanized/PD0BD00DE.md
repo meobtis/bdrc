@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/lekha/Śiṣyalekha.md"
 english_title: Letter to a Disciple
 summary: A Sanskrit verse epistle in 115 stanzas attributed to Candragomin, surveying the dissatisfactions of the cycle of rebirth and urging a disciple to turn from sensual pursuits and strive for the welfare of all beings.
 intro_updated: 2026-12-30
+category: sastra/lekha
 ---
 
 # Śiṣyalekha

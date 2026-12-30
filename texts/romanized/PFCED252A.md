@@ -21,6 +21,7 @@ rebuilt_from: "dsbc: texts/devanagari/सूत्रपिटक/महाय�
 english_title: Summary on Accomplishing Vajrasattva
 summary: A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the visualisation and thirty-two-deity maṇḍala of Vajrasattva.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Vajrasattvaniṣpādana Sūtra

@@ -14,6 +14,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/pramāṇa/Sarvaśabdabhā
 english_title: Discussion of the Absence of All Sounds
 summary: Jñānaśrīmitra's short prose-and-verse epistemological treatise arguing that the absence of all sounds in an accessible place is established by non-perception of intrinsic nature (svabhāvānupalabdhi) rather than non-perception of a cognitive effect.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Sarvaśabdābhāvacarcā

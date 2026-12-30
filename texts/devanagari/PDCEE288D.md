@@ -11,6 +11,7 @@ rebuilt_from: "dsbc: texts/devanagari/शास्त्रपिटक/प्�
 english_title: "Buddhist Wisdom: Epistemological Inquiry among the Buddhists"
 summary: A Sanskrit prose essay on Buddhist epistemology (pramāṇa) that examines its early chronology relative to the Nyāyasūtra, treats wisdom and the Buddha as grounds of valid knowledge, and compares Buddhist and Brahmanical accounts of cognition.
 intro_updated: 2026-12-30
+category: other/modern
 ---
 
 # बौद्ध मनीषा- बौद्धेषु प्रमाणमीमांसा

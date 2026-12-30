@@ -14,6 +14,8 @@ source_edition: ed. Pandey, Janardan Shastri. Motilal Banarsidass, 1994.
 rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/cakrasaṁvara/Ṣaṭtriṃśatsaṃvarastutiḥ.md"
 summary: A thirty-seven-verse tantric hymn in the Cakrasaṃvara tradition praising Śrī Saṃvara, Vārāhī, the yoginīs, and the thirty-six forms of Saṃvara with their consorts across sacred sites, body parts, gates, and directions.
 intro_updated: 2026-12-30
+category: verse/stotra-deity
+section: Cakrasaṃvara
 ---
 
 # Ṣaṭtriṃśatsaṃvarastutiḥ

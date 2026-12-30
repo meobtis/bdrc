@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PBBBE4B55
 english_title: Instruction on the True Nature of a Reason
 summary: A concise manual of Buddhist logic by Jitāri setting out proof, refutation, the three marks of a valid reason, direct perception, inference, and their fallacious counterparts.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Hetutattvopadeśa

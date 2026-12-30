@@ -14,6 +14,8 @@ source_edition: ed. Pt.Hara Prasad Shastri. Oriental Institute, 1927.
 english_title: Collection of Advayavajra
 summary: A collection of twenty-one short Sanskrit treatises and verse sets attributed to Advayavajra (Maitrīpa) covering beginner rituals, tantric downfalls, philosophical doxography, consecration, the four seals, illusion, dream, non-abiding Madhyamaka, great bliss, and amanasikāra.
 intro_updated: 2026-12-30
+category: tantra/tantra-commentary
+section: Tantric thought
 ---
 
 # Advayavajrasaṅgrahaḥ

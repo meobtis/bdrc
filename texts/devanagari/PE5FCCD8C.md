@@ -32,6 +32,7 @@ parallels:
     title: gza' rnams kyi yum zhes bya ba'i gzungs
     url: https://84000.co/translation/toh661
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # आर्यश्री ग्रहमातृका नाम धारणी

@@ -15,6 +15,8 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/stotra/aṣṭamahābodhis
 english_title: Eight Verses of Auspiciousness
 summary: Eight Sanskrit verses of auspiciousness invoking Buddhas, bodhisattvas, wrathful protectors, goddesses, Buddhist sites, and auspicious emblems, each ending with a refrain asking the bodhisattvas for success and auspiciousness.
 intro_updated: 2026-12-30
+category: verse/stotra-bodhisattva
+section: Aṣṭamahābodhisattva
 ---
 
 # Maṅgalāṣṭakam

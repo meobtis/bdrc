@@ -20,6 +20,7 @@ parallels:
     title: Samathakkhandhaka
     url: https://tipitaka2500.github.io/tipitaka/4V/4.html
 intro_updated: 2026-12-30
+category: vinaya/vinayavastu
 ---
 
 # Adhikaraṇavastu

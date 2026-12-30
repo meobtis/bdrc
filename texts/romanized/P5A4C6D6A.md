@@ -16,6 +16,7 @@ parallels:
     title: 發菩提心經論 (Fa putixin jing lun)
     url: https://cbetaonline.dila.edu.tw/en/T1659_001
 intro_updated: 2026-12-30
+category: sastra/yogacara
 ---
 
 # Bodhicittotpādasūtraśāstra

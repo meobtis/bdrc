@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/PD3BC130B
 english_title: Autocommentary on the Pramāṇavārttika
 summary: Dharmakīrti's Sanskrit prose autocommentary on the 340 verses of the first chapter of his Pramāṇavārttika, setting out inference for oneself, causal and identity relations, exclusion, and a critique of Vedic authority.
 intro_updated: 2026-12-30
+category: sastra/pramana
 ---
 
 # Pramāṇavārttisvavṛtti

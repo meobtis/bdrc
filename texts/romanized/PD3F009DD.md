@@ -20,6 +20,7 @@ parallels:
     title: 大乘阿毘達磨集論 (Dasheng apidamo ji lun)
     url: https://cbetaonline.dila.edu.tw/en/T1605_001
 intro_updated: 2026-12-30
+category: sastra/abhidharma
 ---
 
 # Abhidharmasamuccaya

@@ -20,6 +20,8 @@ parallels:
     title: 佛說一百五十讚佛頌
     url: https://cbetaonline.dila.edu.tw/en/T1680_001
 intro_updated: 2026-12-30
+category: verse/stotra-buddha
+section: Śākyamuni
 ---
 
 # Adhyardhaśatakaṃ nāma stotram

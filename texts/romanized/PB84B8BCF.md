@@ -27,6 +27,7 @@ parallels:
     title: dam pa'i chos dran pa nye bar gzhag pa
     url: https://84000.co/translation/toh287
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Saddharmasmṛtyupasthānasūtram

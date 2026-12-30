@@ -11,6 +11,8 @@ source_url: https://github.com/Openpecha-Data/PD56B5DA5
 english_title: Light on the Jewel of Reality
 summary: A twenty-verse Sanskrit tantric treatise by Vāgīśvarakīrti surveying non-Buddhist, perfection-path, and mantra-path accounts of the ultimate goal in order to clarify the fourth consecration.
 intro_updated: 2026-12-30
+category: tantra/tantra-commentary
+section: Yogottara tantra
 ---
 
 # Tattvaratnāvaloka

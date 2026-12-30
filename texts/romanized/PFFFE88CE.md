@@ -39,6 +39,7 @@ parallels:
     title: ས་བཅུ་པ། (sa bcu pa)
     url: https://84000.co/translation/toh44-31
 intro_updated: 2026-12-30
+category: sutra/mahayana-sutra
 ---
 
 # Daśabhūmikasūtram

@@ -15,6 +15,7 @@ rebuilt_from: "dsbc: texts/romanized/śāstrapiṭaka/yogottaratantraṭīkā/Pi
 english_title: The Condensed Ritual Sequence
 summary: A Sanskrit verse sādhana of 226 stanzas for the Guhyasamāja tantra, attributed to Nāgārjuna, setting out protective kīla rituals, the thirty-two-deity maṇḍala, body-maṇḍala consecration, subtle yoga, and inner offering.
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Piṇḍīkramaḥ

@@ -20,6 +20,7 @@ parallels:
     title: 事師法五十頌 (Shishi fa wushi song)
     url: https://cbetaonline.dila.edu.tw/en/T1687_001
 intro_updated: 2026-12-30
+category: tantra/sadhana
 ---
 
 # Gurupañcāśikā

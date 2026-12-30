@@ -11,6 +11,7 @@ source_url: https://github.com/Openpecha-Data/P194C5EFC
 english_title: Verses on the Rice Seedling
 summary: A seventy-verse Sanskrit summary of the Śālistamba Sūtra on contingent coarising, ascribed to Nāgārjuna, tracing external coarising through a rice seed and internal coarising through the twelve links.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Śālistambakakārikā

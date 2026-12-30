@@ -24,6 +24,7 @@ parallels:
     title: 菩薩善戒經 (Pusa shanjie jing)
     url: https://cbetaonline.dila.edu.tw/en/T1582_001
 intro_updated: 2026-12-30
+category: sastra/yogacara
 ---
 
 # Bodhisattvabhūmi

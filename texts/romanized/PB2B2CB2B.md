@@ -14,6 +14,7 @@ parallels:
     title: 佛說佛母寶德藏般若波羅蜜經 (Fóshuō fómǔ bǎodécáng bōrěbōluómì jīng)
     url: https://cbetaonline.dila.edu.tw/en/T0229_001
 intro_updated: 2026-12-30
+category: sutra/prajnaparamita
 ---
 
 # Ratnaguṇasaṃcayagāthā

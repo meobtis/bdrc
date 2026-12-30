@@ -13,6 +13,7 @@ source_edition: ed. Dr. Banarsi Lal. Central Institute of Higher Tibetan Studies
 english_title: Explanation of the Characteristics of Images
 summary: A prose commentary on the Samyaksaṃbuddhabhāṣitapratimālakṣaṇa setting out the tāla and aṅgula proportions, facial shapes, and iconographic features of buddhas, bodhisattvas, goddesses, and wrathful deities.
 intro_updated: 2026-12-30
+category: other/sciences
 ---
 
 # Pratimālakṣaṇavivaraṇam
